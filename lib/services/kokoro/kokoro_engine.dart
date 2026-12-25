@@ -65,4 +65,8 @@ abstract class KokoroEngine extends ChangeNotifier {
   Future<bool> speak(String text, {required int sid, double speed = 1.0, String? upcoming, bool sample = false, void Function()? onStart});
 
   Future<void> stop();
+
+  /// Loads the model in the background so the first sentence starts quickly.
+  /// Does nothing when Kokoro isn't on the device or is already loaded.
+  Future<void> warmUp();
 }

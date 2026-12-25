@@ -130,6 +130,7 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
     _onTts();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       app.openTopic(t.id);
+      tts.warmUp(); // load Kokoro now so play starts quickly
       if (widget.section != null) {
         _restored = true;
         _openAtTarget();

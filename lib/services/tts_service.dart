@@ -161,8 +161,40 @@ class TtsService extends ChangeNotifier {
     await _loadVoices();
   }
 
+  KokoroState? _lastKokoroState;
+
   void _kokoroChanged() {
+    final s = kokoro.state;
+    // Just downloaded: load the model now so the first read starts quickly.
+    if (s == KokoroState.ready && _lastKokoroState == KokoroState.downloading) warmUp();
+    _lastKokoroState = s;
     if (!_disposed) notifyListeners();
+  }
+
+  /// Loads Kokoro ahead of time (called when a topic opens), so pressing play
+  /// doesn't wait for the model to load.
+  void warmUp() {
+    if (usingKokoro) unawaited(kokoro.warmUp());
+  }
+
+  /// Chunk index from which playback (re)started; the first Kokoro chunk
+  /// after a start is cut short so audio begins sooner.
+  bool _fresh = false;
+
+  /// Splits [text] into a short opening part and the rest, at a comma or
+  /// a word break, so Kokoro has less to generate before it can speak.
+  static List<String> splitForQuickStart(String text, {int max = 70}) {
+    final t = text.trim();
+    if (t.length <= max + 20) return [t];
+    final clause = RegExp(r'[,;:]\s');
+    for (final m in clause.allMatches(t)) {
+      if (m.start >= 20 && m.start <= max) {
+        return [t.substring(0, m.start + 1).trim(), t.substring(m.end).trim()];
+      }
+    }
+    var cut = t.lastIndexOf(' ', max);
+    if (cut < 20) return [t];
+    return [t.substring(0, cut).trim(), t.substring(cut + 1).trim()];
   }
 
   static const kokoroPrefix = 'kokoro:';
@@ -560,11 +592,12 @@ class TtsService extends ChangeNotifier {
 
   Future<void> _run() async {
     final gen = ++_gen;
+    _fresh = true;
     state = SpeakState.playing;
     _clock.start();
     notifyListeners();
     while (gen == _gen && sentence >= 0 && sentence < _items.length) {
-      final item = _items[sentence];
+      var item = _items[sentence];
       if (_chunk == 0) timeline.start(sentence, _clock.elapsed);
       final malayalam = item.lang == SpeechLang.malayalam;
       // Nothing to say (only Malayalam with no Malayalam voice, or only
@@ -576,9 +609,18 @@ class TtsService extends ChangeNotifier {
       }
       if (skip) _chunk = item.chunks.length;
       while (gen == _gen && _chunk < item.chunks.length) {
-        final text = item.chunks[_chunk];
+        var text = item.chunks[_chunk];
         // Kokoro reads English only; Malayalam goes to the system voice.
         if (usingKokoro && !malayalam) {
+          if (_fresh) {
+            _fresh = false;
+            final parts = splitForQuickStart(text);
+            if (parts.length == 2) {
+              final chunks = [...item.chunks]..replaceRange(_chunk, _chunk + 1, parts);
+              item = _items[sentence] = SpeechItem(chunks, section: item.section, chars: item.chars, lang: item.lang);
+              text = parts.first;
+            }
+          }
           String? upcoming;
           if (_chunk + 1 < item.chunks.length) {
             upcoming = item.chunks[_chunk + 1];

@@ -37,6 +37,8 @@ class _NotHere extends KokoroEngine {
   Future<bool> speak(String text, {required int sid, double speed = 1.0, String? upcoming, bool sample = false, void Function()? onStart}) async => false;
   @override
   Future<void> stop() async {}
+  @override
+  Future<void> warmUp() async {}
 }
 
 const _modelName = 'kokoro-int8-en-v0_19';
@@ -156,6 +158,7 @@ class _KokoroAndroid extends KokoroEngine {
     await stop();
     _worker?.close();
     _worker = null;
+    _warming = null;
     try {
       final root = await _root();
       if (root.existsSync()) root.deleteSync(recursive: true);
@@ -235,6 +238,28 @@ class _KokoroAndroid extends KokoroEngine {
     } catch (_) {
       return false;
     }
+  }
+
+  Future<void>? _warming;
+
+  @override
+  Future<void> warmUp() {
+    if (_state != KokoroState.ready) return Future.value();
+    return _warming ??= () async {
+      try {
+        final w = await _ensureWorker();
+        // A tiny sentence makes the isolate load the model and the phoneme
+        // data now, instead of when the learner presses play.
+        final path = await w?.generate('Ready.', kokoroVoices.first.sid, 1.0);
+        if (path != null) {
+          try {
+            File(path).deleteSync();
+          } catch (_) {}
+        }
+      } catch (_) {
+        _warming = null;
+      }
+    }();
   }
 
   @override
@@ -362,7 +387,7 @@ class _Worker {
                 tokens: '$modelDir/tokens.txt',
                 dataDir: '$modelDir/espeak-ng-data',
               ),
-              numThreads: 2,
+              numThreads: Platform.numberOfProcessors >= 6 ? 4 : 2,
             ),
           ));
         }
