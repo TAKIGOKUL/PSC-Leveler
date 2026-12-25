@@ -8,7 +8,19 @@ Built with Flutter for Android, iOS (unsigned) and the web.
 
 ## Getting the app
 
-Every push to `main` runs the **Build APK and IPA** workflow. The newest `psc-blaster.apk` and `psc-blaster.ipa` are attached to the latest release on this repository's Releases page, and to the workflow run as the `psc-blaster-apk` and `psc-blaster-ipa` artifacts. The IPA is unsigned: install it with AltStore or Sideloadly.
+The newest `psc-blaster.apk` is on this repository's Releases page. Every APK from build 10 on is signed with the same key, so each one installs over the last.
+
+For iPhone, run the **Build IPA** workflow by hand from the Actions tab and download `psc-blaster-ipa` from the run. It is unsigned: install it with AltStore or Sideloadly.
+
+## Releasing
+
+Commit on `main`, then run this instead of `git push`:
+
+```
+./tool/release.sh
+```
+
+It runs the tests, builds the APK, checks it has the permanent key, pushes `main`, and publishes the APK as the next release. If any step fails, nothing after it happens. It needs the key in `~/keystores/psc-blaster/`, which is only on the owner's laptop. Never commit the key.
 
 ## Building it yourself
 
