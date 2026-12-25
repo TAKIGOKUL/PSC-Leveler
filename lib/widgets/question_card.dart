@@ -292,13 +292,18 @@ class _QuestionBodyState extends State<QuestionBody> {
         ),
       );
     }
-    return Wrap(
-      spacing: 8,
-      runSpacing: 8,
-      crossAxisAlignment: WrapCrossAlignment.center,
+    // Check sits on the right, just above the Next button, so the thumb
+    // goes from Check to Next without crossing the screen.
+    return Row(
       children: [
+        Flexible(
+          child: TextButton(
+            onPressed: _reveal,
+            child: const Text('Show answer', maxLines: 1, overflow: TextOverflow.ellipsis),
+          ),
+        ),
+        const Spacer(),
         FilledButton(onPressed: _canCheck ? _check : null, child: const Text('Check')),
-        TextButton(onPressed: _reveal, child: const Text('Show answer')),
       ],
     );
   }
