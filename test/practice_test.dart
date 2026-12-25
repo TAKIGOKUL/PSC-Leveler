@@ -14,6 +14,7 @@ import 'package:psc_study/utils/approach_steps.dart';
 import 'package:psc_study/utils/flashcards.dart';
 import 'package:psc_study/utils/session_plan.dart';
 import 'package:psc_study/utils/spaced_repetition.dart';
+import 'package:psc_study/widgets/question_card.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Question _q(String id, {QKind kind = QKind.practice, String answer = 'B', String topic = 't1', int? year}) => Question(
@@ -320,9 +321,9 @@ void main() {
     expect(find.text('Over time'), findsOneWidget);
     expect(find.text('+0:04'), findsOneWidget);
 
+    // Picking an option submits it: there is no Check button.
+    expect(find.widgetWithText(FilledButton, 'Check'), findsNothing);
     await tester.tap(find.text('two').first);
-    await tester.pump();
-    await tester.tap(find.widgetWithText(FilledButton, 'Check').first);
     await tester.pump();
     expect(app.attempts.single.overTime, isTrue);
     expect(app.attempts.single.correct, isTrue);
@@ -339,6 +340,40 @@ void main() {
     expect(app.practice.sessions.single.correct, 1);
     expect(app.practice.sessions.single.exam, 'LDC');
     expect(app.practice.sessions.single.netScore, 1);
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 2));
+  });
+
+  testWidgets('a question with several right options waits for Check', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final app = AppState(_library(), await SharedPreferences.getInstance());
+    const q = Question(
+      id: 'm1',
+      kind: QKind.practice,
+      type: QType.msq,
+      q: 'Pick two',
+      options: ['one', 'two', 'three'],
+      answer: 'A,B',
+      explanation: '',
+      topicId: 't1',
+      subjectId: 's1',
+      exam: 'LDC',
+    );
+    await tester.pumpWidget(AppScope(
+      state: app,
+      child: MaterialApp(
+        theme: buildTheme(Brightness.light),
+        home: const Scaffold(body: SingleChildScrollView(child: QuestionCard(question: q))),
+      ),
+    ));
+    await tester.tap(find.text('one'));
+    await tester.pump();
+    await tester.tap(find.text('two'));
+    await tester.pump();
+    expect(app.attempts, isEmpty);
+    await tester.tap(find.widgetWithText(FilledButton, 'Check'));
+    await tester.pump();
+    expect(app.attempts.single.correct, isTrue);
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 2));
   });
