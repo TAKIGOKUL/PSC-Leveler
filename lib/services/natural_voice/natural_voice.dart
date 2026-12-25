@@ -14,7 +14,6 @@ class NaturalSpeaker {
 const naturalSpeakers = <NaturalSpeaker>[
   NaturalSpeaker('f1', 'Voice 1', 0),
   NaturalSpeaker('f2', 'Voice 2', 1),
-  NaturalSpeaker('f3', 'Voice 3', 2),
   NaturalSpeaker('f4', 'Voice 4', 3),
   NaturalSpeaker('f5', 'Voice 5', 4),
 ];
