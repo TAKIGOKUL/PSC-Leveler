@@ -121,6 +121,8 @@ class _Header extends StatelessWidget {
     final greeting = h < 12 ? 'Good morning' : (h < 17 ? 'Good afternoon' : 'Good evening');
     return Row(
       children: [
+        Image.asset('assets/brand/pb-icon.png', width: 46, height: 46, semanticLabel: 'PSC Blaster'),
+        const SizedBox(width: 12),
         Expanded(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -702,6 +704,16 @@ String sectionShortName(String title) {
     'Simple Arithmetic': 'Maths',
     'General English': 'English',
     'General Knowledge': 'GK',
+    'History: Freedom Struggle and Kerala Renaissance': 'History',
+    'Indian Constitution: Rights and Duties': 'Constitution',
+    'Geography of India': 'Geography',
+    'Science, Arts, Culture and Sports': 'Arts & Culture',
+    'Arts, Sports and Literature': 'Arts & Sports',
+    'India after Independence': 'India since 1947',
+    'General Science for LGS': 'General Science',
+    'Physics and Chemistry': 'Physics & Chemistry',
+    'Science and Technology': 'Sci & Tech',
+    'Computer Science': 'Computer',
   };
   return short[t] ?? t;
 }

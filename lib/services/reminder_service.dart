@@ -62,7 +62,7 @@ class ReminderSettings {
   int startMinute; // minutes after midnight
   int endMinute;
 
-  ReminderSettings({this.enabled = false, this.intervalHours = 3, this.startMinute = 8 * 60, this.endMinute = 22 * 60});
+  ReminderSettings({this.enabled = true, this.intervalHours = 3, this.startMinute = 8 * 60, this.endMinute = 22 * 60});
 
   Map<String, dynamic> toJson() => {'on': enabled, 'every': intervalHours, 'from': startMinute, 'to': endMinute};
 
@@ -141,9 +141,14 @@ class ReminderService extends ChangeNotifier {
       return;
     }
     final p = _prefs!;
+    // Study calls are on by default: a fresh install starts with them on.
+    var firstRun = true;
     try {
       final s = p.getString(_kSettings);
-      if (s != null) settings = ReminderSettings.fromJson(jsonDecode(s) as Map<String, dynamic>);
+      if (s != null) {
+        firstRun = false;
+        settings = ReminderSettings.fromJson(jsonDecode(s) as Map<String, dynamic>);
+      }
     } catch (_) {}
     try {
       final s = p.getString(_kPlan);
@@ -159,7 +164,14 @@ class ReminderService extends ChangeNotifier {
 
     if (NativeBridge.isAndroid) {
       await _initAndroid();
+      // On a fresh install, ask once for notification permission so the
+      // default-on study calls can ring; if it is refused, turn them off.
+      if (firstRun && settings.enabled && _pluginReady) {
+        final ok = await requestPermission();
+        if (!ok) settings.enabled = false;
+      }
     }
+    if (firstRun) await _saveSettings();
     // Reschedule on every start so topics and tips stay fresh.
     unawaited(reschedule());
   }

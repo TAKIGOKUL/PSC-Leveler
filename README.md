@@ -1,6 +1,6 @@
 # PSC Blaster
 
-A calm study app for Kerala PSC exams: LDC (Lower Division Clerk) first, with LGS (Last Grade Servants) and Degree Level Preliminary to follow. Notes are in simple English with the Malayalam terms PSC uses; questions are in Malayalam with an English line. Read-aloud, previous PSC questions, timed sessions at real PSC pace (100 questions in 75 minutes, 1/3 mark off per wrong answer), flashcards, spaced review and progress tracking.
+A calm study app for Kerala PSC exams: LDC (Lower Division Clerk), LGS (Last Grade Servants) and Degree Level Preliminary, each mapped to its official syllabus. Notes are in simple English with the Malayalam terms PSC uses; questions are in Malayalam with an English line. Read-aloud, previous PSC questions, timed sessions at real PSC pace (100 questions in 75 minutes, 1/3 mark off per wrong answer), flashcards, spaced review and progress tracking.
 
 Everything stays on the device: no login, no server.
 

@@ -1,0 +1,1481 @@
+{
+ "id": "snt",
+ "exam": "DEG",
+ "title": "Science and Technology (ശാസ്ത്രവും സാങ്കേതികവിദ്യയും)",
+ "topics": [
+  {
+   "id": "snt-everyday-health",
+   "title": "Everyday Science, Health and Nutrition",
+   "summary": "Nutrients and the balanced diet, malnutrition and the national nutrition programmes, food adulteration and food safety, the immunisation programme, and the science behind common household things. PSC asks direct 'which nutrient / which adulterant / which vaccine / which year' questions, so learn the pairs and the launch years.",
+   "syllabusPoints": [
+    "Everyday science",
+    "Health and nutrition"
+   ],
+   "sections": [
+    {
+     "heading": "Nutrients and the balanced diet",
+     "body": "Food gives us six classes of **nutrients (പോഷകങ്ങൾ)**: carbohydrates, proteins, fats, vitamins, minerals and water. Carbohydrates and fats are energy-giving foods, proteins are body-building foods, and vitamins and minerals are protective foods. Dietary **fibre (നാരുകൾ)**, mainly cellulose, is not digested by humans but helps bowel movement.\n\n| Nutrient | Energy per gram | Main role | Rich sources |\n|---|---|---|---|\n| Carbohydrate | about 4 kcal | quick energy (glucose, starch) | rice, wheat, tapioca |\n| Protein | about 4 kcal | growth and repair (amino acids) | pulses, egg, fish, milk |\n| Fat | about 9 kcal | stored energy, insulation | oil, ghee, nuts |\n| Vitamins, minerals | none | regulate body processes | fruits, vegetables |\n\nFat gives the most energy per gram, more than twice that of carbohydrate or protein. Proteins are made of about 20 **amino acids (അമിനോ ആസിഡുകൾ)**; the ones the body cannot make, the essential amino acids, must come from food.\n\nA **balanced diet (സമീകൃതാഹാരം)** contains all nutrients in the right amount for a person's age, sex and work. In India, dietary guidelines are issued by the **ICMR-National Institute of Nutrition (NIN), Hyderabad**, which began in 1918 as a beri-beri research unit at Coonoor.\n\nThe energy in food is released inside our cells by **cellular respiration (കോശശ്വസനം)**, which takes place mainly in the **mitochondria**, the 'powerhouse of the cell'. Glucose is broken down using oxygen to give carbon dioxide, water and energy stored as ATP. Photosynthesis is the opposite process, by which green plants make food."
+    },
+    {
+     "heading": "Malnutrition and nutrition programmes",
+     "body": "**Malnutrition (പോഷകാഹാരക്കുറവ്)** means too little, too much or the wrong kind of food. Two classic protein-energy deficiency diseases of children are often asked:\n\n- **Kwashiorkor (ക്വാഷിയോർക്കർ)**: deficiency of protein; swollen belly and legs (oedema).\n- **Marasmus (മരാസ്മസ്)**: deficiency of both protein and energy (calories); the child becomes very thin, 'skin and bones'.\n\n| Mineral | Function | Deficiency |\n|---|---|---|\n| Iron | part of haemoglobin | anaemia (വിളർച്ച) |\n| Iodine | makes thyroxine | goitre (ഗോയിറ്റർ) |\n| Calcium | bones and teeth | weak bones, osteoporosis |\n| Fluorine | tooth enamel | excess causes fluorosis |\n\nVitamin facts (A for night blindness, B1 for beriberi, C for scurvy, D for rickets, K for blood clotting) are covered in the Biology subject.\n\n**Major nutrition programmes**\n\n| Programme | Year | Point to remember |\n|---|---|---|\n| ICDS (Anganwadis) | 2 October 1975 | children under 6, pregnant and nursing mothers |\n| Mid-day meal, now **PM POSHAN** | 1995; renamed 2021 | hot cooked meal in schools |\n| **POSHAN Abhiyaan** (National Nutrition Mission) | 8 March 2018 | launched at Jhunjhunu, Rajasthan |\n| Anaemia Mukt Bharat | 2018 | iron-folic acid supplements |\n| Eat Right India (FSSAI) | 2018 | safe, healthy and sustainable food |\n\n**National Nutrition Week** is observed from 1 to 7 September, and September is celebrated as **Poshan Maah** (nutrition month). **World Food Day** is 16 October, the founding day of the FAO (1945). Iodised salt, fortified rice and fortified edible oil are used to fight hidden hunger (micronutrient deficiency)."
+    },
+    {
+     "heading": "Food adulteration and food safety",
+     "body": "**Food adulteration (ഭക്ഷ്യമായം ചേർക്കൽ)** means adding cheaper or harmful substances to food, or removing a valuable part of it. India's main law is the **Food Safety and Standards Act, 2006**, which set up the **Food Safety and Standards Authority of India (FSSAI)**, headquartered in New Delhi. It replaced the older Prevention of Food Adulteration Act, 1954. Each state has a Commissioner of Food Safety. **World Food Safety Day** is 7 June.\n\n| Food | Common adulterant | Harm / note |\n|---|---|---|\n| Turmeric powder | **metanil yellow**, lead chromate | metanil yellow is a banned dye; lead is toxic |\n| Mustard oil | **argemone oil** | causes **epidemic dropsy** |\n| Tur (arhar) dal | **Kesari dal** (Lathyrus) | causes **lathyrism**, paralysis of the legs |\n| Milk | water, starch, urea, detergent | starch shows blue with iodine |\n| Black pepper | dried **papaya seeds** | seeds float in alcohol |\n| Chilli powder | brick powder, Sudan dyes | Sudan dyes may cause cancer |\n| Coffee powder | chicory, tamarind seed powder | chicory is allowed only if labelled |\n| Ghee | vanaspati, animal fat | |\n| Fish | **formalin**, ammonia | used to keep fish looking fresh |\n\n**Fruit ripening**: using **calcium carbide**, which releases acetylene gas, is banned. FSSAI permits ripening with **ethylene gas** in controlled amounts.\n\nSimple tests are taught by FSSAI's 'DART' (Detect Adulteration with Rapid Test) book. Kerala's food safety department runs mobile testing labs and special drives against formalin-treated fish during the trawling ban and festival seasons."
+    },
+    {
+     "heading": "Vaccines and the immunisation programme",
+     "body": "A **vaccine (വാക്സിൻ)** trains the immune system with a weakened, killed or partial form of a germ. **Edward Jenner** made the first vaccine against smallpox in 1796 using cowpox, and is called the father of immunology; the word 'vaccine' comes from *vacca*, Latin for cow. **Louis Pasteur** made the rabies vaccine (1885). Smallpox was declared eradicated by the WHO in 1980.\n\n**Polio**: Jonas Salk made the injectable polio vaccine (IPV) and Albert Sabin the oral vaccine (OPV). India began **Pulse Polio** in 1995. India's last wild polio case was in Howrah, West Bengal, on 13 January 2011, and the WHO certified India (with the South-East Asia region) **polio-free on 27 March 2014**.\n\n**Universal Immunization Programme (സാർവത്രിക പ്രതിരോധ കുത്തിവയ്പ് പരിപാടി)**: started in 1978 as the Expanded Programme on Immunization and renamed UIP in 1985. It now protects against **12 diseases**.\n\n| Vaccine | Disease |\n|---|---|\n| BCG (Bacillus Calmette-Guérin) | tuberculosis |\n| OPV, IPV | polio |\n| Pentavalent | diphtheria, pertussis (whooping cough), tetanus, hepatitis B, Hib |\n| MR | measles, rubella |\n| Rotavirus vaccine | rotavirus diarrhoea |\n| PCV | pneumococcal pneumonia |\n| JE vaccine | Japanese encephalitis (endemic districts) |\n\n**Mission Indradhanush (മിഷൻ ഇന്ദ്രധനുഷ്)** was launched on **25 December 2014** to reach unvaccinated and partly vaccinated children; Intensified Mission Indradhanush followed in 2017. The **U-WIN** portal records every vaccination of pregnant women and children.\n\n**COVID-19**: India's vaccination drive began on **16 January 2021**. **Covaxin** (Bharat Biotech with ICMR) was the first indigenous COVID vaccine; **Covishield** was made by the Serum Institute of India. **ZyCoV-D** (Zydus) was the world's first DNA vaccine for humans. **Cervavac** (Serum Institute) is India's first indigenous HPV vaccine against cervical cancer."
+    },
+    {
+     "heading": "Science in daily life",
+     "body": "Many PSC questions test the science behind ordinary things at home.\n\n| Thing | The science |\n|---|---|\n| Pressure cooker | higher pressure raises the boiling point of water, so food cooks faster |\n| LPG | mainly **propane and butane**; ethyl mercaptan is added for its smell to detect leaks |\n| CNG | mainly **methane** |\n| Soap | sodium (or potassium) salts of fatty acids; made by **saponification** |\n| Baking soda | sodium bicarbonate (NaHCO₃); releases CO₂ that makes dough rise |\n| Washing soda | sodium carbonate (Na₂CO₃·10H₂O) |\n| Bleaching powder | calcium oxychloride; used to disinfect wells and water |\n| Vinegar | dilute **acetic acid** |\n| Antacid | weak bases such as magnesium hydroxide neutralise stomach acid |\n| Non-stick pan | coated with Teflon (PTFE) |\n| Fire extinguisher | CO₂ cuts off oxygen; never use water on oil or electrical fires |\n\n**Pasteurisation (പാസ്ചറൈസേഷൻ)**, named after Louis Pasteur, heats milk to a set temperature for a short time (for example about 72 °C for 15 seconds) to kill harmful microbes without boiling it.\n\nLight from the Sun takes about **8.3 minutes** to reach the Earth, because the Sun is about 15 crore km away and light travels at about 3 lakh km per second. Refrigerators work by evaporating a refrigerant, which absorbs heat from inside. Iodised salt prevents goitre, and fluoride in toothpaste protects enamel.\n\nExam tip: when a question asks for a chemical name, answer with the common-name pairs above; PSC often gives the formula as one option to confuse you."
+    }
+   ],
+   "keyPoints": [
+    "Fat gives about 9 kcal per gram; carbohydrate and protein give about 4 kcal each.",
+    "Kwashiorkor is protein deficiency; marasmus is protein-and-energy deficiency.",
+    "Cellular respiration, mainly in the mitochondria, releases energy from food as ATP.",
+    "ICMR-National Institute of Nutrition is in Hyderabad.",
+    "POSHAN Abhiyaan was launched on 8 March 2018 at Jhunjhunu, Rajasthan.",
+    "FSSAI was set up under the Food Safety and Standards Act, 2006.",
+    "Argemone oil in mustard oil causes epidemic dropsy; Kesari dal causes lathyrism; metanil yellow adulterates turmeric.",
+    "Calcium carbide for ripening fruit is banned; ethylene is permitted.",
+    "UIP began as EPI in 1978, renamed 1985, and now covers 12 diseases.",
+    "Mission Indradhanush was launched on 25 December 2014.",
+    "India was certified polio-free on 27 March 2014; the last case was in Howrah in January 2011.",
+    "National Nutrition Week: 1-7 September; World Food Day: 16 October; World Food Safety Day: 7 June."
+   ],
+   "references": [
+    {
+     "title": "PIB – Universal Immunization Programme and U-WIN (November 2024)",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2071949"
+    },
+    {
+     "title": "Ministry of Health and Family Welfare – Universal Immunization Programme",
+     "url": "https://www.mohfw.gov.in/sites/default/files/Universal%20Immunization%20Programme.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഒരു ഗ്രാമിൽ ഏറ്റവും കൂടുതൽ ഊർജ്ജം നൽകുന്ന പോഷകം ഏത്?\n\n*Which nutrient gives the most energy per gram?*",
+     "options": [
+      "ധാന്യകം (Carbohydrate)",
+      "മാംസ്യം (Protein)",
+      "കൊഴുപ്പ് (Fat)",
+      "ജീവകം (Vitamin)"
+     ],
+     "answer": "C",
+     "explanation": "Fat (കൊഴുപ്പ്) gives about 9 kcal per gram, more than double the 4 kcal of carbohydrate or protein. Vitamins give no energy; they are protective nutrients."
+    },
+    {
+     "type": "mcq",
+     "q": "ക്വാഷിയോർക്കർ എന്ന രോഗം ഏത് പോഷകത്തിന്റെ കുറവ് മൂലമാണ്?\n\n*Kwashiorkor is caused by the deficiency of which nutrient?*",
+     "options": [
+      "മാംസ്യം (Protein)",
+      "ജീവകം സി (Vitamin C)",
+      "ഇരുമ്പ് (Iron)",
+      "അയഡിൻ (Iodine)"
+     ],
+     "answer": "A",
+     "explanation": "Kwashiorkor (ക്വാഷിയോർക്കർ) is a protein deficiency disease of young children, marked by a swollen belly. Marasmus is the related disease caused by lack of both protein and calories."
+    },
+    {
+     "type": "mcq",
+     "q": "കടുകെണ്ണയിൽ ആർജിമോൺ എണ്ണ മായം ചേർക്കുന്നത് മൂലമുണ്ടാകുന്ന രോഗം ഏത്?\n\n*Adulteration of mustard oil with argemone oil causes which disease?*",
+     "options": [
+      "ലാത്തിറിസം (Lathyrism)",
+      "ഫ്ലൂറോസിസ് (Fluorosis)",
+      "ബെറിബെറി (Beriberi)",
+      "എപ്പിഡെമിക് ഡ്രോപ്സി (Epidemic dropsy)"
+     ],
+     "answer": "D",
+     "explanation": "Argemone oil contains toxic alkaloids that cause epidemic dropsy, with swelling of the legs. Lathyrism, by contrast, comes from eating Kesari dal (Lathyrus sativus)."
+    },
+    {
+     "type": "mcq",
+     "q": "മഞ്ഞൾപ്പൊടിയിൽ മായമായി ചേർക്കുന്ന നിരോധിത നിറം ഏത്?\n\n*Which banned dye is commonly used to adulterate turmeric powder?*",
+     "options": [
+      "സുഡാൻ റെഡ് (Sudan red)",
+      "മെറ്റാനിൽ യെല്ലോ (Metanil yellow)",
+      "ഇൻഡിഗോ (Indigo)",
+      "മാലക്കൈറ്റ് ഗ്രീൻ (Malachite green)"
+     ],
+     "answer": "B",
+     "explanation": "Metanil yellow is a non-permitted yellow dye added to turmeric (മഞ്ഞൾ) and dals to deepen the colour; lead chromate is another turmeric adulterant. Sudan dyes are usually found in chilli powder."
+    },
+    {
+     "type": "mcq",
+     "q": "മിഷൻ ഇന്ദ്രധനുഷ് ആരംഭിച്ചത് എന്ന്?\n\n*When was Mission Indradhanush launched?*",
+     "options": [
+      "2 ഒക്ടോബർ 2014 (2 October 2014)",
+      "8 മാർച്ച് 2018 (8 March 2018)",
+      "25 ഡിസംബർ 2014 (25 December 2014)",
+      "16 ജനുവരി 2021 (16 January 2021)"
+     ],
+     "answer": "C",
+     "explanation": "Mission Indradhanush (മിഷൻ ഇന്ദ്രധനുഷ്) began on 25 December 2014 to vaccinate children left out of routine immunisation; its name refers to the seven colours of the rainbow. 16 January 2021 is the start of COVID vaccination."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകാരോഗ്യ സംഘടന ഇന്ത്യയെ പോളിയോ മുക്തമായി പ്രഖ്യാപിച്ച വർഷം?\n\n*In which year did the WHO certify India as polio-free?*",
+     "options": [
+      "2014",
+      "2011",
+      "2012",
+      "1995"
+     ],
+     "answer": "A",
+     "explanation": "India was certified polio-free (പോളിയോ മുക്തം) on 27 March 2014. The last wild polio case was reported from Howrah, West Bengal, on 13 January 2011, and Pulse Polio began in 1995."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭക്ഷ്യസുരക്ഷാ ഗുണനിലവാര അതോറിറ്റി (FSSAI) രൂപീകരിച്ചത് ഏത് നിയമപ്രകാരം?\n\n*Under which law was the Food Safety and Standards Authority of India (FSSAI) set up?*",
+     "options": [
+      "ഭക്ഷ്യമായം തടയൽ നിയമം 1954 (Prevention of Food Adulteration Act 1954)",
+      "ഭക്ഷ്യസുരക്ഷാ ഗുണനിലവാര നിയമം 2006 (Food Safety and Standards Act 2006)",
+      "ഉപഭോക്തൃ സംരക്ഷണ നിയമം 2019 (Consumer Protection Act 2019)",
+      "അവശ്യസാധന നിയമം 1955 (Essential Commodities Act 1955)"
+     ],
+     "answer": "B",
+     "explanation": "FSSAI was created under the Food Safety and Standards Act, 2006, which replaced the 1954 Prevention of Food Adulteration Act. Its headquarters is in New Delhi."
+    },
+    {
+     "type": "mcq",
+     "q": "പോഷൺ അഭിയാൻ ഉദ്ഘാടനം ചെയ്ത സ്ഥലം?\n\n*Where was POSHAN Abhiyaan launched?*",
+     "options": [
+      "വാരാണസി (Varanasi)",
+      "അഹമ്മദാബാദ് (Ahmedabad)",
+      "പട്ന (Patna)",
+      "ജുൻജുനു, രാജസ്ഥാൻ (Jhunjhunu, Rajasthan)"
+     ],
+     "answer": "D",
+     "explanation": "POSHAN Abhiyaan (National Nutrition Mission, പോഷൺ അഭിയാൻ) was launched by the Prime Minister on 8 March 2018, International Women's Day, at Jhunjhunu in Rajasthan. September is now observed as Poshan Maah."
+    },
+    {
+     "type": "mcq",
+     "q": "വസൂരിക്കെതിരെ ആദ്യ വാക്സിൻ വികസിപ്പിച്ച ശാസ്ത്രജ്ഞൻ?\n\n*Who developed the first vaccine, against smallpox?*",
+     "options": [
+      "എഡ്വേർഡ് ജെന്നർ (Edward Jenner)",
+      "ലൂയി പാസ്ചർ (Louis Pasteur)",
+      "ജോനാസ് സാൾക് (Jonas Salk)",
+      "റോബർട്ട് കോക്ക് (Robert Koch)"
+     ],
+     "answer": "A",
+     "explanation": "Edward Jenner used cowpox to protect against smallpox (വസൂരി) in 1796 and is called the father of immunology. Pasteur made the rabies vaccine and Salk the injectable polio vaccine."
+    },
+    {
+     "type": "mcq",
+     "q": "ബി.സി.ജി. വാക്സിൻ ഏത് രോഗത്തിനെതിരെയാണ്?\n\n*BCG vaccine gives protection against which disease?*",
+     "options": [
+      "പോളിയോ (Polio)",
+      "അഞ്ചാംപനി (Measles)",
+      "ക്ഷയം (Tuberculosis)",
+      "ടെറ്റനസ് (Tetanus)"
+     ],
+     "answer": "C",
+     "explanation": "BCG (Bacillus Calmette-Guérin) protects against tuberculosis (ക്ഷയം) and is given at birth. Measles is covered by the MR vaccine and tetanus by the pentavalent vaccine."
+    },
+    {
+     "type": "mcq",
+     "q": "പഴങ്ങൾ പഴുപ്പിക്കാൻ FSSAI നിയന്ത്രിത അളവിൽ അനുവദിച്ചിട്ടുള്ള വാതകം ഏത്?\n\n*Which gas does FSSAI permit, in controlled amounts, for ripening fruits?*",
+     "options": [
+      "അസറ്റിലീൻ (Acetylene)",
+      "അമോണിയ (Ammonia)",
+      "മീഥെയ്ൻ (Methane)",
+      "എഥിലീൻ (Ethylene)"
+     ],
+     "answer": "D",
+     "explanation": "Ethylene (എഥിലീൻ) is a natural plant hormone and is the permitted ripening agent. Calcium carbide, which gives off acetylene, is banned because it can carry arsenic and phosphorus impurities."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ പോഷകാഹാര വാരം ആചരിക്കുന്നത് എപ്പോൾ?\n\n*When is National Nutrition Week observed?*",
+     "options": [
+      "ഒക്ടോബർ 10-16 (October 10-16)",
+      "സെപ്റ്റംബർ 1-7 (September 1-7)",
+      "മാർച്ച് 1-7 (March 1-7)",
+      "ജൂൺ 1-7 (June 1-7)"
+     ],
+     "answer": "B",
+     "explanation": "National Nutrition Week (ദേശീയ പോഷകാഹാര വാരം) runs from 1 to 7 September, and the whole of September is Poshan Maah. World Food Day falls on 16 October."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ജീവജാലങ്ങൾ ആഹാരത്തിൽ നിന്ന് ഊർജ്ജം നേടുന്ന പ്രക്രിയ ഏത്?\n\n*What is the process by which living organisms obtain energy from food ?*",
+     "options": [
+      "പ്രകാശസംശ്ലേഷണം (Photosynthesis)",
+      "കോശശ്വസനം (Cellular respiration)",
+      "ക്രമഭംഗം (Mitosis)",
+      "ഊനഭംഗം (Meiosis)"
+     ],
+     "answer": "B",
+     "explanation": "Cellular respiration (കോശശ്വസനം) breaks down glucose with oxygen, mainly in the mitochondria, to release energy as ATP. Photosynthesis makes food; mitosis and meiosis are types of cell division.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (booklet A, test 25-05-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സൂര്യന്റെ ഉപരിതലത്തിൽ നിന്ന് സൂര്യപ്രകാശം ഭൂമിയിലെത്താൻ എടുക്കുന്ന സമയം?\n\n*Time taken by Sunlight to travel from surface of Sun to Earth is*",
+     "options": [
+      "8.3 സെക്കൻഡ് (8.3 Seconds)",
+      "8.3 മിനിറ്റ് (8.3 minutes)",
+      "9.3 മണിക്കൂർ (9.3 Hours)",
+      "9.3 മിനിറ്റ് (9.3 minutes)"
+     ],
+     "answer": "B",
+     "explanation": "The Sun is about 15 crore km away and light travels at about 3 lakh km per second, so sunlight (സൂര്യപ്രകാശം) takes about 500 seconds, roughly 8.3 minutes, to reach us. Light from the Moon takes only about 1.3 seconds.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (booklet A, test 25-05-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    }
+   ]
+  },
+  {
+   "id": "snt-scientists-institutions",
+   "title": "Indian Scientists and Research Institutions",
+   "summary": "The pioneers of Indian science, the builders of the nuclear and space programmes, India's women scientists (several from Kerala), and the national and Kerala research institutions. PSC asks 'who discovered / who founded / where is it located' questions, and Kerala-born scientists and Thiruvananthapuram institutions come up often.",
+   "syllabusPoints": [
+    "Indian scientists",
+    "Scientific and research institutions"
+   ],
+   "sections": [
+    {
+     "heading": "Pioneers of Indian science",
+     "body": "| Scientist | Known for |\n|---|---|\n| **C.V. Raman (സി.വി. രാമൻ)** | Raman effect (scattering of light), announced 28 February 1928; Nobel Prize in Physics 1930, the first Asian Nobel in science; Bharat Ratna 1954; founded the Raman Research Institute, Bengaluru |\n| **Jagadish Chandra Bose** | invented the **crescograph** to measure plant growth; showed plants respond to stimuli; pioneer of radio and microwave research; founded Bose Institute, Kolkata (1917) |\n| **Satyendra Nath Bose** | Bose-Einstein statistics (1924); the particle **boson** is named after him |\n| **Meghnad Saha** | thermal ionisation equation used in astrophysics; Saha Institute of Nuclear Physics, Kolkata |\n| **Prafulla Chandra Ray** | father of Indian chemistry; founded Bengal Chemicals (1901) |\n| **Srinivasa Ramanujan** | mathematical genius, born 22 December 1887 at Erode; Fellow of the Royal Society (1918); 1729 is the 'Hardy-Ramanujan number' |\n| **Birbal Sahni** | palaeobotany; institute in Lucknow |\n| **Salim Ali** | 'Birdman of India' |\n| **M.S. Swaminathan** | father of India's Green Revolution; Bharat Ratna 2024 |\n\n**National Science Day (ദേശീയ ശാസ്ത്രദിനം)** is observed on **28 February** to mark the discovery of the Raman effect. **National Mathematics Day** is **22 December**, Ramanujan's birthday (declared in 2012).\n\n**Nobel laureates of Indian origin in science**: Har Gobind Khorana (Medicine 1968, genetic code), Subrahmanyan Chandrasekhar (Physics 1983, the Chandrasekhar limit of about 1.44 solar masses for white dwarfs) and Venkatraman Ramakrishnan (Chemistry 2009, structure of the ribosome). Of these, only Raman was an Indian citizen working in India when he won.\n\nIn 2023 the government replaced many science awards with the **Rashtriya Vigyan Puraskar**; its highest category is the **Vigyan Ratna**."
+    },
+    {
+     "heading": "Builders of the nuclear and space programmes",
+     "body": "**Homi Jehangir Bhabha (ഹോമി ജെ. ഭാഭ)**, father of India's nuclear programme:\n- founded the **Tata Institute of Fundamental Research (TIFR)**, Mumbai, in 1945\n- first chairman of the **Atomic Energy Commission** (1948)\n- set up the Atomic Energy Establishment, Trombay (1954), renamed **Bhabha Atomic Research Centre (BARC)** in 1967 after his death\n- designed India's **three-stage nuclear programme** to use the country's large thorium reserves\n- died in an Air India crash on Mont Blanc on 24 January 1966\n\n**Vikram Sarabhai (വിക്രം സാരാഭായി)**, father of the Indian space programme:\n- founded the **Physical Research Laboratory (PRL)**, Ahmedabad (1947)\n- chaired INCOSPAR (1962) and chose **Thumba** near Thiruvananthapuram for the rocket station, close to the magnetic equator\n- led the founding of **ISRO** on 15 August 1969\n- died at **Kovalam**, Thiruvananthapuram, on 30 December 1971; the **Vikram Sarabhai Space Centre (VSSC)** and the Chandrayaan-2 lander 'Vikram' are named after him\n\n**A.P.J. Abdul Kalam (എ.പി.ജെ. അബ്ദുൾ കലാം)**, the 'Missile Man of India':\n- born 15 October 1931 at Rameswaram, Tamil Nadu\n- project director of **SLV-3**, which put the Rohini satellite into orbit on 18 July 1980\n- led the Integrated Guided Missile Development Programme (1983) and the 1998 Pokhran-II tests\n- Bharat Ratna 1997; 11th President of India (2002-2007)\n- books: *Wings of Fire*, *Ignited Minds*; died on 27 July 2015 at Shillong\n\n**Satish Dhawan** headed ISRO after Sarabhai; the Sriharikota launch centre is named after him.\n\n**Scientists awarded the Bharat Ratna**: C.V. Raman (1954), M. Visvesvaraya (1955, engineer), A.P.J. Abdul Kalam (1997), C.N.R. Rao (2014) and M.S. Swaminathan (2024). Bhabha and Sarabhai received Padma awards but **not** the Bharat Ratna, a favourite PSC trap."
+    },
+    {
+     "heading": "Women in Indian science",
+     "body": "Kerala has given India several pioneering women scientists.\n\n| Scientist | Contribution |\n|---|---|\n| **E.K. Janaki Ammal (ഇ.കെ. ജാനകി അമ്മാൾ)** | born 1897 at **Thalassery**; plant cytogeneticist; developed high-yielding **sugarcane** hybrids at the Sugarcane Breeding Institute, Coimbatore; among the first Indian women to earn a PhD in botany (University of Michigan); reorganised the Botanical Survey of India; Padma Shri 1977 |\n| **Anna Mani (അന്നാ മാണി)** | born 1918 at **Peerumedu**, Idukki; worked under C.V. Raman; deputy director general of the India Meteorological Department; built instruments for solar radiation and ozone; called the '**Weather Woman of India**' |\n| **Tessy Thomas (ടെസ്സി തോമസ്)** | born in **Alappuzha**; DRDO scientist, project director of **Agni-IV**; called the '**Missile Woman of India**' and 'Agniputri' |\n| **Asima Chatterjee** | organic chemist; first woman to get a DSc from an Indian university (Calcutta, 1944); developed anti-epileptic and anti-malarial drugs from plants |\n| **Kamala Sohonie** | first Indian woman to get a PhD in a science subject (Cambridge, 1939) |\n| **Ritu Karidhal** | 'Rocket Woman'; deputy operations director of Mangalyaan and mission director of Chandrayaan-2 |\n| **M. Vanitha** | project director of Chandrayaan-2, the first woman to lead an ISRO interplanetary project |\n| **Gagandeep Kang** | virologist behind the rotavirus vaccine Rotavac; first Indian woman Fellow of the Royal Society (2019) |\n| **Kalpana Chawla** | first Indian-born woman in space (1997); died in the Columbia shuttle disaster (2003) |\n\nOther Kerala-born scientists PSC asks about: **E.C.G. Sudarshan** (physicist from Kottayam, known for work on quantum optics and the V-A theory), cosmologist **Thanu Padmanabhan**, and ISRO chairmen **G. Madhavan Nair**, **K. Radhakrishnan** (who led Mangalyaan) and **S. Somanath** (who led Chandrayaan-3)."
+    },
+    {
+     "heading": "National research institutions",
+     "body": "The **Council of Scientific and Industrial Research (CSIR)**, set up in 1942 with headquarters in New Delhi, is India's largest R&D organisation; the Prime Minister is its president. It runs a network of over 35 laboratories.\n\n| CSIR laboratory | Location | Known for |\n|---|---|---|\n| National Physical Laboratory (NPL) | New Delhi | keeps Indian Standard Time |\n| National Chemical Laboratory (NCL) | Pune | chemistry |\n| Central Drug Research Institute (CDRI) | Lucknow | medicines |\n| Centre for Cellular and Molecular Biology (CCMB) | Hyderabad | DNA fingerprinting (Lalji Singh) |\n| Central Food Technological Research Institute (CFTRI) | Mysuru | food technology |\n| National Institute of Oceanography (NIO) | Goa | oceans |\n| **NIIST** (National Institute for Interdisciplinary Science and Technology) | **Thiruvananthapuram** | Kerala's CSIR lab, formerly RRL |\n\n**Department of Atomic Energy**: BARC (Trombay, Mumbai), Indira Gandhi Centre for Atomic Research (Kalpakkam).\n\n**ISRO centres** (headquarters: Antariksh Bhavan, Bengaluru):\n\n| Centre | Location | Role |\n|---|---|---|\n| **VSSC** | Thiruvananthapuram | lead centre for launch vehicles |\n| **LPSC** | Valiamala (Thiruvananthapuram) and Bengaluru | liquid and cryogenic engines |\n| **IISU** | Vattiyoorkavu, Thiruvananthapuram | inertial navigation systems |\n| SDSC SHAR | Sriharikota, Andhra Pradesh | launch port |\n| URSC | Bengaluru | satellites |\n| SAC | Ahmedabad | space applications |\n| NRSC | Hyderabad | remote sensing |\n| **IIST** | Valiamala | space university, set up 2007 |\n\nOther bodies: **ICMR** (medical research, New Delhi), **ICAR** (agriculture, 1929, New Delhi), **IISc** Bengaluru (1909, founded with Jamsetji Tata's support) and the DRDO's **Naval Physical and Oceanographic Laboratory (NPOL)** at Kochi, which develops sonars."
+    },
+    {
+     "heading": "Kerala's science institutions",
+     "body": "Kerala, officially renamed **Keralam** in August 2026, has a dense network of research centres, many in and around Thiruvananthapuram.\n\n**Kerala State Council for Science, Technology and Environment (KSCSTE, കേരള സംസ്ഥാന ശാസ്ത്ര സാങ്കേതിക പരിസ്ഥിതി കൗൺസിൽ)** was formed in November 2002 by restructuring the State Committee on Science, Technology and Environment (1972). Its headquarters is **Sasthra Bhavan, Pattom**, and the Chief Minister is the president of the State Council. It organises the annual **Kerala Science Congress**.\n\n| KSCSTE institute | Location |\n|---|---|\n| Kerala Forest Research Institute (KFRI) | **Peechi**, Thrissur |\n| National Transportation Planning and Research Centre (NATPAC) | Thiruvananthapuram |\n| Centre for Water Resources Development and Management (CWRDM) | Kozhikode |\n| Jawaharlal Nehru Tropical Botanic Garden and Research Institute (JNTBGRI) | Palode, Thiruvananthapuram |\n| Kerala School of Mathematics | Kozhikode |\n| Srinivasa Ramanujan Institute for Basic Sciences | Kottayam |\n| Malabar Botanical Garden and Institute for Plant Sciences | Kozhikode |\n| Institute for Climate Change Studies | Kottayam |\n\n**Rajiv Gandhi Centre for Biotechnology (RGCB, രാജീവ് ഗാന്ധി സെന്റർ ഫോർ ബയോടെക്നോളജി)**, Poojappura, Thiruvananthapuram, began in 1990 as a KSCSTE centre and is now a national institute under the **Department of Biotechnology (DBT)**. It offers DNA analysis for forensic cases and works on cancer, infectious diseases and plant biotechnology.\n\nOther institutions:\n- **Sree Chitra Tirunal Institute for Medical Sciences and Technology (SCTIMST)**, Thiruvananthapuram, an Institute of National Importance known for medical devices such as the Chitra heart valve.\n- **National Centre for Earth Science Studies (NCESS)**, Akkulam.\n- **IISER Thiruvananthapuram** (2008) and **IIST**, Valiamala (2007).\n- **Institute of Advanced Virology**, Thonnakkal, set up after the 2018 Nipah outbreak.\n- ICAR institutes: **CMFRI** and **CIFT** (Kochi), **CPCRI** (Kasaragod, coconut), **CTCRI** (Sreekariyam, tubers), **Indian Institute of Spices Research** (Kozhikode); the **Rubber Research Institute of India** is at Kottayam.\n- **Kerala Agricultural University** (1971), Thrissur, and **Digital University Kerala** (2020), Thiruvananthapuram."
+    }
+   ],
+   "keyPoints": [
+    "Raman effect: announced 28 February 1928 (National Science Day); Nobel Prize in Physics 1930.",
+    "J.C. Bose invented the crescograph; S.N. Bose gave his name to the boson.",
+    "Ramanujan's birthday, 22 December, is National Mathematics Day.",
+    "Homi Bhabha founded TIFR (1945); BARC at Trombay is named after him.",
+    "Vikram Sarabhai founded PRL and ISRO (1969); he died at Kovalam in 1971.",
+    "Kalam led SLV-3 (Rohini, 18 July 1980); Bharat Ratna 1997.",
+    "Bharat Ratna scientists: Raman, Visvesvaraya, Kalam, C.N.R. Rao, M.S. Swaminathan; not Bhabha or Sarabhai.",
+    "E.K. Janaki Ammal (Thalassery) worked on sugarcane; Anna Mani (Peerumedu) is the Weather Woman of India.",
+    "Tessy Thomas (Alappuzha), Agni-IV project director, is the Missile Woman of India.",
+    "CSIR-NIIST, VSSC, LPSC (Valiamala), IISU (Vattiyoorkavu) and IIST are in Thiruvananthapuram district.",
+    "KSCSTE (2002) is at Sasthra Bhavan, Pattom; KFRI is at Peechi.",
+    "RGCB, Poojappura, is a national institute under the Department of Biotechnology."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Kerala State Council for Science, Technology and Environment",
+     "url": "https://en.wikipedia.org/wiki/Kerala_State_Council_for_Science,_Technology_and_Environment"
+    },
+    {
+     "title": "Wikipedia – Rajiv Gandhi Centre for Biotechnology",
+     "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_Centre_for_Biotechnology"
+    },
+    {
+     "title": "ISRO – Chairman ISRO, Secretary DOS",
+     "url": "https://www.isro.gov.in/ISRO_EN/leadership.html"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ശാസ്ത്രദിനമായ ഫെബ്രുവരി 28 ഏത് കണ്ടുപിടിത്തത്തിന്റെ ഓർമ്മയ്ക്കാണ്?\n\n*National Science Day on 28 February commemorates which discovery?*",
+     "options": [
+      "ബോസോൺ (Boson)",
+      "രാമൻ പ്രഭാവം (Raman effect)",
+      "ക്രെസ്കോഗ്രാഫ് (Crescograph)",
+      "ചന്ദ്രശേഖർ പരിധി (Chandrasekhar limit)"
+     ],
+     "answer": "B",
+     "explanation": "C.V. Raman announced the Raman effect (രാമൻ പ്രഭാവം), the scattering of light by molecules, on 28 February 1928. It won him the 1930 Nobel Prize in Physics."
+    },
+    {
+     "type": "mcq",
+     "q": "സസ്യങ്ങളുടെ വളർച്ച അളക്കുന്ന ക്രെസ്കോഗ്രാഫ് കണ്ടുപിടിച്ചതാര്?\n\n*Who invented the crescograph, which measures plant growth?*",
+     "options": [
+      "സി.വി. രാമൻ (C.V. Raman)",
+      "സത്യേന്ദ്രനാഥ് ബോസ് (S.N. Bose)",
+      "ജഗദീഷ് ചന്ദ്രബോസ് (J.C. Bose)",
+      "മേഘനാഥ് സാഹ (Meghnad Saha)"
+     ],
+     "answer": "C",
+     "explanation": "Jagadish Chandra Bose (ജഗദീഷ് ചന്ദ്രബോസ്) built the crescograph to show that plants respond to stimuli. Do not confuse him with S.N. Bose, after whom the boson is named."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ ആണവോർജ്ജ പദ്ധതിയുടെ പിതാവ് എന്നറിയപ്പെടുന്നതാര്?\n\n*Who is known as the father of India's nuclear programme?*",
+     "options": [
+      "ഹോമി ജെ. ഭാഭ (Homi J. Bhabha)",
+      "വിക്രം സാരാഭായി (Vikram Sarabhai)",
+      "സതീഷ് ധവാൻ (Satish Dhawan)",
+      "എ.പി.ജെ. അബ്ദുൾ കലാം (A.P.J. Abdul Kalam)"
+     ],
+     "answer": "A",
+     "explanation": "Homi Bhabha (ഹോമി ഭാഭ) founded TIFR and was the first chairman of the Atomic Energy Commission (1948). BARC at Trombay was named after him in 1967. Sarabhai is the father of the space programme."
+    },
+    {
+     "type": "mcq",
+     "q": "വിക്രം സാരാഭായി അന്തരിച്ചത് എവിടെ വച്ചാണ്?\n\n*Where did Vikram Sarabhai pass away?*",
+     "options": [
+      "തുമ്പ (Thumba)",
+      "അഹമ്മദാബാദ് (Ahmedabad)",
+      "ശ്രീഹരിക്കോട്ട (Sriharikota)",
+      "കോവളം (Kovalam)"
+     ],
+     "answer": "D",
+     "explanation": "Vikram Sarabhai died at Kovalam, Thiruvananthapuram, on 30 December 1971, while visiting the Thumba rocket station. The Vikram Sarabhai Space Centre (വിക്രം സാരാഭായി സ്പേസ് സെന്റർ) is named after him."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഇന്ത്യയുടെ കാലാവസ്ഥാ വനിത' എന്നറിയപ്പെടുന്ന, പീരുമേട്ടിൽ ജനിച്ച ശാസ്ത്രജ്ഞ?\n\n*Which scientist, born at Peerumedu, is called the 'Weather Woman of India'?*",
+     "options": [
+      "ഇ.കെ. ജാനകി അമ്മാൾ (E.K. Janaki Ammal)",
+      "അന്നാ മാണി (Anna Mani)",
+      "ടെസ്സി തോമസ് (Tessy Thomas)",
+      "അസിമ ചാറ്റർജി (Asima Chatterjee)"
+     ],
+     "answer": "B",
+     "explanation": "Anna Mani (അന്നാ മാണി), born in 1918 at Peerumedu, worked under C.V. Raman and later rose to deputy director general of the India Meteorological Department, building instruments for solar radiation and ozone."
+    },
+    {
+     "type": "mcq",
+     "q": "കരിമ്പിന്റെ സങ്കരയിനങ്ങൾ വികസിപ്പിച്ച, തലശ്ശേരിയിൽ ജനിച്ച സസ്യശാസ്ത്രജ്ഞ?\n\n*Which Thalassery-born botanist developed sugarcane hybrids?*",
+     "options": [
+      "ഇ.കെ. ജാനകി അമ്മാൾ (E.K. Janaki Ammal)",
+      "കമല സോഹോണി (Kamala Sohonie)",
+      "അന്നാ മാണി (Anna Mani)",
+      "ഗഗൻദീപ് കാങ് (Gagandeep Kang)"
+     ],
+     "answer": "A",
+     "explanation": "E.K. Janaki Ammal (ഇ.കെ. ജാനകി അമ്മാൾ), born in 1897 at Thalassery, bred sweeter, high-yielding sugarcane hybrids at Coimbatore and later reorganised the Botanical Survey of India. She received the Padma Shri in 1977."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഇന്ത്യയുടെ മിസൈൽ വനിത' എന്നറിയപ്പെടുന്ന ആലപ്പുഴ സ്വദേശി?\n\n*Who, from Alappuzha, is known as the 'Missile Woman of India'?*",
+     "options": [
+      "റിതു കരിദാൾ (Ritu Karidhal)",
+      "എം. വനിത (M. Vanitha)",
+      "ടെസ്സി തോമസ് (Tessy Thomas)",
+      "കൽപന ചൗള (Kalpana Chawla)"
+     ],
+     "answer": "C",
+     "explanation": "Tessy Thomas (ടെസ്സി തോമസ്) was project director of DRDO's Agni-IV missile, earning the names 'Missile Woman' and 'Agniputri'. Ritu Karidhal, an ISRO scientist, is called the 'Rocket Woman'."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ഗണിതശാസ്ത്ര ദിനമായ ഡിസംബർ 22 ആരുടെ ജന്മദിനമാണ്?\n\n*National Mathematics Day, 22 December, is the birthday of whom?*",
+     "options": [
+      "ആര്യഭടൻ (Aryabhata)",
+      "സി.ആർ. റാവു (C.R. Rao)",
+      "ഭാസ്കരാചാര്യൻ (Bhaskaracharya)",
+      "ശ്രീനിവാസ രാമാനുജൻ (Srinivasa Ramanujan)"
+     ],
+     "answer": "D",
+     "explanation": "Srinivasa Ramanujan (ശ്രീനിവാസ രാമാനുജൻ) was born on 22 December 1887 at Erode. The day was declared National Mathematics Day in 2012, his 125th birth anniversary."
+    },
+    {
+     "type": "mcq",
+     "q": "തിരുവനന്തപുരത്ത് പ്രവർത്തിക്കുന്ന സി.എസ്.ഐ.ആർ. ലബോറട്ടറി ഏത്?\n\n*Which CSIR laboratory is located in Thiruvananthapuram?*",
+     "options": [
+      "എൻ.ഐ.ഐ.എസ്.ടി. (NIIST)",
+      "എൻ.സി.എൽ. (NCL)",
+      "സി.സി.എം.ബി. (CCMB)",
+      "സി.എഫ്.ടി.ആർ.ഐ. (CFTRI)"
+     ],
+     "answer": "A",
+     "explanation": "CSIR-NIIST (National Institute for Interdisciplinary Science and Technology) at Pappanamcode is Kerala's CSIR lab, earlier called the Regional Research Laboratory. NCL is in Pune, CCMB in Hyderabad and CFTRI in Mysuru."
+    },
+    {
+     "type": "mcq",
+     "q": "പീച്ചിയിൽ സ്ഥിതി ചെയ്യുന്ന കെ.എസ്.സി.എസ്.ടി.ഇ. ഗവേഷണ സ്ഥാപനം ഏത്?\n\n*Which KSCSTE research institute is located at Peechi?*",
+     "options": [
+      "നാറ്റ്പാക് (NATPAC)",
+      "കേരള വന ഗവേഷണ സ്ഥാപനം (KFRI)",
+      "സി.ഡബ്ല്യു.ആർ.ഡി.എം. (CWRDM)",
+      "ജെ.എൻ.ടി.ബി.ജി.ആർ.ഐ. (JNTBGRI)"
+     ],
+     "answer": "B",
+     "explanation": "The Kerala Forest Research Institute (കേരള വന ഗവേഷണ സ്ഥാപനം) is at Peechi in Thrissur. NATPAC is in Thiruvananthapuram, CWRDM in Kozhikode and JNTBGRI at Palode."
+    },
+    {
+     "type": "mcq",
+     "q": "തിരുവനന്തപുരത്തെ രാജീവ് ഗാന്ധി സെന്റർ ഫോർ ബയോടെക്നോളജി ഏത് വകുപ്പിന് കീഴിലാണ്?\n\n*The Rajiv Gandhi Centre for Biotechnology, Thiruvananthapuram, functions under which department?*",
+     "options": [
+      "ശാസ്ത്ര സാങ്കേതിക വകുപ്പ് (Department of Science and Technology)",
+      "ആരോഗ്യ ഗവേഷണ വകുപ്പ് (Department of Health Research)",
+      "ബഹിരാകാശ വകുപ്പ് (Department of Space)",
+      "ബയോടെക്നോളജി വകുപ്പ് (Department of Biotechnology)"
+     ],
+     "answer": "D",
+     "explanation": "RGCB began in 1990 as a centre of the Kerala State Council for Science, Technology and Environment and is now an autonomous national institute of the Department of Biotechnology (ബയോടെക്നോളജി വകുപ്പ്), Government of India."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് സ്പേസ് സയൻസ് ആൻഡ് ടെക്നോളജി (IIST) സ്ഥിതി ചെയ്യുന്നത് എവിടെ?\n\n*Where is the Indian Institute of Space Science and Technology (IIST) located?*",
+     "options": [
+      "തുമ്പ (Thumba)",
+      "വട്ടിയൂർക്കാവ് (Vattiyoorkavu)",
+      "വലിയമല (Valiamala)",
+      "പാലോട് (Palode)"
+     ],
+     "answer": "C",
+     "explanation": "IIST, set up in 2007 under the Department of Space, is at Valiamala in Thiruvananthapuram district, where LPSC also has a campus. IISU is at Vattiyoorkavu and VSSC began at Thumba."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്ന ഇന്ത്യൻ ശാസ്ത്രജ്ഞരിൽ ഭാരതരത്നം ലഭിച്ചവർ ആരെല്ലാം?\ni. വിക്രം സാരാഭായി\nii. എ.പി.ജെ. അബ്ദുൾ കലാം\niii. ഹോമി ഭാഭ\n\n*Among the following Indian scientists, who have been awarded the Bharat Ratna ?*\n*i. Vikram Sarabhai*\n*ii. A. P. J. Abdul Kalam*\n*iii. Homi Bhabha*",
+     "options": [
+      "i മാത്രം (Only i)",
+      "i, iii മാത്രം (Only i and iii)",
+      "എല്ലാവരും (All of the above: i, ii and iii)",
+      "ii മാത്രം (Only ii)"
+     ],
+     "answer": "D",
+     "explanation": "Only A.P.J. Abdul Kalam received the Bharat Ratna (ഭാരതരത്നം), in 1997. Vikram Sarabhai received the Padma Bhushan and a posthumous Padma Vibhushan, and Homi Bhabha the Padma Bhushan. The scientists with the Bharat Ratna are Raman, Visvesvaraya, Kalam, C.N.R. Rao and M.S. Swaminathan.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage III (Cat. 433/2023 etc.), Q.P. 071/2024-M (booklet A, test 15-06-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "snt-space-defence",
+   "title": "Space and Defence: ISRO and DRDO",
+   "summary": "ISRO's history, launch vehicles and spaceports; the Moon, Mars and Sun missions; Gaganyaan and human spaceflight (status as of December 2026); satellites and NavIC; DRDO, India's missiles and defence technology. PSC asks launch dates, 'first' records, launch vehicles and missile types, with a strong Thiruvananthapuram angle.",
+   "syllabusPoints": [
+    "Space: ISRO",
+    "Defence: DRDO"
+   ],
+   "sections": [
+    {
+     "heading": "ISRO: origins, launch vehicles and spaceports",
+     "body": "India's space programme began with the **Indian National Committee for Space Research (INCOSPAR)** in 1962 under Vikram Sarabhai. The first rocket, an American-made **Nike-Apache**, was launched from the **Thumba Equatorial Rocket Launching Station (TERLS)** near Thiruvananthapuram on **21 November 1963**; the old St. Mary Magdalene church at Thumba served as an office. **ISRO (ഐ.എസ്.ആർ.ഒ.)** was formed on **15 August 1969**, and the Department of Space and the Space Commission followed in 1972.\n\nIndia's first satellite, **Aryabhata**, was launched on 19 April 1975 by a Soviet rocket. The first Indian launch vehicle to reach orbit was **SLV-3**, which carried Rohini on 18 July 1980 (project director: A.P.J. Abdul Kalam).\n\n| Launch vehicle | Key facts |\n|---|---|\n| SLV, ASLV | early small rockets |\n| **PSLV** | ISRO's workhorse; four stages, alternately solid and liquid; launched Chandrayaan-1, Mangalyaan and Aditya-L1; record 104 satellites in one flight (PSLV-C37, 15 February 2017) |\n| **GSLV** | uses a cryogenic upper stage (liquid hydrogen and oxygen) |\n| **LVM3** (formerly GSLV Mk III) | heaviest Indian rocket; launched Chandrayaan-2 and -3; human-rated version (HLVM3) for Gaganyaan |\n| **SSLV** | small satellite launch vehicle, ready in short time |\n| NGLV | Next Generation Launch Vehicle with LOX-methane engines, under development |\n\n**Spaceports**: the **Satish Dhawan Space Centre (SDSC SHAR), Sriharikota**, Andhra Pradesh, is the main launch site; its **100th launch** was GSLV-F15 on 29 January 2025. A second spaceport for small rockets is being built at **Kulasekarapattinam**, Thoothukudi, Tamil Nadu.\n\n**Leadership (as of December 2026)**: ISRO chairman **V. Narayanan**, in office since January 2025, succeeding S. Somanath. **NSIL** is ISRO's commercial arm, and **IN-SPACe** (2020) authorises private space activity."
+    },
+    {
+     "heading": "Moon, Mars and Sun missions",
+     "body": "| Mission | Launch | Highlights |\n|---|---|---|\n| **Chandrayaan-1** | 22 Oct 2008, PSLV-C11 | India's first Moon mission; its Moon Impact Probe and NASA's instrument helped confirm water molecules on the Moon |\n| **Mangalyaan (Mars Orbiter Mission)** | 5 Nov 2013, PSLV-C25 | entered Mars orbit on 24 Sep 2014; India became the first Asian country to reach Mars orbit and the first nation to do so in its first attempt |\n| **Chandrayaan-2** | 22 Jul 2019, GSLV Mk III-M1 | orbiter still working; lander Vikram crash-landed |\n| **Chandrayaan-3** | 14 Jul 2023, LVM3-M4 | lander **Vikram** soft-landed near the lunar south pole on **23 August 2023**; rover **Pragyan**; landing site named **Shiv Shakti point**; India became the 4th country to soft-land on the Moon and the first near its south pole |\n| **Aditya-L1** | 2 Sep 2023, PSLV-C57 | India's first solar observatory; placed in a halo orbit around **Lagrange point L1**, about 15 lakh km from Earth, on 6 Jan 2024; seven payloads study the chromosphere, corona and solar wind |\n| **XPoSat** | 1 Jan 2024 | India's first X-ray polarimetry satellite |\n\n**23 August** is celebrated as **National Space Day (ദേശീയ ബഹിരാകാശ ദിനം)** to mark the Chandrayaan-3 landing; the first was held in 2024 with the theme 'Touching Lives while Touching the Moon: India's Space Saga'.\n\n**Approved future missions**: **Chandrayaan-4** (lunar sample return), **Chandrayaan-5/LUPEX** with Japan's JAXA, the **Venus Orbiter Mission**, and the **Bharatiya Antariksh Station (ഭാരതീയ അന്തരീക്ഷ് സ്റ്റേഷൻ)**, India's own space station, whose first module is targeted for 2028 and the full station by 2035. India aims to land an Indian on the Moon by 2040.\n\nRemember: Aditya-L1 does **not** land on the Sun; it watches the Sun continuously from L1, where no eclipse blocks the view."
+    },
+    {
+     "heading": "Gaganyaan and human spaceflight",
+     "body": "**Rakesh Sharma** became the first Indian in space on **3 April 1984**, aboard the Soviet Soyuz T-11, and answered 'Saare Jahan Se Achha' when asked how India looked from space.\n\n**Gaganyaan (ഗഗൻയാൻ)** is India's human spaceflight programme, run from the Human Space Flight Centre, Bengaluru.\n\n- **TV-D1** (21 October 2023): first test of the crew escape system.\n- **Astronaut-designates** (announced on 27 February 2024 at VSSC): Group Captains **Prasanth Balakrishnan Nair** (from Palakkad, Kerala), **Ajit Krishnan**, **Angad Pratap** and Wing Commander **Shubhanshu Shukla**.\n- **Shubhanshu Shukla** flew on the **Axiom-4** mission (launched 25 June 2025, returned 15 July 2025), becoming the second Indian in space and the **first Indian to visit the International Space Station**.\n- **Vyommitra** is the humanoid robot that will fly on the uncrewed missions.\n\n**Status as of December 2026**: the first uncrewed flight, **G1**, has **not yet flown**. In 2026 ISRO completed the second integrated air-drop test of the crew module parachutes (April) and crew module-service module separation tests (October). In December 2026 G1 was moved to early 2027, and the first crewed flight (H1) is targeted for 2028.\n\n**Other milestones**\n- **SpaDeX** (PSLV-C60, 30 December 2024): two small satellites docked on 16 January 2025, making India the **fourth country** to dock in space after the USA, Russia and China.\n- **Vikram-S** (Skyroot Aerospace, 18 November 2022) was India's first privately built rocket, a sub-orbital flight.\n- **Vikram-I** (Skyroot, 18 July 2026) made the **first orbital launch by an Indian private company** from Indian soil.\n- Agnikul Cosmos flew Agnibaan SOrTeD (May 2024) with a 3D-printed semi-cryogenic engine from India's first private launch pad at Sriharikota."
+    },
+    {
+     "heading": "Satellites, NavIC and Earth observation",
+     "body": "| Series / satellite | Purpose |\n|---|---|\n| **INSAT / GSAT** | communication, TV broadcasting, weather |\n| **IRS / EOS** | remote sensing (IRS-1A, 1988, was the first) |\n| **GSAT-7 'Rukmini'** | Indian Navy's communication satellite |\n| **NavIC** | Indian regional navigation system |\n| **NISAR** | joint NASA-ISRO radar satellite |\n\n**NavIC (നാവിക്)**, short for Navigation with Indian Constellation (earlier called IRNSS), gives positioning over India and about 1,500 km around it. The first satellite, IRNSS-1A, was launched in 2013. Second-generation **NVS** satellites carry indigenous atomic clocks. NVS-02 (January 2025) could not reach its planned orbit; **NVS-03**, launched by GSLV-F18 on 30 October 2026, was made operational in December 2026, restoring NavIC services. **GAGAN** is a separate system, built with the Airports Authority of India, that improves GPS accuracy for aircraft.\n\n**NISAR (NASA-ISRO Synthetic Aperture Radar)** was launched on GSLV-F16 on **30 July 2025** from Sriharikota. It carries an L-band radar from NASA and an S-band radar from ISRO to map land, ice, soil moisture and earthquakes. **EOS-05**, an imaging satellite designed to work from geosynchronous orbit, was launched by GSLV-F17 on 4 September 2026.\n\nA large commercial milestone: LVM3-M6 launched AST SpaceMobile's **BlueBird Block-2** (about 6,100 kg) in December 2025, the heaviest satellite ever launched from Indian soil.\n\nOther countries' missions asked in recent papers: NASA's **PACE** (8 February 2024) studies plankton, aerosols, clouds and ocean ecosystems, and NASA's Artemis programme aims to return humans to the Moon."
+    },
+    {
+     "heading": "DRDO and India's missiles",
+     "body": "The **Defence Research and Development Organisation (DRDO, ഡി.ആർ.ഡി.ഒ.)** was formed in 1958 and has its headquarters in New Delhi. In December 2026 missile scientist **Jagannath Nayak**, until then Director General (Missiles and Strategic Systems), was appointed DRDO chairman; the post had been vacant since May 2026, when Samir V. Kamat completed his term.\n\nThe **Integrated Guided Missile Development Programme (IGMDP)**, begun in 1983 under A.P.J. Abdul Kalam, produced **Prithvi, Agni, Akash, Trishul and Nag**.\n\n| Missile | Type | Remember |\n|---|---|---|\n| **Prithvi (പൃഥ്വി)** | short-range surface-to-surface ballistic | first IGMDP missile (1988); Dhanush is its naval version |\n| **Agni (അഗ്നി)** series | ballistic, intermediate to intercontinental | **Agni-V** range over 5,000 km; first **MIRV** test, 'Mission Divyastra', on 11 March 2024 |\n| **Akash (ആകാശ്)** | medium-range surface-to-air | defends against aircraft and drones |\n| **Nag** | anti-tank, 'fire and forget' | helicopter version: Helina |\n| **BrahMos (ബ്രഹ്മോസ്)** | supersonic cruise missile | India-Russia joint venture (1998); name from the **Brahmaputra and Moskva** rivers; about Mach 2.8 |\n| **Astra** | beyond-visual-range air-to-air | fired from fighter jets |\n| **Nirbhay** | long-range subsonic cruise | |\n| **K-4** | submarine-launched ballistic | 'K' honours Kalam |\n\nBrahMos and Akash were used in **Operation Sindoor** (May 2025). BrahMos Aerospace has a unit in **Thiruvananthapuram**, and DRDO's **NPOL** at Kochi develops sonars for the Navy."
+    },
+    {
+     "heading": "Defence technology milestones",
+     "body": "| Item | Fact |\n|---|---|\n| **INS Vikrant** | India's first indigenous aircraft carrier, built at **Cochin Shipyard**, commissioned on 2 September 2022 |\n| **INS Arihant** | India's first indigenous nuclear-powered ballistic missile submarine |\n| **Tejas** | Light Combat Aircraft built by HAL, designed by the Aeronautical Development Agency |\n| **Arjun** | main battle tank, developed by DRDO's CVRDE, Avadi |\n| **Dhruv / Prachand** | HAL's advanced light helicopter and light combat helicopter |\n\n**Nuclear tests**: **Pokhran-I** ('Smiling Buddha') on **18 May 1974**, and **Pokhran-II** ('Operation Shakti') on **11 and 13 May 1998**. Because of Pokhran-II, **11 May** is observed as **National Technology Day (ദേശീയ സാങ്കേതികവിദ്യാ ദിനം)**.\n\n**Mission Sudarshan Chakra**, announced on Independence Day 2025, aims to build a nationwide shield of air defence and strike systems by 2035.\n\n**Exam tips**\n- 'Cruise' missiles fly low like aircraft under engine power; 'ballistic' missiles follow a high arc after the rocket burns out.\n- Surface-to-air means fired from the ground at aircraft; air-to-air means fired from one aircraft at another.\n- A MIRV (Multiple Independently targetable Re-entry Vehicle) lets one missile hit several targets.\n- Keep the Kerala links ready: TERLS Thumba, VSSC, LPSC, IISU and IIST in Thiruvananthapuram; Cochin Shipyard (INS Vikrant); NPOL Kochi; Tessy Thomas (Agni-IV); Prasanth Balakrishnan Nair (Gaganyaan)."
+    }
+   ],
+   "keyPoints": [
+    "First rocket from Thumba (TERLS): Nike-Apache, 21 November 1963; ISRO formed 15 August 1969.",
+    "Aryabhata (1975) was India's first satellite; SLV-3 put Rohini in orbit on 18 July 1980.",
+    "Chandrayaan-3 landed near the lunar south pole on 23 August 2023 (National Space Day).",
+    "Mangalyaan reached Mars orbit on 24 September 2014, the first success on a maiden attempt.",
+    "Aditya-L1 orbits the Sun-Earth Lagrange point L1, about 15 lakh km away.",
+    "Shubhanshu Shukla (Axiom-4, 2025) was the first Indian on the ISS; Prasanth Balakrishnan Nair is the Keralite Gaganyaan astronaut-designate.",
+    "As of December 2026 Gaganyaan G1 (uncrewed) has not flown; it is set for early 2027, crewed flight 2028.",
+    "SpaDeX docking (16 January 2025) made India the fourth country to dock in space.",
+    "Vikram-I (Skyroot, July 2026) was the first private orbital launch from India.",
+    "NavIC is India's regional navigation system; NISAR is a joint NASA-ISRO radar satellite (2025).",
+    "BrahMos is an India-Russia supersonic cruise missile; Agni-V carried out the MIRV test 'Mission Divyastra' (2024).",
+    "DRDO (1958) chairman from December 2026: Jagannath Nayak; ISRO chairman: V. Narayanan."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Gaganyaan-1",
+     "url": "https://en.wikipedia.org/wiki/Gaganyaan-1"
+    },
+    {
+     "title": "Madhyamam Online – Gaganyaan's first uncrewed mission delayed (23 December 2026)",
+     "url": "https://madhyamamonline.com/india/gaganyaans-first-uncrewed-mission-delayed-to-april-2027-1584790"
+    },
+    {
+     "title": "DD India – Department of Space Year-End Review 2026",
+     "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/"
+    },
+    {
+     "title": "DD News – Scientist Jagannath Nayak appointed new DRDO chairman",
+     "url": "https://ddnews.gov.in/en/scientist-jagannath-nayak-appointed-as-new-drdo-chairman/"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "1963 നവംബർ 21-ന് തുമ്പയിൽ നിന്ന് വിക്ഷേപിച്ച ആദ്യ റോക്കറ്റ് ഏത്?\n\n*Which was the first rocket launched from Thumba on 21 November 1963?*",
+     "options": [
+      "രോഹിണി (Rohini)",
+      "നൈക്ക് അപ്പാച്ചെ (Nike-Apache)",
+      "എസ്.എൽ.വി.-3 (SLV-3)",
+      "ആര്യഭട (Aryabhata)"
+     ],
+     "answer": "B",
+     "explanation": "The American-made sounding rocket Nike-Apache (നൈക്ക് അപ്പാച്ചെ) was the first rocket launched from TERLS, Thumba. Aryabhata was India's first satellite (1975) and Rohini was the satellite carried by SLV-3."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ മണ്ണിൽ നിന്ന് ഒരു സ്വകാര്യ കമ്പനി നടത്തിയ ആദ്യ ഭ്രമണപഥ വിക്ഷേപണത്തിലെ റോക്കറ്റ് ഏത്?\n\n*Which rocket made the first orbital launch by a private Indian company from Indian soil?*",
+     "options": [
+      "അഗ്നിബാൻ (Agnibaan)",
+      "വിക്രം-എസ് (Vikram-S)",
+      "എസ്.എസ്.എൽ.വി. (SSLV)",
+      "വിക്രം-I (Vikram-I)"
+     ],
+     "answer": "D",
+     "explanation": "Skyroot Aerospace's Vikram-I (വിക്രം-I) reached orbit on 18 July 2026. Skyroot's earlier Vikram-S (2022) was only a sub-orbital flight, and SSLV is an ISRO rocket."
+    },
+    {
+     "type": "mcq",
+     "q": "ചന്ദ്രയാൻ-3 ചന്ദ്രനിൽ സോഫ്റ്റ് ലാൻഡിംഗ് നടത്തിയ തീയതി?\n\n*On which date did Chandrayaan-3 soft-land on the Moon?*",
+     "options": [
+      "14 ജൂലൈ 2023 (14 July 2023)",
+      "2 സെപ്റ്റംബർ 2023 (2 September 2023)",
+      "23 ഓഗസ്റ്റ് 2023 (23 August 2023)",
+      "6 ജനുവരി 2024 (6 January 2024)"
+     ],
+     "answer": "C",
+     "explanation": "Chandrayaan-3's lander Vikram touched down near the lunar south pole on 23 August 2023, now National Space Day (ദേശീയ ബഹിരാകാശ ദിനം). 14 July 2023 was its launch; 2 September 2023 was Aditya-L1's launch."
+    },
+    {
+     "type": "mcq",
+     "q": "ആദിത്യ-L1 പേടകത്തെ സ്ഥാപിച്ചിരിക്കുന്നത് എവിടെയാണ്?\n\n*Where has the Aditya-L1 spacecraft been placed?*",
+     "options": [
+      "സൂര്യന്റെ ഉപരിതലത്തിൽ (On the Sun's surface)",
+      "ഭൂസ്ഥിര ഭ്രമണപഥത്തിൽ (Geostationary orbit)",
+      "ചന്ദ്രന്റെ ഭ്രമണപഥത്തിൽ (Lunar orbit)",
+      "ലഗ്രാഞ്ച് ബിന്ദു L1-ന് ചുറ്റുമുള്ള ഹാലോ ഭ്രമണപഥത്തിൽ (Halo orbit around Lagrange point L1)"
+     ],
+     "answer": "D",
+     "explanation": "Aditya-L1 sits in a halo orbit around Lagrange point L1 (ലഗ്രാഞ്ച് ബിന്ദു), about 15 lakh km from Earth towards the Sun, from where it can watch the Sun without eclipses. It reached L1 on 6 January 2024."
+    },
+    {
+     "type": "mcq",
+     "q": "മംഗൾയാൻ വിക്ഷേപിച്ച റോക്കറ്റ് ഏത്?\n\n*Which rocket launched Mangalyaan (Mars Orbiter Mission)?*",
+     "options": [
+      "പി.എസ്.എൽ.വി.-സി25 (PSLV-C25)",
+      "ജി.എസ്.എൽ.വി.-എഫ്10 (GSLV-F10)",
+      "എൽ.വി.എം.3-എം4 (LVM3-M4)",
+      "പി.എസ്.എൽ.വി.-സി11 (PSLV-C11)"
+     ],
+     "answer": "A",
+     "explanation": "Mangalyaan (മംഗൾയാൻ) was launched by PSLV-C25 on 5 November 2013 and entered Mars orbit on 24 September 2014. PSLV-C11 launched Chandrayaan-1 and LVM3-M4 launched Chandrayaan-3."
+    },
+    {
+     "type": "mcq",
+     "q": "ഗഗൻയാൻ ദൗത്യത്തിനായി തിരഞ്ഞെടുത്ത ബഹിരാകാശ യാത്രികരിൽ മലയാളി ആര്?\n\n*Who is the Keralite among the astronaut-designates chosen for Gaganyaan?*",
+     "options": [
+      "അജിത് കൃഷ്ണൻ (Ajit Krishnan)",
+      "പ്രശാന്ത് ബാലകൃഷ്ണൻ നായർ (Prasanth Balakrishnan Nair)",
+      "അംഗദ് പ്രതാപ് (Angad Pratap)",
+      "ശുഭാംശു ശുക്ല (Shubhanshu Shukla)"
+     ],
+     "answer": "B",
+     "explanation": "Group Captain Prasanth Balakrishnan Nair (പ്രശാന്ത് ബാലകൃഷ്ണൻ നായർ) is from Palakkad. The four astronaut-designates were announced by the Prime Minister at VSSC, Thiruvananthapuram, on 27 February 2024."
+    },
+    {
+     "type": "mcq",
+     "q": "അന്താരാഷ്ട്ര ബഹിരാകാശ നിലയം (ISS) സന്ദർശിച്ച ആദ്യ ഇന്ത്യക്കാരൻ?\n\n*Who was the first Indian to visit the International Space Station (ISS)?*",
+     "options": [
+      "രാകേഷ് ശർമ്മ (Rakesh Sharma)",
+      "പ്രശാന്ത് ബാലകൃഷ്ണൻ നായർ (Prasanth Balakrishnan Nair)",
+      "ശുഭാംശു ശുക്ല (Shubhanshu Shukla)",
+      "അംഗദ് പ്രതാപ് (Angad Pratap)"
+     ],
+     "answer": "C",
+     "explanation": "Shubhanshu Shukla (ശുഭാംശു ശുക്ല) flew to the ISS on the Axiom-4 mission in June-July 2025, becoming the second Indian in space. Rakesh Sharma (1984) was the first Indian in space, before the ISS existed."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ പ്രാദേശിക ഉപഗ്രഹ ഗതിനിർണയ സംവിധാനം ഏത്?\n\n*What is India's regional satellite navigation system called?*",
+     "options": [
+      "ജി.പി.എസ്. (GPS)",
+      "ഗലീലിയോ (Galileo)",
+      "ഗ്ലോനാസ് (GLONASS)",
+      "നാവിക് (NavIC)"
+     ],
+     "answer": "D",
+     "explanation": "NavIC (നാവിക്), Navigation with Indian Constellation, covers India and about 1,500 km around it. GPS belongs to the USA, GLONASS to Russia and Galileo to the European Union."
+    },
+    {
+     "type": "mcq",
+     "q": "ബ്രഹ്മോസ് മിസൈലിന്റെ പേര് ഏതെല്ലാം നദികളിൽ നിന്നാണ്?\n\n*The name BrahMos comes from which two rivers?*",
+     "options": [
+      "ബ്രഹ്മപുത്ര, മോസ്ക്വ (Brahmaputra and Moskva)",
+      "ബ്രഹ്മപുത്ര, വോൾഗ (Brahmaputra and Volga)",
+      "ബ്രാഹ്മണി, മോസ്ക്വ (Brahmani and Moskva)",
+      "ബ്രാഹ്മണി, ഡോൺ (Brahmani and Don)"
+     ],
+     "answer": "A",
+     "explanation": "BrahMos (ബ്രഹ്മോസ്) is an India-Russia supersonic cruise missile, named after India's Brahmaputra and Russia's Moskva rivers. The joint venture was set up in 1998."
+    },
+    {
+     "type": "mcq",
+     "q": "'മിഷൻ ദിവ്യാസ്ത്ര' എന്ന പേരിൽ MIRV സാങ്കേതികവിദ്യ പരീക്ഷിച്ച മിസൈൽ ഏത്?\n\n*Which missile tested MIRV technology under 'Mission Divyastra'?*",
+     "options": [
+      "പൃഥ്വി-II (Prithvi-II)",
+      "ബ്രഹ്മോസ് (BrahMos)",
+      "അഗ്നി-V (Agni-V)",
+      "ആകാശ് (Akash)"
+     ],
+     "answer": "C",
+     "explanation": "Agni-V (അഗ്നി-V) flew with Multiple Independently targetable Re-entry Vehicles on 11 March 2024. MIRV lets one missile carry several warheads aimed at different targets."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ഡിസംബറിൽ ഡി.ആർ.ഡി.ഒ. ചെയർമാനായി നിയമിതനായതാര്?\n\n*Who was appointed DRDO chairman in December 2026?*",
+     "options": [
+      "സമീർ വി. കാമത്ത് (Samir V. Kamat)",
+      "ജഗന്നാഥ് നായക് (Jagannath Nayak)",
+      "ജി. സതീഷ് റെഡ്ഡി (G. Satheesh Reddy)",
+      "വി. നാരായണൻ (V. Narayanan)"
+     ],
+     "answer": "B",
+     "explanation": "Missile scientist Jagannath Nayak (ജഗന്നാഥ് നായക്), formerly DG (Missiles and Strategic Systems), was appointed in December 2026 after the post had been vacant since Samir V. Kamat's term ended in May 2026. V. Narayanan heads ISRO."
+    },
+    {
+     "type": "mcq",
+     "q": "ബഹിരാകാശത്ത് ഡോക്കിംഗ് നടത്തിയ എത്രാമത്തെ രാജ്യമാണ് ഇന്ത്യ (SpaDeX)?\n\n*With SpaDeX, India became which country to achieve docking in space?*",
+     "options": [
+      "ആദ്യത്തെ (First)",
+      "രണ്ടാമത്തെ (Second)",
+      "മൂന്നാമത്തെ (Third)",
+      "നാലാമത്തെ (Fourth)"
+     ],
+     "answer": "D",
+     "explanation": "SpaDeX (Space Docking Experiment) docked two satellites on 16 January 2025, making India the fourth country after the USA, Russia and China. Docking is needed for the planned Bharatiya Antariksh Station."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "സമുദ്രത്തിലെ സൂക്ഷ്മജീവികളെയും അന്തരീക്ഷത്തിലെ സൂക്ഷ്മകണങ്ങളെയും കുറിച്ച് പഠിക്കാൻ 2024 ഫെബ്രുവരി 8-ന് നാസ PACE എന്ന ഉപഗ്രഹം വിക്ഷേപിച്ചു. PACE എന്നതിന്റെ പൂർണരൂപം എന്ത്?\n\n*The NASA launched a satellite named PACE on February 8, 2024 to study about microscopic life in the oceans and microscopic particles in the atmosphere. What does the acronym PACE stand for ?*",
+     "options": [
+      "Plankton, Aerosol, Cloud, ocean Ecosystem",
+      "Plankton, Aerosol, Cloud, Ecosystem",
+      "Plankton, Algae, Cloud, ocean Ecosystem",
+      "Plankton, Atomiser, Cloud, Ecosystem"
+     ],
+     "answer": "A",
+     "explanation": "PACE stands for Plankton, Aerosol, Cloud, ocean Ecosystem. It studies phytoplankton (സസ്യപ്ലവകങ്ങൾ) in the ocean and aerosols and clouds in the air, which together affect climate. Note the trap options that drop the word 'ocean'.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (booklet A, test 25-05-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആദിത്യ-L1 ദൗത്യത്തിന്റെ പ്രധാന ശാസ്ത്രലക്ഷ്യങ്ങൾ ഏവ?\ni. സൂര്യന്റെ ഉപരിഅന്തരീക്ഷത്തിന്റെ (ക്രോമോസ്ഫിയർ, കൊറോണ) ചലനാത്മകതയെക്കുറിച്ചുള്ള പഠനം\nii. സൂര്യോപരിതലത്തിൽ സുരക്ഷിതമായ സോഫ്റ്റ് ലാൻഡിംഗ് പ്രദർശിപ്പിക്കൽ\niii. സൂര്യനിൽ റോവർ സഞ്ചാരം പ്രദർശിപ്പിക്കൽ\n\n*The major science objectives of Aditya-L1 mission are*\n*i. Study of Solar upper atmospheric (chromosphere and corona) dynamics.*\n*ii. To demonstrate Safe and Soft landing on Solar Surface.*\n*iii. To demonstrate Rover roving on the sun.*",
+     "options": [
+      "iii മാത്രം (Only iii)",
+      "i, iii മാത്രം (Only i and iii)",
+      "i മാത്രം (Only i)",
+      "എല്ലാം (All of the above: i, ii and iii)"
+     ],
+     "answer": "C",
+     "explanation": "Aditya-L1 is a solar observatory that watches the Sun from the Lagrange point L1; it studies the chromosphere and corona (കൊറോണ) and the solar wind. No spacecraft can land or drive a rover on the Sun, so statements ii and iii are false. Soft landing and roving were Chandrayaan-3's goals.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage III (Cat. 433/2023 etc.), Q.P. 071/2024-M (booklet A, test 15-06-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ ദേശീയ ബഹിരാകാശ ദിനാഘോഷവുമായി ബന്ധപ്പെട്ട് ശരിയായ പ്രസ്താവന/പ്രസ്താവനകൾ തിരഞ്ഞെടുക്കുക:\n(i) എല്ലാ വർഷവും ഓഗസ്റ്റ് 23-ന് ആഘോഷിക്കുന്നു\n(ii) 'Touching Lives while Touching the Moon : India's Space Saga' ആണ് 2025-ലെ ദേശീയ ബഹിരാകാശ ദിനത്തിന്റെ പ്രമേയം\n(iii) ചന്ദ്രയാൻ-3 ചന്ദ്രനിൽ വിജയകരമായി ഇറങ്ങിയതിന്റെ സ്മരണയ്ക്കാണ്\n(iv) മാർസ് ഓർബിറ്റർ ദൗത്യത്തിന്റെ വിജയം ആഘോഷിക്കാനാണ് ഇത് പ്രഖ്യാപിച്ചത്\n(v) ഇന്ത്യയുടെ ബഹിരാകാശ യാത്രയെക്കുറിച്ച് പൗരന്മാർക്കിടയിൽ കൂടുതൽ അവബോധവും ആവേശവും വളർത്തുന്നു\n\n*Choose the correct statement/statements with respect to the National Space Day celebration of India:*\n*(i) It is celebrated on 23rd August of every year*\n*(ii) \"Touching Lives while Touching the Moon : India's Space Saga\" is the theme for National Space Day 2025*\n*(iii) It commemorates the successful landing of Chandrayaan-3 on the Moon*\n*(iv) It was announced to celebrate the successful Mars Orbiter Mission*\n*(v) It builds greater awareness and enthusiasm among citizens about India's space journey*",
+     "options": [
+      "എല്ലാ പ്രസ്താവനകളും ശരി (All the statements are correct)",
+      "(i), (iii), (v) മാത്രം ശരി (Only (i), (iii) and (v) are correct)",
+      "(iii) മാത്രം ശരി (Only (iii) is correct)",
+      "(ii), (iii) മാത്രം ശരി (Only (ii) and (iii) are correct)"
+     ],
+     "answer": "B",
+     "explanation": "National Space Day (ദേശീയ ബഹിരാകാശ ദിനം) on 23 August marks the Chandrayaan-3 landing of 2023, not Mangalyaan, so (iv) is wrong. 'Touching Lives while Touching the Moon' was the theme of the first celebration in 2024, not 2025, so (ii) is wrong too.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary Exam (SI of Police, RFO, Excise Inspector etc.), Q.P. 056/2025-M (booklet A, test 24-05-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "snt-energy",
+   "title": "Energy Resources and Energy Policy",
+   "summary": "Conventional and non-conventional energy, India's solar, wind and green hydrogen missions, nuclear power and the three-stage programme, and Kerala's hydro, solar and wind projects. PSC asks firsts (first nuclear plant, first hydro project in Kerala, first solar airport), mission targets and locations.",
+   "syllabusPoints": [
+    "Energy resources and policy"
+   ],
+   "sections": [
+    {
+     "heading": "Types of energy resources",
+     "body": "Energy sources are grouped in two ways:\n- **Conventional** (coal, petroleum, natural gas, large hydro, firewood) versus **non-conventional** (solar, wind, biomass, tidal, geothermal, small hydro).\n- **Renewable (പുനരുപയോഗിക്കാവുന്ന ഊർജ്ജം)**, which nature replaces (sun, wind, water, biomass), versus **non-renewable**, which takes millions of years to form (coal, oil, gas, uranium).\n\n| Resource | India facts |\n|---|---|\n| Coal | largest source of India's electricity; Jharkhand has the largest reserves; Coal India Ltd (1975) |\n| Petroleum | oil first struck at **Digboi**, Assam (1889); Digboi refinery (1901) is Asia's oldest working refinery; **Mumbai High** is the largest offshore field |\n| Natural gas | mostly methane; used as CNG, PNG and in fertiliser plants |\n| Geothermal | Puga Valley, Ladakh, is the best-known site |\n| Tidal | Gulf of Khambhat and Gulf of Kutch have the best potential |\n\nThe **Sun's energy** comes from **nuclear fusion**: hydrogen nuclei fuse to form helium, releasing huge energy. Nuclear power stations on Earth use **fission**, splitting heavy nuclei such as uranium-235.\n\n**India's power capacity (31 July 2026, PIB)**: about **552 GW** installed, of which **300.5 GW (over 54%) is non-fossil**: solar about 164.6 GW, wind about 58.1 GW, hydro (large and small) about 57.2 GW and nuclear about 8.8 GW. India crossed 50% non-fossil capacity in 2025, five years before its 2030 Paris target.\n\nThe **Ministry of New and Renewable Energy (MNRE)** began as a department in 1982, became the Ministry of Non-Conventional Energy Sources in 1992 and got its present name in 2006. The **Bureau of Energy Efficiency** (under the Energy Conservation Act, 2001) runs the star-label scheme for appliances. **National Energy Conservation Day** is 14 December."
+    },
+    {
+     "heading": "Solar, wind and the renewable push",
+     "body": "The **Jawaharlal Nehru National Solar Mission (ദേശീയ സൗരോർജ്ജ ദൗത്യം)** was launched in January **2010** as one of the eight missions of the National Action Plan on Climate Change (2008). Its target was raised to 100 GW of solar by 2022. At COP26 (2021) India set a target of **500 GW of non-fossil capacity by 2030**.\n\n| Scheme / body | Key facts |\n|---|---|\n| **International Solar Alliance (ISA)** | launched by India and France at COP21, Paris, on 30 November 2015; headquarters **Gurugram**, Haryana |\n| **PM-KUSUM** (2019) | solar pumps and solar plants for farmers |\n| **PM Surya Ghar Muft Bijli Yojana** (February 2024) | rooftop solar for 1 crore homes, up to 300 units of free power a month |\n| National Wind-Solar Hybrid Policy (2018) | wind and solar on the same land and grid link |\n| National Institute of Solar Energy | Gurugram |\n| National Institute of Wind Energy | Chennai |\n\n**Big solar parks**: Bhadla (Rajasthan), Pavagada (Karnataka) and the **Khavda Renewable Energy Park** in Kutch, Gujarat, planned at about 30 GW, the world's largest. Rajasthan leads India in installed solar capacity.\n\n**Wind**: India's best wind sites are in Tamil Nadu (Muppandal near Kanyakumari is an early large wind farm), Gujarat, Karnataka and Maharashtra.\n\n**Biofuels**: the National Policy on Biofuels (2018) pushed ethanol blending in petrol; India reached **20% blending (E20) in 2025**. The SATAT scheme (2018) promotes compressed biogas.\n\n**Electric mobility**: FAME (2015) and later the PM E-DRIVE scheme (2024) support electric vehicles. **Kochi Water Metro** (2023), India's first water metro, runs electric hybrid boats built by Cochin Shipyard."
+    },
+    {
+     "heading": "Green hydrogen",
+     "body": "Hydrogen is a clean fuel: burning it or using it in a **fuel cell** gives only water. How it is made decides its colour label:\n\n| Type | How it is made |\n|---|---|\n| Grey hydrogen | from natural gas, releasing CO₂ |\n| Blue hydrogen | from natural gas, with the CO₂ captured and stored |\n| **Green hydrogen (ഹരിത ഹൈഡ്രജൻ)** | by **electrolysis** of water using renewable electricity |\n\nThe **National Green Hydrogen Mission** was approved by the Union Cabinet on **4 January 2023** with an outlay of **₹19,744 crore**. Its aims:\n- make India a **global hub** for producing, using and exporting green hydrogen and its derivatives such as green ammonia;\n- produce at least **5 million tonnes (MMT) of green hydrogen a year by 2030**, with about 125 GW of linked renewable capacity;\n- cut fossil-fuel imports and help India become **Aatmanirbhar** (self-reliant) in clean energy;\n- lead to **decarbonisation** of industries such as refineries, fertilisers and steel.\n\nIts main incentive scheme is **SIGHT** (Strategic Interventions for Green Hydrogen Transition), which supports electrolyser manufacturing and green hydrogen production. The nodal ministry is the MNRE.\n\n**Fuel cell** basics: a fuel cell turns the chemical energy of hydrogen and oxygen directly into electricity, with water as the by-product. Cochin Shipyard has built a hydrogen fuel-cell passenger vessel for inland waterways.\n\nExam trap: the mission is about **decarbonisation** and renewable-powered electrolysis, not about more dependence on hydro or fossil power."
+    },
+    {
+     "heading": "Nuclear power",
+     "body": "India's nuclear programme was planned by **Homi Bhabha**. The **Atomic Energy Commission** was set up in 1948 and the **Department of Atomic Energy** in 1954.\n\n- **Apsara**, India's first research reactor, became critical on 4 August 1956 at Trombay; it was the first research reactor in Asia.\n- **Tarapur** (Maharashtra, 1969) was India's **first nuclear power station**, built with US help using boiling water reactors.\n- Nuclear plants are operated by the **Nuclear Power Corporation of India (NPCIL)**, set up in 1987.\n\n| Plant | State |\n|---|---|\n| Tarapur | Maharashtra |\n| Rawatbhata (RAPP) | Rajasthan |\n| Kalpakkam (MAPS) | Tamil Nadu |\n| **Kudankulam** | Tamil Nadu (Russian VVER reactors) |\n| Narora | Uttar Pradesh |\n| Kakrapar | Gujarat |\n| Kaiga | Karnataka |\n\nKakrapar unit 3 was the first indigenous 700 MW pressurised heavy water reactor. **Kerala has no nuclear power plant.**\n\n**Three-stage programme**: (1) pressurised heavy water reactors using natural uranium; (2) **fast breeder reactors** using plutonium (the Prototype Fast Breeder Reactor is at Kalpakkam); (3) reactors using **thorium**. India has some of the world's largest thorium reserves, in the **monazite sands** of the Kerala coast (Chavara) and Odisha; Indian Rare Earths Ltd has a unit at Chavara.\n\n**SHANTI Act, 2025**: the Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Act received presidential assent on 20 December 2025. It repeals the **Atomic Energy Act, 1962** and the Civil Liability for Nuclear Damage Act, 2010, allows limited private participation, and gives the Atomic Energy Regulatory Board statutory status. India targets **100 GW of nuclear capacity by 2047**, and the 2025-26 Budget announced a Nuclear Energy Mission for small modular reactors."
+    },
+    {
+     "heading": "Kerala's energy",
+     "body": "Most of Kerala's own electricity comes from **hydroelectric** projects, though the state buys a large share from central power stations and the market. The **Kerala State Electricity Board (KSEB)** was formed in 1957.\n\n| Project | Facts |\n|---|---|\n| **Pallivasal** (Idukki) | Kerala's **first hydroelectric project** (1940), on the Muthirapuzha near Munnar |\n| **Idukki** | Kerala's largest hydro project; arch dam across the Periyar between the **Kuravanmala and Kurathimala** hills, built with Canadian help; underground power house at **Moolamattom** |\n| **Sabarigiri** (Pathanamthitta) | second-largest hydro project |\n| Kuttiyadi, Idamalayar, Lower Periyar | other major projects |\n| **Kayamkulam** (NTPC, Rajiv Gandhi Combined Cycle Power Project) | Kerala's main thermal plant, naphtha/LNG based |\n| Brahmapuram, Kozhikode | diesel power plants |\n\n**Wind**: **Kanjikode** in Palakkad was Kerala's first wind farm; **Ramakkalmedu** (Idukki) and Agali (Palakkad) are other wind sites.\n\n**Solar**:\n- **Cochin International Airport (CIAL)** became the **world's first fully solar-powered airport** in August 2015.\n- **Banasura Sagar** (Wayanad) has a floating solar plant on its reservoir.\n- KSEB's **Soura** scheme promotes rooftop solar.\n- **ANERT** (Agency for New and Renewable Energy Research and Technology, 1986) is the state's nodal agency for renewables, and the **Energy Management Centre**, Thiruvananthapuram, promotes energy efficiency.\n\n**Targets**: the state's **Carbon Neutral Kerala 2050** pathway (2026) aims for **100% renewable electricity by 2040** and carbon neutrality by **2050**, about two decades ahead of India's 2070 net-zero target."
+    }
+   ],
+   "keyPoints": [
+    "The Sun's energy comes from nuclear fusion of hydrogen into helium; reactors use fission.",
+    "India's installed power capacity was about 552 GW in July 2026, over 54% of it non-fossil.",
+    "National Solar Mission: January 2010; non-fossil target 500 GW by 2030.",
+    "International Solar Alliance: launched at COP21 (2015) by India and France; HQ Gurugram.",
+    "National Green Hydrogen Mission: approved 4 January 2023, ₹19,744 crore, 5 MMT a year by 2030.",
+    "Apsara (1956) was Asia's first research reactor; Tarapur (1969) was India's first nuclear power plant.",
+    "Kudankulam (Tamil Nadu) uses Russian VVER reactors; Kerala has no nuclear plant.",
+    "Thorium-rich monazite sand is found at Chavara on the Kerala coast.",
+    "SHANTI Act 2025 repealed the Atomic Energy Act 1962 and opened nuclear power to private firms.",
+    "Pallivasal (1940) was Kerala's first hydro project; Idukki's power house is at Moolamattom.",
+    "Kanjikode (Palakkad) was Kerala's first wind farm; CIAL is the world's first fully solar airport (2015).",
+    "Kerala aims for 100% renewable power by 2040 and carbon neutrality by 2050."
+   ],
+   "references": [
+    {
+     "title": "PIB – India's non-fossil capacity crosses 300 GW (August 2026)",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2296782"
+    },
+    {
+     "title": "World Nuclear News – India's SHANTI Bill completes legislative process",
+     "url": "https://wnn.world-nuclear.org/articles/indias-shanti-bill-completes-legislative-process"
+    },
+    {
+     "title": "The South First – Keralam targets 100% renewable power by 2040",
+     "url": "https://thesouthfirst.com/keralam/keralam-targets-100-renewable-power-by-2040-carbon-neutrality-two-decades-ahead-of-india-target/"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യ ആണവോർജ്ജ നിലയം ഏത്?\n\n*Which was India's first nuclear power station?*",
+     "options": [
+      "കൂടംകുളം (Kudankulam)",
+      "കൽപ്പാക്കം (Kalpakkam)",
+      "താരാപ്പൂർ (Tarapur)",
+      "റാവത്ഭട്ട (Rawatbhata)"
+     ],
+     "answer": "C",
+     "explanation": "Tarapur (താരാപ്പൂർ) in Maharashtra began generating power in 1969 with US-built boiling water reactors. Kudankulam in Tamil Nadu uses Russian reactors and is much newer."
+    },
+    {
+     "type": "mcq",
+     "q": "ഏഷ്യയിലെ ആദ്യത്തെ ഗവേഷണ ആണവ റിയാക്ടർ ഏത്?\n\n*Which was the first research nuclear reactor in Asia?*",
+     "options": [
+      "അപ്സര (Apsara)",
+      "സൈറസ് (CIRUS)",
+      "ധ്രുവ (Dhruva)",
+      "കാമിനി (KAMINI)"
+     ],
+     "answer": "A",
+     "explanation": "Apsara (അപ്സര) at Trombay became critical on 4 August 1956, the first research reactor in Asia. CIRUS (1960) and Dhruva (1985) came later; KAMINI at Kalpakkam uses uranium-233."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ഹരിത ഹൈഡ്രജൻ ദൗത്യപ്രകാരം 2030-ഓടെ പ്രതിവർഷം എത്ര ഹരിത ഹൈഡ്രജൻ ഉൽപ്പാദിപ്പിക്കാനാണ് ലക്ഷ്യം?\n\n*Under the National Green Hydrogen Mission, how much green hydrogen is India to produce per year by 2030?*",
+     "options": [
+      "1 ദശലക്ഷം ടൺ (1 million tonnes)",
+      "5 ദശലക്ഷം ടൺ (5 million tonnes)",
+      "10 ദശലക്ഷം ടൺ (10 million tonnes)",
+      "50 ദശലക്ഷം ടൺ (50 million tonnes)"
+     ],
+     "answer": "B",
+     "explanation": "The National Green Hydrogen Mission (ദേശീയ ഹരിത ഹൈഡ്രജൻ ദൗത്യം), approved in January 2023 with ₹19,744 crore, targets at least 5 million tonnes a year by 2030. Green hydrogen is made by electrolysis using renewable power."
+    },
+    {
+     "type": "mcq",
+     "q": "അന്താരാഷ്ട്ര സൗര സഖ്യത്തിന്റെ (ISA) ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of the International Solar Alliance (ISA)?*",
+     "options": [
+      "പാരീസ് (Paris)",
+      "ന്യൂഡൽഹി (New Delhi)",
+      "ജനീവ (Geneva)",
+      "ഗുരുഗ്രാം (Gurugram)"
+     ],
+     "answer": "D",
+     "explanation": "The International Solar Alliance (അന്താരാഷ്ട്ര സൗര സഖ്യം) was launched by India and France at COP21 in Paris in 2015, and its headquarters is at Gurugram, Haryana. It is the first treaty-based international body headquartered in India."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യ ജലവൈദ്യുത പദ്ധതി ഏത്?\n\n*Which was Kerala's first hydroelectric project?*",
+     "options": [
+      "പള്ളിവാസൽ (Pallivasal)",
+      "ഇടുക്കി (Idukki)",
+      "ശബരിഗിരി (Sabarigiri)",
+      "കുറ്റ്യാടി (Kuttiyadi)"
+     ],
+     "answer": "A",
+     "explanation": "Pallivasal (പള്ളിവാസൽ) near Munnar, in Idukki district, was commissioned in 1940 under the Travancore government. Idukki is the largest project and Sabarigiri the second largest."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ആദ്യത്തെ പൂർണമായും സൗരോർജ്ജത്തിൽ പ്രവർത്തിക്കുന്ന വിമാനത്താവളം?\n\n*Which is the world's first fully solar-powered airport?*",
+     "options": [
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "കോഴിക്കോട് (Kozhikode)",
+      "കൊച്ചി (Cochin International Airport)",
+      "കണ്ണൂർ (Kannur)"
+     ],
+     "answer": "C",
+     "explanation": "Cochin International Airport (CIAL) became fully solar-powered in August 2015 and won the UN's Champions of the Earth award in 2018. CIAL was also India's first airport built with public-private participation."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യ കാറ്റാടി വൈദ്യുതി പദ്ധതി സ്ഥാപിച്ചത് എവിടെ?\n\n*Where was Kerala's first wind farm set up?*",
+     "options": [
+      "രാമക്കൽമേട് (Ramakkalmedu)",
+      "കഞ്ചിക്കോട് (Kanjikode)",
+      "അഗളി (Agali)",
+      "പൊന്മുടി (Ponmudi)"
+     ],
+     "answer": "B",
+     "explanation": "Kanjikode (കഞ്ചിക്കോട്) in Palakkad, near the Palakkad Gap where winds are strong, was Kerala's first wind farm. Ramakkalmedu in Idukki is another well-known wind site."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇടുക്കി ജലവൈദ്യുത പദ്ധതിയുടെ പവർഹൗസ് സ്ഥിതി ചെയ്യുന്നത് എവിടെ?\n\n*Where is the power house of the Idukki hydroelectric project located?*",
+     "options": [
+      "ചെറുതോണി (Cheruthoni)",
+      "കുളമാവ് (Kulamavu)",
+      "പള്ളിവാസൽ (Pallivasal)",
+      "മൂലമറ്റം (Moolamattom)"
+     ],
+     "answer": "D",
+     "explanation": "Idukki's underground power house is at Moolamattom (മൂലമറ്റം). The arch dam stands between the Kuravanmala and Kurathimala hills on the Periyar; Cheruthoni and Kulamavu are the other dams of the project."
+    },
+    {
+     "type": "mcq",
+     "q": "കൂടംകുളം ആണവനിലയം ഏത് രാജ്യത്തിന്റെ സഹകരണത്തോടെയാണ് നിർമ്മിച്ചത്?\n\n*Kudankulam nuclear power plant was built with the cooperation of which country?*",
+     "options": [
+      "റഷ്യ (Russia)",
+      "അമേരിക്ക (USA)",
+      "ഫ്രാൻസ് (France)",
+      "കാനഡ (Canada)"
+     ],
+     "answer": "A",
+     "explanation": "Kudankulam (കൂടംകുളം) in Tirunelveli, Tamil Nadu, uses Russian VVER pressurised water reactors. Tarapur was built with US help, and Canada helped with India's first heavy water reactor at Rawatbhata."
+    },
+    {
+     "type": "mcq",
+     "q": "2025-ലെ ശാന്തി (SHANTI) നിയമം റദ്ദാക്കിയ നിയമം ഏത്?\n\n*Which law was repealed by the SHANTI Act, 2025?*",
+     "options": [
+      "പരിസ്ഥിതി സംരക്ഷണ നിയമം 1986 (Environment Protection Act 1986)",
+      "വൈദ്യുതി നിയമം 2003 (Electricity Act 2003)",
+      "ആണവോർജ്ജ നിയമം 1962 (Atomic Energy Act 1962)",
+      "ഊർജ്ജ സംരക്ഷണ നിയമം 2001 (Energy Conservation Act 2001)"
+     ],
+     "answer": "C",
+     "explanation": "The SHANTI Act (ശാന്തി നിയമം), assented on 20 December 2025, repealed the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010, opening nuclear power to limited private participation."
+    },
+    {
+     "type": "mcq",
+     "q": "പി.എം. സൂര്യഘർ മുഫ്ത് ബിജ്‌ലി യോജന ഏതുമായി ബന്ധപ്പെട്ടതാണ്?\n\n*PM Surya Ghar Muft Bijli Yojana is related to what?*",
+     "options": [
+      "കർഷകർക്കുള്ള സോളാർ പമ്പുകൾ (Solar pumps for farmers)",
+      "വീടുകളിലെ പുരപ്പുറ സൗരോർജ്ജം (Rooftop solar for homes)",
+      "എൽ.ഇ.ഡി. ബൾബ് വിതരണം (LED bulb distribution)",
+      "ഗ്രാമീണ വൈദ്യുതീകരണം (Rural electrification)"
+     ],
+     "answer": "B",
+     "explanation": "PM Surya Ghar (February 2024) aims to put rooftop solar (പുരപ്പുറ സൗരോർജ്ജം) on 1 crore homes with up to 300 units of free electricity a month. Solar pumps for farmers come under PM-KUSUM."
+    },
+    {
+     "type": "mcq",
+     "q": "തോറിയം അടങ്ങിയ മോണസൈറ്റ് മണലിന് പ്രസിദ്ധമായ കേരളത്തിലെ തീരപ്രദേശം?\n\n*Which coastal area of Kerala is famous for thorium-bearing monazite sand?*",
+     "options": [
+      "കോവളം (Kovalam)",
+      "ബേപ്പൂർ (Beypore)",
+      "വിഴിഞ്ഞം (Vizhinjam)",
+      "ചവറ (Chavara)"
+     ],
+     "answer": "D",
+     "explanation": "The black sands of Chavara (ചവറ) in Kollam contain monazite, the ore of thorium, along with ilmenite and rutile. Thorium is the fuel for the third stage of Bhabha's nuclear programme."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ഹരിത ഹൈഡ്രജൻ ദൗത്യത്തെക്കുറിച്ചുള്ള ശരിയായ പ്രസ്താവന/പ്രസ്താവനകൾ ഏവ?\ni. ഹരിത ഹൈഡ്രജന്റെയും അതിന്റെ ഉൽപ്പന്നങ്ങളുടെയും ഉൽപ്പാദനം, ഉപയോഗം, കയറ്റുമതി എന്നിവയുടെ ആഗോള കേന്ദ്രമായി ഇന്ത്യയെ മാറ്റുക.\nii. ഈ ദൗത്യം സമ്പദ്‌വ്യവസ്ഥയുടെ ഗണ്യമായ കാർബണൈസേഷനും ജലവൈദ്യുത പദ്ധതികളെ കൂടുതൽ ആശ്രയിക്കുന്നതിനും ഇടയാക്കും.\niii. ശുദ്ധ ഊർജ്ജത്തിലൂടെ ആത്മനിർഭർ ആകാനുള്ള ഇന്ത്യയുടെ ലക്ഷ്യത്തിന് ഇത് സഹായിക്കും.\n\n*Which of the following statement is/are correct about National Green Hydrogen mission ?*\n*i. To make India the Global Hub for production, usage and export of Green Hydrogen and its derivatives.*\n*ii. The Mission will lead to significant carbonisation of the economy, increased dependence on hydro power projects.*\n*iii. This will contribute to India's aim to become Aatmanirbhar through clean energy*",
+     "options": [
+      "ii മാത്രം (Only ii)",
+      "i, iii മാത്രം (Only i and iii)",
+      "ii, iii മാത്രം (Only ii and iii)",
+      "എല്ലാം (All of the above: i, ii and iii)"
+     ],
+     "answer": "B",
+     "explanation": "The mission aims at decarbonisation (കാർബൺ മുക്തമാക്കൽ) and less dependence on imported fossil fuels, so statement ii is the deliberate error. Statements i and iii repeat the mission's stated goals of a global hub and Aatmanirbhar clean energy.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage III (Cat. 433/2023 etc.), Q.P. 071/2024-M (booklet A, test 15-06-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സൂര്യനിലും മറ്റ് നക്ഷത്രങ്ങളിലും ഊർജ്ജം ഉൽപ്പാദിപ്പിക്കപ്പെടുന്നത്\n\n*The energy production in Sun and other stars is by*",
+     "options": [
+      "ആൽഫ ക്ഷയം (Alpha decay)",
+      "ബീറ്റ ക്ഷയം (Beta decay)",
+      "അണുവിഘടനം (Nuclear Fission)",
+      "അണുസംയോജനം (Nuclear Fusion)"
+     ],
+     "answer": "D",
+     "explanation": "In stars, hydrogen nuclei join to form helium by nuclear fusion (അണുസംയോജനം), releasing enormous energy. Fission, the splitting of heavy nuclei, is what nuclear power plants and atom bombs use.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (booklet A, test 25-05-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    }
+   ]
+  },
+  {
+   "id": "snt-environment-climate",
+   "title": "Environment, Biodiversity and Climate Change",
+   "summary": "Biodiversity and its conservation, the Western Ghats and the Gadgil and Kasturirangan reports, the Wildlife Protection Act 1972 and Environment Protection Act 1986, pollution, and climate change from the UNFCCC to COP31 (2026). Degree-level papers use statement-type questions here, so learn exact years, numbers and which statement is the trap.",
+   "syllabusPoints": [
+    "Environment and climate",
+    "Biodiversity",
+    "Western Ghats",
+    "Wildlife law",
+    "Pollution"
+   ],
+   "sections": [
+    {
+     "heading": "Biodiversity and its conservation",
+     "body": "**Biodiversity (ജൈവവൈവിധ്യം)** is the variety of life at three levels: **genetic** diversity within a species, **species** diversity, and **ecosystem** diversity. E.O. Wilson is often called the father of biodiversity.\n\n**Conservation methods**\n- **In-situ** (in the natural home): national parks, wildlife sanctuaries, biosphere reserves, tiger reserves, community reserves and sacred groves (**kavu, കാവ്**).\n- **Ex-situ** (outside the natural home): zoos, botanical gardens, seed banks, gene banks and tissue culture.\n\n**Biodiversity hotspots**: the idea came from **Norman Myers** (1988). A hotspot must have at least 1,500 endemic plant species and have lost at least 70% of its original habitat. There are 36 hotspots in the world; **India has four**: the **Himalaya**, **Indo-Burma**, the **Western Ghats and Sri Lanka**, and **Sundaland** (Nicobar Islands). India is one of the 17 **megadiverse** countries.\n\n| Agreement / law | Year | Point |\n|---|---|---|\n| Convention on Biological Diversity (CBD) | 1992, Rio Earth Summit | conservation, sustainable use, benefit sharing |\n| Cartagena Protocol | 2000 | biosafety of GM organisms |\n| Nagoya Protocol | 2010 | access to genetic resources and benefit sharing |\n| Kunming-Montreal Global Biodiversity Framework | 2022 (COP15) | protect 30% of land and sea by 2030 ('30x30') |\n| **Biological Diversity Act** | 2002 | set up the **National Biodiversity Authority, Chennai** (2003), State Biodiversity Boards and local Biodiversity Management Committees |\n\nBiodiversity Management Committees prepare the **People's Biodiversity Register (PBR)**. The **IUCN Red List** classifies species as critically endangered, endangered, vulnerable and so on. **International Day for Biological Diversity** is 22 May."
+    },
+    {
+     "heading": "The Western Ghats: Gadgil and Kasturirangan",
+     "body": "The **Western Ghats (പശ്ചിമഘട്ടം)**, or Sahyadri, run about 1,600 km from the Tapti river to Kanyakumari through **six states**: Gujarat, Maharashtra, Goa, Karnataka, Kerala and Tamil Nadu. They were made a **UNESCO World Heritage Site in 2012**. The highest peak is **Anamudi** (2,695 m) in Eravikulam National Park. Endemic species include the lion-tailed macaque, Nilgiri tahr and **Neelakurinji** (*Strobilanthes kunthiana*), which flowers once in 12 years.\n\n| | **Gadgil report** | **Kasturirangan report** |\n|---|---|---|\n| Official name | Western Ghats Ecology Expert Panel (**WGEEP**) | High Level Working Group (HLWG) |\n| Chair | ecologist **Madhav Gadgil** | **K. Kasturirangan**, former ISRO chairman |\n| Set up / report | 2010 / **2011** | 2012 / **2013** |\n| Area proposed as ecologically sensitive | whole Ghats graded into three zones; about **64%** in the most sensitive zones | about **37%** (roughly 60,000 sq km), the 'natural landscape' |\n| Approach | bottom-up, gram sabhas to decide; a Western Ghats Ecology Authority | top-down; ban on mining, quarrying, red-category industries and large townships in the sensitive area |\n\nThe Gadgil report was seen as too strict by state governments and led to protests in Kerala's hill districts. The Kasturirangan group diluted it. In Kerala, 123 villages were first listed as ecologically sensitive, and the state later asked for a smaller area. The Union environment ministry has issued several draft notifications on the Western Ghats ecologically sensitive area, the sixth in July 2024.\n\n**Madhav Gadgil** (1942-2026) died in Pune on **7 January 2026**. He won the Padma Shri (1981), Padma Bhushan (2006), the Tyler Prize (2015) and the UN's **Champions of the Earth** award (2024). **K. Kasturirangan** died on 25 April 2025.\n\nThe **Palakkad Gap**, about 30-40 km wide, is the largest break in the Western Ghats; it lets winds and the monsoon pass and links Kerala with Tamil Nadu."
+    },
+    {
+     "heading": "Wildlife and environment laws",
+     "body": "**Wildlife (Protection) Act, 1972 (വന്യജീവി സംരക്ഷണ നിയമം)**\n- bans hunting of listed animals and regulates trade in wildlife;\n- provides for sanctuaries, national parks and, after amendments, conservation and community reserves;\n- the **National Board for Wildlife** is chaired by the Prime Minister;\n- the **2022 amendment** cut the schedules from six to **four** and added provisions to implement CITES.\n\nProject Tiger began on 1 April 1973 (first reserve: Jim Corbett), and Project Elephant in 1992. Kerala's tiger reserves are **Periyar** and **Parambikulam**.\n\n**Kerala's six national parks**\n\n| National park | District | Note |\n|---|---|---|\n| **Eravikulam** | Idukki | Kerala's first national park (1978); Nilgiri tahr; Anamudi |\n| Periyar | Idukki (extends into Pathanamthitta) | also a tiger reserve |\n| **Silent Valley** | Palakkad | Kunthipuzha; largest population of lion-tailed macaques |\n| Anamudi Shola | Idukki | |\n| Mathikettan Shola | Idukki | |\n| **Pampadum Shola** | Idukki | smallest national park in Kerala |\n\n**Environment (Protection) Act, 1986 (പരിസ്ഥിതി സംരക്ഷണ നിയമം)** was passed after the **Bhopal gas tragedy** (2-3 December 1984, methyl isocyanate leak from Union Carbide). It is an **umbrella law** made under **Article 253** to implement the 1972 Stockholm Conference decisions. **World Environment Day** is 5 June.\n\n| Other law | Year |\n|---|---|\n| Water (Prevention and Control of Pollution) Act (set up the CPCB) | 1974 |\n| Forest (Conservation) Act | 1980 (amended and renamed in 2023) |\n| Air (Prevention and Control of Pollution) Act | 1981 |\n| Biological Diversity Act | 2002 |\n| **National Green Tribunal Act** (NGT set up on **18 October 2010**) | 2010 |\n\nThe **42nd Amendment (1976)** added **Article 48A** (state to protect the environment) and **Article 51A(g)** (citizens' duty to protect nature)."
+    },
+    {
+     "heading": "Pollution",
+     "body": "**Air pollution**: the main pollutants are particulate matter (**PM2.5 and PM10**), sulphur dioxide, nitrogen oxides, carbon monoxide and ground-level ozone. India's **Air Quality Index** began in 2014, and the **National Clean Air Programme (NCAP)** in 2019. SO₂ and NO₂ cause **acid rain**, which damages marble ('marble cancer' of the Taj Mahal).\n\n**Ozone layer**: chlorofluorocarbons (CFCs) destroy stratospheric ozone. The **Montreal Protocol (1987)** phases out ozone-depleting substances; its **Kigali Amendment (2016)** cuts HFCs. **World Ozone Day** is 16 September.\n\n**Water and soil pollution**\n\n| Disease / event | Cause |\n|---|---|\n| Minamata disease (Japan) | mercury |\n| Itai-itai disease (Japan) | cadmium |\n| Blue baby syndrome | nitrates in drinking water |\n| Fluorosis | excess fluoride |\n| Black foot disease | arsenic |\n| **Endosulfan tragedy, Kasaragod** | aerial spraying of the pesticide on cashew plantations |\n\n**Eutrophication** happens when fertiliser run-off feeds algal blooms that use up oxygen in water. **BOD** (biological oxygen demand) measures organic pollution; high BOD means dirty water.\n\n**Plastic pollution**: the world produces over 400 million tonnes of plastic a year, half of it designed for single use, and less than 10% is recycled. **Microplastics** are particles smaller than 5 mm, now found even in drinking water. About 11 million tonnes of plastic enter the oceans every year, and this could triple by 2040 (UNEP). India banned identified **single-use plastic items from 1 July 2022** under the Plastic Waste Management Rules.\n\n**Noise** is measured in **decibels (dB)**. In Kerala, the **Eloor-Edayar** industrial belt on the Periyar is often cited for industrial water pollution."
+    },
+    {
+     "heading": "Climate change and the COP meetings",
+     "body": "The **greenhouse effect (ഹരിതഗൃഹ പ്രഭാവം)** keeps the Earth warm, but extra greenhouse gases cause **global warming**. The six gases under the Kyoto Protocol are CO₂, methane, nitrous oxide, HFCs, PFCs and SF₆. **Global Warming Potential (GWP)** compares the heat a gas traps with that of the same mass of **CO₂** (GWP = 1), usually over **100 years**; methane's GWP is many times higher.\n\nThe **IPCC** (1988, set up by WMO and UNEP) assesses climate science; it shared the 2007 Nobel Peace Prize with Al Gore.\n\nThe **UNFCCC** was adopted at the 1992 Rio Earth Summit and came into force in 1994. Its yearly meeting is the **Conference of the Parties (COP)**.\n\n| COP | Year, place | Outcome |\n|---|---|---|\n| COP1 | 1995, Berlin | first COP |\n| COP3 | 1997, Kyoto | **Kyoto Protocol** (in force 2005) |\n| **COP21** | 2015, Paris | **Paris Agreement**: keep warming well below 2 °C, aim for 1.5 °C; NDCs; in force 4 Nov 2016 |\n| COP26 | 2021, Glasgow | India's 'Panchamrit'; **net zero by 2070**; LiFE movement |\n| COP27 | 2022, Sharm el-Sheikh | loss and damage fund agreed |\n| **COP28** | 2023, **Dubai** | first Global Stocktake; call to 'transition away from fossil fuels' |\n| COP29 | 2024, Baku | new finance goal of at least US$300 billion a year by 2035 |\n| COP30 | 2025, Belém, Brazil | 'Global Mutirão' decision; tripling adaptation finance by 2035 |\n| **COP31** | 9-22 Nov 2026, **Antalya, Türkiye** | Türkiye presided (Murat Kurum) and Australia led negotiations; the 'Antalya Pact' cover decision failed, but the second Global Stocktake was launched |\n\n**COP32** (2027) is to be hosted by **Ethiopia**. The United States' second withdrawal from the Paris Agreement took effect in January 2026.\n\n**India's commitments**: the **National Action Plan on Climate Change** (2008) has eight missions. India's updated NDC (2022) promises to cut the emissions intensity of GDP by 45% from 2005 levels by 2030 and to have 50% of installed power from non-fossil sources by 2030 (reached in 2025)."
+    }
+   ],
+   "keyPoints": [
+    "India has four of the world's 36 biodiversity hotspots; the concept was given by Norman Myers.",
+    "Biological Diversity Act 2002; National Biodiversity Authority at Chennai.",
+    "Western Ghats: six states, UNESCO World Heritage Site (2012), highest peak Anamudi.",
+    "Gadgil (WGEEP) report 2011, about 64% sensitive; Kasturirangan (HLWG) report 2013, about 37%.",
+    "Madhav Gadgil died on 7 January 2026; he won the UN Champions of the Earth award in 2024.",
+    "Wildlife (Protection) Act 1972; the 2022 amendment cut the schedules to four.",
+    "Eravikulam is Kerala's first national park; Pampadum Shola the smallest; Silent Valley has the most lion-tailed macaques.",
+    "Environment (Protection) Act 1986 followed the Bhopal gas tragedy (1984); NGT set up on 18 October 2010.",
+    "Montreal Protocol (1987) protects the ozone layer; Kigali Amendment (2016) covers HFCs.",
+    "Microplastics are smaller than 5 mm; India banned single-use plastic items from 1 July 2022.",
+    "Paris Agreement: COP21 (2015); COP28 Dubai (2023); COP30 Belém (2025); COP31 Antalya, Türkiye (2026); COP32 Ethiopia.",
+    "GWP is measured relative to CO₂, usually over 100 years; India's net-zero target is 2070."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Madhav Gadgil",
+     "url": "https://en.wikipedia.org/wiki/Madhav_Gadgil"
+    },
+    {
+     "title": "IISD Earth Negotiations Bulletin – Antalya Climate Change Conference (COP31) summary",
+     "url": "https://enb.iisd.org/antalya-un-climate-change-conference-cop31-summary"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഗാഡ്ഗിൽ കമ്മിറ്റിയുടെ ഔദ്യോഗിക നാമം എന്ത്?\n\n*What is the official name of the Gadgil committee?*",
+     "options": [
+      "ഹൈ ലെവൽ വർക്കിംഗ് ഗ്രൂപ്പ് (High Level Working Group)",
+      "വെസ്റ്റേൺ ഘട്ട്സ് ഇക്കോളജി എക്സ്പെർട്ട് പാനൽ (Western Ghats Ecology Expert Panel)",
+      "ദേശീയ ജൈവവൈവിധ്യ അതോറിറ്റി (National Biodiversity Authority)",
+      "സഹ്യാദ്രി സംരക്ഷണ സമിതി (Sahyadri Protection Committee)"
+     ],
+     "answer": "B",
+     "explanation": "Madhav Gadgil chaired the Western Ghats Ecology Expert Panel (WGEEP), which reported in 2011. The High Level Working Group was the Kasturirangan committee that followed in 2012-13."
+    },
+    {
+     "type": "mcq",
+     "q": "കസ്തൂരിരംഗൻ റിപ്പോർട്ട് പശ്ചിമഘട്ടത്തിന്റെ ഏകദേശം എത്ര ശതമാനമാണ് പരിസ്ഥിതി ലോലമായി നിർദ്ദേശിച്ചത്?\n\n*About what percentage of the Western Ghats did the Kasturirangan report propose as ecologically sensitive?*",
+     "options": [
+      "64%",
+      "50%",
+      "37%",
+      "25%"
+     ],
+     "answer": "C",
+     "explanation": "The Kasturirangan (HLWG) report of 2013 marked about 37% of the Ghats, its 'natural landscape', as ecologically sensitive (പരിസ്ഥിതി ലോലം). The Gadgil report had put about 64% in its most sensitive zones."
+    },
+    {
+     "type": "mcq",
+     "q": "പശ്ചിമഘട്ടത്തെ യുനെസ്കോ ലോക പൈതൃക പട്ടികയിൽ ഉൾപ്പെടുത്തിയ വർഷം?\n\n*In which year were the Western Ghats added to the UNESCO World Heritage list?*",
+     "options": [
+      "2012",
+      "2010",
+      "2011",
+      "2014"
+     ],
+     "answer": "A",
+     "explanation": "The Western Ghats (പശ്ചിമഘട്ടം) became a UNESCO World Heritage Site in 2012 as a cluster of protected areas across the Ghats states. 2011 is the year of the Gadgil report."
+    },
+    {
+     "type": "mcq",
+     "q": "പശ്ചിമഘട്ടത്തിലെ ഏറ്റവും ഉയരം കൂടിയ കൊടുമുടി?\n\n*Which is the highest peak in the Western Ghats?*",
+     "options": [
+      "ദൊഡ്ഡബെട്ട (Doddabetta)",
+      "മീശപ്പുലിമല (Meesapulimala)",
+      "അഗസ്ത്യമല (Agasthyamala)",
+      "ആനമുടി (Anamudi)"
+     ],
+     "answer": "D",
+     "explanation": "Anamudi (ആനമുടി), 2,695 m, in Eravikulam National Park, Idukki, is the highest peak in the Western Ghats and in India south of the Himalayas. Meesapulimala is Kerala's second highest; Doddabetta is the highest in the Nilgiris."
+    },
+    {
+     "type": "mcq",
+     "q": "വന്യജീവി സംരക്ഷണ നിയമം പാസാക്കിയ വർഷം?\n\n*In which year was the Wildlife (Protection) Act passed?*",
+     "options": [
+      "1980",
+      "1972",
+      "1986",
+      "2002"
+     ],
+     "answer": "B",
+     "explanation": "The Wildlife (Protection) Act (വന്യജീവി സംരക്ഷണ നിയമം) was passed in 1972. Its 2022 amendment reduced the schedules from six to four. 1980 is the Forest Conservation Act, 1986 the Environment Protection Act and 2002 the Biological Diversity Act."
+    },
+    {
+     "type": "mcq",
+     "q": "പരിസ്ഥിതി സംരക്ഷണ നിയമം 1986 നടപ്പിലാക്കാൻ കാരണമായ ദുരന്തം?\n\n*Which disaster led to the Environment (Protection) Act, 1986?*",
+     "options": [
+      "ഭോപ്പാൽ വാതക ദുരന്തം (Bhopal gas tragedy)",
+      "ചെർണോബിൽ ദുരന്തം (Chernobyl disaster)",
+      "എൻഡോസൾഫാൻ ദുരന്തം (Endosulfan tragedy)",
+      "മിനമാത ദുരന്തം (Minamata disaster)"
+     ],
+     "answer": "A",
+     "explanation": "The Bhopal gas tragedy (ഭോപ്പാൽ വാതക ദുരന്തം) of December 1984, a methyl isocyanate leak from the Union Carbide plant, led Parliament to pass the umbrella Environment (Protection) Act in 1986 under Article 253."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യത്തെ ദേശീയോദ്യാനം?\n\n*Which was Kerala's first national park?*",
+     "options": [
+      "സൈലന്റ് വാലി (Silent Valley)",
+      "പെരിയാർ (Periyar)",
+      "ഇരവികുളം (Eravikulam)",
+      "പാമ്പാടുംചോല (Pampadum Shola)"
+     ],
+     "answer": "C",
+     "explanation": "Eravikulam (ഇരവികുളം), in Idukki, became Kerala's first national park in 1978 to protect the Nilgiri tahr. Silent Valley was declared in 1984 after the 'Save Silent Valley' movement."
+    },
+    {
+     "type": "mcq",
+     "q": "മോൺട്രിയൽ പ്രോട്ടോക്കോൾ ഏതുമായി ബന്ധപ്പെട്ടതാണ്?\n\n*The Montreal Protocol is related to what?*",
+     "options": [
+      "ആഗോളതാപനം (Global warming)",
+      "ജൈവവൈവിധ്യം (Biodiversity)",
+      "ആണവ നിർവ്യാപനം (Nuclear non-proliferation)",
+      "ഓസോൺ പാളി സംരക്ഷണം (Protection of the ozone layer)"
+     ],
+     "answer": "D",
+     "explanation": "The Montreal Protocol (1987) phases out ozone-depleting substances such as CFCs to protect the ozone layer (ഓസോൺ പാളി). Its Kigali Amendment (2016) also cuts HFCs, which are greenhouse gases. World Ozone Day is 16 September."
+    },
+    {
+     "type": "mcq",
+     "q": "പാരീസ് ഉടമ്പടി അംഗീകരിച്ചത് ഏത് കാലാവസ്ഥാ സമ്മേളനത്തിലാണ്?\n\n*At which climate conference was the Paris Agreement adopted?*",
+     "options": [
+      "കോപ്-3 (COP3)",
+      "കോപ്-21 (COP21)",
+      "കോപ്-26 (COP26)",
+      "കോപ്-28 (COP28)"
+     ],
+     "answer": "B",
+     "explanation": "The Paris Agreement (പാരീസ് ഉടമ്പടി) was adopted at COP21 in December 2015 and came into force on 4 November 2016. COP3 (1997) gave the Kyoto Protocol."
+    },
+    {
+     "type": "mcq",
+     "q": "2026-ലെ കോപ്-31 കാലാവസ്ഥാ സമ്മേളനം നടന്നത് എവിടെ?\n\n*Where was the COP31 climate conference held in 2026?*",
+     "options": [
+      "അന്റാല്യ, തുർക്കിയെ (Antalya, Türkiye)",
+      "ബെലേം, ബ്രസീൽ (Belém, Brazil)",
+      "ബാക്കു, അസർബൈജാൻ (Baku, Azerbaijan)",
+      "അഡിസ് അബാബ, എത്യോപ്യ (Addis Ababa, Ethiopia)"
+     ],
+     "answer": "A",
+     "explanation": "COP31 met at Antalya, Türkiye, from 9 to 22 November 2026, with Türkiye holding the presidency and Australia leading the negotiations. COP30 was at Belém (2025), COP29 at Baku (2024), and Ethiopia will host COP32."
+    },
+    {
+     "type": "mcq",
+     "q": "കോപ്-26-ൽ ഇന്ത്യ പ്രഖ്യാപിച്ച നെറ്റ് സീറോ ലക്ഷ്യവർഷം?\n\n*What net-zero target year did India announce at COP26?*",
+     "options": [
+      "2050",
+      "2060",
+      "2070",
+      "2047"
+     ],
+     "answer": "C",
+     "explanation": "At COP26, Glasgow (2021), India announced the 'Panchamrit' goals, including net zero (നെറ്റ് സീറോ) by 2070. China's target is 2060 and many developed countries aim for 2050."
+    },
+    {
+     "type": "mcq",
+     "q": "എൻഡോസൾഫാൻ ദുരന്തം ബാധിച്ച കേരളത്തിലെ ജില്ല?\n\n*Which district of Kerala was affected by the endosulfan tragedy?*",
+     "options": [
+      "പാലക്കാട് (Palakkad)",
+      "വയനാട് (Wayanad)",
+      "കണ്ണൂർ (Kannur)",
+      "കാസർകോട് (Kasaragod)"
+     ],
+     "answer": "D",
+     "explanation": "Aerial spraying of the pesticide endosulfan (എൻഡോസൾഫാൻ) on government cashew plantations in Kasaragod caused severe health problems for years. Endosulfan was later listed under the Stockholm Convention and banned in India in 2011."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "പാമ്പാടുംചോല ദേശീയോദ്യാനം സ്ഥിതി ചെയ്യുന്നത് ഏത് ജില്ലയിലാണ്?\n\n*The Pampadum Shola National Park is located in which district ?*",
+     "options": [
+      "വയനാട് (Wayanad)",
+      "ഇടുക്കി (Idukki)",
+      "പത്തനംതിട്ട (Pathanamthitta)",
+      "കൊല്ലം (Kollam)"
+     ],
+     "answer": "B",
+     "explanation": "Pampadum Shola (പാമ്പാടുംചോല), the smallest national park in Kerala, is in Idukki district near Vattavada. Five of Kerala's six national parks are in Idukki; only Silent Valley is elsewhere (Palakkad).",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (booklet A, test 25-05-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കോപ്-28 യു.എൻ. കാലാവസ്ഥാ വ്യതിയാന സമ്മേളനത്തിന് ആതിഥേയത്വം വഹിച്ച നഗരം?\n\n*The COP28 UN Climate Change Conference, was hosted by which city ?*",
+     "options": [
+      "മുംബൈ (Mumbai)",
+      "ഡൽഹി (Delhi)",
+      "ബെംഗളൂരു (Bengaluru)",
+      "ദുബായ്, യു.എ.ഇ. (Dubai, UAE)"
+     ],
+     "answer": "D",
+     "explanation": "COP28 was held at Dubai, UAE, from 30 November to 13 December 2023. It concluded the first Global Stocktake (ആഗോള വിലയിരുത്തൽ) and called for a transition away from fossil fuels. India has hosted a climate COP only once, COP8 at New Delhi in 2002.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (booklet A, test 25-05-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സിംഹവാലൻ കുരങ്ങുകളുടെ ഏറ്റവും വലിയ സംഖ്യ കാണപ്പെടുന്ന ദേശീയോദ്യാനം ഏത്?\n\n*Which among the following National Park is home to the largest population of lion tailed macaques ?*",
+     "options": [
+      "ആനമുടി ചോല (Anamudi Shola)",
+      "മതികെട്ടാൻ ചോല (Mathikettan Shola)",
+      "സൈലന്റ് വാലി (Silent Valley)",
+      "ഇരവികുളം (Eravikulam)"
+     ],
+     "answer": "C",
+     "explanation": "Silent Valley (സൈലന്റ് വാലി) in Palakkad has the largest population of the endangered lion-tailed macaque (സിംഹവാലൻ കുരങ്ങ്), the animal that became the symbol of the 'Save Silent Valley' movement. Eravikulam is famous for the Nilgiri tahr.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage III (Cat. 433/2023 etc.), Q.P. 071/2024-M (booklet A, test 15-06-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായത്/ശരിയായവ ഏവ?\ni. പരിസ്ഥിതി (സംരക്ഷണ) നിയമം 1986-ൽ നിലവിൽ വന്നു.\nii. രാജ്യത്തെ വനങ്ങൾ സംരക്ഷിക്കാനാണ് 1980-ലെ വനസംരക്ഷണ നിയമം കൊണ്ടുവന്നത്.\niii. 2020-ലെ ദേശീയ ഹരിത ട്രൈബ്യൂണൽ നിയമപ്രകാരം 18-10-2020-ൽ ദേശീയ ഹരിത ട്രൈബ്യൂണൽ സ്ഥാപിതമായി.\n\n*Which of the following statements is/are correct ?*\n*i. The Environment (Protection) Act was enacted in 1986.*\n*ii. The Forest Conservation Act, 1980 was enacted to help conserve the country's forests.*\n*iii. National Green Tribunal has been established on 18-10-2020 under the National Green Tribunal Act, 2020.*",
+     "options": [
+      "i, ii മാത്രം (Only i and ii)",
+      "എല്ലാം (All of the above: i, ii and iii)",
+      "ii, iii മാത്രം (Only ii and iii)",
+      "ii മാത്രം (Only ii)"
+     ],
+     "answer": "A",
+     "explanation": "The National Green Tribunal (ദേശീയ ഹരിത ട്രൈബ്യൂണൽ) was set up on 18 October 2010 under the NGT Act, 2010, so statement iii, which changes the year to 2020, is false. Statements i and ii are correct.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage III (Cat. 433/2023 etc.), Q.P. 071/2024-M (booklet A, test 15-06-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്ലാസ്റ്റിക് മലിനീകരണവുമായി ബന്ധപ്പെട്ട താഴെ പറയുന്ന വസ്തുതകൾ പരിഗണിക്കുക:\nI. ലോകത്ത് പ്രതിവർഷം 400 ദശലക്ഷം ടണ്ണിലധികം പ്ലാസ്റ്റിക് ഉൽപ്പാദിപ്പിക്കുന്നു, അതിൽ പകുതിയും ഒറ്റത്തവണ ഉപയോഗത്തിനുള്ളതാണ്; അതിൽ 10 ശതമാനത്തിൽ താഴെ മാത്രമേ പുനഃചംക്രമണം ചെയ്യപ്പെടുന്നുള്ളൂ.\nII. 5 മില്ലിമീറ്റർ വരെ വ്യാസമുള്ള സൂക്ഷ്മ പ്ലാസ്റ്റിക് കണങ്ങൾ (മൈക്രോപ്ലാസ്റ്റിക്സ്) കുടിവെള്ളത്തിലും എത്തുന്നു.\nIII. പ്രതിവർഷം ഏകദേശം 11 ദശലക്ഷം ടൺ പ്ലാസ്റ്റിക് മാലിന്യം സമുദ്രങ്ങളിലെത്തുന്നു; 2040-ഓടെ ഇത് മൂന്നിരട്ടിയായേക്കാം.\n\n*Consider the following facts relating to plastic pollution.*\n*I. more than 400 million tonnes of plastics is produced every year worldwide half of which is designated to be used only once of that, less than 10 percent is recycled.*\n*II. Micro plastics-tiny plastic particles up to 5 mm in diameter – find their way into drinking water.*\n*III. Some 11 M tonnes of plastics waste flow annually into oceans this may triple by 2040.*",
+     "options": [
+      "I, II മാത്രം (Only I and II)",
+      "I, III മാത്രം (Only I and III)",
+      "II, III മാത്രം (Only II and III)",
+      "I, II, III എല്ലാം (I, II and III)"
+     ],
+     "answer": "D",
+     "explanation": "All three statements match UNEP's figures on plastic pollution: over 400 million tonnes a year with half single-use and under 10% recycled, microplastics (മൈക്രോപ്ലാസ്റ്റിക്സ്) up to 5 mm reaching drinking water, and about 11 million tonnes entering the oceans each year.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage III (Cat. 433/2023 etc.), Q.P. 071/2024-M (booklet A, test 15-06-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആഗോളതാപന സാധ്യതയുമായി (GWP) ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന/പ്രസ്താവനകൾ തിരഞ്ഞെടുക്കുക:\n(i) കാർബൺ ഡൈ ഓക്സൈഡുമായി താരതമ്യം ചെയ്യുമ്പോൾ ഒരു ഹരിതഗൃഹ വാതകം അന്തരീക്ഷത്തിൽ തടഞ്ഞുനിർത്തുന്ന താപത്തിന്റെ അളവിനെ സൂചിപ്പിക്കുന്നു.\n(ii) ഒരു വാതകത്തിന്റെ GWP അതിന്റെ വികിരണ ക്ഷമതയെ മാത്രം ആശ്രയിച്ചിരിക്കുന്നു.\n(iii) GWP കണക്കാക്കാൻ അടിസ്ഥാനമായി ഉപയോഗിക്കുന്ന വാതകം മീഥെയ്ൻ ആണ്.\n(iv) GWP സാധാരണയായി 100 വർഷത്തെ കാലയളവിലാണ് കണക്കാക്കുന്നത്.\n(v) ഒന്നിലധികം ഹരിതഗൃഹ വാതകങ്ങളുടെ കൈമാറ്റം താരതമ്യം ചെയ്യാനും ഉദ്വമന നിയന്ത്രണ തന്ത്രങ്ങൾ രൂപപ്പെടുത്താനും GWP ആശയം ഉപയോഗിക്കുന്നു.\n\n*Pick the correct statement/s with respect to Global Warming Potential (GWP) :*\n*(i) Refers to the quantity of heat trapped by a greenhouse gas in the atmosphere compared to carbon dioxide.*\n*(ii) GWP of a gas depends on its radiative efficiency only*\n*(iii) Methane is the gas used as reference to calculate the GWP*\n*(iv) GWP is often calculated over a 100-year period*\n*(v) GWP concept is used to balance the ecosystem exchanges of multiple greenhouse gases and for developing [emission] strategies*",
+     "options": [
+      "എല്ലാ പ്രസ്താവനകളും ശരി (All the statements are correct)",
+      "(ii), (iii) മാത്രം ശരി (Only (ii) and (iii) are correct)",
+      "(i), (iv), (v) മാത്രം ശരി (Only (i), (iv) and (v) are correct)",
+      "(ii), (iii), (v) മാത്രം ശരി (Only (ii), (iii) and (v) are correct)"
+     ],
+     "answer": "C",
+     "explanation": "Global Warming Potential (ആഗോളതാപന സാധ്യത) uses carbon dioxide, not methane, as the reference gas with GWP = 1, so (iii) is false. It depends on both how strongly a gas absorbs heat and how long it stays in the air, so (ii), which says 'only' radiative efficiency, is also false.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary Exam (SI of Police, RFO, Excise Inspector etc.), Q.P. 056/2025-M (booklet A, test 24-05-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "snt-biotech-nano-green",
+   "title": "Biotechnology, Nanotechnology, Green Technology and Emerging Tech",
+   "summary": "DNA and genetic engineering, GM and genome-edited crops, cloning and medical biotechnology, nanotechnology, green technology, and the basics of artificial intelligence and other emerging technologies with India's missions. PSC asks discoverers, firsts, the names of GM and cloned organisms, and recent missions and summits.",
+   "syllabusPoints": [
+    "Biotechnology",
+    "Nanotechnology",
+    "Green technology"
+   ],
+   "sections": [
+    {
+     "heading": "Biotechnology, DNA and genetic engineering",
+     "body": "**Biotechnology (ജൈവസാങ്കേതികവിദ്യ)** is the use of living organisms or their parts to make useful products; the word was coined by Hungarian engineer **Karl Ereky** in 1919.\n\n**DNA (ഡി.എൻ.എ.)**, deoxyribonucleic acid, carries genetic information. Its **double helix** structure was proposed by **James Watson and Francis Crick** in 1953, using X-ray images made by **Rosalind Franklin**. The four bases are adenine, thymine, guanine and cytosine (A pairs with T, G with C).\n\n| Tool / milestone | Fact |\n|---|---|\n| **Restriction enzymes** | cut DNA at specific sites: '**molecular scissors**' |\n| **DNA ligase** | joins DNA pieces: 'molecular glue' |\n| **Plasmids** | small circular DNA in bacteria, used as vectors |\n| Recombinant DNA | first made by Stanley Cohen and Herbert Boyer (1973) |\n| First genetically engineered medicine | human **insulin** made by bacteria (approved 1982) |\n| PCR (polymerase chain reaction) | copies DNA millions of times; Kary Mullis (1983) |\n| **CRISPR-Cas9** gene editing | Jennifer Doudna and Emmanuelle Charpentier, Nobel Prize in Chemistry 2020 |\n| Human Genome Project | 1990-2003; about 3 billion base pairs |\n\n**DNA fingerprinting** was developed by **Alec Jeffreys** (1984). In India it was pioneered by **Lalji Singh** at CCMB, Hyderabad, called the father of DNA fingerprinting in India; the Centre for DNA Fingerprinting and Diagnostics (CDFD) is also in Hyderabad. In Kerala, RGCB provides forensic DNA testing.\n\n**India's bodies and programmes**: the **Department of Biotechnology (DBT)** was set up in 1986. The **Genome India Project** sequenced 10,000 Indian genomes, and the data was released in January 2025. The **BioE3 policy** (2024) stands for Biotechnology for Economy, Environment and Employment."
+    },
+    {
+     "heading": "GM crops and genome-edited crops",
+     "body": "A **genetically modified (GM) crop (ജനിതകമാറ്റം വരുത്തിയ വിള)** carries a gene from another organism.\n\n| Crop | Fact |\n|---|---|\n| Flavr Savr tomato | first GM food sold (USA, 1994); delayed ripening |\n| **Bt cotton** | carries *cry* genes from the bacterium ***Bacillus thuringiensis*** that kill bollworms; approved in **2002**; the **only GM crop commercially grown in India** |\n| Bt brinjal | approved by regulators in 2009 but put under a moratorium in **2010**; grown in Bangladesh |\n| **GM mustard DMH-11** | developed at Delhi University (Deepak Pental); cleared for environmental release in **2022** |\n| Golden rice | enriched with beta-carotene to fight vitamin A deficiency |\n\nGM organisms in India are approved by the **Genetic Engineering Appraisal Committee (GEAC)** under the Ministry of Environment, Forest and Climate Change. The international biosafety treaty is the **Cartagena Protocol**.\n\n**Genome editing** changes a plant's own genes precisely, without adding foreign DNA. India exempted such SDN-1 and SDN-2 edits from GM rules in 2022. On **4 May 2025** India released the **world's first genome-edited rice varieties**, made with CRISPR-Cas:\n\n| Variety | Developed by | Based on |\n|---|---|---|\n| **DRR Dhan 100 (Kamala)** | ICAR-Indian Institute of Rice Research, Hyderabad | Samba Mahsuri |\n| **Pusa DST Rice 1** | ICAR-Indian Agricultural Research Institute, New Delhi | MTU 1010 |\n\nThey promise about 19% higher yield, tolerance to drought and salinity, and lower water use and methane emissions; Kamala matures in about 130 days.\n\n**Tissue culture (ടിഷ്യൂ കൾച്ചർ)** grows whole plants from small pieces of tissue; it is used to mass-produce banana and orchid plantlets. **Biofertilisers** such as *Rhizobium*, *Azotobacter* and blue-green algae (*Anabaena*) fix nitrogen, and *Bacillus thuringiensis* is also used as a **biopesticide**."
+    },
+    {
+     "heading": "Cloning and medical biotechnology",
+     "body": "**Cloning (ക്ലോണിംഗ്)** produces a genetically identical copy of an organism.\n\n| Clone | Fact |\n|---|---|\n| **Dolly** the sheep | first mammal cloned from an adult cell; born 5 July 1996 at the **Roslin Institute, Scotland** (Ian Wilmut and Keith Campbell) |\n| **Samrupa** | world's first cloned buffalo calf, born at the **National Dairy Research Institute (NDRI), Karnal**, in 2009; it lived only a few days |\n| **Garima** | cloned buffalo calf born at NDRI later in 2009, which survived |\n| Noori | first cloned Pashmina goat, Kashmir (2012) |\n\nDolly was made by **somatic cell nuclear transfer**: the nucleus of an udder cell was put into an egg cell whose nucleus had been removed.\n\n**Medical biotechnology**\n- **Vaccines** made by recombinant DNA, such as the hepatitis B vaccine.\n- **Monoclonal antibodies** for cancer and autoimmune diseases.\n- **Stem cells (മൂലകോശങ്ങൾ)** can become many cell types; umbilical cord blood is a rich source.\n- **Gene therapy** corrects a faulty gene; the first gene therapy trial was in 1990 for ADA deficiency.\n- **CAR-T cell therapy** re-engineers a patient's immune cells to attack cancer. India's first indigenous CAR-T therapy, **NexCART19**, developed by IIT Bombay and Tata Memorial Centre, was launched in 2024.\n- **Biosimilars** are near-copies of biological medicines.\n\n**Bioremediation** uses microbes to clean pollution; 'superbug' bacteria that eat oil spills were engineered by **Ananda Mohan Chakrabarty**, whose US patent case (1980) allowed living organisms to be patented.\n\n**Kerala links**: RGCB (Poojappura), the Institute of Advanced Virology (Thonnakkal) and the Bio 360 Life Sciences Park at Thonnakkal, Thiruvananthapuram."
+    },
+    {
+     "heading": "Nanotechnology",
+     "body": "**Nanotechnology (നാനോടെക്നോളജി)** works with materials at the scale of **1 to 100 nanometres**. One nanometre is **10⁻⁹ metre**, a billionth of a metre; a human hair is about 80,000 to 100,000 nm thick.\n\n| Person / discovery | Fact |\n|---|---|\n| **Richard Feynman** | lecture 'There's Plenty of Room at the Bottom' (1959); called the **father of nanotechnology** |\n| **Norio Taniguchi** | coined the term 'nanotechnology' (1974) |\n| Eric Drexler | popularised it in *Engines of Creation* (1986) |\n| Scanning tunnelling microscope | Binnig and Rohrer (1981); lets scientists see and move atoms |\n| **Fullerene (C60, buckyball)** | discovered in 1985 by Kroto, Curl and Smalley (Nobel 1996) |\n| **Carbon nanotubes** | Sumio Iijima (1991) |\n| **Graphene** | a single layer of carbon atoms; isolated by Andre Geim and Konstantin Novoselov (Nobel Prize in Physics 2010) |\n| **Quantum dots** | Nobel Prize in Chemistry 2023 (Bawendi, Brus, Ekimov) |\n\nAt the nanoscale, materials have a very large surface area and behave differently: gold nanoparticles look red, and silver nanoparticles kill bacteria.\n\n**Uses**: targeted drug delivery to cancer cells, zinc oxide and titanium dioxide nanoparticles in sunscreens, self-cleaning glass that copies the **lotus effect**, stronger and lighter materials, water filters and better batteries.\n\n**India**: the **Nano Mission** (Mission on Nano Science and Technology) was launched by the Department of Science and Technology in **2007**; Prof. C.N.R. Rao guided the programme.\n\n**New materials in IUPAC's 2024 Top Ten Emerging Technologies in Chemistry** include **MXenes** (two-dimensional metal carbides and nitrides), **triboelectric nanogenerators** (which make electricity from friction and movement), aptamers and active adsorption."
+    },
+    {
+     "heading": "Green technology",
+     "body": "**Green technology (ഹരിത സാങ്കേതികവിദ്യ)** means products and processes that cut pollution, save energy and resources, and reduce waste.\n\n**Green chemistry**: Paul Anastas and John Warner set out its **12 principles** (1998), such as preventing waste instead of treating it, using renewable raw materials, safer solvents and energy-efficient reactions.\n\n| Green technology | Example |\n|---|---|\n| Renewable power | solar panels, wind turbines, small hydro |\n| Energy efficiency | **LED** lights (the UJALA scheme distributed LED bulbs), star-rated appliances |\n| Green buildings | rated by **GRIHA** (India's national rating system) and IGBC |\n| Clean transport | electric vehicles, hydrogen fuel cells, Kochi Water Metro's electric boats |\n| Waste to wealth | composting, biogas, compressed biogas (SATAT) |\n| Bioplastics | polylactic acid (PLA) made from corn starch, biodegradable |\n| Carbon capture | trapping CO₂ from chimneys or from the air |\n| Water saving | drip irrigation, rainwater harvesting |\n\nThe **circular economy** idea is to reduce, reuse and recycle so that materials stay in use. **Mission LiFE** (Lifestyle for Environment), launched by India at COP26 (2021), asks people to adopt eco-friendly habits. India's **Green Credit Programme** (2023) rewards voluntary actions such as tree planting.\n\n**Kerala examples**: the solar-powered Cochin airport, the Haritha Keralam Mission for waste management and water conservation, and Kerala's target of 100% renewable electricity by 2040."
+    },
+    {
+     "heading": "Artificial intelligence and emerging technologies",
+     "body": "**Artificial intelligence (കൃത്രിമ ബുദ്ധി)** is the ability of machines to do tasks that need human-like thinking.\n- The term was coined by **John McCarthy** at the Dartmouth conference (**1956**); he is called the father of AI.\n- **Alan Turing** proposed the **Turing test** (1950) to judge whether a machine can think.\n- **Machine learning** lets computers learn from data; **deep learning** uses many-layered neural networks; **generative AI** creates text, images and code. **ChatGPT** (OpenAI, November 2022) is a large language model chatbot.\n\n**India's AI efforts**\n- **IndiaAI Mission** (March 2024) with an outlay of ₹10,371.92 crore, for computing power (GPUs), datasets, Indian foundation models and skills.\n- **India AI Impact Summit 2026** at **Bharat Mandapam, New Delhi** (16-20 February 2026), the first such summit in the Global South. It adopted the **New Delhi Declaration on AI Impact**, endorsed by 88 countries and organisations, with three 'sutras': **People, Planet and Progress**. Earlier summits were at Bletchley Park (UK, 2023), Seoul (2024) and Paris (2025).\n- In 2024 a school in Thiruvananthapuram introduced 'Iris', a generative-AI teacher robot.\n\n**Other emerging technologies**\n\n| Technology / mission | Fact |\n|---|---|\n| **National Quantum Mission** | approved April 2023; ₹6,003.65 crore, up to 2030-31 |\n| India Semiconductor Mission | 2021; chip fabrication and assembly units |\n| 5G | launched in India on 1 October 2022 |\n| Internet of Things (IoT) | everyday devices connected to the internet |\n| Blockchain | shared, tamper-proof digital ledger; basis of cryptocurrencies |\n| Large Hadron Collider | world's largest particle accelerator, at CERN, Geneva; confirmed the Higgs boson (2012) |\n\nExam tip: for 'father of' questions, McCarthy is AI, Feynman is nanotechnology, Charles Babbage is the computer and Tim Berners-Lee is the World Wide Web."
+    }
+   ],
+   "keyPoints": [
+    "DNA double helix: Watson and Crick (1953), using Rosalind Franklin's X-ray images.",
+    "Restriction enzymes are molecular scissors; DNA ligase is molecular glue.",
+    "CRISPR-Cas9 earned Doudna and Charpentier the Nobel Prize in Chemistry 2020.",
+    "Bt cotton (2002) is the only GM crop commercially grown in India; GM mustard is DMH-11.",
+    "GM approvals in India come from GEAC under the environment ministry.",
+    "India released the world's first genome-edited rice varieties, DRR Dhan 100 (Kamala) and Pusa DST Rice 1, on 4 May 2025.",
+    "Dolly (1996, Roslin Institute) was the first mammal cloned from an adult cell; Samrupa (NDRI Karnal, 2009) the first cloned buffalo.",
+    "Lalji Singh is the father of DNA fingerprinting in India.",
+    "1 nanometre = 10⁻⁹ m; Feynman is the father of nanotechnology; Taniguchi coined the word.",
+    "India's Nano Mission began in 2007.",
+    "John McCarthy coined 'artificial intelligence' (1956); the Turing test dates from 1950.",
+    "India AI Impact Summit (New Delhi, February 2026) adopted the New Delhi Declaration; IndiaAI Mission began in 2024."
+   ],
+   "references": [
+    {
+     "title": "PIB – Two genome-edited rice varieties announced (4 May 2025)",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2126802"
+    },
+    {
+     "title": "IUPAC – 2024 Top Ten Emerging Technologies in Chemistry",
+     "url": "https://iupac.org/iupac-2024-top-ten-emerging-technologies/"
+    },
+    {
+     "title": "News On AIR – India AI Impact Summit 2026 adopts New Delhi Declaration",
+     "url": "https://www.newsonair.gov.in/india-ai-impact-summit-2026-adopts-new-delhi-declaration"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഡി.എൻ.എ.യുടെ ഇരട്ട ഹെലിക്സ് മാതൃക അവതരിപ്പിച്ചതാര്?\n\n*Who proposed the double helix model of DNA?*",
+     "options": [
+      "ഗ്രിഗർ മെൻഡലും ഹ്യൂഗോ ഡി വ്രീസും (Gregor Mendel and Hugo de Vries)",
+      "ജെയിംസ് വാട്സണും ഫ്രാൻസിസ് ക്രിക്കും (James Watson and Francis Crick)",
+      "സ്റ്റാൻലി കോഹനും ഹെർബർട്ട് ബോയറും (Stanley Cohen and Herbert Boyer)",
+      "അലക് ജെഫ്രീസും കാരി മുള്ളിസും (Alec Jeffreys and Kary Mullis)"
+     ],
+     "answer": "B",
+     "explanation": "Watson and Crick proposed the double helix (ഇരട്ട ഹെലിക്സ്) in 1953, helped by Rosalind Franklin's X-ray photographs. Cohen and Boyer made the first recombinant DNA; Jeffreys developed DNA fingerprinting."
+    },
+    {
+     "type": "mcq",
+     "q": "'തന്മാത്രാ കത്രിക' (molecular scissors) എന്നറിയപ്പെടുന്നത്?\n\n*What are known as 'molecular scissors'?*",
+     "options": [
+      "റെസ്ട്രിക്ഷൻ എൻസൈമുകൾ (Restriction enzymes)",
+      "ഡി.എൻ.എ. ലൈഗേസ് (DNA ligase)",
+      "പ്ലാസ്മിഡുകൾ (Plasmids)",
+      "റൈബോസോമുകൾ (Ribosomes)"
+     ],
+     "answer": "A",
+     "explanation": "Restriction enzymes (റെസ്ട്രിക്ഷൻ എൻസൈമുകൾ) cut DNA at specific base sequences, so they are called molecular scissors. DNA ligase joins the cut pieces (molecular glue), and plasmids carry the new gene into a host cell."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ വാണിജ്യാടിസ്ഥാനത്തിൽ കൃഷി ചെയ്യാൻ അനുമതിയുള്ള ഏക ജനിതകമാറ്റ വിള?\n\n*Which is the only GM crop approved for commercial cultivation in India?*",
+     "options": [
+      "ബി.ടി. വഴുതന (Bt brinjal)",
+      "ഗോൾഡൻ റൈസ് (Golden rice)",
+      "ബി.ടി. പരുത്തി (Bt cotton)",
+      "ജി.എം. കടുക് (GM mustard)"
+     ],
+     "answer": "C",
+     "explanation": "Bt cotton (ബി.ടി. പരുത്തി), approved in 2002, carries a gene from Bacillus thuringiensis that kills bollworms. Bt brinjal has been under a moratorium since 2010, and GM mustard got only environmental release clearance in 2022."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ വികസിപ്പിച്ച ജനിതകമാറ്റം വരുത്തിയ കടുക് ഇനം?\n\n*What is the name of the GM mustard variety developed in India?*",
+     "options": [
+      "പൂസ ബാസ്മതി (Pusa Basmati)",
+      "സ്വർണ (Swarna)",
+      "കമല (Kamala)",
+      "ഡി.എം.എച്ച്.-11 (DMH-11)"
+     ],
+     "answer": "D",
+     "explanation": "Dhara Mustard Hybrid-11 (DMH-11) was developed at Delhi University by Deepak Pental's team and cleared by GEAC for environmental release in 2022. Kamala is a genome-edited rice variety, not a GM mustard."
+    },
+    {
+     "type": "mcq",
+     "q": "2025-ൽ ഇന്ത്യ പുറത്തിറക്കിയ, ലോകത്തിലെ ആദ്യ ജീനോം എഡിറ്റഡ് നെല്ലിനങ്ങളിൽ ഒന്ന് ഏത്?\n\n*Which of these is one of the world's first genome-edited rice varieties released by India in 2025?*",
+     "options": [
+      "ഐ.ആർ.-8 (IR-8)",
+      "ഡി.ആർ.ആർ. ധാൻ 100 - കമല (DRR Dhan 100 - Kamala)",
+      "ജ്യോതി (Jyothi)",
+      "ഉമ (Uma)"
+     ],
+     "answer": "B",
+     "explanation": "DRR Dhan 100 (Kamala), from ICAR-IIRR Hyderabad, and Pusa DST Rice 1, from IARI, were released on 4 May 2025 using CRISPR-Cas genome editing (ജീനോം എഡിറ്റിംഗ്). IR-8 was the Green Revolution 'miracle rice'; Jyothi and Uma are Kerala varieties bred conventionally."
+    },
+    {
+     "type": "mcq",
+     "q": "ക്ലോണിംഗിലൂടെ ജനിച്ച ഡോളി എന്ന ചെമ്മരിയാടിനെ സൃഷ്ടിച്ച സ്ഥാപനം?\n\n*Which institute created Dolly, the cloned sheep?*",
+     "options": [
+      "എൻ.ഡി.ആർ.ഐ., കർണാൽ (NDRI, Karnal)",
+      "പാസ്ചർ ഇൻസ്റ്റിറ്റ്യൂട്ട്, പാരീസ് (Pasteur Institute, Paris)",
+      "റോസ്ലിൻ ഇൻസ്റ്റിറ്റ്യൂട്ട്, സ്കോട്ട്ലൻഡ് (Roslin Institute, Scotland)",
+      "സി.സി.എം.ബി., ഹൈദരാബാദ് (CCMB, Hyderabad)"
+     ],
+     "answer": "C",
+     "explanation": "Dolly was born on 5 July 1996 at the Roslin Institute, Scotland, the first mammal cloned (ക്ലോണിംഗ്) from an adult cell. NDRI Karnal produced the first cloned buffalo calf, Samrupa, in 2009."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ആദ്യത്തെ ക്ലോൺ എരുമക്കുട്ടി?\n\n*Which was the world's first cloned buffalo calf?*",
+     "options": [
+      "ഗരിമ (Garima)",
+      "നൂരി (Noori)",
+      "ഡോളി (Dolly)",
+      "സംരൂപ (Samrupa)"
+     ],
+     "answer": "D",
+     "explanation": "Samrupa (സംരൂപ) was born at the National Dairy Research Institute, Karnal, in February 2009 but lived only a few days. Garima, born later in 2009, was the first to survive; Noori is a cloned Pashmina goat."
+    },
+    {
+     "type": "mcq",
+     "q": "നാനോടെക്നോളജിയുടെ പിതാവ് എന്നറിയപ്പെടുന്നതാര്?\n\n*Who is known as the father of nanotechnology?*",
+     "options": [
+      "റിച്ചാർഡ് ഫെയ്ൻമാൻ (Richard Feynman)",
+      "നോറിയോ താനിഗുച്ചി (Norio Taniguchi)",
+      "സുമിയോ ഇജിമ (Sumio Iijima)",
+      "ആൻഡ്രെ ഗെയിം (Andre Geim)"
+     ],
+     "answer": "A",
+     "explanation": "Richard Feynman's 1959 lecture 'There's Plenty of Room at the Bottom' first described manipulating matter atom by atom, so he is called the father of nanotechnology (നാനോടെക്നോളജി). Taniguchi coined the word in 1974 and Iijima discovered carbon nanotubes."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു നാനോമീറ്റർ എത്ര മീറ്ററാണ്?\n\n*One nanometre is equal to how many metres?*",
+     "options": [
+      "10⁻⁶ m",
+      "10⁻³ m",
+      "10⁻⁹ m",
+      "10⁻¹² m"
+     ],
+     "answer": "C",
+     "explanation": "Nano means one billionth, so 1 nanometre (നാനോമീറ്റർ) is 10⁻⁹ m. 10⁻⁶ m is a micrometre and 10⁻¹² m a picometre. Nanotechnology deals with sizes from about 1 to 100 nm."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ നാനോ മിഷൻ ആരംഭിച്ച വർഷം?\n\n*In which year was India's Nano Mission launched?*",
+     "options": [
+      "2002",
+      "2007",
+      "2010",
+      "2015"
+     ],
+     "answer": "B",
+     "explanation": "The Mission on Nano Science and Technology (Nano Mission, നാനോ മിഷൻ) was launched by the Department of Science and Technology in 2007, with C.N.R. Rao guiding it. 2010 is the year of the National Solar Mission."
+    },
+    {
+     "type": "mcq",
+     "q": "'ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ്' എന്ന പദം ആദ്യമായി ഉപയോഗിച്ചതാര്?\n\n*Who coined the term 'artificial intelligence'?*",
+     "options": [
+      "അലൻ ട്യൂറിംഗ് (Alan Turing)",
+      "ചാൾസ് ബാബേജ് (Charles Babbage)",
+      "ടിം ബെർണേഴ്സ്-ലീ (Tim Berners-Lee)",
+      "ജോൺ മക്കാർത്തി (John McCarthy)"
+     ],
+     "answer": "D",
+     "explanation": "John McCarthy coined 'artificial intelligence' (കൃത്രിമ ബുദ്ധി) for the 1956 Dartmouth conference and is called the father of AI. Turing proposed the Turing test in 1950; Babbage designed early computers and Berners-Lee created the World Wide Web."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ഫെബ്രുവരിയിൽ ന്യൂഡൽഹിയിൽ നടന്ന ഇന്ത്യ എ.ഐ. ഇംപാക്ട് ഉച്ചകോടി അംഗീകരിച്ച പ്രഖ്യാപനം?\n\n*Which declaration was adopted at the India AI Impact Summit held in New Delhi in February 2026?*",
+     "options": [
+      "എ.ഐ. ഇംപാക്ടിനെക്കുറിച്ചുള്ള ന്യൂഡൽഹി പ്രഖ്യാപനം (New Delhi Declaration on AI Impact)",
+      "ബ്ലെച്ച്ലി പ്രഖ്യാപനം (Bletchley Declaration)",
+      "സോൾ പ്രഖ്യാപനം (Seoul Declaration)",
+      "പാരീസ് എ.ഐ. ആക്ഷൻ പ്രഖ്യാപനം (Paris AI Action Declaration)"
+     ],
+     "answer": "A",
+     "explanation": "The summit at Bharat Mandapam ended on 20 February 2026 with the New Delhi Declaration on AI Impact (ന്യൂഡൽഹി പ്രഖ്യാപനം), endorsed by 88 countries and organisations, built on the sutras People, Planet and Progress. Bletchley (2023) and Seoul (2024) hosted earlier AI summits."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "IUPAC 2024-ലെ രസതന്ത്രത്തിലെ മികച്ച പത്ത് സാങ്കേതികവിദ്യകളെക്കുറിച്ചുള്ള പ്രഖ്യാപനത്തിന്റെ അടിസ്ഥാനത്തിൽ ശരിയായ ഗ്രൂപ്പ് കണ്ടെത്തുക.\n\n*Identify the correct groupings based on the announcement regarding IUPAC Top Ten Technologies in Chemistry 2024*",
+     "options": [
+      "Active adsorption, Aptamers, MXenes, Triboelectric nanogenerators",
+      "Artificial muscles, Aptamers, Photocatalytic hydrogen, Triboelectric nanogenerators",
+      "Active adsorption, Aerogels, MXenes, Sodium-ion battery",
+      "Aerogels, Nanozymes, Sodium-ion battery, Solar fuels"
+     ],
+     "answer": "A",
+     "explanation": "IUPAC's 2024 list (announced 4 November 2024) included active adsorption, aptamers, MXenes and triboelectric nanogenerators (ട്രൈബോഇലക്ട്രിക് നാനോജനറേറ്ററുകൾ), along with KRAS inhibitors and frustrated Lewis pairs. The other options mix in technologies such as aerogels, nanozymes and sodium-ion batteries that were not on the 2024 list.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary Exam (SI of Police, RFO, Excise Inspector etc.), Q.P. 056/2025-M (booklet A, test 24-05-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf"
+    }
+   ]
+  }
+ ]
+}

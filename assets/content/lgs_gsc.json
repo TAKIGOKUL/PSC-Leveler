@@ -1,0 +1,1203 @@
+{
+ "id": "gsc",
+ "exam": "LGS",
+ "title": "General Science for LGS (പൊതുശാസ്ത്രം)",
+ "topics": [
+  {
+   "id": "gsc-solar-system",
+   "title": "The Universe and the Solar System",
+   "summary": "The universe, galaxies and stars, the Sun and its eight planets, dwarf planets, asteroids and comets, the Moon, eclipses and Earth's motions, with a short look at India's missions to the Moon, Mars and the Sun. PSC asks 'largest / hottest / red planet' type facts, which planet was discovered by whom, eclipse conditions and mission names and dates.",
+   "syllabusPoints": [
+    "Solar system and its features (LGS Part III Physics/Chemistry)",
+    "Science and technology (LGS Part I)"
+   ],
+   "sections": [
+    {
+     "heading": "The universe, galaxies and stars",
+     "body": "The **universe (പ്രപഞ്ചം)** is everything that exists: space, time, matter and energy. The most accepted explanation of its origin is the **Big Bang theory (മഹാവിസ്ഫോടന സിദ്ധാന്തം)**, which says the universe began about 13.8 billion years ago from an extremely hot, dense state and has been expanding ever since. Edwin Hubble showed in 1929 that distant galaxies are moving away from us.\n\nA **galaxy (ഗാലക്സി / നക്ഷത്രസമൂഹം)** is a huge system of stars, gas and dust held together by gravity. Our galaxy is the **Milky Way (ആകാശഗംഗ)**, a spiral galaxy. The nearest large galaxy is **Andromeda (ആൻഡ്രോമിഡ)**.\n\nA **star (നക്ഷത്രം)** is a ball of hot gas that makes its own energy by **nuclear fusion (അണുസംയോജനം)** of hydrogen into helium.\n\n| Fact | Answer |\n|---|---|\n| Nearest star to Earth | The Sun |\n| Nearest star after the Sun | Proxima Centauri (about 4.24 light-years) |\n| Brightest star in the night sky | Sirius (Dog Star) |\n| Pole Star | Polaris (ധ്രുവനക്ഷത്രം) |\n| Colour of the hottest stars | Blue; red stars are the coolest |\n\nStars are born in clouds of gas called **nebulae**. A Sun-like star ends as a **white dwarf**; heavier stars explode as supernovae and leave a **neutron star** or a **black hole (തമോഗർത്തം)**. **S. Chandrasekhar** worked out the mass limit for white dwarfs (the **Chandrasekhar limit**, about 1.4 times the Sun's mass) and shared the 1983 Nobel Prize in Physics.\n\n**Distances:** a **light-year (പ്രകാശവർഷം)** is the distance light travels in one year, about 9.46 trillion km. One **astronomical unit (AU)** is the average Earth–Sun distance, about 15 crore km (149.6 million km). A **parsec** is about 3.26 light-years."
+    },
+    {
+     "heading": "The Sun and the eight planets",
+     "body": "The **Sun (സൂര്യൻ)** is a medium-sized yellow star about 4.6 billion years old, made mostly of hydrogen and helium. Its surface is about 5,500 °C. Sunlight takes about **8 minutes 20 seconds** to reach Earth. The Sun holds more than 99% of the mass of the solar system.\n\nThe **solar system (സൗരയൂഥം)** has eight **planets (ഗ്രഹങ്ങൾ)**. The four inner planets (Mercury, Venus, Earth, Mars) are rocky; the four outer planets (Jupiter, Saturn, Uranus, Neptune) are giant planets of gas and ice. Memory hook for the order: **\"My Very Educated Mother Just Served Us Noodles.\"**\n\n| Planet | Malayalam | Key PSC facts |\n|---|---|---|\n| Mercury | ബുധൻ | Smallest planet, closest to the Sun, fastest orbit (88 days), no moon |\n| Venus | ശുക്രൻ | Hottest planet (thick CO₂ atmosphere), brightest planet, 'morning/evening star', 'Earth's twin', rotates east to west, no moon |\n| Earth | ഭൂമി | Only planet known to have life, 'blue planet', densest planet, one moon |\n| Mars | ചൊവ്വ | 'Red planet' (iron oxide dust), Olympus Mons (highest volcano in the solar system), moons Phobos and Deimos |\n| Jupiter | വ്യാഴം | Largest planet, Great Red Spot storm, Ganymede is the largest moon in the solar system |\n| Saturn | ശനി | Famous rings, least dense planet (would float on water), largest moon Titan, most known moons (274 confirmed in 2025) |\n| Uranus | യുറാനസ് | Discovered by William Herschel (1781), 'rolls on its side', rotates east to west |\n| Neptune | നെപ്റ്റ്യൂൺ | Farthest planet, discovered 1846 (Galle, using Le Verrier's prediction), strongest winds, moon Triton |\n\nVenus and Uranus are the two planets that rotate in the opposite direction (retrograde), so on Venus the Sun would rise in the west. A day on Venus is longer than its year."
+    },
+    {
+     "heading": "Dwarf planets, asteroids, comets and meteors",
+     "body": "**Dwarf planets (കുള്ളൻ ഗ്രഹങ്ങൾ):** In August 2006 the **International Astronomical Union (IAU)**, meeting in Prague, defined a planet and reclassified **Pluto** as a dwarf planet. A dwarf planet orbits the Sun and is nearly round, but has not cleared its orbit of other objects. Recognised dwarf planets include Pluto, Ceres, Eris, Haumea and Makemake. Pluto was discovered by Clyde Tombaugh in 1930.\n\n**Asteroids (ഛിന്നഗ്രഹങ്ങൾ)** are rocky bodies, most of them in the **asteroid belt between Mars and Jupiter**. **Ceres** is the largest object in the belt (now a dwarf planet).\n\n**Comets (വാൽനക്ഷത്രങ്ങൾ / ധൂമകേതുക്കൾ)** are 'dirty snowballs' of ice and dust. When a comet comes near the Sun, the ice turns to gas and forms a glowing head and a long **tail that always points away from the Sun** (pushed by solar wind and radiation).\n\n| Comet fact | Answer |\n|---|---|\n| Most famous periodic comet | Halley's Comet |\n| Halley's period | About 76 years |\n| Last appearance / next appearance | 1986 / 2061 |\n| Named after | Edmond Halley, who predicted its return |\n\n**Meteors and meteorites:** A **meteor (ഉൽക്ക)**, or 'shooting star', is a small rock that burns up as it enters Earth's atmosphere because of friction. A piece that survives and hits the ground is a **meteorite (ഉൽക്കാശില)**. Lonar Lake in Maharashtra was formed by a meteorite impact.\n\n**Kuiper Belt** is a region of icy bodies beyond Neptune where Pluto lies; the far-off **Oort Cloud** is thought to be the source of long-period comets."
+    },
+    {
+     "heading": "The Moon, eclipses and Earth's motions",
+     "body": "The **Moon (ചന്ദ്രൻ)** is Earth's only natural **satellite (ഉപഗ്രഹം)**. Key facts:\n\n- Average distance from Earth: about **3,84,400 km**; moonlight takes about 1.3 seconds to reach us.\n- The Moon takes about **27.3 days** to orbit Earth and the same time to spin once, so we always see **the same face**.\n- From one new moon to the next takes about **29.5 days**.\n- Gravity on the Moon is about **one-sixth** of Earth's; there is no atmosphere, so the sky looks black and sound cannot travel.\n- The Moon's gravity is the main cause of **tides (വേലിയേറ്റം, വേലിയിറക്കം)**.\n- The first humans on the Moon were Neil Armstrong and Buzz Aldrin (**Apollo 11, 20 July 1969**). The last man to walk on the Moon was **Eugene Cernan** (Apollo 17, December 1972).\n\n**Eclipses (ഗ്രഹണങ്ങൾ):**\n\n| | Solar eclipse (സൂര്യഗ്രഹണം) | Lunar eclipse (ചന്ദ്രഗ്രഹണം) |\n|---|---|---|\n| Order | Sun – Moon – Earth | Sun – Earth – Moon |\n| Happens on | New moon day (അമാവാസി) | Full moon day (പൗർണമി) |\n| What happens | Moon's shadow falls on Earth | Earth's shadow falls on the Moon |\n\nEclipses do not happen every month because the Moon's orbit is tilted about 5° to Earth's orbit. During a total solar eclipse the Sun's outer layer, the **corona**, becomes visible. Never look at the Sun directly.\n\n**Earth's motions:** **Rotation (ഭ്രമണം)** on its axis takes about 24 hours and causes day and night. **Revolution (പരിക്രമണം)** around the Sun takes about 365¼ days. Earth's axis is tilted about 23.5°, which causes the seasons. Earth is closest to the Sun (**perihelion**) around **3 January** and farthest (**aphelion**) around **4 July**. Day and night are equal on the **equinoxes** (about 21 March and 23 September)."
+    },
+    {
+     "heading": "India's missions to the Moon, Mars and the Sun",
+     "body": "The LDC physics notes cover ISRO in general; for LGS, remember these headline missions of the **Indian Space Research Organisation (ISRO)**:\n\n| Mission | Launch (vehicle) | What to remember |\n|---|---|---|\n| Chandrayaan-1 | 22 Oct 2008 (PSLV-C11) | India's first Moon mission; its instruments confirmed water molecules on the Moon; carried the Moon Impact Probe |\n| Mangalyaan (Mars Orbiter Mission) | 5 Nov 2013 (PSLV-C25) | Entered Mars orbit on 24 Sep 2014; India became the first Asian country to reach Mars orbit and succeeded in its first attempt |\n| Chandrayaan-2 | 22 Jul 2019 (GSLV Mk III-M1) | Orbiter works; the Vikram lander crash-landed |\n| Chandrayaan-3 | 14 Jul 2023 (LVM3-M4) | Lander **Vikram** with rover **Pragyan** landed on 23 Aug 2023 near the lunar **south pole** |\n| Aditya-L1 | 2 Sep 2023 (PSLV-C57) | India's first solar observatory; placed in a halo orbit around the **L1 Lagrange point** (about 15 lakh km from Earth) on 6 Jan 2024 |\n\n**Chandrayaan-3 firsts:** India became the **fourth country** to soft-land on the Moon (after the USSR, USA and China) and the **first to land near the south pole**. The landing spot was named **Shiv Shakti Point**, and **23 August** is celebrated as **National Space Day** in India.\n\n**Why L1?** At the L1 point the gravity of the Sun and Earth balance, so a spacecraft there can watch the Sun continuously without being blocked by Earth or eclipses.\n\nISRO's headquarters is in Bengaluru, and its main launch centre is the **Satish Dhawan Space Centre, Sriharikota** (Andhra Pradesh). Kerala connection: the **Vikram Sarabhai Space Centre (VSSC)**, Thiruvananthapuram, develops ISRO's launch vehicles, and India's first rocket was launched from **Thumba** in 1963."
+    }
+   ],
+   "keyPoints": [
+    "Largest planet: Jupiter; smallest and closest to the Sun: Mercury.",
+    "Hottest and brightest planet: Venus ('morning/evening star', 'Earth's twin').",
+    "Mars is the 'red planet' because of iron oxide; its moons are Phobos and Deimos.",
+    "Saturn is the least dense planet and has the most known moons; Titan is its largest moon.",
+    "Uranus was discovered by William Herschel in 1781; Venus and Uranus rotate east to west.",
+    "Pluto became a dwarf planet in 2006 (IAU, Prague).",
+    "Halley's Comet returns about every 76 years: last seen 1986, next in 2061.",
+    "Solar eclipse: Sun–Moon–Earth, on new moon; lunar eclipse: Sun–Earth–Moon, on full moon.",
+    "Sunlight takes about 8 minutes 20 seconds to reach Earth; nearest star after the Sun is Proxima Centauri.",
+    "Earth is nearest the Sun (perihelion) about 3 January and farthest (aphelion) about 4 July.",
+    "Chandrayaan-3 (lander Vikram, rover Pragyan) landed near the Moon's south pole on 23 August 2023 (National Space Day).",
+    "Mangalyaan entered Mars orbit on 24 September 2014; Aditya-L1 studies the Sun from the L1 point."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Chandrayaan-3",
+     "url": "https://en.wikipedia.org/wiki/Chandrayaan-3"
+    },
+    {
+     "title": "Wikipedia – Mars Orbiter Mission",
+     "url": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+    },
+    {
+     "title": "UBC News – Saturn still reigns supreme as moon king with 128 new moons",
+     "url": "https://news.ubc.ca/2025/03/saturn-128-new-moons/"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "സൗരയൂഥത്തിലെ ഏറ്റവും വലിയ ഗ്രഹം ഏത്?\n\n*Which is the largest planet in the solar system?*",
+     "options": [
+      "ശുക്രൻ (Venus)",
+      "വ്യാഴം (Jupiter)",
+      "ശനി (Saturn)",
+      "ചൊവ്വ (Mars)"
+     ],
+     "answer": "B",
+     "explanation": "Jupiter (വ്യാഴം) is the largest planet; more than 1,300 Earths could fit inside it. Its moon Ganymede is also the largest moon in the solar system, and its Great Red Spot is a giant storm."
+    },
+    {
+     "type": "mcq",
+     "q": "സൗരയൂഥത്തിലെ ഏറ്റവും ചൂടുകൂടിയ ഗ്രഹം ഏത്?\n\n*Which is the hottest planet in the solar system?*",
+     "options": [
+      "ബുധൻ (Mercury)",
+      "ഭൂമി (Earth)",
+      "ശുക്രൻ (Venus)",
+      "വ്യാഴം (Jupiter)"
+     ],
+     "answer": "C",
+     "explanation": "Venus (ശുക്രൻ) is hotter than Mercury even though Mercury is closer to the Sun, because its thick carbon dioxide atmosphere traps heat (a runaway greenhouse effect). Venus is also the brightest planet."
+    },
+    {
+     "type": "mcq",
+     "q": "ചൊവ്വയെ 'ചുവന്ന ഗ്രഹം' എന്ന് വിളിക്കാൻ കാരണമായ പദാർത്ഥം ഏത്?\n\n*Which substance makes Mars look red, earning it the name 'red planet'?*",
+     "options": [
+      "ഇരുമ്പ് ഓക്സൈഡ് (Iron oxide)",
+      "സൾഫർ (Sulphur)",
+      "കാർബൺ ഡൈ ഓക്സൈഡ് (Carbon dioxide)",
+      "മീഥേൻ (Methane)"
+     ],
+     "answer": "A",
+     "explanation": "The surface dust of Mars (ചൊവ്വ) is rich in iron oxide, the same compound as rust, which gives it a reddish colour. Mars has two small moons, Phobos and Deimos."
+    },
+    {
+     "type": "mcq",
+     "q": "1781-ൽ വില്യം ഹെർഷൽ കണ്ടെത്തിയ ഗ്രഹം ഏത്?\n\n*Which planet was discovered by William Herschel in 1781?*",
+     "options": [
+      "നെപ്റ്റ്യൂൺ (Neptune)",
+      "ശനി (Saturn)",
+      "പ്ലൂട്ടോ (Pluto)",
+      "യുറാനസ് (Uranus)"
+     ],
+     "answer": "D",
+     "explanation": "Uranus (യുറാനസ്) was the first planet discovered with a telescope, by William Herschel in 1781. Neptune was found in 1846 and Pluto, now a dwarf planet, in 1930."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്ലൂട്ടോയെ കുള്ളൻ ഗ്രഹമായി പുനർനിർവചിച്ചത് ഏത് വർഷം?\n\n*In which year was Pluto reclassified as a dwarf planet?*",
+     "options": [
+      "2000",
+      "2004",
+      "2006",
+      "2010"
+     ],
+     "answer": "C",
+     "explanation": "At its Prague meeting in August 2006, the International Astronomical Union defined a planet and moved Pluto into the new class of dwarf planets (കുള്ളൻ ഗ്രഹങ്ങൾ), leaving eight planets."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹാലിയുടെ വാൽനക്ഷത്രം അടുത്തതായി ദൃശ്യമാകുന്നത് ഏത് വർഷം?\n\n*In which year will Halley's Comet next be visible from Earth?*",
+     "options": [
+      "2061",
+      "2050",
+      "2086",
+      "2076"
+     ],
+     "answer": "A",
+     "explanation": "Halley's Comet (ഹാലിയുടെ വാൽനക്ഷത്രം) returns about every 76 years. It was last seen in 1986, so 1986 + 76 ≈ 2061 is the next appearance."
+    },
+    {
+     "type": "mcq",
+     "q": "ചന്ദ്രഗ്രഹണം സംഭവിക്കുന്നത് എപ്പോൾ?\n\n*When does a lunar eclipse occur?*",
+     "options": [
+      "അമാവാസി ദിവസം ചന്ദ്രൻ സൂര്യനും ഭൂമിക്കും ഇടയിൽ വരുമ്പോൾ (On new moon, when the Moon comes between the Sun and Earth)",
+      "പൗർണമി ദിവസം ഭൂമി സൂര്യനും ചന്ദ്രനും ഇടയിൽ വരുമ്പോൾ (On full moon, when Earth comes between the Sun and the Moon)",
+      "ചന്ദ്രൻ ഭൂമിയോട് ഏറ്റവും അടുത്തുവരുമ്പോൾ (When the Moon is closest to Earth)",
+      "ഭൂമി സൂര്യനോട് ഏറ്റവും അടുത്തുവരുമ്പോൾ (When Earth is closest to the Sun)"
+     ],
+     "answer": "B",
+     "explanation": "A lunar eclipse (ചന്ദ്രഗ്രഹണം) happens when Earth's shadow falls on the Moon, which needs the order Sun–Earth–Moon and so only on a full moon. A solar eclipse needs Sun–Moon–Earth, on a new moon."
+    },
+    {
+     "type": "mcq",
+     "q": "സൂര്യൻ കഴിഞ്ഞാൽ ഭൂമിയോട് ഏറ്റവും അടുത്തുള്ള നക്ഷത്രം ഏത്?\n\n*After the Sun, which is the nearest star to Earth?*",
+     "options": [
+      "സിറിയസ് (Sirius)",
+      "ധ്രുവനക്ഷത്രം (Polaris)",
+      "ബീറ്റൽജ്യൂസ് (Betelgeuse)",
+      "പ്രോക്സിമ സെന്റോറി (Proxima Centauri)"
+     ],
+     "answer": "D",
+     "explanation": "Proxima Centauri is about 4.24 light-years away. Sirius is the brightest star in the night sky, not the nearest, and Polaris is the Pole Star (ധ്രുവനക്ഷത്രം)."
+    },
+    {
+     "type": "mcq",
+     "q": "നമ്മുടെ സൗരയൂഥം ഉൾപ്പെടുന്ന ഗാലക്സി ഏത്?\n\n*Which galaxy contains our solar system?*",
+     "options": [
+      "ആൻഡ്രോമിഡ (Andromeda)",
+      "ആകാശഗംഗ (Milky Way)",
+      "മഗല്ലനിക് മേഘം (Magellanic Cloud)",
+      "ട്രയാംഗുലം (Triangulum)"
+     ],
+     "answer": "B",
+     "explanation": "The solar system lies in the Milky Way (ആകാശഗംഗ), a spiral galaxy. Andromeda is the nearest large galaxy to it and is often asked as the distractor."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ മംഗൾയാൻ (Mars Orbiter Mission) വിക്ഷേപിച്ച റോക്കറ്റ് ഏത്?\n\n*Which rocket launched India's Mangalyaan (Mars Orbiter Mission)?*",
+     "options": [
+      "GSLV-F10",
+      "LVM3-M4",
+      "PSLV-C25",
+      "PSLV-C57"
+     ],
+     "answer": "C",
+     "explanation": "Mangalyaan (മംഗൾയാൻ) was launched on 5 November 2013 by PSLV-C25 and entered Mars orbit on 24 September 2014. LVM3-M4 launched Chandrayaan-3 and PSLV-C57 launched Aditya-L1."
+    },
+    {
+     "type": "mcq",
+     "q": "ആദിത്യ-L1 ഭൂമിയിൽ നിന്ന് ഏകദേശം 15 ലക്ഷം കിലോമീറ്റർ അകലെയുള്ള ഏത് ബിന്ദുവിന് ചുറ്റുമാണ് സ്ഥാപിച്ചിരിക്കുന്നത്?\n\n*Aditya-L1 is placed around which point, about 15 lakh km from Earth?*",
+     "options": [
+      "ഒന്നാം ലഗ്രാഞ്ച് ബിന്ദു (Lagrange point L1)",
+      "ചന്ദ്രന്റെ ദക്ഷിണധ്രുവം (Moon's south pole)",
+      "ഭൂസ്ഥിര ഭ്രമണപഥം (Geostationary orbit)",
+      "ചൊവ്വയുടെ ഭ്രമണപഥം (Mars orbit)"
+     ],
+     "answer": "A",
+     "explanation": "Aditya-L1 (ആദിത്യ-L1), India's first solar observatory, was launched by PSLV-C57 on 2 September 2023 and placed in a halo orbit around the Sun–Earth L1 point on 6 January 2024. From L1 it can watch the Sun without interruption."
+    },
+    {
+     "type": "mcq",
+     "q": "സൂര്യപ്രകാശം ഭൂമിയിലെത്താൻ ഏകദേശം എത്ര സമയം എടുക്കുന്നു?\n\n*About how long does sunlight take to reach Earth?*",
+     "options": [
+      "1.3 സെക്കൻഡ് (1.3 seconds)",
+      "4.2 വർഷം (4.2 years)",
+      "1 മണിക്കൂർ (1 hour)",
+      "ഏകദേശം 8 മിനിറ്റ് 20 സെക്കൻഡ് (About 8 minutes 20 seconds)"
+     ],
+     "answer": "D",
+     "explanation": "Light covers the 15 crore km between the Sun (സൂര്യൻ) and Earth in about 500 seconds, roughly 8 minutes 20 seconds. Moonlight takes about 1.3 seconds and light from Proxima Centauri about 4.2 years."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ചുവടെ കൊടുത്തിട്ടുള്ളവയിൽ ഭൂമി സൂര്യനോട് അടുത്തു വരുന്ന സൂര്യ സമീപന ദിനം (പെരിഹീലിയൻ) എന്നാണ്?\n\n*Which of the following is the day when Earth comes closest to the Sun (perihelion)?*",
+     "options": [
+      "ജനുവരി 3 (January 3)",
+      "മാർച്ച് 21 (March 21)",
+      "ജൂലൈ 4 (July 4)",
+      "ഡിസംബർ 22 (December 22)"
+     ],
+     "answer": "A",
+     "explanation": "Earth's orbit is slightly elliptical, so it is nearest the Sun (perihelion, സൂര്യ സമീപനം) around 3 January and farthest (aphelion) around 4 July. 21 March is an equinox and 22 December the winter solstice in the northern hemisphere.",
+     "year": 2024,
+     "paper": "Office Attender Grade II (Co-operative), Q.P. 134/2024-M, test 08-10-2024, booklet A; answer from final key (Q.7)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചന്ദ്രയാൻ-3 ദൗത്യത്തിൽ ഉപയോഗിച്ച ലാൻഡറിന്റെ പേരെന്ത്?\n\n*What was the name of the lander used in Chandrayaan-3?*",
+     "options": [
+      "പ്രഗ്യാൻ (Pragyan)",
+      "വിക്രം (Vikram)",
+      "LVM3 M4",
+      "PSLV X1"
+     ],
+     "answer": "B",
+     "explanation": "Chandrayaan-3's lander was Vikram (വിക്രം), named after Vikram Sarabhai; it carried the rover Pragyan. LVM3-M4 was the rocket that launched the mission. The paper printed this question in English.",
+     "year": 2024,
+     "paper": "Sales Assistant Gr II, Q.P. 102/2024-M, test 06-08-2024, booklet A; answer from final key (Q.41)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gsc-hydrogen-oxygen-daily-chem",
+   "title": "Hydrogen, Oxygen, Water and Chemistry in Daily Life",
+   "summary": "Discovery, preparation, properties, isotopes and uses of hydrogen and oxygen; water and its hardness; and the chemistry of everyday things such as soaps, fertilisers, plastics, cement, glass, fuels, medicines and the common names of chemicals. PSC asks 'who discovered', 'chemical name of baking soda / plaster of Paris' and 'which fertiliser has the most nitrogen' type questions.",
+   "syllabusPoints": [
+    "Hydrogen and oxygen (LGS Part III)",
+    "Chemistry in daily life (LGS Part III)"
+   ],
+   "sections": [
+    {
+     "heading": "Hydrogen: discovery, preparation, isotopes and uses",
+     "body": "**Hydrogen (ഹൈഡ്രജൻ)** is the lightest and the most abundant element in the universe; the Sun and stars are mostly hydrogen. Its symbol is H and its atomic number is 1.\n\n- **Discovery:** **Henry Cavendish** (1766) first recognised it as a separate substance and called it 'inflammable air'.\n- **Name:** **Antoine Lavoisier** named it in 1783, from Greek words meaning **'water former'**, because burning hydrogen gives water.\n- **Laboratory preparation:** granulated **zinc + dilute hydrochloric or sulphuric acid** (often in a Kipp's apparatus).\n- **Industrial preparation:** mainly **steam reforming of natural gas**, and by **electrolysis of water** ('green hydrogen' when renewable power is used).\n- **Properties:** colourless, odourless, burns with a pale blue flame, does not support combustion. Liquid hydrogen boils at about −253 °C.\n\n**Isotopes of hydrogen (ഹൈഡ്രജന്റെ ഐസോടോപ്പുകൾ)** all have one proton:\n\n| Isotope | Neutrons | Note |\n|---|---|---|\n| Protium (¹H) | 0 | Over 99.98% of natural hydrogen; the only atom with no neutron |\n| Deuterium (²H, 'heavy hydrogen') | 1 | Discovered by Harold Urey (1931); forms heavy water D₂O |\n| Tritium (³H) | 2 | Radioactive |\n\n**Uses of hydrogen:**\n- Making **ammonia** by the **Haber process** (for fertilisers): the biggest use.\n- **Hydrogenation** of vegetable oils into solid fat (**vanaspati**), with nickel as catalyst.\n- **Rocket fuel**: liquid hydrogen with liquid oxygen in **cryogenic engines**.\n- **Fuel cells** that turn hydrogen into electricity with only water as waste; hydrogen trains and buses use them.\n- Oxy-hydrogen flame for welding.\n\nHydrogen has the **highest calorific value** of any fuel per kilogram and burns cleanly, which is why it is called the fuel of the future."
+    },
+    {
+     "heading": "Oxygen and ozone",
+     "body": "**Oxygen (ഓക്സിജൻ)**, symbol O, atomic number 8, is the gas we breathe.\n\n| Fact | Answer |\n|---|---|\n| Discovered by | **Carl Wilhelm Scheele** (about 1772, 'fire air') and **Joseph Priestley** (1774, by heating mercuric oxide; 'dephlogisticated air') |\n| Named by | **Lavoisier** (1777), meaning 'acid former' |\n| Share in air | About 21% by volume (nitrogen is about 78%) |\n| Share in Earth's crust | Most abundant element in the crust, nearly half by mass |\n| Industrial production | **Fractional distillation of liquid air** |\n| Laboratory preparation | Heating potassium permanganate, or potassium chlorate with manganese dioxide as catalyst; decomposing hydrogen peroxide with MnO₂ |\n\n**Properties:** colourless and odourless; it **supports combustion but does not burn itself**. It is slightly heavier than air.\n\n**Uses:** breathing support in hospitals, high altitudes and for divers; **oxy-acetylene flame** for welding and cutting metals; **liquid oxygen** as the oxidiser in rocket engines; steel making.\n\n**Ozone (ഓസോൺ, O₃)** is an **allotrope** of oxygen with three atoms. It is a pale blue gas with a sharp smell. The **ozone layer** in the stratosphere absorbs harmful **ultraviolet (UV) rays** of the Sun. Ozone in the column of air is measured in **Dobson units**. The ozone layer is damaged by **chlorofluorocarbons (CFCs)**; the **Montreal Protocol (1987)** controls these chemicals, and **16 September** is World Ozone Day.\n\n**Combustion and respiration** both use oxygen and give out carbon dioxide; **photosynthesis** by green plants gives oxygen back to the air."
+    },
+    {
+     "heading": "Water: composition, hardness and heavy water",
+     "body": "**Water (ജലം, H₂O)** is formed when hydrogen burns in oxygen. By volume it has hydrogen and oxygen in the ratio **2 : 1**, and by mass **1 : 8**. **Electrolysis** of water gives hydrogen at the cathode and oxygen at the anode.\n\n**Special properties of water:**\n- Called the **universal solvent (സാർവിക ലായകം)** because it dissolves more substances than any other liquid.\n- Has the **highest specific heat** of common substances, so it heats and cools slowly; it is used as a coolant.\n- **Anomalous expansion:** water is densest at **4 °C**. Ice floats, and lakes freeze from the top, which protects fish below.\n- Boils at 100 °C at sea level; at high altitudes it boils below 100 °C, so a **pressure cooker** is used to raise the boiling point.\n\n**Hard and soft water:** Hard water does not lather easily with soap.\n\n| Type | Caused by | Removed by |\n|---|---|---|\n| Temporary hardness | Bicarbonates of calcium and magnesium | **Boiling**, or adding lime (Clark's method) |\n| Permanent hardness | Chlorides and sulphates of calcium and magnesium | **Washing soda**, or ion-exchange (permutit) |\n\n**Purifying drinking water:** **alum (പടിക്കാരം)** makes suspended mud settle; **bleaching powder** or chlorine kills germs; ozone and UV rays are also used.\n\n**Heavy water (ഘനജലം, D₂O)** is water made with deuterium. It is used as a **moderator** in nuclear reactors to slow down neutrons. **Hydrogen peroxide (H₂O₂)** is used as a mild antiseptic and bleach.\n\nWater days to remember: **World Water Day, 22 March**."
+    },
+    {
+     "heading": "Common names of chemicals",
+     "body": "PSC regularly asks the chemical name or formula behind a common name. Learn this table well.\n\n| Common name | Chemical name | Formula |\n|---|---|---|\n| Common salt (കറിയുപ്പ്) | Sodium chloride | NaCl |\n| Baking soda (അപ്പക്കാരം) | Sodium bicarbonate | NaHCO₃ |\n| Washing soda (അലക്കുകാരം) | Sodium carbonate (decahydrate) | Na₂CO₃·10H₂O |\n| Caustic soda | Sodium hydroxide | NaOH |\n| Caustic potash | Potassium hydroxide | KOH |\n| Bleaching powder | Calcium oxychloride | CaOCl₂ |\n| Quicklime (നീറ്റുകക്ക) | Calcium oxide | CaO |\n| Slaked lime (ചുണ്ണാമ്പ്) | Calcium hydroxide | Ca(OH)₂ |\n| Limestone, marble, chalk | Calcium carbonate | CaCO₃ |\n| Gypsum | Calcium sulphate dihydrate | CaSO₄·2H₂O |\n| Plaster of Paris | Calcium sulphate hemihydrate | CaSO₄·½H₂O |\n| Blue vitriol (തുരിശ്) | Copper sulphate | CuSO₄·5H₂O |\n| Green vitriol | Ferrous sulphate | FeSO₄·7H₂O |\n| Epsom salt | Magnesium sulphate | MgSO₄·7H₂O |\n| Milk of magnesia | Magnesium hydroxide | Mg(OH)₂ |\n| Laughing gas | Nitrous oxide | N₂O |\n| Dry ice | Solid carbon dioxide | CO₂ |\n| Marsh gas | Methane | CH₄ |\n| Muriatic acid | Hydrochloric acid | HCl |\n| Oil of vitriol | Sulphuric acid | H₂SO₄ |\n| Sal ammoniac | Ammonium chloride | NH₄Cl |\n| Vinegar | Dilute acetic acid (about 5–8%) | CH₃COOH |\n\nMemory hooks: **plaster of Paris has 'half' a water** (½H₂O) and sets hard when water is added, turning back into gypsum; it is used for casts on broken bones. **Baking soda** releases CO₂ when heated, so cakes rise. **Marble, chalk and limestone** are all calcium carbonate."
+    },
+    {
+     "heading": "Soaps, fertilisers and plastics",
+     "body": "**Soaps and detergents:** A **soap (സോപ്പ്)** is the sodium or potassium salt of a fatty acid. It is made by boiling oil or fat with caustic soda; this reaction is **saponification (സാപ്പോണിഫിക്കേഷൻ)**, and **glycerol** is the by-product. Sodium soaps are hard (washing soap); potassium soaps are soft (bath soap, shaving cream). Soap does not lather well in hard water. **Detergents** work even in hard water, but some are not biodegradable, and phosphates in them cause **eutrophication** (algal blooms) in lakes.\n\n**Fertilisers (രാസവളങ്ങൾ):** Plants need **nitrogen (N), phosphorus (P) and potassium (K)** in large amounts.\n\n| Fertiliser | Main nutrient |\n|---|---|\n| **Urea** | Nitrogen, about **46%**, the highest among common solid fertilisers |\n| Ammonium sulphate | Nitrogen (about 21%) |\n| Superphosphate, DAP | Phosphorus (DAP also has nitrogen) |\n| Muriate of potash (KCl) | Potassium |\n\n**Biofertilisers** add nutrients naturally: **Rhizobium** in root nodules of pulses, **Azolla** (with the blue-green alga Anabaena) in paddy fields, and Azotobacter. Kerala's **FACT (Fertilisers and Chemicals Travancore)** was set up in **1943** at **Udyogamandal (Eloor)** near Kochi under Sree Chithira Thirunal; it is one of India's oldest fertiliser makers and is now a central public sector company.\n\n**Plastics and polymers (പോളിമറുകൾ):** Plastics are polymers, long chains of repeating units.\n- **Thermoplastics** soften on heating and can be remoulded: polythene, PVC, polystyrene, PET.\n- **Thermosetting plastics** do not soften again: **Bakelite** (the first fully synthetic plastic, Leo Baekeland, 1907) and melamine.\n- **Teflon** (PTFE) is the non-stick coating on pans. **Nylon** was the first fully synthetic fibre.\n- **Natural rubber** is a polymer of isoprene; **vulcanisation** with sulphur (Charles Goodyear) makes it hard and durable.\n\nPlastics do not decay easily and choke drains, soil and seas; Kerala banned many **single-use plastics from 1 January 2020**."
+    },
+    {
+     "heading": "Cement, glass, fuels and medicines",
+     "body": "**Cement (സിമന്റ്):** **Portland cement** was patented by **Joseph Aspdin** in England in **1824**. It is made by heating **limestone and clay**; a little **gypsum** is added to slow down setting. Cement + sand + gravel + water = **concrete**; concrete with steel rods is **reinforced concrete**. Kerala: Malabar Cements at Walayar (Palakkad) and Travancore Cements at Nattakom (Kottayam).\n\n**Glass (ഗ്ലാസ്):** ordinary **soda-lime glass** is made by melting **sand (silica), sodium carbonate and limestone**. **Borosilicate (Pyrex)** glass resists heat and is used in laboratories and ovens. **Photochromic glass** darkens in sunlight. Colours come from metal oxides: **cobalt oxide gives blue**, **chromium oxide gives green**. **Hydrofluoric acid** etches glass, so it is stored in plastic or wax bottles.\n\n**Fuels (ഇന്ധനങ്ങൾ):**\n\n| Fuel | Main component / fact |\n|---|---|\n| LPG | Mainly **butane** and propane; **ethyl mercaptan** is added to give a smell so that leaks are noticed |\n| CNG | Compressed **methane** |\n| Biogas (gobar gas) | Mostly **methane**, from cow dung and waste |\n| Coal | Peat < lignite < bituminous < **anthracite** (highest carbon, best quality) |\n| Petrol / diesel | Quality measured by **octane number** / **cetane number** |\n| Hydrogen | Highest calorific value per kg; only water as product |\n\n**Medicines (ഔഷധങ്ങൾ):**\n- **Analgesics** relieve pain: aspirin (acetylsalicylic acid), paracetamol.\n- **Antipyretics** reduce fever: paracetamol.\n- **Antibiotics** kill or stop bacteria: **penicillin**, discovered by **Alexander Fleming (1928)**; streptomycin.\n- **Antiseptics** are used on living tissue (Dettol, tincture of iodine); **disinfectants** on floors and objects (phenol, bleaching powder).\n- **Antacids** neutralise stomach acid: milk of magnesia, sodium bicarbonate, aluminium hydroxide.\n- **Anaesthetics** cause loss of sensation: chloroform, nitrous oxide."
+    }
+   ],
+   "keyPoints": [
+    "Hydrogen was discovered by Henry Cavendish (1766); Lavoisier named it 'water former'.",
+    "Isotopes of hydrogen: protium (no neutron), deuterium (heavy hydrogen), tritium (radioactive).",
+    "Oxygen was discovered by Scheele and Priestley; Lavoisier named it 'acid former'.",
+    "Oxygen is produced industrially by fractional distillation of liquid air; ozone (O₃) is its allotrope.",
+    "Water is densest at 4 °C; temporary hardness (bicarbonates) is removed by boiling.",
+    "Heavy water (D₂O) is used as a moderator in nuclear reactors.",
+    "Baking soda = sodium bicarbonate; washing soda = sodium carbonate; plaster of Paris = CaSO₄·½H₂O.",
+    "Soap is made by saponification of oil with caustic soda; glycerol is the by-product.",
+    "Urea has about 46% nitrogen, the highest among common fertilisers; FACT (1943) is at Udyogamandal, Eloor.",
+    "Bakelite was the first synthetic plastic; Teflon is the non-stick coating.",
+    "Portland cement: Joseph Aspdin, 1824; gypsum is added to slow setting.",
+    "LPG is mainly butane and propane; ethyl mercaptan gives it a smell; penicillin was discovered by Alexander Fleming."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Hydrogen",
+     "url": "https://en.wikipedia.org/wiki/Hydrogen"
+    },
+    {
+     "title": "Wikipedia – Oxygen",
+     "url": "https://en.wikipedia.org/wiki/Oxygen"
+    },
+    {
+     "title": "Wikipedia – Fertilisers and Chemicals Travancore",
+     "url": "https://en.wikipedia.org/wiki/Fertilisers_and_Chemicals_Travancore"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഹൈഡ്രജൻ കണ്ടുപിടിച്ച ശാസ്ത്രജ്ഞൻ ആര്?\n\n*Which scientist discovered hydrogen?*",
+     "options": [
+      "ജോസഫ് പ്രീസ്റ്റ്ലി (Joseph Priestley)",
+      "ലാവോസിയെ (Lavoisier)",
+      "ഹെൻറി കാവൻഡിഷ് (Henry Cavendish)",
+      "കാൾ ഷീലെ (Carl Scheele)"
+     ],
+     "answer": "C",
+     "explanation": "Henry Cavendish identified hydrogen (ഹൈഡ്രജൻ) as a distinct gas in 1766 and called it 'inflammable air'. Lavoisier later named it, and Priestley and Scheele are linked with oxygen."
+    },
+    {
+     "type": "mcq",
+     "q": "ന്യൂട്രോൺ ഇല്ലാത്ത ഹൈഡ്രജൻ ഐസോടോപ്പ് ഏത്?\n\n*Which isotope of hydrogen has no neutron?*",
+     "options": [
+      "പ്രോട്ടിയം (Protium)",
+      "ഡ്യൂട്ടീരിയം (Deuterium)",
+      "ട്രിഷിയം (Tritium)",
+      "ഓസോൺ (Ozone)"
+     ],
+     "answer": "A",
+     "explanation": "Protium (പ്രോട്ടിയം) has one proton and no neutron, which makes it the only common atom without a neutron. Deuterium has one neutron and tritium two; ozone is an allotrope of oxygen, not an isotope."
+    },
+    {
+     "type": "mcq",
+     "q": "റേഡിയോ ആക്ടീവതയുള്ള ഹൈഡ്രജൻ ഐസോടോപ്പ് ഏത്?\n\n*Which isotope of hydrogen is radioactive?*",
+     "options": [
+      "പ്രോട്ടിയം (Protium)",
+      "ഡ്യൂട്ടീരിയം (Deuterium)",
+      "ഘനജലം (Heavy water)",
+      "ട്രിഷിയം (Tritium)"
+     ],
+     "answer": "D",
+     "explanation": "Tritium (ട്രിഷിയം), with two neutrons, is radioactive and decays by beta emission. Deuterium is stable and forms heavy water, which is a compound, not an isotope."
+    },
+    {
+     "type": "mcq",
+     "q": "'ആസിഡ് ഉണ്ടാക്കുന്നത്' എന്ന അർത്ഥത്തിൽ ലാവോസിയെ പേര് നൽകിയ മൂലകം ഏത്?\n\n*Which element did Lavoisier name with a word meaning 'acid former'?*",
+     "options": [
+      "ഹൈഡ്രജൻ (Hydrogen)",
+      "ഓക്സിജൻ (Oxygen)",
+      "നൈട്രജൻ (Nitrogen)",
+      "ക്ലോറിൻ (Chlorine)"
+     ],
+     "answer": "B",
+     "explanation": "Lavoisier named oxygen (ഓക്സിജൻ) in 1777 from Greek words for 'acid' and 'producer' because he wrongly thought all acids contain oxygen. Hydrogen's name means 'water former'."
+    },
+    {
+     "type": "mcq",
+     "q": "വ്യാവസായികമായി ഓക്സിജൻ നിർമ്മിക്കുന്ന രീതി ഏത്?\n\n*By which method is oxygen produced on an industrial scale?*",
+     "options": [
+      "ദ്രവവായുവിന്റെ അംശിക സ്വേദനം (Fractional distillation of liquid air)",
+      "ജലത്തിന്റെ തിളപ്പിക്കൽ (Boiling of water)",
+      "ഹേബർ പ്രക്രിയ (Haber process)",
+      "സാപ്പോണിഫിക്കേഷൻ (Saponification)"
+     ],
+     "answer": "A",
+     "explanation": "Air is cooled until it liquefies, then warmed slowly: nitrogen boils off first at −196 °C and liquid oxygen (ഓക്സിജൻ) remains. The Haber process makes ammonia, and saponification makes soap."
+    },
+    {
+     "type": "mcq",
+     "q": "ജലത്തിന്റെ താൽക്കാലിക കാഠിന്യത്തിന് കാരണം ഏത്?\n\n*What causes the temporary hardness of water?*",
+     "options": [
+      "സോഡിയം ക്ലോറൈഡ് (Sodium chloride)",
+      "കാൽസ്യം, മഗ്നീഷ്യം ക്ലോറൈഡുകൾ (Chlorides of calcium and magnesium)",
+      "കാൽസ്യം, മഗ്നീഷ്യം ബൈകാർബണേറ്റുകൾ (Bicarbonates of calcium and magnesium)",
+      "കാൽസ്യം, മഗ്നീഷ്യം സൾഫേറ്റുകൾ (Sulphates of calcium and magnesium)"
+     ],
+     "answer": "C",
+     "explanation": "Temporary hardness (താൽക്കാലിക കാഠിന്യം) comes from dissolved bicarbonates of calcium and magnesium and is removed simply by boiling. Chlorides and sulphates cause permanent hardness, which needs washing soda or ion exchange."
+    },
+    {
+     "type": "mcq",
+     "q": "അപ്പക്കാരത്തിന്റെ (ബേക്കിംഗ് സോഡ) രാസനാമം എന്ത്?\n\n*What is the chemical name of baking soda?*",
+     "options": [
+      "സോഡിയം കാർബണേറ്റ് (Sodium carbonate)",
+      "സോഡിയം ക്ലോറൈഡ് (Sodium chloride)",
+      "കാൽസ്യം കാർബണേറ്റ് (Calcium carbonate)",
+      "സോഡിയം ബൈകാർബണേറ്റ് (Sodium bicarbonate)"
+     ],
+     "answer": "D",
+     "explanation": "Baking soda (അപ്പക്കാരം) is sodium bicarbonate, NaHCO₃. On heating it releases carbon dioxide, which makes cakes rise. Sodium carbonate is washing soda."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്ലാസ്റ്റർ ഓഫ് പാരിസിന്റെ രാസസൂത്രം ഏത്?\n\n*What is the chemical formula of plaster of Paris?*",
+     "options": [
+      "CaSO₄·2H₂O",
+      "CaSO₄·½H₂O",
+      "CaCO₃",
+      "CaOCl₂"
+     ],
+     "answer": "B",
+     "explanation": "Plaster of Paris (പ്ലാസ്റ്റർ ഓഫ് പാരിസ്) is calcium sulphate hemihydrate, with half a water molecule per unit. Mixed with water it sets into gypsum (CaSO₄·2H₂O), which is why it is used for casts and statues."
+    },
+    {
+     "type": "mcq",
+     "q": "എണ്ണയോ കൊഴുപ്പോ കാസ്റ്റിക് സോഡയുമായി പ്രവർത്തിച്ച് സോപ്പ് ഉണ്ടാകുന്ന പ്രക്രിയ ഏത്?\n\n*What is the process in which oil or fat reacts with caustic soda to form soap?*",
+     "options": [
+      "സാപ്പോണിഫിക്കേഷൻ (Saponification)",
+      "വൾക്കനൈസേഷൻ (Vulcanisation)",
+      "ഹൈഡ്രജനേഷൻ (Hydrogenation)",
+      "കാൽസിനേഷൻ (Calcination)"
+     ],
+     "answer": "A",
+     "explanation": "Saponification (സാപ്പോണിഫിക്കേഷൻ) turns fats into soap with glycerol as a by-product. Vulcanisation hardens rubber with sulphur, and hydrogenation turns oils into vanaspati."
+    },
+    {
+     "type": "mcq",
+     "q": "ഏറ്റവും കൂടുതൽ നൈട്രജൻ (ഏകദേശം 46%) അടങ്ങിയ രാസവളം ഏത്?\n\n*Which fertiliser contains the highest percentage of nitrogen (about 46%)?*",
+     "options": [
+      "അമോണിയം സൾഫേറ്റ് (Ammonium sulphate)",
+      "സൂപ്പർ ഫോസ്ഫേറ്റ് (Superphosphate)",
+      "യൂറിയ (Urea)",
+      "മ്യൂറിയേറ്റ് ഓഫ് പൊട്ടാഷ് (Muriate of potash)"
+     ],
+     "answer": "C",
+     "explanation": "Urea (യൂറിയ) contains about 46% nitrogen, the most among common solid fertilisers. Ammonium sulphate has about 21%; superphosphate supplies phosphorus and muriate of potash supplies potassium."
+    },
+    {
+     "type": "mcq",
+     "q": "LPG-യിലെ പ്രധാന ഘടകം ഏത്?\n\n*What is the main component of LPG?*",
+     "options": [
+      "മീഥേൻ (Methane)",
+      "ബ്യൂട്ടേൻ (Butane)",
+      "ഈഥേൻ (Ethane)",
+      "ഹൈഡ്രജൻ (Hydrogen)"
+     ],
+     "answer": "B",
+     "explanation": "LPG (liquefied petroleum gas) is mainly butane (ബ്യൂട്ടേൻ) with propane, liquefied under pressure in cylinders. Ethyl mercaptan is added for smell. Methane is the main part of CNG and biogas."
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യത്തെ പൂർണ്ണ കൃത്രിമ പ്ലാസ്റ്റിക് ഏത്?\n\n*Which was the first fully synthetic plastic?*",
+     "options": [
+      "ടെഫ്ലോൺ (Teflon)",
+      "PVC",
+      "നൈലോൺ (Nylon)",
+      "ബേക്കലൈറ്റ് (Bakelite)"
+     ],
+     "answer": "D",
+     "explanation": "Bakelite (ബേക്കലൈറ്റ്) was made by Leo Baekeland in 1907. It is a thermosetting plastic, so it does not soften on heating, and is used for electrical switches and handles. Nylon was the first synthetic fibre."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "2022-ൽ ജർമ്മനി ലോകത്തിലെ ആദ്യ ഹൈഡ്രജൻ ഇന്ധന പാസഞ്ചർ ട്രെയിൻ നിര ആരംഭിച്ചു. വൈദ്യുതീകരിക്കാത്ത പാതകളിൽ ഡീസൽ ട്രെയിനുകൾക്ക് പകരമായ ഈ ട്രെയിനുകൾ പ്രധാനമായും ഉപയോഗിക്കുന്ന സാങ്കേതികവിദ്യ ഏത്?\n\n*Germany in 2022 launched the world's first fleet of hydrogen-powered passenger trains. Which technology do these trains mainly use to replace diesel trains on non-electrified tracks?*",
+     "options": [
+      "ലിഥിയം-അയോൺ ബാറ്ററികൾ (Lithium-ion batteries)",
+      "ഹൈഡ്രജൻ ടാങ്കുകളും ഫ്യുവൽ സെല്ലുകളും (Hydrogen tanks and fuel cells)",
+      "ഡീസൽ-ഇലക്ട്രിക് ഹൈബ്രിഡ് എഞ്ചിനുകൾ (Diesel-electric hybrid engines)",
+      "സോളാർ പാനലുകളും ഇലക്ട്രിക് മോട്ടോറുകളും (Solar panels and electric motors)"
+     ],
+     "answer": "B",
+     "explanation": "Hydrogen trains carry hydrogen in tanks and combine it with oxygen from the air in fuel cells (ഫ്യുവൽ സെൽ) to make electricity; the only exhaust is water vapour. The paper printed this question in English; the Malayalam line is a translation.",
+     "year": 2024,
+     "paper": "Sales Assistant Gr II, Q.P. 102/2024-M, test 06-08-2024, booklet A; answer from final key (Q.45)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മാർബിളിൽ അടങ്ങിയിരിക്കുന്ന ലോഹം :\n\n*The metal present in marble is:*",
+     "options": [
+      "മഗ്നീഷ്യം (Magnesium)",
+      "കാൽസ്യം (Calcium)",
+      "സോഡിയം (Sodium)",
+      "അയൺ (Iron)"
+     ],
+     "answer": "B",
+     "explanation": "Marble (മാർബിൾ) is calcium carbonate, CaCO₃, the same compound as limestone and chalk, so its metal is calcium. Marble is a metamorphic rock formed from limestone.",
+     "year": 2024,
+     "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024-M, test 26-10-2024, booklet A; answer from final key (Q.62)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gsc-ores-minerals",
+   "title": "Ores, Minerals and Metallurgy",
+   "summary": "What minerals and ores are, the basic steps of metallurgy (concentration, calcination, roasting, reduction, refining), the important ores of each metal, the main mineral regions of India and the minerals of Kerala, especially the mineral sands of Chavara. PSC asks 'ore of zinc / aluminium / mercury', process names and Kerala mineral facts such as ilmenite and monazite.",
+   "syllabusPoints": [
+    "Ores and minerals (LGS Part III)",
+    "Kerala: basic information, minerals (LDC/LGS geography)"
+   ],
+   "sections": [
+    {
+     "heading": "Minerals, ores and the words of metallurgy",
+     "body": "A **mineral (ധാതു)** is a naturally occurring inorganic substance with a definite chemical composition found in the Earth's crust. Many minerals contain metals, but only some can be mined at a profit.\n\nAn **ore (അയിര്)** is a mineral from which a metal can be extracted **conveniently and economically**. So **every ore is a mineral, but every mineral is not an ore**. For example, aluminium is present in clay, but it is extracted only from **bauxite**.\n\nKey words used in metallurgy:\n\n| Term | Meaning |\n|---|---|\n| **Metallurgy (ലോഹനിഷ്കർഷണം / ലോഹസംസ്കരണം)** | The process of extracting a metal from its ore and purifying it |\n| **Gangue (ഗാങ്ഗ്)** | Unwanted earthy impurities (sand, rock) mixed with the ore |\n| **Flux** | A substance added to remove gangue during smelting (limestone is used for iron) |\n| **Slag** | The fusible waste formed when flux combines with gangue (calcium silicate in the blast furnace) |\n| **Native metals** | Metals found free in nature because they are unreactive: gold, platinum, sometimes silver and copper |\n\nReactive metals such as sodium, potassium and calcium are never found free; they occur as compounds (oxides, carbonates, sulphides, chlorides). The less reactive a metal, the easier it is to extract.\n\n**Metals and their character in ores:**\n- **Oxide ores**: haematite (iron), bauxite (aluminium), cassiterite (tin), pyrolusite (manganese).\n- **Sulphide ores**: galena (lead), zinc blende (zinc), cinnabar (mercury), copper pyrites (copper).\n- **Carbonate ores**: calamine (zinc), siderite (iron), limestone (calcium), magnesite (magnesium).\n- **Halide ores**: rock salt (sodium), cryolite (aluminium), fluorspar (calcium)."
+    },
+    {
+     "heading": "Steps in extracting a metal",
+     "body": "Extraction of a metal usually passes through four stages.\n\n**1. Concentration (സാന്ദ്രണം)** removes gangue from the crushed ore:\n\n| Method | Used for |\n|---|---|\n| Gravity separation / hydraulic washing | Heavy ores, e.g. tin and iron oxides |\n| **Froth flotation** | **Sulphide ores** (ore particles stick to oil froth; gangue sinks) |\n| Magnetic separation | Magnetic ores such as magnetite, and separating ilmenite from beach sand |\n| Leaching | Dissolving the ore in a chemical, e.g. bauxite in caustic soda, gold in cyanide |\n\n**2. Conversion to oxide:**\n- **Calcination (കാൽസിനേഷൻ):** heating the ore strongly **in the absence or limited supply of air**; used for **carbonate** ores, which give off CO₂.\n- **Roasting (റോസ്റ്റിംഗ്):** heating the ore **in a plentiful supply of air below its melting point**; used for **sulphide** ores, which give off SO₂.\n\nMemory hook: **\"Roasting needs Rich air; Calcination is for Carbonates.\"**\n\n**3. Reduction (നിരോക്സീകരണം)** turns the oxide into metal:\n- **Smelting** with carbon (coke) in a furnace for metals like iron, zinc and tin.\n- **Electrolytic reduction** for very reactive metals (sodium, potassium, calcium, magnesium, aluminium).\n\n**4. Refining (ശുദ്ധീകരണം)** purifies the crude metal:\n- **Electrolytic refining** (copper, zinc, silver): pure metal collects on the cathode.\n- **Distillation** for low-boiling metals (zinc, mercury).\n- **Liquation** for low-melting metals (tin, lead).\n- **Zone refining** for very pure semiconductors (silicon, germanium).\n\nThe process of coating iron with zinc to prevent rusting is **galvanisation**."
+    },
+    {
+     "heading": "Important ores of metals",
+     "body": "This is the most-asked table in this topic.\n\n| Metal | Important ores |\n|---|---|\n| Iron (ഇരുമ്പ്) | **Haematite** (Fe₂O₃, main ore), **magnetite** (Fe₃O₄, richest, magnetic), siderite, limonite, iron pyrites ('fool's gold') |\n| Aluminium (അലുമിനിയം) | **Bauxite** (main ore), cryolite, corundum |\n| Copper (ചെമ്പ്) | **Copper pyrites / chalcopyrite**, cuprite, malachite, copper glance |\n| Zinc (സിങ്ക്) | **Zinc blende** (ZnS), **calamine** (ZnCO₃), zincite |\n| Lead (ലെഡ്) | **Galena** (PbS) |\n| Mercury (മെർക്കുറി) | **Cinnabar** (HgS) |\n| Tin (ടിൻ) | **Cassiterite** (tinstone, SnO₂) |\n| Silver (വെള്ളി) | Argentite (silver glance) |\n| Manganese | Pyrolusite (MnO₂) |\n| Chromium | **Chromite** |\n| Titanium | **Ilmenite** (FeTiO₃), **rutile** (TiO₂) |\n| Zirconium | Zircon |\n| Uranium | **Pitchblende** (uraninite) |\n| Thorium | **Monazite** |\n| Sodium | Rock salt, Chile saltpetre, borax |\n| Potassium | Sylvite, carnallite |\n| Magnesium | Magnesite, dolomite, carnallite |\n| Calcium | Limestone, dolomite, gypsum, fluorspar |\n\n**Iron extraction:** haematite is reduced with **coke** in a **blast furnace (ബ്ലാസ്റ്റ് ഫർണസ്)**; **limestone** is the flux and the impurities leave as slag. The product is **pig iron**. Re-melted pig iron is **cast iron**; **wrought iron** is the purest form of iron; **steel** is iron with a small, controlled amount of carbon.\n\n**Aluminium extraction:** bauxite is purified to alumina and then electrolysed in molten **cryolite** (**Hall–Héroult process**). Aluminium is the most abundant metal in the Earth's crust; iron is second.\n\nChromium's name comes from the Greek *chroma* ('colour') because its compounds are brightly coloured; chromium plating makes taps shine."
+    },
+    {
+     "heading": "Minerals of India",
+     "body": "India's main mineral regions are on the **Chota Nagpur plateau** (Jharkhand, Odisha, West Bengal) and in Karnataka, Chhattisgarh, Madhya Pradesh and Rajasthan.\n\n| Mineral | Well-known places / facts |\n|---|---|\n| Coal | Jharkhand has the largest reserves (Jharia coalfield); Raniganj (West Bengal) is the oldest coalfield; Neyveli (Tamil Nadu) is famous for lignite |\n| Iron ore | Odisha and Chhattisgarh (Bailadila) lead; also Karnataka (Kudremukh) |\n| Bauxite | Odisha leads |\n| Mica | Koderma (Jharkhand) is called the 'mica capital of India' |\n| Copper | Khetri (Rajasthan); Malanjkhand (Madhya Pradesh) |\n| Zinc and lead | Zawar (Rajasthan) |\n| Gold | **Kolar Gold Fields** (Karnataka, closed in 2001) and **Hutti** (Karnataka, working) |\n| Diamond | Panna (Madhya Pradesh) |\n| Uranium | **Jaduguda** (Jharkhand) |\n| Petroleum | **Digboi** (Assam), India's oldest refinery (1901); **Mumbai High** offshore field |\n| Thorium | Monazite sands of Kerala, Tamil Nadu and Odisha coasts |\n\n**Why thorium matters:** India has limited uranium but some of the world's largest reserves of **thorium**, found in **monazite**. India's **three-stage nuclear power programme**, planned by **Homi J. Bhabha**, aims to use this thorium in its final stage.\n\n**Classification of minerals:**\n- **Metallic**: ferrous (iron, manganese, chromite) and non-ferrous (copper, bauxite, lead, zinc, gold).\n- **Non-metallic**: mica, limestone, gypsum, salt.\n- **Energy minerals**: coal, petroleum, natural gas, uranium, thorium.\n\nMinerals are **non-renewable**, so conservation through recycling of metals and using substitutes is important. The Government of India included **lithium** in its list of **critical minerals** because it is needed for batteries."
+    },
+    {
+     "heading": "Minerals of Kerala: the Chavara mineral sands",
+     "body": "Kerala is poor in metallic ores but rich in **heavy mineral sands (കരിമണൽ)** on its southern coast. The **Chavara–Neendakara** coast in **Kollam** district is one of the richest beach-sand deposits in the world.\n\n**Minerals in the black sands:** **ilmenite (ഇൽമനൈറ്റ്)**, **rutile**, **zircon**, **monazite (മോണസൈറ്റ്)**, **sillimanite** and **garnet**.\n\n| Mineral | Gives / use |\n|---|---|\n| Ilmenite, rutile | **Titanium** and **titanium dioxide** (white pigment for paints, paper, plastics); titanium metal for aircraft and spacecraft |\n| Monazite | **Thorium** (nuclear fuel) and rare earth elements |\n| Zircon | Zirconium, used in nuclear reactors and ceramics |\n| Sillimanite | Refractory bricks for furnaces |\n| Garnet | Abrasives (sandpaper) |\n\n**History:** In **1909** the German scientist **C. W. Schomberg** noticed monazite in sand stuck to coir sent from the Chavara area, which led to mining of the Travancore beach sands.\n\n**Industries at Chavara and nearby:**\n- **Kerala Minerals and Metals Ltd (KMML)**, Chavara: began in 1932 as a private firm, was taken over by the state, and became KMML in **1972**. It makes **titanium dioxide pigment** (plant commissioned 1984) and **titanium sponge** (2011).\n- **Indian Rare Earths Ltd (IREL)**, a central public sector company under the Department of Atomic Energy, has a mineral sands unit at Chavara.\n- **Travancore Titanium Products**, Thiruvananthapuram, makes titanium dioxide.\n\n**Other minerals of Kerala:**\n\n| Mineral | Place |\n|---|---|\n| China clay (kaolin) | **Kundara** (Kollam), Kerala Ceramics |\n| Silica sand (glass sand) | **Cherthala** (Alappuzha) |\n| Lime shells | **Vembanad Lake** |\n| Limestone | **Walayar** (Palakkad), used by Malabar Cements |\n| Gold (alluvial) | **Nilambur** valley, Chaliyar river (Malappuram) |\n| Lignite | **Varkala** cliffs (Thiruvananthapuram) |"
+    }
+   ],
+   "keyPoints": [
+    "Every ore is a mineral, but not every mineral is an ore.",
+    "Froth flotation is used to concentrate sulphide ores.",
+    "Calcination: heating in absence of air (carbonate ores); roasting: heating in excess air (sulphide ores).",
+    "Ore of aluminium: bauxite; mercury: cinnabar; lead: galena; tin: cassiterite.",
+    "Ores of zinc: zinc blende and calamine; ores of iron: haematite and magnetite.",
+    "Uranium ore: pitchblende; thorium ore: monazite; titanium ores: ilmenite and rutile.",
+    "Wrought iron is the purest form of iron; limestone is the flux in the blast furnace.",
+    "Chavara–Neendakara (Kollam) beach sands contain ilmenite, rutile, zircon, monazite and sillimanite.",
+    "C. W. Schomberg found monazite in Travancore sand in 1909.",
+    "KMML, Chavara (1972) makes titanium dioxide pigment and titanium sponge; IREL also works at Chavara.",
+    "Kerala minerals: china clay – Kundara; silica sand – Cherthala; gold – Nilambur; lignite – Varkala.",
+    "Kolar and Hutti gold mines are in Karnataka; Jaduguda (Jharkhand) is known for uranium."
+   ],
+   "references": [
+    {
+     "title": "KMML – Brief history",
+     "url": "https://www.kmml.com/brief-history"
+    },
+    {
+     "title": "Wikipedia – Kerala Minerals and Metals",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Minerals_and_Metals"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "അലുമിനിയത്തിന്റെ പ്രധാന അയിര് ഏത്?\n\n*Which is the main ore of aluminium?*",
+     "options": [
+      "ബോക്സൈറ്റ് (Bauxite)",
+      "ഹേമറ്റൈറ്റ് (Haematite)",
+      "ഗലീന (Galena)",
+      "സിന്നബാർ (Cinnabar)"
+     ],
+     "answer": "A",
+     "explanation": "Aluminium (അലുമിനിയം) is extracted from bauxite by electrolysis of alumina dissolved in molten cryolite (Hall–Héroult process). Haematite is an iron ore, galena a lead ore and cinnabar a mercury ore."
+    },
+    {
+     "type": "mcq",
+     "q": "മെർക്കുറിയുടെ അയിര് ഏത്?\n\n*Which is the ore of mercury?*",
+     "options": [
+      "കാസിറ്ററൈറ്റ് (Cassiterite)",
+      "സിന്നബാർ (Cinnabar)",
+      "മാഗ്നറ്റൈറ്റ് (Magnetite)",
+      "ബോക്സൈറ്റ് (Bauxite)"
+     ],
+     "answer": "B",
+     "explanation": "Cinnabar (സിന്നബാർ), mercury sulphide (HgS), is the chief ore of mercury; heating it in air releases mercury vapour, which is condensed. Cassiterite is the ore of tin."
+    },
+    {
+     "type": "mcq",
+     "q": "പത പ്ലവന പ്രക്രിയ (Froth flotation) ഉപയോഗിച്ച് സാന്ദ്രണം ചെയ്യുന്നത് ഏതുതരം അയിരുകളാണ്?\n\n*Which type of ores are concentrated by the froth flotation process?*",
+     "options": [
+      "കാർബണേറ്റ് അയിരുകൾ (Carbonate ores)",
+      "ഓക്സൈഡ് അയിരുകൾ (Oxide ores)",
+      "സൾഫൈഡ് അയിരുകൾ (Sulphide ores)",
+      "ഹാലൈഡ് അയിരുകൾ (Halide ores)"
+     ],
+     "answer": "C",
+     "explanation": "In froth flotation (പത പ്ലവനം) the powdered ore is mixed with water and oil; sulphide ore particles are wetted by oil and rise with the froth, while gangue sinks. Galena and zinc blende are concentrated this way."
+    },
+    {
+     "type": "mcq",
+     "q": "കാർബണേറ്റ് അയിരുകളെ വായുവിന്റെ അഭാവത്തിലോ പരിമിതമായ സാന്നിധ്യത്തിലോ ശക്തമായി ചൂടാക്കുന്ന പ്രക്രിയ ഏത്?\n\n*What is the process of strongly heating carbonate ores in the absence or limited supply of air?*",
+     "options": [
+      "റോസ്റ്റിംഗ് (Roasting)",
+      "ലീച്ചിംഗ് (Leaching)",
+      "പ്രദ്രവണം (Liquation)",
+      "കാൽസിനേഷൻ (Calcination)"
+     ],
+     "answer": "D",
+     "explanation": "Calcination (കാൽസിനേഷൻ) drives off carbon dioxide from carbonate ores such as calamine and leaves the metal oxide. Roasting is heating in plenty of air and is used for sulphide ores."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ കരിമണൽ (ധാതുമണൽ) നിക്ഷേപത്തിന് പ്രസിദ്ധമായ ചവറ ഏത് ജില്ലയിലാണ്?\n\n*Chavara, famous for mineral (black) sand deposits, is in which district of Kerala?*",
+     "options": [
+      "ആലപ്പുഴ (Alappuzha)",
+      "കൊല്ലം (Kollam)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "എറണാകുളം (Ernakulam)"
+     ],
+     "answer": "B",
+     "explanation": "The Chavara–Neendakara coast of Kollam (കൊല്ലം) has one of the world's richest heavy mineral sand deposits, with ilmenite, rutile, zircon, monazite and sillimanite. KMML and IREL work here."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളതീരത്തെ കരിമണലിൽ കാണപ്പെടുന്ന, തോറിയം ലഭിക്കുന്ന ധാതു ഏത്?\n\n*Which mineral found in Kerala's beach sands is the source of thorium?*",
+     "options": [
+      "മോണസൈറ്റ് (Monazite)",
+      "ഇൽമനൈറ്റ് (Ilmenite)",
+      "സിർക്കോൺ (Zircon)",
+      "സില്ലിമനൈറ്റ് (Sillimanite)"
+     ],
+     "answer": "A",
+     "explanation": "Monazite (മോണസൈറ്റ്) contains thorium and rare earth elements. India's large thorium reserves are central to Homi Bhabha's three-stage nuclear programme. Ilmenite gives titanium and zircon gives zirconium."
+    },
+    {
+     "type": "mcq",
+     "q": "1909-ൽ തിരുവിതാംകൂർ തീരമണലിൽ മോണസൈറ്റ് കണ്ടെത്തിയ ജർമ്മൻ ശാസ്ത്രജ്ഞൻ ആര്?\n\n*Which German scientist found monazite in the Travancore coastal sand in 1909?*",
+     "options": [
+      "ഹെർമൻ ഗുണ്ടർട്ട് (Hermann Gundert)",
+      "ഹോമി ഭാഭ (Homi Bhabha)",
+      "സി.ഡബ്ല്യു. ഷോംബർഗ് (C. W. Schomberg)",
+      "ഹെൻറി കാവൻഡിഷ് (Henry Cavendish)"
+     ],
+     "answer": "C",
+     "explanation": "C. W. Schomberg noticed monazite (മോണസൈറ്റ്) traces in sand on coir exported from the Chavara area in 1909, which started mineral sand mining in Travancore. Hermann Gundert is known for his Malayalam dictionary, not minerals."
+    },
+    {
+     "type": "mcq",
+     "q": "ചവറയിലെ കേരള മിനറൽസ് ആൻഡ് മെറ്റൽസ് ലിമിറ്റഡ് (KMML) പ്രധാനമായും ഉൽപ്പാദിപ്പിക്കുന്നത് എന്ത്?\n\n*What does Kerala Minerals and Metals Ltd (KMML), Chavara, mainly produce?*",
+     "options": [
+      "യൂറിയ (Urea)",
+      "സിമന്റ് (Cement)",
+      "അലുമിനിയം (Aluminium)",
+      "ടൈറ്റാനിയം ഡയോക്സൈഡ് (Titanium dioxide)"
+     ],
+     "answer": "D",
+     "explanation": "KMML makes titanium dioxide (ടൈറ്റാനിയം ഡയോക്സൈഡ്) pigment from ilmenite, and since 2011 also titanium sponge, the raw material for titanium metal. Urea is made by FACT and cement by Malabar Cements."
+    },
+    {
+     "type": "mcq",
+     "q": "ടിന്നിന്റെ അയിര് ഏത്?\n\n*Which is the ore of tin?*",
+     "options": [
+      "കാസിറ്ററൈറ്റ് (Cassiterite)",
+      "ഗലീന (Galena)",
+      "പൈറോലുസൈറ്റ് (Pyrolusite)",
+      "ക്രോമൈറ്റ് (Chromite)"
+     ],
+     "answer": "A",
+     "explanation": "Cassiterite (കാസിറ്ററൈറ്റ്), also called tinstone (SnO₂), is the main ore of tin. Galena is lead sulphide, pyrolusite is the ore of manganese and chromite the ore of chromium."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇരുമ്പിന്റെ ഏറ്റവും ശുദ്ധമായ രൂപം ഏത്?\n\n*Which is the purest form of iron?*",
+     "options": [
+      "പിഗ് അയൺ (Pig iron)",
+      "കാസ്റ്റ് അയൺ (Cast iron)",
+      "പച്ചിരുമ്പ് (Wrought iron)",
+      "സ്റ്റീൽ (Steel)"
+     ],
+     "answer": "C",
+     "explanation": "Wrought iron (പച്ചിരുമ്പ്) has the least carbon (well under 0.1%) and is the purest commercial form of iron. Pig iron from the blast furnace has the most carbon; steel has a controlled small amount."
+    },
+    {
+     "type": "mcq",
+     "q": "കോലാർ, ഹട്ടി സ്വർണ്ണഖനികൾ സ്ഥിതി ചെയ്യുന്ന സംസ്ഥാനം ഏത്?\n\n*In which state are the Kolar and Hutti gold mines located?*",
+     "options": [
+      "ആന്ധ്രാപ്രദേശ് (Andhra Pradesh)",
+      "കർണാടക (Karnataka)",
+      "ജാർഖണ്ഡ് (Jharkhand)",
+      "തമിഴ്നാട് (Tamil Nadu)"
+     ],
+     "answer": "B",
+     "explanation": "Both are in Karnataka (കർണാടക). The Kolar Gold Fields closed in 2001, and Hutti is India's main working gold mine. Kerala has small alluvial gold deposits in the Nilambur valley."
+    },
+    {
+     "type": "mcq",
+     "q": "യുറേനിയത്തിന്റെ അയിര് ഏത്?\n\n*Which is the ore of uranium?*",
+     "options": [
+      "മോണസൈറ്റ് (Monazite)",
+      "ബോക്സൈറ്റ് (Bauxite)",
+      "ഇൽമനൈറ്റ് (Ilmenite)",
+      "പിച്ച്ബ്ലെൻഡ് (Pitchblende)"
+     ],
+     "answer": "D",
+     "explanation": "Pitchblende (പിച്ച്ബ്ലെൻഡ്), or uraninite, is the main ore of uranium; India mines it at Jaduguda in Jharkhand. Monazite is the thorium ore that PSC often uses as a distractor."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "സിങ്കിന്റെ അയിരേത്?\n\n*Which is an ore of zinc?*",
+     "options": [
+      "ഹേമറ്റൈറ്റ് (Haematite)",
+      "ബോക്സൈറ്റ് (Bauxite)",
+      "കലാമിൻ (Calamine)",
+      "മാഗ്നറ്റൈറ്റ് (Magnetite)"
+     ],
+     "answer": "C",
+     "explanation": "Calamine (കലാമിൻ), zinc carbonate, and zinc blende (ZnS) are the ores of zinc. Haematite and magnetite are iron ores and bauxite is the aluminium ore.",
+     "year": 2024,
+     "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024-M, test 26-10-2024, booklet A; answer from final key (Q.61)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സാന്ദ്രീകരിച്ച ലോഹ അയിരിനെ വായുവിന്റെ സുലഭമായ സാന്നിധ്യത്തിൽ അതിന്റെ ദ്രവണാങ്കത്തെക്കാൾ കുറഞ്ഞ താപനിലയിൽ ചൂടാക്കുന്ന പ്രക്രിയയാണ് :\n\n*The process of heating a concentrated metal ore in a plentiful supply of air at a temperature below its melting point is:*",
+     "options": [
+      "ലീച്ചിംഗ് (Leaching)",
+      "കാൽസിനേഷൻ (Calcination)",
+      "റോസ്റ്റിംഗ് (Roasting)",
+      "പ്ലവന പ്രക്രിയ (Flotation)"
+     ],
+     "answer": "C",
+     "explanation": "Roasting (റോസ്റ്റിംഗ്) heats the ore in excess air below its melting point and is used for sulphide ores, which turn into oxides and release SO₂. Calcination is done with little or no air, mainly for carbonate ores.",
+     "year": 2024,
+     "paper": "Office Attender Grade II (Co-operative), Q.P. 134/2024-M, test 08-10-2024, booklet A; answer from final key (Q.49)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ടൈറ്റാനിയം ഡൈഓക്സൈഡ് നിർമ്മിക്കുന്നതിന് ഉപയോഗിക്കുന്ന ധാതു :\n\n*The mineral used to make titanium dioxide is:*",
+     "options": [
+      "മോണസൈറ്റ് (Monazite)",
+      "സിർക്കോൺ (Zircon)",
+      "ക്വാർട്സ് (Quartz)",
+      "ഇൽമനൈറ്റ് (Ilmenite)"
+     ],
+     "answer": "D",
+     "explanation": "Ilmenite (ഇൽമനൈറ്റ്), iron titanium oxide from the Chavara beach sands, is processed by KMML into titanium dioxide pigment. Monazite gives thorium, zircon gives zirconium and quartz is silica.",
+     "year": 2024,
+     "paper": "Woman Police Constable, Q.P. 078/2024-M, test 29-06-2024, booklet A; answer from provisional key (Q.44)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തന്നിരിക്കുന്ന മൂലകങ്ങളിൽ ഒന്നിന്റെ നാമകരണം നിറത്തിന്റെ അടിസ്ഥാനത്തിലാണ്. ഏതാണ് ആ മൂലകം?\n\n*One of the given elements is named on the basis of colour. Which is that element?*",
+     "options": [
+      "പ്ലൂട്ടോണിയം (Plutonium)",
+      "പൊളോണിയം (Polonium)",
+      "നെപ്റ്റ്യൂണിയം (Neptunium)",
+      "ക്രോമിയം (Chromium)"
+     ],
+     "answer": "D",
+     "explanation": "Chromium (ക്രോമിയം) comes from the Greek 'chroma', meaning colour, because its compounds are brightly coloured; its ore is chromite. Plutonium and neptunium are named after Pluto and Neptune, and polonium after Poland.",
+     "year": 2024,
+     "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024-M, test 26-10-2024, booklet A; answer from final key (Q.60)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gsc-energy-heat-motion",
+   "title": "Matter, Work, Energy, Heat and Motion in Everyday Life",
+   "summary": "Matter and mass, work and energy with their units and conversions, energy transformation in everyday devices, heat and temperature scales with conversions, heat in daily life, the forces of nature and the sources of energy in India and Kerala. It builds on the LDC physics notes (units, Newton's laws, gravitation) and focuses on conversions, everyday examples and energy sources, which LGS papers ask most.",
+   "syllabusPoints": [
+    "Matter and mass; work and energy; energy transformation (LGS Part III)",
+    "Heat and temperature; motion and forces in nature (LGS Part III)"
+   ],
+   "sections": [
+    {
+     "heading": "Matter and mass",
+     "body": "**Matter (ദ്രവ്യം)** is anything that has mass and occupies space. It exists as **solid, liquid and gas**; **plasma** (the fourth state, found in the Sun, stars and lightning) and **Bose–Einstein condensate** (a fifth state at temperatures near absolute zero, predicted by S. N. Bose and Albert Einstein) are also states of matter.\n\n**Mass (പിണ്ഡം)** is the quantity of matter in a body. **Weight (ഭാരം)** is the force with which the Earth pulls that body.\n\n| | Mass | Weight |\n|---|---|---|\n| Meaning | Amount of matter | Gravitational pull on the body (W = mg) |\n| SI unit | kilogram (kg) | newton (N) |\n| Changes from place to place? | No, it stays constant | Yes; it depends on g |\n| Measured with | Common (beam) balance | Spring balance |\n| On the Moon | Same | About one-sixth |\n| At the centre of Earth | Same | Zero |\n\nA body is heaviest at the **poles** and lighter at the **equator**, because g is a little greater at the poles. In a freely falling lift, or for astronauts in orbit, a person feels **weightless**.\n\n**Conservation of mass:** in a chemical reaction mass is neither created nor destroyed (**Antoine Lavoisier**). **Albert Einstein** showed that mass and energy are interchangeable: **E = mc²**, where c is the speed of light. A tiny loss of mass gives enormous energy; this is the basis of nuclear power and of the Sun's energy.\n\n**Density = mass ÷ volume** (SI unit kg/m³). Water has its maximum density at 4 °C (1000 kg/m³). A body floats in a liquid when its density is less than the liquid's.\n\nQuick conversions: 1 tonne = 1000 kg; 1 quintal = 100 kg; 1 kg = 1000 g."
+    },
+    {
+     "heading": "Work and energy",
+     "body": "**Work (പ്രവൃത്തി)** is done when a force moves a body in the direction of the force: **W = F × s**. Its SI unit is the **joule (J)**. One joule is the work done when a force of 1 N moves a body through 1 m.\n\n**No work is done (in physics) when:**\n- there is no displacement: pushing a wall that does not move, or simply holding a heavy bag still;\n- the displacement is **perpendicular** to the force: carrying a load on the head while walking on level ground does no work against gravity;\n- the Moon moving around Earth: the gravitational force is perpendicular to its motion.\n\n**Energy (ഊർജ്ജം)** is the capacity to do work, and is also measured in joules.\n- **Kinetic energy (ഗതികോർജ്ജം)** is energy due to motion: **KE = ½mv²**. Doubling the speed makes the KE four times.\n- **Potential energy (സ്ഥിതികോർജ്ജം)** is energy due to position or shape: **PE = mgh**. Water stored in a dam, a stretched bow and a wound spring have potential energy.\n\n**Power (പവർ)** is the rate of doing work: P = W ÷ t. SI unit: **watt (W)** = 1 J/s.\n\n**Units and conversions PSC asks:**\n\n| Quantity | Conversion |\n|---|---|\n| 1 kilowatt-hour (kWh), the 'unit' on electricity bills | 1000 W × 3600 s = **3.6 × 10⁶ J** |\n| 1 calorie | about **4.2 J** (4.186 J) |\n| 1 food Calorie (kcal) | 1000 calories |\n| 1 horsepower (HP) | about **746 W** |\n| 1 electron volt (eV) | 1.6 × 10⁻¹⁹ J |\n| 1 kilojoule | 1000 J |\n\nExample: a 100 W bulb used for 10 hours uses 100 × 10 = 1000 Wh = **1 unit** of electricity."
+    },
+    {
+     "heading": "Energy transformation",
+     "body": "**Law of conservation of energy (ഊർജ്ജ സംരക്ഷണ നിയമം):** energy can neither be created nor destroyed; it can only change from one form to another. The total energy stays the same, although some is always 'lost' as heat.\n\n**Energy changes in everyday devices** (a favourite LGS question):\n\n| Device / process | Energy change |\n|---|---|\n| Electric bulb | Electrical → light (and heat) |\n| Electric iron, heater | Electrical → heat |\n| Electric fan, electric motor | Electrical → mechanical (kinetic) |\n| Generator, dynamo | Mechanical → electrical |\n| Battery / dry cell (while in use) | Chemical → electrical |\n| Charging a battery | Electrical → chemical |\n| Solar cell | **Light → electrical** |\n| Solar water heater | Light → heat |\n| Loudspeaker | Electrical → sound |\n| Microphone | Sound → electrical |\n| Photosynthesis | Light → chemical energy (in food) |\n| Burning candle, firewood | Chemical → heat and light |\n| Steam engine | Heat → mechanical |\n| Car engine | Chemical (fuel) → heat → mechanical |\n| Hydroelectric power station | Potential energy of stored water → kinetic → electrical |\n| Thermal power station | Chemical (coal) → heat → mechanical → electrical |\n| Nuclear power station | Nuclear → heat → mechanical → electrical |\n| Rubbing hands | Mechanical → heat |\n| Bow releasing an arrow | Potential → kinetic |\n| Pendulum swinging | Potential ↔ kinetic, again and again |\n\n**Efficiency** tells how much of the input energy becomes useful output. An LED bulb turns much more of its electrical energy into light than an old filament bulb, which mostly gives heat; that is why LED lighting saves energy.\n\n**National Energy Conservation Day** is observed on **14 December**. India's **Energy Conservation Act, 2001** set up the **Bureau of Energy Efficiency (BEE)**, which gives the **star rating** on appliances (more stars = less power used). In Kerala the **Energy Management Centre (EMC)**, Thiruvananthapuram, runs energy-saving programmes."
+    },
+    {
+     "heading": "Heat and temperature scales",
+     "body": "**Heat (താപം)** is a form of energy that flows from a hotter body to a colder one. Its SI unit is the **joule**; the older unit is the **calorie**. **Temperature (താപനില)** is the degree of hotness or coldness, and decides the direction of heat flow. Its SI unit is the **kelvin (K)**. A bucket of warm water contains more heat than a cup of boiling water, but the cup is at a higher temperature.\n\n**Temperature scales:**\n\n| Scale | Introduced by | Ice melts | Water boils |\n|---|---|---|---|\n| Celsius (°C) | Anders Celsius (Sweden) | 0 °C | 100 °C |\n| Fahrenheit (°F) | Daniel Gabriel Fahrenheit (German) | 32 °F | 212 °F |\n| Kelvin (K) | Lord Kelvin (William Thomson) | 273.15 K | 373.15 K |\n\n**Conversion formulas:**\n- **C/5 = (F − 32)/9**, so F = (9/5)C + 32 and C = (F − 32) × 5/9\n- **K = C + 273.15** (273 is used in quick sums)\n\n**Must-know values:**\n\n| Temperature | °C | °F | K |\n|---|---|---|---|\n| Absolute zero (lowest possible) | −273.15 | −459.67 | 0 |\n| Celsius = Fahrenheit | **−40** | **−40** | 233.15 |\n| Normal human body | **37** | **98.6** | **310** |\n| Boiling point of water | 100 | 212 | 373.15 |\n\nWorked example: 50 °C = (9/5 × 50) + 32 = 90 + 32 = 122 °F.\n\n**Thermometers (താപമാപിനികൾ):** mercury is used because it expands evenly, does not stick to glass and is easy to see. **Alcohol thermometers** are used in very cold places because alcohol freezes at about −114 °C while mercury freezes at about −39 °C. A **clinical thermometer** reads about 35–42 °C (94–108 °F) and has a kink that stops the mercury falling back. A **pyrometer** measures very high temperatures, such as in furnaces. **Six's maximum–minimum thermometer** records the day's highest and lowest temperatures."
+    },
+    {
+     "heading": "Heat in everyday life",
+     "body": "**Specific heat capacity (വിശിഷ്ട താപധാരിത)** is the heat needed to raise the temperature of 1 kg of a substance by 1 K. **Water has the highest specific heat** of common substances (about 4186 J/kg K, or 1 cal/g °C). So water heats and cools slowly. This explains:\n- **Sea breeze** by day (land heats faster, air rises over land, cool air blows in from the sea) and **land breeze** at night;\n- why coastal places like Kerala have a **moderate climate**;\n- why water is used in car radiators and hot-water bags.\n\n**Latent heat (ലീനതാപം)** is the heat absorbed or released during a change of state **without any change of temperature**.\n- Latent heat of fusion of ice: about **334 J/g (80 cal/g)**.\n- Latent heat of vaporisation of water: about **2260 J/g (540 cal/g)**.\n- **Burns from steam are worse than from boiling water** at the same 100 °C, because steam gives out its large latent heat when it condenses on the skin.\n- Sweat cools the body by evaporation; water in a mud pot (**കൂജ**) stays cool for the same reason.\n\n**Ways heat travels:**\n\n| Mode | How | Example |\n|---|---|---|\n| **Conduction (ചാലനം)** | Particle to particle, mainly in solids | Handle of a metal spoon in hot tea gets hot |\n| **Convection (സംവഹനം)** | Movement of the heated fluid itself, in liquids and gases | Boiling water, sea breeze, chimneys |\n| **Radiation (വികിരണം)** | Electromagnetic waves, needs no medium | **Sun's heat reaching Earth**, warmth from a fire |\n\nMetals are good conductors; wood, plastic, air and wool are poor conductors (insulators). Light-coloured clothes reflect heat, so they are preferred in summer; dark surfaces absorb more radiation.\n\nA **thermos flask (vacuum flask)**, invented by **James Dewar**, keeps liquids hot or cold by reducing all three: the vacuum stops conduction and convection, and the silvered walls cut radiation.\n\n**Expansion:** most substances expand on heating; gaps are left in railway tracks and bridges for this reason."
+    },
+    {
+     "heading": "Motion, forces of nature and sources of energy",
+     "body": "**Kinds of motion (ചലനം):** linear (a car on a straight road), circular (a stone whirled on a string), rotational (Earth spinning on its axis), **oscillatory** (a pendulum, a swing), **periodic** (repeats at equal intervals, like Earth's revolution) and **random** (a fly, or the Brownian motion of pollen in water).\n\n**The four fundamental forces of nature:**\n\n| Force | Strength | Acts on / example |\n|---|---|---|\n| **Strong nuclear force** | **Strongest** | Holds protons and neutrons together in the nucleus |\n| Electromagnetic force | Next | Between charges; friction, tension and chemical bonds come from it |\n| Weak nuclear force | Weaker | Radioactive beta decay |\n| **Gravitational force** | **Weakest** | Between all masses; keeps planets in orbit and causes tides |\n\nEveryday forces such as **friction (ഘർഷണം)**, muscular force, magnetic force and buoyancy are all forms of these. Friction lets us walk and brakes work, but wastes energy as heat; it is reduced by oiling, ball bearings and streamlining.\n\n**Sources of energy:**\n\n| Renewable (പുനഃസ്ഥാപിക്കാവുന്നത്) | Non-renewable (പുനഃസ്ഥാപിക്കാനാവാത്തത്) |\n|---|---|\n| Solar, wind, hydro, tidal, wave, geothermal, biomass, biogas | Coal, petroleum, natural gas, nuclear fuels (uranium, thorium) |\n\nCoal, petroleum and natural gas are **fossil fuels**; they cause air pollution and global warming. The **Sun** is the ultimate source of almost all energy on Earth.\n\n**India and Kerala facts:**\n- India's first nuclear power station: **Tarapur** (Maharashtra, 1969); **Kudankulam** (Tamil Nadu) is the largest.\n- Kerala gets most of its own electricity from **hydroelectric projects**: the first was **Pallivasal** (1940) and the largest is **Idukki**.\n- Kerala's first wind farm: **Kanjikode** (Palakkad).\n- **Cochin International Airport** became the **world's first fully solar-powered airport in 2015** and won the UN Champions of the Earth award in 2018."
+    }
+   ],
+   "keyPoints": [
+    "Mass is constant (kg); weight changes with g (N); on the Moon weight is about one-sixth.",
+    "E = mc² (Einstein) links mass and energy; plasma is the fourth state of matter.",
+    "No work is done when there is no displacement or when force is perpendicular to motion.",
+    "KE = ½mv²; PE = mgh; 1 kWh = 3.6 × 10⁶ J; 1 calorie ≈ 4.2 J; 1 HP ≈ 746 W.",
+    "Solar cell: light → electrical; electric fan/motor: electrical → mechanical; generator: mechanical → electrical.",
+    "−40 is the same on the Celsius and Fahrenheit scales; K = C + 273.",
+    "Normal body temperature: 37 °C = 98.6 °F = 310 K; absolute zero = −273.15 °C.",
+    "Water has the highest specific heat, which causes sea and land breezes.",
+    "Steam burns more than boiling water because of latent heat of vaporisation.",
+    "Sun's heat reaches Earth by radiation; the thermos flask was invented by James Dewar.",
+    "Strongest fundamental force: strong nuclear; weakest: gravitational.",
+    "Cochin airport: world's first fully solar-powered airport (2015); National Energy Conservation Day: 14 December."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Conversion of scales of temperature",
+     "url": "https://en.wikipedia.org/wiki/Conversion_of_scales_of_temperature"
+    },
+    {
+     "title": "Wikipedia – Fundamental interaction",
+     "url": "https://en.wikipedia.org/wiki/Fundamental_interaction"
+    },
+    {
+     "title": "Wikipedia – Cochin International Airport",
+     "url": "https://en.wikipedia.org/wiki/Cochin_International_Airport"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഒരു കിലോവാട്ട് മണിക്കൂർ (1 kWh) എത്ര ജൂളിന് തുല്യമാണ്?\n\n*One kilowatt-hour (1 kWh) is equal to how many joules?*",
+     "options": [
+      "3.6 × 10³ J",
+      "3.6 × 10⁶ J",
+      "4.2 × 10³ J",
+      "746 J"
+     ],
+     "answer": "B",
+     "explanation": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10⁶ J. The kilowatt-hour (കിലോവാട്ട് മണിക്കൂർ) is the 'unit' on electricity bills, so it measures energy, not power."
+    },
+    {
+     "type": "mcq",
+     "q": "സെൽഷ്യസ് സ്കെയിലിലും ഫാരൻഹീറ്റ് സ്കെയിലിലും ഒരേ മൂല്യം കാണിക്കുന്ന താപനില ഏത്?\n\n*At which temperature do the Celsius and Fahrenheit scales show the same reading?*",
+     "options": [
+      "−40",
+      "0",
+      "40",
+      "−273"
+     ],
+     "answer": "A",
+     "explanation": "Put C = F in F = (9/5)C + 32: C − 1.8C = 32, so C = −40. Thus −40 °C equals −40 °F, a favourite PSC fact about temperature scales (താപനില സ്കെയിലുകൾ)."
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യശരീരത്തിന്റെ സാധാരണ താപനില ഫാരൻഹീറ്റിൽ എത്ര?\n\n*What is the normal human body temperature on the Fahrenheit scale?*",
+     "options": [
+      "37 °F",
+      "310 °F",
+      "98.6 °F",
+      "100 °F"
+     ],
+     "answer": "C",
+     "explanation": "Normal body temperature (ശരീരതാപനില) is 37 °C; (9/5 × 37) + 32 = 98.6 °F, which is also about 310 K. A reading of 37 or 310 belongs to the Celsius or Kelvin scales."
+    },
+    {
+     "type": "mcq",
+     "q": "കേവലപൂജ്യം (Absolute zero) സെൽഷ്യസിൽ എത്ര?\n\n*What is absolute zero on the Celsius scale?*",
+     "options": [
+      "0 °C",
+      "−100 °C",
+      "−40 °C",
+      "−273.15 °C"
+     ],
+     "answer": "D",
+     "explanation": "Absolute zero (കേവലപൂജ്യം), 0 K, is the lowest possible temperature, −273.15 °C or −459.67 °F, where particles have minimum energy. Kelvin = Celsius + 273.15."
+    },
+    {
+     "type": "mcq",
+     "q": "വൈദ്യുത ഫാനിൽ നടക്കുന്ന ഊർജ്ജമാറ്റം ഏത്?\n\n*What energy change takes place in an electric fan?*",
+     "options": [
+      "വൈദ്യുതോർജ്ജം → യാന്ത്രികോർജ്ജം (Electrical → mechanical)",
+      "യാന്ത്രികോർജ്ജം → വൈദ്യുതോർജ്ജം (Mechanical → electrical)",
+      "രാസോർജ്ജം → വൈദ്യുതോർജ്ജം (Chemical → electrical)",
+      "താപോർജ്ജം → പ്രകാശോർജ്ജം (Heat → light)"
+     ],
+     "answer": "A",
+     "explanation": "A fan works with an electric motor, which turns electrical energy into mechanical (kinetic) energy of the blades. A generator or dynamo does the reverse, and a battery turns chemical energy into electrical energy (ഊർജ്ജമാറ്റം)."
+    },
+    {
+     "type": "mcq",
+     "q": "സോളാർ സെല്ലിൽ നടക്കുന്ന ഊർജ്ജപരിവർത്തനം ഏത്?\n\n*What energy conversion takes place in a solar cell?*",
+     "options": [
+      "താപോർജ്ജം → വൈദ്യുതോർജ്ജം (Heat → electrical)",
+      "രാസോർജ്ജം → പ്രകാശോർജ്ജം (Chemical → light)",
+      "പ്രകാശോർജ്ജം → വൈദ്യുതോർജ്ജം (Light → electrical)",
+      "വൈദ്യുതോർജ്ജം → രാസോർജ്ജം (Electrical → chemical)"
+     ],
+     "answer": "C",
+     "explanation": "A solar cell (സോളാർ സെൽ), usually made of silicon, converts light directly into electricity by the photovoltaic effect. A solar water heater, by contrast, changes light into heat."
+    },
+    {
+     "type": "mcq",
+     "q": "താപത്തിന്റെ SI യൂണിറ്റ് ഏത്?\n\n*What is the SI unit of heat?*",
+     "options": [
+      "കെൽവിൻ (Kelvin)",
+      "ജൂൾ (Joule)",
+      "കലോറി (Calorie)",
+      "വാട്ട് (Watt)"
+     ],
+     "answer": "B",
+     "explanation": "Heat (താപം) is a form of energy, so its SI unit is the joule; the calorie (about 4.2 J) is an older unit. Kelvin is the SI unit of temperature, and watt is the unit of power."
+    },
+    {
+     "type": "mcq",
+     "q": "സൂര്യനിൽ നിന്നുള്ള താപം ഭൂമിയിലെത്തുന്നത് ഏത് രീതിയിലാണ്?\n\n*By which mode does heat from the Sun reach Earth?*",
+     "options": [
+      "ചാലനം (Conduction)",
+      "സംവഹനം (Convection)",
+      "പ്രതിഫലനം (Reflection)",
+      "വികിരണം (Radiation)"
+     ],
+     "answer": "D",
+     "explanation": "Space between the Sun and Earth is almost empty, and only radiation (വികിരണം) can travel without a medium. Conduction needs contact between particles and convection needs a moving fluid."
+    },
+    {
+     "type": "mcq",
+     "q": "തിളയ്ക്കുന്ന വെള്ളത്തേക്കാൾ നീരാവി കൊണ്ടുള്ള പൊള്ളൽ കൂടുതൽ ഗുരുതരമാകാൻ കാരണം?\n\n*Why is a burn from steam more severe than one from boiling water?*",
+     "options": [
+      "നീരാവിക്ക് ഉയർന്ന സാന്ദ്രത ഉള്ളതിനാൽ (Steam has higher density)",
+      "നീരാവിയുടെ ലീനതാപം കാരണം (Because of the latent heat of steam)",
+      "നീരാവിയുടെ താപനില 200 °C ആയതിനാൽ (Steam is at 200 °C)",
+      "നീരാവി വിശിഷ്ട താപം കുറഞ്ഞതായതിനാൽ (Steam has low specific heat)"
+     ],
+     "answer": "B",
+     "explanation": "Steam at 100 °C releases its large latent heat (ലീനതാപം) of vaporisation, about 2260 J/g, as it condenses on the skin, in addition to the heat it gives on cooling. Boiling water at the same temperature has no such extra heat to release."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രകൃതിയിലെ അടിസ്ഥാന ബലങ്ങളിൽ ഏറ്റവും ശക്തമായത് ഏത്?\n\n*Which is the strongest of the fundamental forces of nature?*",
+     "options": [
+      "ശക്ത ന്യൂക്ലിയർ ബലം (Strong nuclear force)",
+      "ഗുരുത്വാകർഷണ ബലം (Gravitational force)",
+      "വൈദ്യുതകാന്തിക ബലം (Electromagnetic force)",
+      "ദുർബല ന്യൂക്ലിയർ ബലം (Weak nuclear force)"
+     ],
+     "answer": "A",
+     "explanation": "The strong nuclear force (ശക്ത ന്യൂക്ലിയർ ബലം) binds protons and neutrons in the nucleus and is the strongest, though it acts only over tiny distances. Gravitation is the weakest but acts over the largest distances."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ പുനഃസ്ഥാപിക്കാനാവാത്ത ഊർജ്ജസ്രോതസ്സ് ഏത്?\n\n*Which of the following is a non-renewable source of energy?*",
+     "options": [
+      "സൗരോർജ്ജം (Solar energy)",
+      "കാറ്റ് (Wind energy)",
+      "കൽക്കരി (Coal)",
+      "വേലിയോർജ്ജം (Tidal energy)"
+     ],
+     "answer": "C",
+     "explanation": "Coal (കൽക്കരി) is a fossil fuel formed over millions of years and cannot be replaced once used, so it is non-renewable. Solar, wind and tidal energy are renewable."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ആദ്യത്തെ പൂർണ്ണമായും സൗരോർജ്ജത്തിൽ പ്രവർത്തിക്കുന്ന വിമാനത്താവളം ഏത്?\n\n*Which is the world's first airport to run fully on solar power?*",
+     "options": [
+      "തിരുവനന്തപുരം വിമാനത്താവളം (Thiruvananthapuram Airport)",
+      "കോഴിക്കോട് വിമാനത്താവളം (Kozhikode Airport)",
+      "കണ്ണൂർ വിമാനത്താവളം (Kannur Airport)",
+      "കൊച്ചി അന്താരാഷ്ട്ര വിമാനത്താവളം (Cochin International Airport)"
+     ],
+     "answer": "D",
+     "explanation": "Cochin International Airport (CIAL) became fully solar-powered (സൗരോർജ്ജം) in 2015 and received the UN Champions of the Earth award in 2018. It is also India's first airport built under public–private participation."
+    }
+   ],
+   "pyqs": []
+  },
+  {
+   "id": "gsc-crops-forests-environment",
+   "title": "Crops, Forests, Social Forestry and Environmental Problems",
+   "summary": "The major food and cash crops of Kerala and the institutions behind them, Kerala's forests and forest produce, social forestry and the Kerala Forest Research Institute, environmental movements, and problems such as deforestation, pollution, landslides and climate change. PSC asks 'headquarters of which board', 'which crop is researched where', forest firsts in Kerala and environment treaties and days.",
+   "syllabusPoints": [
+    "Major food and agricultural crops of Kerala (LGS Part III Biology)",
+    "Forests, forest produce, social forestry, environment and environmental problems (LGS Part III Biology)"
+   ],
+   "sections": [
+    {
+     "heading": "Food crops of Kerala",
+     "body": "**Rice (നെല്ല്)** is the staple food and main food crop of Kerala, though its area has fallen sharply since the 1970s as fields were converted to other uses.\n\n- **Kuttanad (കുട്ടനാട്)**, the 'rice bowl of Kerala' (Alappuzha, Kottayam, Pathanamthitta), is famous for farming **1.2 to 3 metres below sea level**. The FAO recognised the **Kuttanad Below Sea Level Farming System** as a Globally Important Agricultural Heritage System (**GIAHS**) in **2013**.\n- **Palakkad** has the largest rice area and is also called the granary (നെല്ലറ) of Kerala.\n\n| Special rice | Fact |\n|---|---|\n| **Pokkali (പൊക്കാളി)** | Salt-tolerant rice grown in coastal fields of Ernakulam, Alappuzha and Thrissur, alternating with prawn farming; GI tag |\n| **Navara (നവര)** | Medicinal rice used in Ayurveda (Navarakizhi); GI tag |\n| **Palakkadan Matta** | Red rice of Palakkad; GI tag |\n| **Kaipad** | Organic, salt-tolerant rice of Kannur's coastal wetlands |\n\nSeasons: **Virippu** (autumn, first crop), **Mundakan** (winter, second crop) and **Puncha** (summer, third crop).\n\nRice research: **Regional Agricultural Research Station, Pattambi** (Palakkad), which bred varieties such as **Jyothi**; **Rice Research Station, Moncompu** (Kuttanad), which bred **Uma**.\n\n**Tapioca / cassava (മരച്ചീനി, കപ്പ)** is Kerala's second staple. It came from South America and spread in Travancore during the reign of **Visakham Thirunal**, when food was scarce. The **Central Tuber Crops Research Institute (CTCRI)** is at **Sreekariyam, Thiruvananthapuram**.\n\n**Banana (വാഴ)**: **Nendran** is the most famous Kerala variety, used for chips. Vegetables like bitter gourd, cowpea and amaranth are grown widely; the **Kerala Agricultural University (KAU)**, headquartered at **Vellanikkara (Thrissur)**, develops high-yielding varieties."
+    },
+    {
+     "heading": "Cash and plantation crops of Kerala",
+     "body": "Kerala is famous for **cash crops (നാണ്യവിളകൾ)** and spices; the Malabar coast's pepper drew traders from Rome, Arabia and Europe.\n\n| Crop | Main area / fact | Board or institute |\n|---|---|---|\n| **Coconut (തെങ്ങ്)** | Largest-area crop of Kerala; 'Kalpavriksha'; Kerala gets its name linked to 'kera' (coconut) | **Coconut Development Board**, Kochi; **CPCRI**, Kasaragod |\n| **Rubber (റബ്ബർ)** | Kerala is India's largest producer; Kottayam is the centre | **Rubber Board**, **Kottayam** |\n| **Pepper (കുരുമുളക്)** | 'King of spices', 'black gold'; Wayanad, Idukki | **Indian Institute of Spices Research**, Kozhikode; Pepper Research Station, **Panniyur** (Kannur) |\n| **Cardamom (ഏലം)** | 'Queen of spices'; Idukki (Cardamom Hills) | Cardamom Research Station, **Pampadumpara** (Idukki) |\n| **Tea (തേയില)** | Munnar (Idukki), Wayanad | Tea Board, Kolkata |\n| **Coffee (കാപ്പി)** | Wayanad | Coffee Board, Bengaluru |\n| **Cashew (കശുമാവ്)** | Kollam is the centre of cashew processing | Directorate of Cashewnut and Cocoa Development, Kochi |\n| **Arecanut (കവുങ്ങ്)** | Kasaragod, Malappuram | CPCRI, Kasaragod |\n| **Ginger (ഇഞ്ചി)** | Wayanad | IISR, Kozhikode |\n\nThe **Spices Board** has its headquarters in **Kochi**. **CPCRI (Central Plantation Crops Research Institute)** at Kasaragod works on coconut, arecanut and cocoa; it has bred coconut hybrids such as **Chandrasankara**, and KAU has hybrids such as **Lakshaganga**.\n\n**Animal husbandry links:** **Vechur cow**, a dwarf breed from Kottayam, is the smallest cattle breed in the world; the **Malabari goat** is a Kerala breed.\n\n**Plantation crops** like tea, coffee, rubber and cardamom are grown on large estates, mostly on the slopes of the **Western Ghats**. Clearing forests for plantations in the 19th and 20th centuries is one of the main historical causes of forest loss in Kerala."
+    },
+    {
+     "heading": "Forests of Kerala and forest produce",
+     "body": "About **11,524 sq km**, or **29.65%** of Kerala's land, is recorded as forest under the **Kerala Forest Department** (headquarters: Vazhuthacaud, Thiruvananthapuram). Satellite surveys (India State of Forest Report) count much more green cover, because they also include tree-covered plantations and home gardens.\n\n| Forest type | Where in Kerala |\n|---|---|\n| **Tropical wet evergreen (നിത്യഹരിത വനങ്ങൾ)** | Silent Valley, high-rainfall slopes |\n| **Moist deciduous (ഇലപൊഴിയും വനങ്ങൾ)** | Most widespread; Nilambur, Wayanad, Parambikulam |\n| **Shola forests and grasslands** | High hills like Eravikulam, Munnar |\n| **Mangroves (കണ്ടൽക്കാടുകൾ)** | Backwater edges; **Kannur** has the largest area; Kadalundi, Kumarakom |\n| Dry deciduous / thorn | Rain-shadow areas such as **Chinnar** (Idukki) |\n\n**Idukki** has the largest forest area of Kerala's districts.\n\n**Forest produce (വനവിഭവങ്ങൾ):**\n- **Timber:** **teak (തേക്ക്)**, rosewood (ഈട്ടി), mahogany, irul. **Nilambur teak** has a GI tag. **Conolly's Plot** at **Nilambur** (planted in 1846 under Malabar Collector H. V. Conolly) is the **world's oldest teak plantation**. **Kannimara Teak** in **Parambikulam** is one of the largest and oldest living teak trees.\n- **Sandalwood (ചന്ദനം):** **Marayoor** (Idukki) has Kerala's only natural sandalwood forest; Marayoor jaggery and sandal are well known.\n- **Bamboo and reeds:** for paper, handicrafts and houses.\n- **Minor forest produce (ചെറുകിട വനവിഭവങ്ങൾ):** honey, wax, gooseberry (നെല്ലിക്ക), wild cardamom, cinnamon, soapnut, resins, lac and medicinal plants, collected mostly by tribal communities.\n\n**Uses of forests:** they control floods and soil erosion, recharge groundwater, influence rainfall, store carbon and shelter wildlife. Kerala's rivers begin in the forests of the Western Ghats."
+    },
+    {
+     "heading": "Social forestry and the Kerala Forest Research Institute",
+     "body": "**Social forestry (സാമൂഹിക വനവൽക്കരണം)** means planting and managing trees **outside the reserved forests**, on public and private land, **with people's participation**, to meet local needs for fuelwood, fodder and small timber and to reduce pressure on natural forests. The term was introduced in India in **1976** by the **National Commission on Agriculture**.\n\n| Component | What it means |\n|---|---|\n| **Farm forestry** | Farmers grow trees on their own land |\n| **Community forestry** | Trees on common or panchayat land, protected by the community, which shares the benefit |\n| **Extension forestry** | Trees along roads, canals and railways and on wastelands |\n| **Agroforestry** | Trees grown together with crops or livestock on the same land |\n\nKerala's Forest Department has a **Social Forestry Wing**. Programmes and campaigns:\n- **Van Mahotsav**, the tree-planting festival started in **1950** by **K. M. Munshi**, held in the first week of July.\n- **Ente Maram** ('My Tree'), a school programme in which students plant and care for saplings.\n- **Haritha Keralam Mission** (2016) and **Pachathuruthu** ('green islets') for small patches of native forest.\n- **Kuruvikkoru Koodu** ('a nest for sparrows') to protect the declining house sparrow.\n- **World Environment Day, 5 June**, is marked by large planting drives.\n\n**Kerala Forest Research Institute (KFRI) (കേരള വന ഗവേഷണ സ്ഥാപനം):**\n- Established in **1975** at **Peechi, Thrissur**.\n- Since 2003 an institution of the **Kerala State Council for Science, Technology and Environment (KSCSTE)**.\n- Its **Nilambur sub-centre** runs the **Teak Museum (1995)**, described as the **first of its kind in the world**, near Conolly's Plot.\n- A field station at **Palappilly** (Thrissur) has a bambusetum with dozens of bamboo species.\n- It hosts **TEAKNET**, the international teak information network.\n\nOther forest bodies: the **Kerala Forest Development Corporation** (KFDC) manages plantations and eco-tourism, and the Forest Department's **Social Forestry Wing** runs nurseries that give free saplings."
+    },
+    {
+     "heading": "Environmental problems and movements",
+     "body": "**Deforestation (വനനശീകരണം)** in Kerala came from plantations, dams, settlements, encroachment and illegal felling. It causes soil erosion, loss of wildlife, drying of streams and more landslides.\n\n**Landslides (ഉരുൾപൊട്ടൽ):** the steep Western Ghats, heavy monsoon rain, quarrying and land-use change make the hill districts prone to landslides.\n\n| Year | Disaster |\n|---|---|\n| August 2018 | Great Kerala floods, the worst in about a century, with hundreds of landslides |\n| August 2019 | Kavalappara (Malappuram) and Puthumala (Wayanad) landslides |\n| August 2020 | Pettimudi (Munnar, Idukki) landslide |\n| 30 July 2024 | **Mundakkai–Chooralmala** (Wayanad) landslides, the deadliest in Kerala's history |\n\n**Pollution (മലിനീകരണം):**\n- **Water:** industrial effluents in the **Periyar** near Eloor–Edayar; sewage and plastics in backwaters.\n- **Pesticides:** aerial spraying of **endosulfan** on cashew plantations in **Kasaragod** caused serious health problems; it is now banned.\n- **Plastic:** single-use plastics banned in Kerala from 2020; waste management is led by Haritha Karma Sena.\n- **Air:** vehicle exhaust and burning of waste.\n\n**Environmental movements:**\n\n| Movement | Fact |\n|---|---|\n| **Silent Valley movement** | Opposed a hydroelectric dam on the **Kunthipuzha** (Palakkad); led by the **Kerala Sasthra Sahithya Parishad (KSSP)** and poets like **Sugathakumari**; Silent Valley became a **national park in 1984** and was formally opened in 1985 |\n| **Chipko movement** (1973) | Hugging trees to stop felling in the Garhwal Himalayas (now Uttarakhand); **Sunderlal Bahuguna**, Chandi Prasad Bhatt, Gaura Devi |\n| **Appiko movement** (1983) | Karnataka's 'Chipko', led by Panduranga Hegde |\n| **Plachimada struggle** | Against groundwater depletion by a cola plant in Palakkad; **Mayilamma** was a leader |\n| **Narmada Bachao Andolan** | Against the Sardar Sarovar dam; Medha Patkar |\n\n**Western Ghats reports:** the **Madhav Gadgil Committee** (Western Ghats Ecology Expert Panel, 2011) recommended wide eco-sensitive zones; the **Kasturirangan Committee** (2013) suggested a smaller area."
+    },
+    {
+     "heading": "Climate change and global action",
+     "body": "**Global warming (ആഗോളതാപനം)** is the rise in Earth's average temperature caused by **greenhouse gases (ഹരിതഗൃഹ വാതകങ്ങൾ)** that trap heat: **carbon dioxide (CO₂)**, **methane (CH₄)**, **nitrous oxide (N₂O)**, **chlorofluorocarbons (CFCs)** and water vapour. CO₂ from burning fossil fuels and cutting forests is the largest human contribution; methane comes from paddy fields, cattle and landfills.\n\n**Effects of climate change (കാലാവസ്ഥാ വ്യതിയാനം):** melting glaciers and polar ice, **sea-level rise** that threatens low-lying places like Kuttanad and the coast, more extreme rain and floods, droughts, heat waves, coral bleaching and crop loss.\n\n**Ozone depletion** is a different problem: CFCs destroy the ozone layer that blocks ultraviolet rays. The 'ozone hole' was found over **Antarctica**.\n\n**Global agreements and bodies:**\n\n| Event | Year | Key point |\n|---|---|---|\n| Stockholm Conference | 1972 | First UN conference on the human environment; UNEP set up; **5 June** became World Environment Day |\n| Montreal Protocol | 1987 | Phasing out ozone-depleting substances (CFCs) |\n| IPCC | 1988 | UN scientific panel on climate change |\n| Earth Summit, Rio de Janeiro | 1992 | UN climate convention (UNFCCC) and biodiversity convention |\n| Kyoto Protocol | 1997 | First binding emission cuts for developed countries |\n| **Paris Agreement** | **2015** | Keep warming **well below 2 °C**, aiming for **1.5 °C** above pre-industrial levels |\n\nThe yearly UN climate meetings are called **COPs** (Conference of the Parties); COP21 produced the Paris Agreement and **COP30** was held at **Belém, Brazil** in 2025.\n\n**India's laws and days:** **Environment (Protection) Act, 1986** (passed after the Bhopal gas tragedy of 1984); **Forest (Conservation) Act, 1980**; **Wildlife (Protection) Act, 1972**. Days: World Wetlands Day 2 February, World Forestry Day 21 March, World Water Day 22 March, Earth Day 22 April, World Environment Day 5 June, World Ozone Day 16 September.\n\n**What helps:** protecting forests and mangroves, renewable energy, public transport, saving electricity, reducing plastic and composting waste."
+    }
+   ],
+   "keyPoints": [
+    "Kuttanad, the 'rice bowl of Kerala', farms below sea level and is a FAO GIAHS site (2013).",
+    "Pokkali is a salt-tolerant rice of coastal Ernakulam; Navara is a medicinal rice; both have GI tags.",
+    "CTCRI (tuber crops, tapioca) is at Sreekariyam; CPCRI (coconut, arecanut) is at Kasaragod.",
+    "Rubber Board: Kottayam; Spices Board and Coconut Development Board: Kochi; Tea Board: Kolkata; Coffee Board: Bengaluru.",
+    "Pepper is the 'king of spices' and cardamom the 'queen of spices'.",
+    "Conolly's Plot, Nilambur (1846) is the world's oldest teak plantation; Marayoor has natural sandalwood forest.",
+    "Idukki has the largest forest area; Kannur has the most mangroves.",
+    "The term 'social forestry' was introduced in 1976 by the National Commission on Agriculture; Van Mahotsav began in 1950 (K. M. Munshi).",
+    "KFRI was set up in 1975 at Peechi, Thrissur; its Nilambur sub-centre has the Teak Museum (1995).",
+    "Silent Valley was declared a national park in 1984 after a movement led by KSSP and Sugathakumari.",
+    "Chipko movement (1973): Sunderlal Bahuguna; Appiko (1983): Karnataka.",
+    "Paris Agreement (2015) aims to limit warming to well below 2 °C, ideally 1.5 °C; Montreal Protocol (1987) protects the ozone layer."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Kuttanad",
+     "url": "https://en.wikipedia.org/wiki/Kuttanad"
+    },
+    {
+     "title": "Wikipedia – Social forestry in India",
+     "url": "https://en.wikipedia.org/wiki/Social_forestry_in_India"
+    },
+    {
+     "title": "Wikipedia – Kerala Forest Research Institute",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Forest_Research_Institute"
+    },
+    {
+     "title": "KFRI – Teak Museum",
+     "url": "https://www.kfri.res.in/facilities/teak-museum.asp"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "സമുദ്രനിരപ്പിനു താഴെ നെൽകൃഷി ചെയ്യുന്നതിന് പ്രസിദ്ധമായ കേരളത്തിലെ പ്രദേശം ഏത്?\n\n*Which region of Kerala is famous for rice farming below sea level?*",
+     "options": [
+      "പാലക്കാട് (Palakkad)",
+      "കുട്ടനാട് (Kuttanad)",
+      "വയനാട് (Wayanad)",
+      "കോൾ നിലങ്ങൾ, തൃശ്ശൂർ (Kole lands, Thrissur)"
+     ],
+     "answer": "B",
+     "explanation": "Kuttanad (കുട്ടനാട്) farms rice 1.2 to 3 metres below sea level, protected by bunds; the FAO named it a Globally Important Agricultural Heritage System in 2013. It is called the rice bowl of Kerala, while Palakkad has the largest rice area."
+    },
+    {
+     "type": "mcq",
+     "q": "എറണാകുളത്തെ തീരപ്രദേശങ്ങളിൽ കൃഷി ചെയ്യുന്ന, ഉപ്പുവെള്ളത്തെ പ്രതിരോധിക്കുന്ന നെല്ലിനം ഏത്?\n\n*Which salt-tolerant rice is grown in the coastal fields of Ernakulam?*",
+     "options": [
+      "പൊക്കാളി (Pokkali)",
+      "നവര (Navara)",
+      "ജ്യോതി (Jyothi)",
+      "പാലക്കാടൻ മട്ട (Palakkadan Matta)"
+     ],
+     "answer": "A",
+     "explanation": "Pokkali (പൊക്കാളി) rice grows in saline coastal fields and is rotated with prawn farming; it has a GI tag. Navara is a medicinal rice and Palakkadan Matta a red rice of Palakkad."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര കിഴങ്ങുവിള ഗവേഷണ കേന്ദ്രം (CTCRI) എവിടെ സ്ഥിതി ചെയ്യുന്നു?\n\n*Where is the Central Tuber Crops Research Institute (CTCRI) located?*",
+     "options": [
+      "കാസർഗോഡ് (Kasaragod)",
+      "പട്ടാമ്പി (Pattambi)",
+      "പീച്ചി (Peechi)",
+      "ശ്രീകാര്യം, തിരുവനന്തപുരം (Sreekariyam, Thiruvananthapuram)"
+     ],
+     "answer": "D",
+     "explanation": "CTCRI, at Sreekariyam in Thiruvananthapuram, researches tapioca (മരച്ചീനി) and other tuber crops. Kasaragod has CPCRI for plantation crops, Pattambi a rice research station and Peechi the KFRI."
+    },
+    {
+     "type": "mcq",
+     "q": "റബ്ബർ ബോർഡിന്റെ ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of the Rubber Board?*",
+     "options": [
+      "കൊച്ചി (Kochi)",
+      "കോഴിക്കോട് (Kozhikode)",
+      "കോട്ടയം (Kottayam)",
+      "ബെംഗളൂരു (Bengaluru)"
+     ],
+     "answer": "C",
+     "explanation": "The Rubber Board (റബ്ബർ ബോർഡ്) is headquartered in Kottayam, the centre of Kerala's rubber belt, along with the Rubber Research Institute of India. Kochi has the Spices Board and the Coconut Development Board; Bengaluru has the Coffee Board."
+    },
+    {
+     "type": "mcq",
+     "q": "'സുഗന്ധവ്യഞ്ജനങ്ങളുടെ റാണി' എന്നറിയപ്പെടുന്നത് ഏത്?\n\n*Which is known as the 'queen of spices'?*",
+     "options": [
+      "ഏലം (Cardamom)",
+      "കുരുമുളക് (Pepper)",
+      "ഗ്രാമ്പൂ (Clove)",
+      "ഇഞ്ചി (Ginger)"
+     ],
+     "answer": "A",
+     "explanation": "Cardamom (ഏലം) is the queen of spices and pepper the king of spices (also called black gold). Cardamom grows mainly in the Cardamom Hills of Idukki, with a research station at Pampadumpara."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ഏക സ്വാഭാവിക ചന്ദനക്കാട് എവിടെയാണ്?\n\n*Where is Kerala's only natural sandalwood forest?*",
+     "options": [
+      "നിലമ്പൂർ (Nilambur)",
+      "പറമ്പിക്കുളം (Parambikulam)",
+      "മറയൂർ (Marayoor)",
+      "സൈലന്റ് വാലി (Silent Valley)"
+     ],
+     "answer": "C",
+     "explanation": "Marayoor (മറയൂർ) in Idukki district, in the rain shadow east of the Western Ghats, has Kerala's natural sandalwood (ചന്ദനം) forest. Nilambur is famous for teak."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ഏറ്റവും പഴക്കമുള്ള തേക്കിൻതോട്ടമായ കനോലി പ്ലോട്ട് എവിടെയാണ്?\n\n*Where is Conolly's Plot, the world's oldest teak plantation?*",
+     "options": [
+      "പറമ്പിക്കുളം (Parambikulam)",
+      "നിലമ്പൂർ (Nilambur)",
+      "തേക്കടി (Thekkady)",
+      "കോന്നി (Konni)"
+     ],
+     "answer": "B",
+     "explanation": "Conolly's Plot at Nilambur (നിലമ്പൂർ), Malappuram, was planted in 1846 under Malabar Collector H. V. Conolly. KFRI's Teak Museum is nearby. Parambikulam is home to the giant Kannimara teak tree."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള വന ഗവേഷണ സ്ഥാപനം (KFRI) സ്ഥിതി ചെയ്യുന്നത് എവിടെ?\n\n*Where is the Kerala Forest Research Institute (KFRI) located?*",
+     "options": [
+      "വെള്ളാനിക്കര (Vellanikkara)",
+      "ശ്രീകാര്യം (Sreekariyam)",
+      "മണ്ണുത്തി (Mannuthy)",
+      "പീച്ചി (Peechi)"
+     ],
+     "answer": "D",
+     "explanation": "KFRI (കേരള വന ഗവേഷണ സ്ഥാപനം) was established in 1975 at Peechi in Thrissur district and is now under KSCSTE. Vellanikkara is the seat of the Kerala Agricultural University, and Sreekariyam has CTCRI."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ 'സാമൂഹിക വനവൽക്കരണം' എന്ന പദം ആദ്യമായി ഉപയോഗിച്ചത് ഏത് സമിതിയാണ്?\n\n*Which body first used the term 'social forestry' in India?*",
+     "options": [
+      "ദേശീയ കാർഷിക കമ്മീഷൻ, 1976 (National Commission on Agriculture, 1976)",
+      "ആസൂത്രണ കമ്മീഷൻ, 1951 (Planning Commission, 1951)",
+      "ഗാഡ്ഗിൽ കമ്മിറ്റി, 2011 (Gadgil Committee, 2011)",
+      "നീതി ആയോഗ്, 2015 (NITI Aayog, 2015)"
+     ],
+     "answer": "A",
+     "explanation": "The National Commission on Agriculture introduced social forestry (സാമൂഹിക വനവൽക്കരണം) in 1976 to grow trees on non-forest land with people's help. Its parts are farm, community and extension forestry and agroforestry."
+    },
+    {
+     "type": "mcq",
+     "q": "സൈലന്റ് വാലിയെ ദേശീയോദ്യാനമായി പ്രഖ്യാപിച്ച വർഷം ഏത്?\n\n*In which year was Silent Valley declared a national park?*",
+     "options": [
+      "1973",
+      "1980",
+      "1984",
+      "1991"
+     ],
+     "answer": "C",
+     "explanation": "After the Save Silent Valley movement stopped a dam on the Kunthipuzha, Silent Valley (സൈലന്റ് വാലി) was declared a national park in 1984 and formally opened in September 1985. KSSP and Sugathakumari were leading voices."
+    },
+    {
+     "type": "mcq",
+     "q": "ചിപ്കോ പ്രസ്ഥാനവുമായി ബന്ധപ്പെട്ട പ്രധാന നേതാവ് ആര്?\n\n*Who is the leading figure associated with the Chipko movement?*",
+     "options": [
+      "മേധാ പട്കർ (Medha Patkar)",
+      "സുന്ദർലാൽ ബഹുഗുണ (Sunderlal Bahuguna)",
+      "പാണ്ഡുരംഗ ഹെഗ്ഡെ (Panduranga Hegde)",
+      "മയിലമ്മ (Mayilamma)"
+     ],
+     "answer": "B",
+     "explanation": "Sunderlal Bahuguna is the best-known leader of the Chipko movement (ചിപ്കോ പ്രസ്ഥാനം), which began in 1973 in the Garhwal Himalayas with villagers hugging trees. Panduranga Hegde led Appiko, Medha Patkar the Narmada Bachao Andolan and Mayilamma the Plachimada struggle."
+    },
+    {
+     "type": "mcq",
+     "q": "ആഗോളതാപനം 2 °C-ൽ താഴെ, സാധ്യമെങ്കിൽ 1.5 °C-ൽ പിടിച്ചുനിർത്താൻ ലക്ഷ്യമിടുന്ന പാരിസ് ഉടമ്പടി അംഗീകരിച്ച വർഷം?\n\n*In which year was the Paris Agreement, which aims to keep global warming well below 2 °C and preferably at 1.5 °C, adopted?*",
+     "options": [
+      "1992",
+      "1997",
+      "2010",
+      "2015"
+     ],
+     "answer": "D",
+     "explanation": "The Paris Agreement (പാരിസ് ഉടമ്പടി) was adopted at COP21 in December 2015. The Kyoto Protocol was signed in 1997, and the Earth Summit at Rio de Janeiro was held in 1992."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "വംശനാശഭീഷണി നേരിടുന്ന അങ്ങാടിക്കുരുവികൾക്കായി വനംവകുപ്പ് ആരംഭിച്ച പദ്ധതിയുടെ പേരെന്ത്?\n\n*What is the name of the project started by the Forest Department for the endangered house sparrows?*",
+     "options": [
+      "കുരുവിയ്ക്കൊരു കൂട് (A nest for the sparrow)",
+      "നാട്ടുമാവും തണലും (Native mango and shade)",
+      "എന്റെ മരം (My tree)",
+      "എന്റെ അങ്ങാടിക്കുരുവിയ്ക്ക് (For my house sparrow)"
+     ],
+     "answer": "A",
+     "explanation": "Kuruvikkoru Koodu ('a nest for the sparrow', കുരുവിയ്ക്കൊരു കൂട്) sets up nest boxes to help the declining house sparrow (അങ്ങാടിക്കുരുവി). 'Ente Maram' is a different school tree-planting programme.",
+     "year": 2024,
+     "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024-M, test 26-10-2024, booklet A; answer from final key (Q.57)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആഗോളതാപനത്തിന് കാരണമാകുന്ന ഹരിതഗൃഹവാതകങ്ങൾക്ക് ഉദാഹരണങ്ങൾ ഏവ?\n\n*Which are examples of greenhouse gases that cause global warming?*",
+     "options": [
+      "CO₂, CFCs, N₂O & CH₄",
+      "CO₂, SO₂, CO & N₂O",
+      "CO₂, Cl₂, NO₂ & H₂",
+      "CO₂, H₂, O₃ & CO"
+     ],
+     "answer": "A",
+     "explanation": "Carbon dioxide, chlorofluorocarbons, nitrous oxide and methane are major greenhouse gases (ഹരിതഗൃഹ വാതകങ്ങൾ) that trap heat in the atmosphere. Hydrogen, chlorine and carbon monoxide are not counted as greenhouse gases, so the other sets are wrong.",
+     "year": 2024,
+     "paper": "Woman Police Constable, Q.P. 078/2024-M, test 29-06-2024, booklet A; answer from provisional key (Q.35)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    }
+   ]
+  }
+ ]
+}

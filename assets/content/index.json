@@ -14,5 +14,10 @@
  {"id": "mat", "exam": "LDC", "title": "Elementary Mathematics (ലഘുഗണിതം)", "file": "ldc_mat.json"},
  {"id": "men", "exam": "LDC", "title": "Mental Ability (മാനസികശേഷി)", "file": "ldc_men.json"},
  {"id": "eng", "exam": "LDC", "title": "General English", "file": "ldc_eng.json"},
- {"id": "mal", "exam": "LDC", "title": "Malayalam (മലയാളം)", "file": "ldc_mal.json"}
+ {"id": "mal", "exam": "LDC", "title": "Malayalam (മലയാളം)", "file": "ldc_mal.json"},
+ {"id": "ker", "exam": "LGS", "title": "Kerala in Depth (കേരളം)", "file": "lgs_ker.json"},
+ {"id": "ind", "exam": "LGS", "title": "India after Independence (സ്വതന്ത്ര ഇന്ത്യ)", "file": "lgs_ind.json"},
+ {"id": "gsc", "exam": "LGS", "title": "General Science for LGS (പൊതുശാസ്ത്രം)", "file": "lgs_gsc.json"},
+ {"id": "civ", "exam": "DEG", "title": "Civics (പൗരധർമ്മം)", "file": "deg_civ.json"},
+ {"id": "snt", "exam": "DEG", "title": "Science and Technology (ശാസ്ത്രവും സാങ്കേതികവിദ്യയും)", "file": "deg_snt.json"}
 ]}

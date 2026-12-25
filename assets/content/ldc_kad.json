@@ -236,7 +236,7 @@
    "sections": [
     {
      "heading": "Area and administrative units",
-     "body": "| Item | Figure |\n|---|---|\n| Area | **38,863 sq km** (about **1.18%** of India) |\n| Districts | **14** |\n| Largest district (area) | **Palakkad** |\n| Smallest district (area) | **Alappuzha** |\n| Coastline | About **580 km** |\n| Coastal districts | 9 (all except Pathanamthitta, Kottayam, Idukki, Palakkad and Wayanad) |\n| Lok Sabha / Rajya Sabha seats | 20 / 9 |\n| Assembly seats | 140 |\n\n**Local self-government institutions (1,200 in all)**\n\n| Type | Number |\n|---|---|\n| Grama panchayats | **941** |\n| Block panchayats | **152** |\n| District panchayats | **14** |\n| Municipalities | **87** |\n| Municipal corporations | **6** – Thiruvananthapuram, Kollam, Kochi, Thrissur, Kozhikode and **Kannur** (the newest, 2015) |\n\n- **Ernakulam** has the **most municipalities (13)**; **Idukki** has the **fewest (2: Thodupuzha and Kattappana)**.\n- Districts with no sea coast: **Pathanamthitta, Kottayam, Idukki, Palakkad, Wayanad**. Kottayam touches Vembanad Lake but not the sea.\n- **Idukki and Wayanad** are the only districts with **no railway line**, a frequent PSC fact.\n\n**Name:** Kerala became officially **Keralam** in August 2026 (Kerala (Alteration of Name) Act, 2026)."
+     "body": "| Item | Figure |\n|---|---|\n| Area | **38,863 sq km** (about **1.18%** of India) |\n| Districts | **14** |\n| Largest district (area) | **Idukki** (since the 2023 boundary notification; Palakkad was largest before that) |\n| Smallest district (area) | **Alappuzha** |\n| Coastline | About **580 km** |\n| Coastal districts | 9 (all except Pathanamthitta, Kottayam, Idukki, Palakkad and Wayanad) |\n| Lok Sabha / Rajya Sabha seats | 20 / 9 |\n| Assembly seats | 140 |\n\n**Local self-government institutions (1,200 in all)**\n\n| Type | Number |\n|---|---|\n| Grama panchayats | **941** |\n| Block panchayats | **152** |\n| District panchayats | **14** |\n| Municipalities | **87** |\n| Municipal corporations | **6** – Thiruvananthapuram, Kollam, Kochi, Thrissur, Kozhikode and **Kannur** (the newest, 2015) |\n\n- **Ernakulam** has the **most municipalities (13)**; **Idukki** has the **fewest (2: Thodupuzha and Kattappana)**.\n- Districts with no sea coast: **Pathanamthitta, Kottayam, Idukki, Palakkad, Wayanad**. Kottayam touches Vembanad Lake but not the sea.\n- **Idukki and Wayanad** are the only districts with **no railway line**, a frequent PSC fact.\n\n**Name:** Kerala became officially **Keralam** in August 2026 (Kerala (Alteration of Name) Act, 2026)."
     },
     {
      "heading": "Population: Census 2011",
@@ -252,7 +252,7 @@
     }
    ],
    "keyPoints": [
-    "Area 38,863 sq km (1.18% of India); 14 districts; largest Palakkad, smallest Alappuzha.",
+    "Area 38,863 sq km (1.18% of India); 14 districts; largest Idukki (since 2023; earlier Palakkad), smallest Alappuzha.",
     "941 grama, 152 block, 14 district panchayats; 87 municipalities; 6 corporations (Kannur newest).",
     "Census 2011: population 3,34,06,061; sex ratio 1,084; density 860; literacy 94%.",
     "Most populous district Malappuram; least Wayanad.",
@@ -365,8 +365,8 @@
       "വയനാട് (Wayanad)",
       "പാലക്കാട് (Palakkad)"
      ],
-     "answer": "D",
-     "explanation": "Palakkad is Kerala's largest district by area, followed closely by Idukki; Alappuzha is the smallest. Malappuram is the largest by population."
+     "answer": "A",
+     "explanation": "Idukki is Kerala's largest district by area again since a 2023 boundary notification (Palakkad held the title before that); Alappuzha is the smallest. Malappuram is the largest by population."
     },
     {
      "type": "mcq",

@@ -28,6 +28,11 @@ class Glow {
   static const olive = Glow(Color(0xFF6F8F2A));
   static const plum = Glow(Color(0xFF8C3F7E));
   static const lagoon = Glow(Color(0xFF2F7F8C));
+  static const fern = Glow(Color(0xFF3E7D2E));
+  static const navy = Glow(Color(0xFF2C4A8C));
+  static const coral = Glow(Color(0xFFE06C5A));
+  static const cocoa = Glow(Color(0xFF7A5540));
+  static const cyan = Glow(Color(0xFF1AA6B7));
   static const slate = Glow(Color(0xFF5B6472));
 
   Color _shift(double dl, {double ds = 0}) {
@@ -316,6 +321,12 @@ enum Motif { sigma, circuit, chip, tree, graph, automaton, code, gear, database,
 
   // Kerala PSC subjects (English keywords, with the Malayalam names as a
   // fallback for titles written only in Malayalam). Each gets its own glow.
+  // LGS and Degree Level subjects.
+  if (has(['kerala in depth'])) return (Glow.fern, Motif.tree);
+  if (has(['after independence', 'സ്വതന്ത്ര ഇന്ത്യ'])) return (Glow.navy, Motif.hourglass);
+  if (has(['general science', 'പൊതുശാസ്ത്ര'])) return (Glow.coral, Motif.graph);
+  if (has(['civics', 'പൗരധർമ്മ'])) return (Glow.cocoa, Motif.database);
+  if (has(['science and technology', 'സാങ്കേതിക'])) return (Glow.cyan, Motif.circuit);
   if (has(['history', 'ചരിത്ര'])) return (Glow.bronze, Motif.hourglass);
   if (has(['geograph', 'ഭൂമിശാസ്ത്ര'])) return (Glow.sky, Motif.network); // globe
   if (has(['economic', 'സാമ്പത്തിക'])) return (Glow.gold, Motif.puzzle); // bar chart

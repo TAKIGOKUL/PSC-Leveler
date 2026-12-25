@@ -180,6 +180,273 @@
      ]
     }
    ]
+  },
+  {
+   "id": "LGS",
+   "title": "Kerala PSC LGS (Last Grade Servants)",
+   "source": "https://www.keralapsc.gov.in/sites/default/files/inline-files/last_grade_servants%20main%20exam%20%20odt.pdf",
+   "sections": [
+    {
+     "title": "Part I · History: Freedom Struggle and Kerala Renaissance (10 marks)",
+     "subjectId": "his",
+     "points": [
+      "Indian freedom struggle: political, social and cultural movements, national movements, freedom fighters, administrative systems",
+      "Political and social movements in Kerala linked to the freedom struggle",
+      "Renaissance leaders of Kerala"
+     ]
+    },
+    {
+     "title": "Part I · India after Independence (5 marks)",
+     "subjectId": "ind",
+     "points": [
+      "Major challenges after independence; wars",
+      "Five-Year Plans",
+      "Progress and setbacks in various sectors"
+     ],
+     "alsoSubjectIds": [
+      "eco"
+     ]
+    },
+    {
+     "title": "Part I · Indian Constitution: Rights and Duties (5 marks)",
+     "subjectId": "con",
+     "points": [
+      "Citizen's rights and duties",
+      "Basic information about the Indian Constitution"
+     ]
+    },
+    {
+     "title": "Part I · Geography of India (5 marks)",
+     "subjectId": "geo",
+     "points": [
+      "India's geographical features",
+      "Borders and basic facts"
+     ]
+    },
+    {
+     "title": "Part I · Kerala in Depth (10 marks)",
+     "subjectId": "ker",
+     "points": [
+      "Kerala: geography and basic information",
+      "Rivers and lakes",
+      "Hydroelectric projects",
+      "Wildlife sanctuaries and national parks",
+      "Fisheries",
+      "Sports",
+      "Local self-government institutions"
+     ],
+     "alsoSubjectIds": [
+      "kad"
+     ]
+    },
+    {
+     "title": "Part I · Science, Arts, Culture and Sports (5 marks)",
+     "subjectId": "art",
+     "points": [
+      "Science and technology",
+      "Arts and culture",
+      "Political, economic and literary fields",
+      "Sports"
+     ],
+     "alsoSubjectIds": [
+      "cmp"
+     ]
+    },
+    {
+     "title": "Part II · Current Affairs (20 marks)",
+     "subjectId": "cur",
+     "points": [
+      "Current affairs"
+     ]
+    },
+    {
+     "title": "Part III · Biology (5 marks)",
+     "subjectId": "bio",
+     "points": [
+      "General knowledge of the human body",
+      "Vitamins and deficiency diseases",
+      "Major food and agricultural crops of Kerala",
+      "Forests, forest produce and social forestry",
+      "Environment and environmental problems"
+     ],
+     "alsoSubjectIds": [
+      "gsc"
+     ]
+    },
+    {
+     "title": "Part III · Physics and Chemistry (5 marks)",
+     "subjectId": "gsc",
+     "points": [
+      "Atom and atomic structure; ores and minerals; elements and their classification",
+      "Hydrogen and oxygen; chemistry in daily life; matter and mass",
+      "Work and energy; energy and its transformation; heat and temperature",
+      "Motion and forces in nature; sound and light; the solar system and its features"
+     ],
+     "alsoSubjectIds": [
+      "phy",
+      "che"
+     ]
+    },
+    {
+     "title": "Part IV · Public Health (10 marks)",
+     "subjectId": "bio",
+     "points": [
+      "Communicable diseases and their causative agents",
+      "Basic health knowledge",
+      "Lifestyle diseases",
+      "Health-protection activities in Kerala"
+     ]
+    },
+    {
+     "title": "Part V · Simple Arithmetic (10 marks)",
+     "subjectId": "mat",
+     "points": [
+      "Numbers and basic operations; LCM and HCF",
+      "Fractions; decimals; squares and square roots",
+      "Ratio and proportion; profit and loss; time and distance"
+     ]
+    },
+    {
+     "title": "Part V · Mental Ability (10 marks)",
+     "subjectId": "men",
+     "points": [
+      "Operations using mathematical symbols; series; analogies; classification",
+      "Meaningful arrangement of words; odd one out",
+      "Age-related problems; position determination"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DEG",
+   "title": "Kerala PSC Degree Level Preliminary",
+   "source": "https://www.keralapsc.gov.in/sites/default/files/inline-files/Degree%20Level%20Common%20Preliminary%202022.pdf",
+   "sections": [
+    {
+     "title": "History (10 marks)",
+     "subjectId": "his",
+     "points": [
+      "Kerala: arrival of the Europeans, Travancore rulers, reform and national movements, Kerala after 1956",
+      "India: from British rule through the freedom struggle to politics after 1951",
+      "World: major revolutions, politics after the Second World War, the United Nations"
+     ],
+     "alsoSubjectIds": [
+      "ind"
+     ]
+    },
+    {
+     "title": "Geography (5 marks)",
+     "subjectId": "geo",
+     "points": [
+      "Basic physical geography, maps and GIS",
+      "India's physiography, rivers, climate, resources and transport",
+      "Kerala's districts, rivers, wildlife, agriculture and transport"
+     ]
+    },
+    {
+     "title": "Economics (5 marks)",
+     "subjectId": "eco",
+     "points": [
+      "National income and per capita income; factors and sectors of production",
+      "Five-Year Plans; NITI Aayog; Reserve Bank of India",
+      "Public revenue and expenditure; budget; fiscal policy; consumer protection"
+     ]
+    },
+    {
+     "title": "Civics (5 marks)",
+     "subjectId": "civ",
+     "points": [
+      "Public administration and bureaucracy; civil services; e-governance",
+      "RTI Act; Lokpal and Lokayukta",
+      "The three branches of government; elections and political parties",
+      "Human rights; labour and employment; land reforms",
+      "Welfare of women, children and older people"
+     ],
+     "alsoSubjectIds": [
+      "law"
+     ]
+    },
+    {
+     "title": "Indian Constitution (5 marks)",
+     "subjectId": "con",
+     "points": [
+      "Constituent Assembly, Preamble, citizenship",
+      "Fundamental Rights, Directive Principles, Fundamental Duties",
+      "Amendments; Panchayati Raj; constitutional bodies; emergency provisions; Union, State and Concurrent Lists"
+     ]
+    },
+    {
+     "title": "Arts, Sports and Literature (10 marks)",
+     "subjectId": "art",
+     "points": [
+      "Kerala's performing and visual arts and artists",
+      "Sports: players, awards, Olympics, Asian, Commonwealth and National Games",
+      "Malayalam literature, journalism, awards and cinema",
+      "Kerala festivals and cultural centres"
+     ]
+    },
+    {
+     "title": "Computer Science (5 marks)",
+     "subjectId": "cmp",
+     "points": [
+      "Hardware: input, output and memory devices",
+      "Software and operating systems",
+      "Networks: LAN, WAN, MAN and devices",
+      "Internet services, social media and basic web design",
+      "Cyber crime and cyber law"
+     ]
+    },
+    {
+     "title": "Science and Technology (5 marks)",
+     "subjectId": "snt",
+     "points": [
+      "Everyday science; health and nutrition",
+      "Indian scientists and institutions",
+      "Space and defence: ISRO, DRDO",
+      "Energy resources and policy",
+      "Environment and climate: biodiversity, Western Ghats, wildlife law, pollution",
+      "Biotechnology, green technology and nanotechnology"
+     ],
+     "alsoSubjectIds": [
+      "bio",
+      "phy",
+      "che"
+     ]
+    },
+    {
+     "title": "Simple Arithmetic (10 marks)",
+     "subjectId": "mat",
+     "points": [
+      "Numbers, fractions and decimals, percentage, profit and loss, interest",
+      "Ratio, time and distance, time and work, averages, exponents, mensuration, progressions"
+     ]
+    },
+    {
+     "title": "Mental Ability (10 marks)",
+     "subjectId": "men",
+     "points": [
+      "Series, mathematical signs, place value, analogies, odd one out",
+      "Coding and decoding, family relations, direction sense, clock and calendar, clerical ability"
+     ]
+    },
+    {
+     "title": "General English (20 marks)",
+     "subjectId": "eng",
+     "points": [
+      "Grammar: sentence types, parts of speech, agreement, articles, auxiliaries, question tags, tenses, prepositions, reported speech, voice, correction, comparison",
+      "Vocabulary: plurals, word formation, compound words, synonyms, antonyms, phrasal verbs, foreign phrases, one-word substitutes, confused words, spelling, idioms, abbreviations"
+     ]
+    },
+    {
+     "title": "Malayalam (10 marks)",
+     "subjectId": "mal",
+     "points": [
+      "പദശുദ്ധി, വാക്യശുദ്ധി, പരിഭാഷ",
+      "പര്യായം, വിപരീതം, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ",
+      "ലിംഗം, വചനം, ചേർത്തെഴുതൽ"
+     ]
+    }
+   ]
   }
  ]
 }

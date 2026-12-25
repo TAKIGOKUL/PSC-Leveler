@@ -5,9 +5,9 @@
     android:height="108dp"
     android:viewportWidth="1024"
     android:viewportHeight="1024">
-    <group android:pivotX="506" android:pivotY="512" android:scaleX="0.72" android:scaleY="0.72" android:translateX="6">
+    <group android:pivotX="512" android:pivotY="512" android:scaleX="0.72" android:scaleY="0.72">
         <path
-            android:pathData="M468,262 L212,512 L468,762 V512 H346"
+            android:pathData="M224,762 V262 L468,387 L238,512"
             android:strokeWidth="54"
             android:strokeLineCap="round"
             android:strokeLineJoin="round">

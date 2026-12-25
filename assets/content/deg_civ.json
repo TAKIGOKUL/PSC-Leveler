@@ -1,0 +1,1359 @@
+{
+ "id": "civ",
+ "exam": "DEG",
+ "title": "Civics (പൗരധർമ്മം)",
+ "topics": [
+  {
+   "id": "civ-public-admin",
+   "title": "Public Administration, Bureaucracy and Civil Services",
+   "summary": "What public administration and bureaucracy mean, the thinkers behind them, how India's civil services grew, the constitutional provisions on services (Articles 308-323), the UPSC and state PSCs, the Kerala Administrative Service, and the Administrative Reforms Commissions. PSC asks thinkers, years, article numbers, chairpersons and who appoints or removes.",
+   "syllabusPoints": [
+    "Civics: Public administration and bureaucracy",
+    "Civics: Civil services (Indian and state civil services)"
+   ],
+   "sections": [
+    {
+     "heading": "Public administration and bureaucracy: ideas and thinkers",
+     "body": "**Public administration** (പൊതുഭരണം) is the work of carrying out government policies and laws: collecting taxes, keeping order, running schools and hospitals, and delivering services. The permanent, trained officials who do this work form the **bureaucracy** (ഉദ്യോഗസ്ഥവൃന്ദം). Ministers come and go after elections; the bureaucracy stays, which gives continuity to government.\n\n**Functions of the civil service**\n- Implementing (executing) laws and government policies.\n- Advising ministers while policies are framed, using expertise and records.\n- **Delegated legislation**: framing rules and regulations under an Act passed by the legislature.\n- Running social services and public enterprises, collecting revenue, managing disasters.\n\nA civil servant must be **politically neutral**: mobilising opposition against the government is *not* a function of the civil service.\n\n**Thinkers PSC asks about**\n\n| Thinker | Contribution |\n|---|---|\n| **Woodrow Wilson** | *The Study of Administration* (**1887**); called the **father of Public Administration**; separated politics from administration |\n| **Max Weber** | **Ideal type of bureaucracy**: hierarchy, written rules, impersonality, merit-based appointment |\n| **F.W. Taylor** | **Scientific management**; father of scientific management |\n| **Henri Fayol** | 14 principles of management |\n| **Luther Gulick** | **POSDCORB** (1937): Planning, Organising, Staffing, Directing, Co-ordinating, Reporting, Budgeting |\n| **Elton Mayo** | **Hawthorne experiments** (1924-32) at the **Hawthorne plant of the Western Electric Company**, Chicago; founder of the **Human Relations** theory |\n\nThe word *bureaucracy* comes from the French *bureau* (desk or office) and was coined by the French economist **Vincent de Gournay**.\n\n**Memory hook:** \"Wilson wrote, Weber ruled, Taylor timed, Mayo cared.\" Wilson started the subject, Weber gave rules, Taylor measured work, Mayo found that workers' feelings matter."
+    },
+    {
+     "heading": "Growth of the civil services in India",
+     "body": "The Indian civil service grew out of the East India Company's administration.\n\n| Year | Event |\n|---|---|\n| 1786-93 | **Lord Cornwallis** reorganised the Company's service; he is called the **father of civil services in India** |\n| 1800 | Lord Wellesley set up **Fort William College**, Calcutta, to train civil servants |\n| 1853 | **Charter Act** ended patronage and introduced **open competition** |\n| 1854 | **Macaulay Committee** report on the Indian Civil Service (ICS) |\n| 1855 | First open competitive examination held in **London** |\n| 1863 | **Satyendranath Tagore** became the **first Indian to qualify for the ICS** |\n| 1924 | **Lee Commission** recommended a Public Service Commission |\n| **1 October 1926** | **Public Service Commission** set up; first chairman **Sir Ross Barker** |\n| 1935 | Government of India Act made it the **Federal Public Service Commission** |\n| **26 January 1950** | It became the **Union Public Service Commission** (UPSC) |\n\n**After independence**\n- **Sardar Vallabhbhai Patel** insisted on keeping strong All India Services to hold the new nation together; he is remembered as the **father of the All India Services**, and the services are often called the **\"steel frame\"** of India.\n- **Civil Services Day** is observed on **21 April**, the day in 1947 when Patel addressed the first batch of probationers at Metcalfe House, Delhi.\n- IAS officers are trained at the **Lal Bahadur Shastri National Academy of Administration (LBSNAA), Mussoorie**; IPS officers at the **Sardar Vallabhbhai Patel National Police Academy, Hyderabad**.\n- In Kerala, the **Institute of Management in Government (IMG)**, Thiruvananthapuram, trains state government officers.\n\n**Types of services today**\n1. **All India Services**: common to Centre and states (IAS, IPS, Indian Forest Service).\n2. **Central Services** (Group A and B): Indian Foreign Service, Indian Revenue Service and others, working only under the Union.\n3. **State Services**: recruited by state PSCs, such as the Kerala PSC and the Kerala Administrative Service."
+    },
+    {
+     "heading": "Constitutional provisions: Articles 308-323",
+     "body": "**Part XIV** of the Constitution (Articles **308-323**) deals with **services under the Union and the States**.\n\n| Article | Provision |\n|---|---|\n| **309** | Parliament and state legislatures regulate recruitment and **conditions of service** |\n| **310** | **Doctrine of pleasure**: civil servants hold office during the pleasure of the President (Union) or Governor (state) |\n| **311** | **Safeguards for civil servants**: no dismissal or removal by an authority **subordinate to the appointing authority**; no dismissal, removal or reduction in rank **without an inquiry** and a reasonable opportunity to be heard |\n| **312** | **All India Services**: Parliament can create new All India Services if the **Rajya Sabha** passes a resolution supported by **two-thirds** of members present and voting |\n| 312A | Power of Parliament to vary conditions of service of former Secretary of State's officers |\n| **315** | Public Service Commissions for the Union and states |\n| 316 | Appointment and term of members |\n| **317** | Removal and suspension of members |\n| **320** | Functions of PSCs |\n| 323 | Annual reports of PSCs |\n\n**All India Services (അഖിലേന്ത്യാ സർവീസുകൾ)**\n- Recruited by the **UPSC** and appointed by the **President**, but allotted to **state cadres**; they serve both the Union and the states.\n- Their service conditions are fixed by **Parliament**, through the **All India Services Act, 1951** and rules under it.\n- The IAS and IPS are deemed to have been created by Parliament (Article 312(2)). The **Indian Forest Service** was created in **1966** under Article 312.\n- A state government can suspend an All India Service officer, but only the **Union government** can dismiss or remove one.\n\n**Exceptions to Article 311:** an inquiry is not needed when a person is dismissed for conduct that led to a criminal conviction, when holding an inquiry is not reasonably practicable, or when the President or Governor is satisfied that it is not expedient in the interest of the security of the state.\n\n**Memory hook:** \"**310** pleasure, **311** protection, **312** all-India.\" The numbers rise from the ruler's pleasure, to the servant's protection, to new services."
+    },
+    {
+     "heading": "UPSC, state PSCs and the Kerala Administrative Service",
+     "body": "Both the UPSC and state PSCs are **constitutional bodies** (Article 315) and **advisory** in nature: the government can, in rare cases, depart from their advice, giving reasons to the legislature.\n\n| Point | UPSC | State PSC |\n|---|---|---|\n| Appointed by | **President** | **Governor** |\n| Term | **6 years or age 65**, whichever is earlier | **6 years or age 62** |\n| Removed by | **President** only | **President** only (not the Governor) |\n| Ground for removal by inquiry | Misbehaviour, after an inquiry by the **Supreme Court** (Art. 317) | Same |\n| Resignation addressed to | President | Governor |\n| Annual report to | President, laid before Parliament | Governor, laid before the state legislature |\n| Re-appointment | A chairman is not eligible for further government employment | A state PSC chairman may become UPSC chairman or member |\n\nThe **legislature cannot remove** PSC members; this protects their independence. Half the members should have at least ten years of government service.\n\n**As of 2026:** **Dr. Ajay Kumar**, a former Defence Secretary, has been **UPSC Chairman since May 2025**. UPSC conducts the Civil Services Examination in three stages: preliminary, main and interview.\n\n**Kerala Public Service Commission** (details in the LDC Kerala administration notes): headquarters at Pattom, Thiruvananthapuram; a chairman and 20 members.\n\n**Kerala Administrative Service (KAS)** (കേരള അഡ്മിനിസ്ട്രേറ്റീവ് സർവീസ്)\n- Kerala's own **higher civil service**, the state counterpart of the IAS, created so that mid-level administrative posts are filled by direct recruitment as well as promotion.\n- The **KAS Special Rules** came into force on **1 January 2018**; the Kerala PSC held the first examination in 2020, and the first batch received advice memos on **1 November 2021**.\n- Officers are recruited through **three streams**: open direct recruitment, and two streams from serving government employees.\n- KAS officers are trained at **IMG**, Thiruvananthapuram; senior KAS officers can later be considered for conferment of IAS."
+    },
+    {
+     "heading": "Administrative Reforms Commissions, Citizen's Charter and Right to Service",
+     "body": "**Administrative Reforms Commissions** (ഭരണപരിഷ്കാര കമ്മീഷൻ) study how government works and suggest changes.\n\n**National commissions**\n\n| Commission | Year | Chairperson | Notes |\n|---|---|---|---|\n| **First ARC** | **5 January 1966** | **Morarji Desai**, later **K. Hanumanthaiya** (when Desai became Deputy PM in 1967) | **20 reports**; its first report (1966) recommended **Lokpal and Lokayukta** |\n| **Second ARC** | **31 August 2005** | **M. Veerappa Moily** (later V. Ramachandran) | **15 reports**; first report on **Right to Information**; others on ethics in governance, e-governance, citizen-centric administration |\n\n**Kerala commissions**\n\n| Year | Chairperson |\n|---|---|\n| **1957** | **E.M.S. Namboodiripad** (first Chief Minister) |\n| 1965 | M.K. Vellodi |\n| 1997 | E.K. Nayanar |\n| **2016** | **V.S. Achuthanandan** |\n\n**Citizen's Charter** (പൗരാവകാശ രേഖ)\n- A public document in which an office states the **services it gives, the standards and time limits, and how to complain**: an agreement on service delivery between citizens and providers.\n- Began in the **United Kingdom in 1991** under Prime Minister **John Major**; India adopted it in **1997**.\n- It is not legally enforceable by itself. **Right to Service** laws make time-bound delivery a legal duty.\n\n**Right to Service** (സേവനാവകാശം)\n- **Madhya Pradesh** passed the first Public Services Guarantee Act in **2010**.\n- **Kerala State Right to Services Act, 2012**: every office must deliver notified services within a fixed time; officials who delay without good reason can be **fined**, and citizens can appeal.\n\n**Other good-governance tools:** social audit, Lok Adalat, grievance redressal portals (CPGRAMS at the Centre), and e-governance (next topic).\n\n**How PSC asks it:** \"Who chaired the first ARC?\", \"Which document sets service standards?\" (Citizen's Charter), \"First state with a Right to Service law?\" (Madhya Pradesh)."
+    }
+   ],
+   "keyPoints": [
+    "Woodrow Wilson (1887) is the father of Public Administration; Max Weber gave the ideal type of bureaucracy.",
+    "Luther Gulick coined POSDCORB; Elton Mayo's Hawthorne experiments founded the Human Relations theory.",
+    "Lord Cornwallis is the father of the civil services in India; Sardar Patel the father of the All India Services.",
+    "Satyendranath Tagore (1863) was the first Indian to qualify for the ICS.",
+    "Civil Services Day: 21 April; Public Service Commission first set up on 1 October 1926.",
+    "Article 310 doctrine of pleasure; Article 311 safeguards to civil servants; Article 312 All India Services.",
+    "All India Services: IAS, IPS and Indian Forest Service (1966); service conditions fixed by Parliament (AIS Act 1951).",
+    "UPSC: 6 years or 65; state PSC: 6 years or 62; members of both removed only by the President.",
+    "UPSC Chairman since May 2025: Dr. Ajay Kumar (as of 2026).",
+    "First ARC 1966 (Morarji Desai, then K. Hanumanthaiya); Second ARC 2005 (Veerappa Moily).",
+    "Kerala ARCs: 1957 E.M.S., 1965 M.K. Vellodi, 1997 E.K. Nayanar, 2016 V.S. Achuthanandan.",
+    "Citizen's Charter: UK 1991, India 1997; Kerala State Right to Services Act 2012."
+   ],
+   "references": [
+    {
+     "title": "Kerala PSC – Degree Level Common Preliminary 2021 question paper (075/21)",
+     "url": "https://keralapsc.gov.in/sites/default/files/2021-11/075_21_m__set_a_.pdf"
+    },
+    {
+     "title": "Business Standard – Ajay Kumar appointed UPSC chairman",
+     "url": "https://www.business-standard.com/india-news/ajay-kumar-upsc-chairman-appointment-125051400477_1.html"
+    },
+    {
+     "title": "Vajiram & Ravi – List of UPSC Chairmen",
+     "url": "https://vajiramandravi.com/upsc-exam/upsc-chairman-list/"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "പൊതുഭരണത്തിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നത് ആര്?\n\n*Who is known as the father of Public Administration?*",
+     "options": [
+      "മാക്സ് വെബർ (Max Weber)",
+      "വുഡ്രോ വിൽസൺ (Woodrow Wilson)",
+      "ലൂഥർ ഗുലിക് (Luther Gulick)",
+      "ഹെൻറി ഫയോൾ (Henri Fayol)"
+     ],
+     "answer": "B",
+     "explanation": "Woodrow Wilson's essay 'The Study of Administration' (1887) started public administration (പൊതുഭരണം) as a separate subject. He argued that administration should be kept apart from politics. He later became President of the USA."
+    },
+    {
+     "type": "mcq",
+     "q": "POSDCORB എന്ന പദം രൂപപ്പെടുത്തിയത് ആര്?\n\n*Who coined the term POSDCORB?*",
+     "options": [
+      "എഫ്.ഡബ്ല്യു. ടെയ്‌ലർ (F.W. Taylor)",
+      "എൽട്ടൺ മേയോ (Elton Mayo)",
+      "ലൂഥർ ഗുലിക് (Luther Gulick)",
+      "മാക്സ് വെബർ (Max Weber)"
+     ],
+     "answer": "C",
+     "explanation": "Luther Gulick coined POSDCORB in 1937 to list the duties of a chief executive: Planning, Organising, Staffing, Directing, Co-ordinating, Reporting and Budgeting. Each letter stands for one function of administration (ഭരണം)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഉദ്യോഗസ്ഥവൃന്ദത്തിന്റെ 'ആദർശ മാതൃക' (Ideal type of bureaucracy) അവതരിപ്പിച്ചത് ആര്?\n\n*Who put forward the 'ideal type' of bureaucracy?*",
+     "options": [
+      "മാക്സ് വെബർ (Max Weber)",
+      "ഹെൻറി ഫയോൾ (Henri Fayol)",
+      "വുഡ്രോ വിൽസൺ (Woodrow Wilson)",
+      "കാൾ മാർക്സ് (Karl Marx)"
+     ],
+     "answer": "A",
+     "explanation": "The German sociologist Max Weber described the ideal bureaucracy (ഉദ്യോഗസ്ഥവൃന്ദം) as a hierarchy of officials who follow written rules, act impersonally and are appointed on merit. Hook: Weber = rules."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ സിവിൽ സർവീസിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നത് ആര്?\n\n*Who is known as the father of the civil services in India?*",
+     "options": [
+      "വാറൻ ഹേസ്റ്റിംഗ്സ് (Warren Hastings)",
+      "കോൺവാലിസ് പ്രഭു (Lord Cornwallis)",
+      "ഡൽഹൗസി പ്രഭു (Lord Dalhousie)",
+      "റിപ്പൺ പ്രഭു (Lord Ripon)"
+     ],
+     "answer": "B",
+     "explanation": "Governor-General Lord Cornwallis (1786-93) reorganised the East India Company's service, raised salaries and banned private trade by officials. This is why he is called the father of the civil service (സിവിൽ സർവീസ്) in India. Ripon, by contrast, is the father of local self-government."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ സിവിൽ സർവീസ് (ICS) പരീക്ഷ വിജയിച്ച ആദ്യ ഇന്ത്യക്കാരൻ ആര്?\n\n*Who was the first Indian to qualify for the Indian Civil Service (ICS)?*",
+     "options": [
+      "സുരേന്ദ്രനാഥ് ബാനർജി (Surendranath Banerjee)",
+      "രമേശ് ചന്ദ്ര ദത്ത് (R.C. Dutt)",
+      "സുഭാഷ് ചന്ദ്ര ബോസ് (Subhas Chandra Bose)",
+      "സത്യേന്ദ്രനാഥ് ടാഗോർ (Satyendranath Tagore)"
+     ],
+     "answer": "D",
+     "explanation": "Satyendranath Tagore, elder brother of Rabindranath Tagore, qualified for the ICS in 1863. Open competition for the ICS had begun after the Charter Act of 1853 and the Macaulay Committee report of 1854."
+    },
+    {
+     "type": "mcq",
+     "q": "സിവിൽ സർവീസ് ദിനമായി ആചരിക്കുന്നത് എന്ന്?\n\n*When is Civil Services Day observed?*",
+     "options": [
+      "ജനുവരി 26 (26 January)",
+      "ഒക്ടോബർ 31 (31 October)",
+      "ഏപ്രിൽ 21 (21 April)",
+      "നവംബർ 26 (26 November)"
+     ],
+     "answer": "C",
+     "explanation": "Civil Services Day (സിവിൽ സർവീസ് ദിനം) is on 21 April, the date in 1947 when Sardar Patel addressed the first batch of probationers at Metcalfe House, Delhi. 31 October, Patel's birth anniversary, is National Unity Day."
+    },
+    {
+     "type": "mcq",
+     "q": "രാജ്യസഭയുടെ പ്രമേയത്തിലൂടെ പുതിയ അഖിലേന്ത്യാ സർവീസുകൾ സൃഷ്ടിക്കാൻ പാർലമെന്റിന് അധികാരം നൽകുന്ന അനുച്ഛേദം ഏത്?\n\n*Which Article empowers Parliament to create new All India Services on a resolution of the Rajya Sabha?*",
+     "options": [
+      "അനുച്ഛേദം 312 (Article 312)",
+      "അനുച്ഛേദം 310 (Article 310)",
+      "അനുച്ഛേദം 315 (Article 315)",
+      "അനുച്ഛേദം 320 (Article 320)"
+     ],
+     "answer": "A",
+     "explanation": "Under Article 312, if the Rajya Sabha resolves by a two-thirds majority of members present and voting that it is in the national interest, Parliament can create new All India Services (അഖിലേന്ത്യാ സർവീസുകൾ). The Rajya Sabha has this role because it represents the states."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ ഫോറസ്റ്റ് സർവീസ് ഒരു അഖിലേന്ത്യാ സർവീസായി രൂപീകരിച്ച വർഷം?\n\n*In which year was the Indian Forest Service created as an All India Service?*",
+     "options": [
+      "1951",
+      "1966",
+      "1972",
+      "1980"
+     ],
+     "answer": "B",
+     "explanation": "The Indian Forest Service was created in 1966 under Article 312, joining the IAS and IPS. These three are the present All India Services; the All India Services Act of 1951 governs their service conditions."
+    },
+    {
+     "type": "mcq",
+     "q": "യു.പി.എസ്.സി. ചെയർമാന്റെയും അംഗങ്ങളുടെയും കാലാവധി എത്ര?\n\n*What is the term of the Chairman and members of the UPSC?*",
+     "options": [
+      "5 വർഷം അല്ലെങ്കിൽ 62 വയസ്സ് (5 years or 62 years of age)",
+      "6 വർഷം അല്ലെങ്കിൽ 62 വയസ്സ് (6 years or 62 years of age)",
+      "5 വർഷം അല്ലെങ്കിൽ 65 വയസ്സ് (5 years or 65 years of age)",
+      "6 വർഷം അല്ലെങ്കിൽ 65 വയസ്സ് (6 years or 65 years of age)"
+     ],
+     "answer": "D",
+     "explanation": "UPSC members hold office for 6 years or until age 65, whichever comes first (Article 316). State PSC members also have a 6-year term but retire at 62. Hook: Union 65, State 62."
+    },
+    {
+     "type": "mcq",
+     "q": "രണ്ടാം ഭരണപരിഷ്കാര കമ്മീഷന്റെ (2005) ആദ്യ അധ്യക്ഷൻ ആര്?\n\n*Who was the first chairperson of the Second Administrative Reforms Commission (2005)?*",
+     "options": [
+      "മൊറാർജി ദേശായി (Morarji Desai)",
+      "കെ. ഹനുമന്തയ്യ (K. Hanumanthaiya)",
+      "എം. വീരപ്പ മൊയ്‌ലി (M. Veerappa Moily)",
+      "വി.എസ്. അച്യുതാനന്ദൻ (V.S. Achuthanandan)"
+     ],
+     "answer": "C",
+     "explanation": "The Second Administrative Reforms Commission (ഭരണപരിഷ്കാര കമ്മീഷൻ), set up on 31 August 2005, was chaired by M. Veerappa Moily and gave 15 reports, the first on the Right to Information. Morarji Desai and K. Hanumanthaiya headed the First ARC (1966); V.S. Achuthanandan headed Kerala's 2016 commission."
+    },
+    {
+     "type": "mcq",
+     "q": "'സിറ്റിസൺസ് ചാർട്ടർ' (പൗരാവകാശ രേഖ) എന്ന ആശയം ആദ്യമായി നടപ്പാക്കിയ രാജ്യം?\n\n*Which country first introduced the idea of the Citizen's Charter?*",
+     "options": [
+      "യു.എസ്.എ. (USA)",
+      "ബ്രിട്ടൻ (United Kingdom)",
+      "സ്വീഡൻ (Sweden)",
+      "ഫ്രാൻസ് (France)"
+     ],
+     "answer": "B",
+     "explanation": "The Citizen's Charter (പൗരാവകാശ രേഖ) began in Britain in 1991 under Prime Minister John Major, and India adopted it in 1997. Do not confuse it with the Ombudsman, which began in Sweden in 1809."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാന സേവനാവകാശ നിയമം നിലവിൽ വന്ന വർഷം?\n\n*In which year was the Kerala State Right to Services Act enacted?*",
+     "options": [
+      "2012",
+      "2010",
+      "2005",
+      "2016"
+     ],
+     "answer": "A",
+     "explanation": "The Kerala State Right to Services Act, 2012 (സേവനാവകാശ നിയമം) makes officials deliver notified services within fixed time limits, with fines for delay. Madhya Pradesh had passed India's first such law in 2010."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "അഖിലേന്ത്യാ സർവീസ് അംഗങ്ങളുടെ സേവന വ്യവസ്ഥകൾ നിശ്ചയിക്കുന്നത് ആര്?\n\n*Who determines the conditions of service of members of the All India Services?*",
+     "options": [
+      "ഇന്ത്യൻ രാഷ്ട്രപതി (President of India)",
+      "ഇന്ത്യൻ ഭരണഘടന (Constitution of India)",
+      "ഇന്ത്യൻ പാർലമെന്റ് (Parliament of India)",
+      "യൂണിയൻ പബ്ലിക് സർവീസ് കമ്മീഷൻ (Union Public Service Commission)"
+     ],
+     "answer": "C",
+     "explanation": "Article 312 lets Parliament regulate recruitment and conditions of service of the All India Services (അഖിലേന്ത്യാ സർവീസുകൾ); it did so through the All India Services Act, 1951. The President appoints the officers and UPSC recruits them, but the rules come from Parliament's law.",
+     "year": 2021,
+     "paper": "Degree Level Common Preliminary Exam 2021, Q.P. 075/21-M (13-11-2021), Q26; provisional key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-11/075_21_m__set_a_.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സിവിൽ സർവീസ് ഉദ്യോഗസ്ഥർക്ക് ഭരണഘടനാപരമായ സംരക്ഷണം ഉറപ്പാക്കുന്ന അനുച്ഛേദം ഏത്?\n\n*Which Article ensures constitutional safeguards to civil servants?*",
+     "options": [
+      "അനുച്ഛേദം 310 (Article 310)",
+      "അനുച്ഛേദം 311 (Article 311)",
+      "അനുച്ഛേദം 312 (Article 312)",
+      "അനുച്ഛേദം 315 (Article 315)"
+     ],
+     "answer": "B",
+     "explanation": "Article 311 says a civil servant cannot be dismissed by an authority subordinate to the one that appointed them, and cannot be dismissed, removed or reduced in rank without an inquiry and a chance to be heard. Article 310 is the doctrine of pleasure, 312 the All India Services and 315 the PSCs.",
+     "year": 2021,
+     "paper": "Degree Level Common Preliminary Exam 2021, Q.P. 075/21-M (13-11-2021), Q27; provisional key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-11/075_21_m__set_a_.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ സിവിൽ സർവീസിന്റെ ധർമ്മം അല്ലാത്തത് ഏത്?\n\n*Which of the following is not a function of the civil service?*",
+     "options": [
+      "സർക്കാർ നയങ്ങൾ നടപ്പിലാക്കൽ (Executing government policies)",
+      "ഏൽപ്പിക്കപ്പെട്ട നിയമനിർമ്മാണം (Delegated legislation)",
+      "സർക്കാരിനെതിരെ എതിർപ്പ് സംഘടിപ്പിക്കൽ (Mobilising opposition against the government)",
+      "സാമൂഹിക സേവനങ്ങൾ നടത്തൽ (Running social services)"
+     ],
+     "answer": "C",
+     "explanation": "Civil servants (സിവിൽ സർവീസ്) carry out policies, frame rules under Acts (delegated legislation) and run services, but they must stay politically neutral. Organising opposition to the government is the job of political parties, not officials.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage I, Q.P. 038/2024-M (11-05-2024), Q21; final key",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/038-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സംസ്ഥാന, കേന്ദ്ര പബ്ലിക് സർവീസ് കമ്മീഷനുകളെ സംബന്ധിച്ച് ശരിയല്ലാത്ത പ്രസ്താവന ഏത്?\n\n*Which statement about the State and Union Public Service Commissions is NOT true?*",
+     "options": [
+      "അവ ഉപദേശക സമിതികളാണ് (They are advisory bodies)",
+      "രാഷ്ട്രപതിക്ക് മാത്രമേ അംഗങ്ങളെ നീക്കം ചെയ്യാനാകൂ (Only the President can remove their members)",
+      "അംഗങ്ങളുടെ സേവന കാലാവധി നിശ്ചിതമാണ് (A member's term of service is fixed)",
+      "സംസ്ഥാന നിയമസഭയ്ക്ക് സംസ്ഥാന പി.എസ്.സി. അംഗങ്ങളെ നീക്കം ചെയ്യാം (The state legislature can remove State PSC members)"
+     ],
+     "answer": "D",
+     "explanation": "Under Article 317, members of both the UPSC and state PSCs can be removed only by the President, after a Supreme Court inquiry in cases of misbehaviour. The legislature has no power to remove them, which protects the commissions' independence.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (25-05-2024), Q29; final key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പൗരന്മാരും സേവനദാതാക്കളും തമ്മിലുള്ള സേവന വിതരണ പ്രതീക്ഷകളും നിലവാരവും വ്യക്തമാക്കുന്ന പൊതുരേഖ ഏത്?\n\n*Which public document sets out the expectations and standards of service delivery between citizens and service providers?*",
+     "options": [
+      "പ്രകടനപത്രിക (Manifesto)",
+      "പൗരാവകാശ രേഖ (Citizen Charter)",
+      "ഭരണഘടന (Constitution)",
+      "പൊതുതാൽപര്യ ഹർജി (PIL)"
+     ],
+     "answer": "B",
+     "explanation": "A Citizen's Charter (പൗരാവകാശ രേഖ) lists the services an office gives, the standards and time limits, and how to complain. It began in the UK in 1991 and in India in 1997; a manifesto, by contrast, is a party's election promise.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage III, Q.P. 071/2024-M (15-06-2024), Q21; final key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭരണത്തിലെ മാനുഷിക ബന്ധ സിദ്ധാന്തത്തിന്റെ (Human Relations Theory) ജന്മസ്ഥലമായി കണക്കാക്കപ്പെടുന്നത് ഏത്?\n\n*Which place is regarded as the birthplace of the Human Relations Theory in administration?*",
+     "options": [
+      "ടൊയോട്ട മോട്ടോർ കോർപ്പറേഷൻ (Toyota Motor Corporation)",
+      "ബെൽ ലാബ്സ് (Bell Labs)",
+      "നാസ (NASA)",
+      "വെസ്റ്റേൺ ഇലക്ട്രിക്കൽ കമ്പനിയുടെ ഹോതോൺ പ്ലാന്റ് (Hawthorne Plant of the Western Electrical Company)"
+     ],
+     "answer": "D",
+     "explanation": "Elton Mayo's Hawthorne experiments (1924-32) at the Western Electric Company's Hawthorne plant near Chicago showed that workers' feelings and group relations affect output more than lighting or pay alone. This gave rise to the Human Relations school (മാനുഷിക ബന്ധ സിദ്ധാന്തം).",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage III, Q.P. 071/2024-M (15-06-2024), Q25; final key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "civ-egov-accountability",
+   "title": "E-Governance, Right to Information and Anti-Corruption Bodies",
+   "summary": "E-governance models and programmes (NeGP, e-Kranti, Digital India, e-Office) and Kerala's projects, a quick RTI revision, the Lokpal and Lokayuktas Act 2013, the Kerala Lok Ayukta and its 2022 amendment, other ombudsmen, and the Central Vigilance Commission. PSC asks years, selection committees, first office holders and which body is statutory.",
+   "syllabusPoints": [
+    "Civics: E-governance",
+    "Civics: Right to Information Act",
+    "Civics: Lokpal and Lokayukta"
+   ],
+   "sections": [
+    {
+     "heading": "E-governance: meaning, models and national programmes",
+     "body": "**E-governance** (ഇ-ഗവേണൻസ്, ഇ-ഭരണം) is the use of information and communication technology to deliver government services, share information and make administration faster, cheaper and more transparent. Its aim is often summed up as **SMART** government: **S**imple, **M**oral, **A**ccountable, **R**esponsive and **T**ransparent.\n\n**Four types of interaction**\n\n| Model | Meaning | Example |\n|---|---|---|\n| **G2C** | Government to **Citizen** | Paying a utility bill online, e-District certificates |\n| **G2B** | Government to **Business** | GST filing, e-procurement, GeM portal |\n| **G2G** | Government to **Government** | Data sharing between departments, e-Office files |\n| **G2E** | Government to **Employee** | Online payroll (SPARK in Kerala), service records |\n\n**National milestones**\n\n| Year | Programme |\n|---|---|\n| 2000 | **Information Technology Act** gave legal recognition to electronic records and digital signatures |\n| **2006** (18 May) | **National e-Governance Plan (NeGP)**: 27 Mission Mode Projects (later 31) and **Common Service Centres (CSCs)** |\n| **2015** (March) | **e-Kranti**, called NeGP 2.0: **electronic delivery of services**; one of the nine pillars of Digital India |\n| **2015** (1 July) | **Digital India** launched |\n| 2016 | Government e-Marketplace (GeM) |\n| 2017 | **UMANG** app: Unified Mobile Application for New-age Governance |\n\n**NeGP vision:** make all government services **accessible to the common man in his locality**, through common service delivery outlets, and ensure **efficiency, transparency and reliability** of such services **at affordable costs**. Note: services are to be affordable, *not* free.\n\n**Digital India** has three vision areas: digital infrastructure as a utility to every citizen, governance and services on demand, and digital empowerment of citizens. Its nine pillars include broadband highways, universal mobile access, public internet access, **e-Governance**, **e-Kranti**, information for all, electronics manufacturing, IT for jobs and early harvest programmes. **DigiLocker** (2015) stores certificates in the cloud.\n\n**e-Office** is a Mission Mode Project developed by the **National Informatics Centre (NIC)** for a paperless office: files move, are noted on and approved electronically, so they can be tracked and do not get lost."
+    },
+    {
+     "heading": "E-governance in Kerala",
+     "body": "Kerala was an early leader in e-governance; the LDC Computer notes list each project. The key facts for the Degree exam:\n\n| Project | Year | Point to remember |\n|---|---|---|\n| **Kerala State IT Mission (KSITM)** | 1999 | Nodal agency for e-governance in Kerala |\n| **FRIENDS** (ഫ്രണ്ട്സ്) | **2000** | **F**ast, **R**eliable, **I**nstant, **E**fficient **N**etwork for **D**isbursement of **S**ervices; single-window counters to pay bills and taxes |\n| **Akshaya** (അക്ഷയ) | **18 November 2002**, **Malappuram** | Began as an e-literacy project; now centres that deliver online services; Malappuram became India's first e-literate district |\n| **e-District** | 2010s | Online certificates (income, caste, nativity, residence) |\n| **Digital state** | **2016** | Kerala declared **India's first digital state** |\n| **K-SMART** | 2024 | Single online platform for local body services |\n| **KFON** | 2023 | Kerala Fibre Optic Network for internet to homes and offices |\n\n**e-Office in Kerala:** the Government Secretariat, Collectorates and many directorates now move files through e-Office, which cuts delay and lets citizens track the status of an application.\n\n**Why it matters for accountability:** online delivery reduces face-to-face contact with officials, which lowers the chance of bribes; time stamps show where a file is held up; and records can be checked later under the RTI Act or by vigilance agencies.\n\n**How PSC asks it:** \"FRIENDS was launched in?\" (2000), \"Where did Akshaya begin?\" (Malappuram), \"What is e-Kranti related to?\" (electronic delivery of services), \"Which ministry runs Digital India?\" (Ministry of Electronics and IT)."
+    },
+    {
+     "heading": "Right to Information: quick revision",
+     "body": "The **Right to Information Act, 2005** (വിവരാവകാശ നിയമം) is covered in full in the LDC Important Laws notes. For the Degree exam, revise these points and connect them to accountability.\n\n| Point | Fact |\n|---|---|\n| Passed / in force | 15 June 2005 / **12 October 2005** |\n| First state with an RTI law | Tamil Nadu (1997); the movement was led by the **MKSS** in Rajasthan |\n| Time to reply | **30 days**; **48 hours** if life or liberty is involved |\n| Fee | ₹10; **free for BPL applicants** |\n| Information becomes free | If the public authority **fails to reply within the time limit** (Section 7(6)) |\n| First appeal | To an officer senior to the PIO, within 30 days |\n| Second appeal | To the Information Commission, within 90 days |\n\n**Central Information Commission (CIC)**\n- Constituted with effect from **12 October 2005**.\n- Its jurisdiction covers **central** public authorities; state public authorities come under the **State Information Commissions** (Kerala's was set up in 2005).\n- The Chief Information Commissioner is appointed by the **President** on the recommendation of a committee of the **Prime Minister** (chair), the **Leader of the Opposition in the Lok Sabha** and a **Union Cabinet Minister nominated by the PM**. The Chief Justice and the Speaker are **not** members.\n- After the **2019 amendment**, the Centre fixes the term (now **3 years**) and salaries.\n\n**Link to accountability:** RTI lets citizens see files and decisions; the Lokpal, Lok Ayukta and Vigilance Commission (below) then act against corruption that such information reveals. The **Second ARC** called RTI the \"master key to good governance\"."
+    },
+    {
+     "heading": "Lokpal and Lokayuktas Act, 2013",
+     "body": "An **Ombudsman** (ഓംബുഡ്സ്മാൻ) is an independent officer who hears complaints from citizens against officials. The idea began in **Sweden in 1809**. In India the term **Lokpal** was coined by **Dr. L.M. Singhvi** in **1963**, and the **First ARC (1966)** recommended a Lokpal at the Centre and **Lokayuktas** (ലോകായുക്ത) in the states.\n\n**Long road to the law**\n- The first Lokpal Bill was introduced in **1968**; it and later bills lapsed.\n- **Anna Hazare**'s anti-corruption movement (2011) forced the issue.\n- The **Lokpal and Lokayuktas Act, 2013** received assent on **1 January 2014** and came into force on **16 January 2014** (observed as Lokpal Foundation Day).\n\n**Structure of the Lokpal**\n\n| Point | Provision |\n|---|---|\n| Members | A **Chairperson** and up to **8 members**; **half** must be judicial members |\n| Reservation | At least half of the members from **SC, ST, OBC, minorities and women** |\n| Chairperson | A former **Chief Justice of India** or **Supreme Court judge**, or an eminent person |\n| Selection committee | **Prime Minister** (chair), **Speaker** of the Lok Sabha, **Leader of the Opposition** in the Lok Sabha, the **Chief Justice of India** (or a judge nominated by the CJI) and an **eminent jurist** nominated by the President |\n| Appointed by | **President** |\n| Term | **5 years or age 70** |\n\n**Jurisdiction:** the **Prime Minister** (with safeguards: no inquiry into international relations, security, public order, atomic energy or space; an inquiry needs a full bench and two-thirds approval, held in camera), Union ministers, MPs, Group A to D central officials, and bodies receiving government funds or large foreign donations. It has an **Inquiry Wing** and a **Prosecution Wing**, and can supervise the CBI in cases it refers.\n\n**States:** Section 63 required every state to set up a **Lokayukta within one year**.\n\n**People**\n- **First Lokpal:** **Justice Pinaki Chandra Ghose**, sworn in on **23 March 2019**.\n- **Present Chairperson:** **Justice A.M. Khanwilkar**, a former Supreme Court judge, since **March 2024** (as of 2026)."
+    },
+    {
+     "heading": "Kerala Lok Ayukta and other ombudsmen",
+     "body": "**Lokayuktas in the states**\n- **Maharashtra** set up the **first Lokayukta in 1971** (Odisha had passed an Act in 1970, but it took effect later).\n- Lokayuktas investigate complaints of **corruption and maladministration** against state ministers and officials.\n\n**Kerala Lok Ayukta** (കേരള ലോകായുക്ത)\n\n| Point | Fact |\n|---|---|\n| Law | **Kerala Lok Ayukta Act, 1999** |\n| Members | One **Lok Ayukta** and two **Upa Lok Ayuktas** |\n| Qualification | Lok Ayukta: a former **Supreme Court judge** or former **Chief Justice of a High Court**; Upa Lok Ayukta: a former High Court judge |\n| Appointed by | **Governor** |\n| Present Lok Ayukta | **Justice N. Anil Kumar**, since **August 2024** (as of 2026); his predecessor was Justice Cyriac Joseph |\n| Upa Lok Ayuktas | Justice Ashok Menon and Justice Shircy V. (since March 2025) |\n\n**Section 14 and the 2022 amendment:** under the original Act, if the Lok Ayukta declared that a public servant should not continue in office, the competent authority **had to accept** it; minister **K.T. Jaleel** resigned in **April 2021** after such a finding. The **Kerala Lok Ayukta (Amendment) Act, 2022**, passed by the Assembly on 30 August 2022 and given the **President's assent on 28 February 2024**, made findings **non-binding** and changed the competent authorities:\n\n| Public servant | Competent authority after 2022 |\n|---|---|\n| Chief Minister | **Legislative Assembly** |\n| Ministers | **Chief Minister** |\n| MLAs | **Speaker** |\n\nThe authority may reject a finding but must give reasons to the Lok Ayukta within 90 days.\n\n**Other ombudsmen**\n- **Ombudsman for Local Self-Government Institutions** (Kerala): hears complaints of corruption and maladministration in panchayats and municipalities; headed by a retired High Court judge.\n- **RBI Integrated Ombudsman Scheme** (**12 November 2021**): one ombudsman for complaints against banks, NBFCs and digital payment firms.\n- **Insurance Ombudsman** (1998) and the **Ombudsman for MGNREGS** works."
+    },
+    {
+     "heading": "Central Vigilance Commission and vigilance bodies",
+     "body": "**Central Vigilance Commission (CVC)** (കേന്ദ്ര വിജിലൻസ് കമ്മീഷൻ)\n\n| Point | Fact |\n|---|---|\n| Set up | **11 February 1964**, by an executive resolution |\n| Recommended by | **Santhanam Committee** on Prevention of Corruption (K. Santhanam, 1962-64) |\n| Statutory status | **CVC Act, 2003** |\n| Members | **Central Vigilance Commissioner** and up to **two Vigilance Commissioners** |\n| Selection committee | **Prime Minister** (chair), **Union Home Minister**, **Leader of the Opposition** in the Lok Sabha |\n| Appointed by | **President** |\n| Term | **4 years or age 65** |\n| Removal | By the President, after a Supreme Court inquiry for misbehaviour (like UPSC members) |\n| First CVC | **Nittoor Srinivasa Rau** (1964) |\n\n**Role:** the apex vigilance body of the Union. It supervises the vigilance work of central ministries, public sector banks and undertakings, oversees the **CBI** in cases under the **Prevention of Corruption Act, 1988**, and advises on disciplinary action. Its advice is not binding. It is also the designated agency for **whistle-blower complaints** (the Whistle Blowers Protection Act was passed in 2014).\n\n**Vigilance Awareness Week** is held every year in the week of **31 October**, Sardar Patel's birth anniversary.\n\n**As of 2026:** **Praveen Kumar Srivastava**'s term as CVC ended on 3 August 2026; Vigilance Commissioner **A.S. Rajeev** took charge as **acting CVC** from that date. The other Vigilance Commissioner is **Praveen Vashista** (sworn in 16 January 2026). Check the latest before the exam.\n\n**Common traps**\n- The CVC, NHRC, Lokpal and CBI are **not** constitutional bodies. The CVC and Lokpal are statutory; the CBI (1963, on the Santhanam Committee's advice) works under the Delhi Special Police Establishment Act, 1946.\n- **Kerala:** the **Vigilance and Anti-Corruption Bureau (VACB)**, headquartered in Thiruvananthapuram, investigates corruption by state public servants; complaints can also go to the Kerala Lok Ayukta.\n\n**Memory hook:** \"Santhanam's sixty-four twins\": the **CVC** and the **CBI** both came from the Santhanam Committee in 1963-64."
+    }
+   ],
+   "keyPoints": [
+    "E-governance models: G2C, G2B, G2G, G2E; NeGP approved May 2006 with 27 Mission Mode Projects.",
+    "e-Kranti (2015) is NeGP 2.0: electronic delivery of services; Digital India launched 1 July 2015.",
+    "e-Office is an NIC-developed Mission Mode Project for paperless offices.",
+    "Kerala: FRIENDS 2000; Akshaya 18 November 2002, Malappuram; first digital state 2016.",
+    "CIC selection: PM, Leader of Opposition in Lok Sabha, Cabinet Minister nominated by PM.",
+    "Ombudsman began in Sweden (1809); 'Lokpal' coined by L.M. Singhvi (1963); first Lokayukta Maharashtra (1971).",
+    "Lokpal Act in force 16 January 2014; Chairperson + up to 8 members, half judicial; term 5 years or 70.",
+    "First Lokpal: Justice Pinaki Chandra Ghose (23 March 2019); Chairperson since March 2024: Justice A.M. Khanwilkar.",
+    "Kerala Lok Ayukta Act 1999; Lok Ayukta Justice N. Anil Kumar since August 2024 (as of 2026).",
+    "Kerala Lok Ayukta (Amendment) Act 2022: President's assent 28 February 2024; findings now non-binding.",
+    "CVC: 1964, Santhanam Committee; statutory by CVC Act 2003; CVC + 2 VCs; 4 years or 65.",
+    "CVC selection: PM, Home Minister, Leader of Opposition; A.S. Rajeev acting CVC from 3 August 2026."
+   ],
+   "references": [
+    {
+     "title": "Kerala Lok Ayukta – official site",
+     "url": "https://www.lokayuktakerala.gov.in/"
+    },
+    {
+     "title": "Wikipedia – Central Vigilance Commission",
+     "url": "https://en.wikipedia.org/wiki/Central_Vigilance_Commission"
+    },
+    {
+     "title": "PRS India – Lokpal Act",
+     "url": "https://prsindia.org/articles-by-prs-team/lokpal-act"
+    },
+    {
+     "title": "Onmanorama – Lok Ayukta amendment: President's nod explained",
+     "url": "https://www.onmanorama.com/news/kerala/2024/02/29/lok-ayukta-amendment-president-nod-explained.amp.html"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'ഡിജിറ്റൽ ഇന്ത്യ' പദ്ധതി ആരംഭിച്ചത് എന്ന്?\n\n*When was the Digital India programme launched?*",
+     "options": [
+      "2014 ഓഗസ്റ്റ് 15 (15 August 2014)",
+      "2015 ജൂലൈ 1 (1 July 2015)",
+      "2016 ജനുവരി 26 (26 January 2016)",
+      "2006 മേയ് 18 (18 May 2006)"
+     ],
+     "answer": "B",
+     "explanation": "Digital India (ഡിജിറ്റൽ ഇന്ത്യ) was launched on 1 July 2015 with nine pillars, including e-Governance and e-Kranti. 18 May 2006 is the date the National e-Governance Plan was approved."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ഇ-ഗവേണൻസ് പദ്ധതി (NeGP) അംഗീകരിച്ച വർഷം?\n\n*In which year was the National e-Governance Plan (NeGP) approved?*",
+     "options": [
+      "2000",
+      "2002",
+      "2006",
+      "2015"
+     ],
+     "answer": "C",
+     "explanation": "The National e-Governance Plan (ദേശീയ ഇ-ഗവേണൻസ് പദ്ധതി) was approved in May 2006 with 27 Mission Mode Projects and Common Service Centres. Its 2015 successor, e-Kranti, is called NeGP 2.0."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇ-ഗവേണൻസിൽ 'G2C' എന്നത് സൂചിപ്പിക്കുന്നത്?\n\n*In e-governance, what does 'G2C' stand for?*",
+     "options": [
+      "ഗവൺമെന്റ് ടു സിറ്റിസൺ (Government to Citizen)",
+      "ഗവൺമെന്റ് ടു കമ്പനി (Government to Company)",
+      "ഗവൺമെന്റ് ടു കൗൺസിൽ (Government to Council)",
+      "ഗവൺമെന്റ് ടു കോടതി (Government to Court)"
+     ],
+     "answer": "A",
+     "explanation": "G2C means Government to Citizen (സർക്കാരിൽ നിന്ന് പൗരനിലേക്ക്): services such as online certificates and bill payment. The other models are G2B (business), G2G (between governments or departments) and G2E (employees)."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക്പാൽ ആൻഡ് ലോകായുക്ത നിയമം, 2013 പ്രാബല്യത്തിൽ വന്നത് എന്ന്?\n\n*When did the Lokpal and Lokayuktas Act, 2013 come into force?*",
+     "options": [
+      "2013 ഡിസംബർ 18 (18 December 2013)",
+      "2019 മാർച്ച് 23 (23 March 2019)",
+      "2014 ജനുവരി 1 (1 January 2014)",
+      "2014 ജനുവരി 16 (16 January 2014)"
+     ],
+     "answer": "D",
+     "explanation": "The Act got the President's assent on 1 January 2014 and came into force on 16 January 2014, now observed as Lokpal (ലോക്പാൽ) Foundation Day. 23 March 2019 is when the first Lokpal, Justice P.C. Ghose, was sworn in."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക്പാൽ തിരഞ്ഞെടുപ്പ് സമിതിയിൽ ഉൾപ്പെടാത്തത് ആര്?\n\n*Who is NOT a member of the Lokpal selection committee?*",
+     "options": [
+      "പ്രധാനമന്ത്രി (Prime Minister)",
+      "കേന്ദ്ര ആഭ്യന്തര മന്ത്രി (Union Home Minister)",
+      "ലോക്‌സഭാ സ്പീക്കർ (Speaker of the Lok Sabha)",
+      "ചീഫ് ജസ്റ്റിസ് ഓഫ് ഇന്ത്യ (Chief Justice of India)"
+     ],
+     "answer": "B",
+     "explanation": "The Lokpal selection committee has the PM, the Lok Sabha Speaker, the Leader of the Opposition, the CJI (or a nominated judge) and an eminent jurist. The Home Minister sits on the CVC selection committee instead, a favourite PSC trap."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക്പാലിൽ ചെയർപേഴ്സണെ കൂടാതെ പരമാവധി എത്ര അംഗങ്ങൾ ഉണ്ടാകാം?\n\n*Apart from the Chairperson, how many members at most can the Lokpal have?*",
+     "options": [
+      "8",
+      "6",
+      "10",
+      "4"
+     ],
+     "answer": "A",
+     "explanation": "The Lokpal has a Chairperson and up to 8 members, half of whom must be judicial members. At least half of the members must come from SC, ST, OBC, minority communities and women."
+    },
+    {
+     "type": "mcq",
+     "q": "'ലോക്പാൽ' എന്ന പദം ആദ്യമായി ഉപയോഗിച്ചത് ആര്?\n\n*Who first used the term 'Lokpal'?*",
+     "options": [
+      "അണ്ണാ ഹസാരെ (Anna Hazare)",
+      "മൊറാർജി ദേശായി (Morarji Desai)",
+      "ഡോ. എൽ.എം. സിങ്‌വി (Dr. L.M. Singhvi)",
+      "ശാന്തി ഭൂഷൺ (Shanti Bhushan)"
+     ],
+     "answer": "C",
+     "explanation": "Dr. L.M. Singhvi coined 'Lokpal' (ലോക്പാൽ) in 1963. The First Administrative Reforms Commission under Morarji Desai recommended it in 1966, and Anna Hazare's 2011 movement pushed the 2013 Act through."
+    },
+    {
+     "type": "mcq",
+     "q": "ഓംബുഡ്സ്മാൻ സമ്പ്രദായം ആദ്യമായി നിലവിൽ വന്ന രാജ്യം?\n\n*In which country did the Ombudsman system first begin?*",
+     "options": [
+      "ബ്രിട്ടൻ (Britain)",
+      "ഡെന്മാർക്ക് (Denmark)",
+      "ന്യൂസിലൻഡ് (New Zealand)",
+      "സ്വീഡൻ (Sweden)"
+     ],
+     "answer": "D",
+     "explanation": "Sweden created the first Ombudsman (ഓംബുഡ്സ്മാൻ) in 1809 to hear citizens' complaints against officials. Lokpal and Lokayukta are India's versions of this idea."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ആദ്യമായി ലോകായുക്ത സ്ഥാപിച്ച സംസ്ഥാനം?\n\n*Which was the first state in India to set up a Lokayukta?*",
+     "options": [
+      "മഹാരാഷ്ട്ര (Maharashtra)",
+      "കേരളം (Kerala)",
+      "കർണാടക (Karnataka)",
+      "രാജസ്ഥാൻ (Rajasthan)"
+     ],
+     "answer": "A",
+     "explanation": "Maharashtra set up the first Lokayukta (ലോകായുക്ത) in 1971. Odisha passed a law in 1970, but it came into effect later; Kerala's Lok Ayukta Act came in 1999."
+    },
+    {
+     "type": "mcq",
+     "q": "2022-ലെ ഭേദഗതിക്കുശേഷം മുഖ്യമന്ത്രിക്കെതിരായ കേരള ലോകായുക്തയുടെ കണ്ടെത്തലുകളിൽ തീരുമാനമെടുക്കുന്ന അധികാരി ആര്?\n\n*After the 2022 amendment, which authority decides on the Kerala Lok Ayukta's findings against the Chief Minister?*",
+     "options": [
+      "ഗവർണർ (Governor)",
+      "നിയമസഭ (Legislative Assembly)",
+      "സ്പീക്കർ (Speaker)",
+      "ഹൈക്കോടതി (High Court)"
+     ],
+     "answer": "B",
+     "explanation": "The Kerala Lok Ayukta (Amendment) Act, 2022, which got the President's assent on 28 February 2024, removed the Governor as competent authority. The Legislative Assembly now decides for the CM, the CM for ministers and the Speaker for MLAs, and findings are no longer binding."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര വിജിലൻസ് കമ്മീഷൻ രൂപീകരിക്കാൻ ശുപാർശ ചെയ്ത സമിതി?\n\n*Which committee recommended setting up the Central Vigilance Commission?*",
+     "options": [
+      "സർക്കാരിയ കമ്മീഷൻ (Sarkaria Commission)",
+      "ബൽവന്ത് റായ് മേത്ത കമ്മിറ്റി (Balwant Rai Mehta Committee)",
+      "സന്താനം കമ്മിറ്റി (Santhanam Committee)",
+      "കോത്താരി കമ്മീഷൻ (Kothari Commission)"
+     ],
+     "answer": "C",
+     "explanation": "The Santhanam Committee on Prevention of Corruption recommended the Central Vigilance Commission (കേന്ദ്ര വിജിലൻസ് കമ്മീഷൻ), set up in February 1964; the CBI (1963) also came from its advice. The CVC became statutory under the CVC Act, 2003."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ഓഗസ്റ്റ് മുതൽ ആക്ടിംഗ് സെൻട്രൽ വിജിലൻസ് കമ്മീഷണറായി ചുമതലയേറ്റത് ആര്?\n\n*Who took charge as acting Central Vigilance Commissioner from August 2026?*",
+     "options": [
+      "പ്രവീൺ വസിഷ്ഠ (Praveen Vashista)",
+      "പ്രവീൺ കുമാർ ശ്രീവാസ്തവ (Praveen Kumar Srivastava)",
+      "സഞ്ജയ് കോത്താരി (Sanjay Kothari)",
+      "എ.എസ്. രാജീവ് (A.S. Rajeev)"
+     ],
+     "answer": "D",
+     "explanation": "When Praveen Kumar Srivastava's term as CVC ended on 3 August 2026, Vigilance Commissioner A.S. Rajeev, a former Bank of Maharashtra chief, was authorised to act as CVC until a regular appointment. This can change, so check before the exam."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ലോക്പാലിന്റെ ആദ്യ ചെയർപേഴ്സൺ ആര്?\n\n*Who was the first Chairperson of the Lokpal?*",
+     "options": [
+      "ജസ്റ്റിസ് പിനാകി ചന്ദ്ര ഘോഷ് (Justice Pinaki Chandra Ghose)",
+      "ജസ്റ്റിസ് പ്രദീപ് കുമാർ മൊഹന്തി (Justice Pradip Kumar Mohanty)",
+      "ഡോ. ഇന്ദ്രജിത് പ്രസാദ് ഗൗതം (Dr. Indrajeet Prasad Gautam)",
+      "ജസ്റ്റിസ് അഭിലാഷ കുമാരി (Justice Abhilasha Kumari)"
+     ],
+     "answer": "A",
+     "explanation": "Former Supreme Court judge Pinaki Chandra Ghose became India's first Lokpal (ലോക്പാൽ) on 23 March 2019. The other three options were among the first members of the Lokpal; Justice A.M. Khanwilkar has been Chairperson since March 2024.",
+     "year": 2021,
+     "paper": "Degree Level Common Preliminary Exam 2021, Q.P. 096/21-M (30-10-2021), Q29; provisional key",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2021-11/cpe_degree__malayalam__qp.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരാവകാശ നിയമം 2005 പ്രകാരം അപേക്ഷകന് സൗജന്യമായി വിവരം ലഭിക്കുന്നത് ഏതെല്ലാം സാഹചര്യങ്ങളിൽ?\ni. അപേക്ഷകൻ ദാരിദ്ര്യരേഖയ്ക്ക് താഴെയുള്ള (BPL) വിഭാഗത്തിൽപ്പെട്ടയാളാണെങ്കിൽ\nii. അപേക്ഷ ലഭിച്ച് 30 ദിവസത്തിനകം പൊതു അധികാരി വിവരം നൽകിയില്ലെങ്കിൽ\niii. അപേക്ഷ ലഭിച്ച് 45 ദിവസത്തിനകം പൊതു അധികാരി വിവരം നൽകിയില്ലെങ്കിൽ\niv. പൊതു അധികാരി തെറ്റായ വിവരം നൽകിയാൽ\n\n*Under the RTI Act, 2005, in which cases does an applicant get information free of cost? i. The applicant is from the BPL category; ii. the public authority does not supply information within 30 days; iii. it does not supply information within 45 days; iv. it gives wrong information.*",
+     "options": [
+      "i, ii എന്നിവ മാത്രം (i and ii only)",
+      "i, iii എന്നിവ മാത്രം (i and iii only)",
+      "i മാത്രം (i only)",
+      "iv മാത്രം (iv only)"
+     ],
+     "answer": "A",
+     "explanation": "BPL applicants pay no fee, and under Section 7(6) information must be given free if the public authority misses the 30-day time limit. Wrong information is a ground for appeal and penalty, not for free supply. See the LDC notes on the RTI Act (വിവരാവകാശ നിയമം) for details.",
+     "year": 2021,
+     "paper": "Degree Level Common Preliminary Exam 2021, Q.P. 075/21-M (13-11-2021), Q28; provisional key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-11/075_21_m__set_a_.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ഇ-ഗവേണൻസ് പദ്ധതിയുടെ (NeGP) ലക്ഷ്യങ്ങളിൽ ശരിയായവ ഏതെല്ലാം?\n(i) പൊതുസേവനങ്ങൾ പൗരന്മാരുടെ അടുത്തെത്തിക്കുക\n(ii) കാര്യക്ഷമതയും സുതാര്യതയും ഉറപ്പാക്കുക\n(iii) സേവനങ്ങൾ സൗജന്യമായി ലഭ്യമാക്കുക\n\n*Which of the following are correct objectives in the vision of the National e-Governance Plan (NeGP)? (i) Bring public services closer to citizens (ii) Ensure efficiency and transparency (iii) Provide services free of cost*",
+     "options": [
+      "(i) മാത്രം (Only (i))",
+      "(i), (ii) മാത്രം (Only (i) and (ii))",
+      "(i), (iii) മാത്രം (Only (i) and (iii))",
+      "(ii), (iii) മാത്രം (Only (ii) and (iii))"
+     ],
+     "answer": "B",
+     "explanation": "The NeGP (ദേശീയ ഇ-ഗവേണൻസ് പദ്ധതി) vision is to make services accessible to the common man in his locality and ensure efficiency, transparency and reliability at affordable costs. Services are meant to be affordable, not free, so (iii) is wrong.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage I, Q.P. 038/2024-M (11-05-2024), Q22; final key",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/038-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'ഇ-ക്രാന്തി' (eKranti) എന്ന പദം ഏതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?\n\n*The term 'eKranti' is related to:*",
+     "options": [
+      "ഇലക്ട്രോണിക് വ്യവസായത്തിന്റെ ഓട്ടോമേഷൻ (Automation of the electronic industry)",
+      "സേവനങ്ങളുടെ ഇലക്ട്രോണിക് വിതരണം (Electronic delivery of services)",
+      "ഡിജിറ്റൽ ബ്രോഡ്ബാൻഡ് ലഭ്യത (Digital broadband access)",
+      "സൗരോർജ്ജ വൈദ്യുത പദ്ധതി (Solar electric project)"
+     ],
+     "answer": "B",
+     "explanation": "e-Kranti, approved in 2015 and known as NeGP 2.0, aims at the electronic delivery of services (സേവനങ്ങളുടെ ഇലക്ട്രോണിക് വിതരണം). It is one of the nine pillars of Digital India; broadband access is a separate pillar.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (25-05-2024), Q26; final key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മുഖ്യ വിവരാവകാശ കമ്മീഷണറെ തിരഞ്ഞെടുക്കുന്ന സമിതിയിലെ അംഗം ആര്?\n\n*Who is a member of the selection committee for India's Chief Information Commissioner?*",
+     "options": [
+      "ലോക്‌സഭാ സ്പീക്കർ (Speaker of Lok Sabha)",
+      "ഉപരാഷ്ട്രപതി (Vice President of India)",
+      "ലോക്‌സഭയിലെ പ്രതിപക്ഷ നേതാവ് (Leader of Opposition in Lok Sabha)",
+      "ചീഫ് ജസ്റ്റിസ് ഓഫ് ഇന്ത്യ (Chief Justice of India)"
+     ],
+     "answer": "C",
+     "explanation": "Under Section 12(3) of the RTI Act, the committee is the Prime Minister, the Leader of the Opposition in the Lok Sabha and a Union Cabinet Minister nominated by the PM; the President then appoints the Chief Information Commissioner (മുഖ്യ വിവരാവകാശ കമ്മീഷണർ). The Speaker and CJI sit on the Lokpal committee, not this one.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (25-05-2024), Q27; final key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    }
+   ]
+  },
+  {
+   "id": "civ-government-elections",
+   "title": "Branches of Government, Elections and Political Parties",
+   "summary": "The legislature, executive and judiciary and how India balances them, the Election Commission and electoral law, EVM, VVPAT, NOTA and the Model Code of Conduct, the anti-defection law, and how parties are recognised as national or state parties (as of 2026). PSC asks first uses, amendment numbers, committees and Kerala firsts.",
+   "syllabusPoints": [
+    "Civics: The three branches of government (legislature, executive, judiciary)",
+    "Civics: Elections and political parties"
+   ],
+   "sections": [
+    {
+     "heading": "Three branches of government and separation of powers",
+     "body": "Every government works through three organs:\n\n| Branch | Malayalam | Main work | Union | Kerala |\n|---|---|---|---|---|\n| **Legislature** | നിയമനിർമ്മാണ സഭ | Makes laws, passes the budget, controls the executive | **Parliament** (President, Lok Sabha, Rajya Sabha; Art. 79) | **Legislative Assembly** (unicameral, 140 elected members) |\n| **Executive** | കാര്യനിർവഹണ വിഭാഗം | Carries out laws and runs the administration | President (Art. 53), PM and Council of Ministers (Art. 74), civil services | Governor, Chief Minister and Council of Ministers |\n| **Judiciary** | നീതിന്യായ വിഭാഗം | Interprets laws, settles disputes, protects rights | **Supreme Court** (Art. 124) | **High Court of Kerala**, Ernakulam |\n\n**Separation of powers** (അധികാര വിഭജനം)\n- Put forward by the French thinker **Montesquieu** in ***The Spirit of the Laws* (1748)**.\n- The idea: (i) the **same person should not be part of more than one branch**; (ii) **one branch should not control or interfere with the work of another**; (iii) **one branch should not do the work of another**. Concentrating powers in one hand leads to tyranny.\n- The **USA** follows it strictly (presidential system). **India** follows it only in a **functional** sense: in a parliamentary system the ministers are members of the legislature and answerable to it.\n\n**Separation and balance in India**\n- **Article 50** (a Directive Principle) asks the state to **separate the judiciary from the executive**.\n- **Articles 121 and 211**: the legislature cannot discuss the conduct of a judge except on a removal motion; **Articles 122 and 212**: courts cannot question the validity of proceedings in the legislature.\n- **Checks and balances**: the judiciary can strike down laws through **judicial review** (Articles 13, 32, 226); Parliament can **impeach the President** (Art. 61) and **remove judges** (Art. 124(4)); the Lok Sabha can remove a government by a **no-confidence motion**; the President can issue **ordinances** (Art. 123) when Parliament is not in session.\n- In **Kesavananda Bharati (1973)** and **Indira Gandhi v. Raj Narain (1975)**, the Supreme Court treated separation of powers as part of the **basic structure** of the Constitution."
+    },
+    {
+     "heading": "Election Commission and electoral law",
+     "body": "**Constitutional provisions (Part XV, Articles 324-329)**\n\n| Article | Provision |\n|---|---|\n| **324** | **Election Commission**: superintendence, direction and control of elections to Parliament, state legislatures and the offices of President and Vice-President |\n| 325 | One general electoral roll; no one excluded on grounds of religion, race, caste or sex |\n| **326** | Elections on the basis of **adult suffrage** |\n| 327-328 | Parliament and state legislatures can make election laws |\n| 329 | Bar on courts interfering in electoral matters, except through election petitions |\n\n**Key laws:** the **Representation of the People Act, 1950** (electoral rolls, seat allocation) and **1951** (conduct of elections, disqualifications, election offences); the **Election Symbols (Reservation and Allotment) Order, 1968** (symbols and party recognition).\n\n**Election Commission of India** (തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ)\n- Set up on **25 January 1950**; this day is **National Voters' Day** (since 2011).\n- Multi-member since **1993**: one **Chief Election Commissioner** and **two Election Commissioners**, with equal votes.\n- Under the **CEC and Other ECs (Appointment, Conditions of Service and Term of Office) Act, 2023**, they are appointed by the **President** on the recommendation of a committee of the **Prime Minister**, the **Leader of the Opposition** in the Lok Sabha and a **Union Cabinet Minister nominated by the PM**; the CJI is no longer on the panel. Term: **6 years or age 65**.\n- The **CEC** can be removed only like a Supreme Court judge; an EC can be removed on the CEC's recommendation.\n- **Powers:** prepares electoral rolls, fixes the **election schedule**, recognises parties and allots **symbols**, sets **limits on campaign expenditure**, enforces the Model Code of Conduct. It **cannot decide how many parties may contest** an election.\n\n**People**\n- First CEC: **Sukumar Sen** (first general election 1951-52).\n- **T.N. Seshan** (10th CEC, 1990-96), born at **Thirunellai, Palakkad**, introduced **Electors Photo Identity Cards (EPIC)** in 1993 and strictly enforced the Model Code.\n- **As of 2026:** CEC **Gyanesh Kumar** (since **19 February 2025**), with Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi.\n\n**Local bodies** are elected under the **State Election Commission** (Art. 243K), not the ECI. Kerala's **Chief Electoral Officer** works under the ECI for Assembly and Lok Sabha polls."
+    },
+    {
+     "heading": "EVM, VVPAT, NOTA, Model Code and other reforms",
+     "body": "**Electronic Voting Machine (EVM)** (ഇലക്ട്രോണിക് വോട്ടിംഗ് മെഷീൻ)\n- Made by **Bharat Electronics Ltd (BEL)**, Bengaluru, and **Electronics Corporation of India Ltd (ECIL)**, Hyderabad. It has a **Control Unit** and a **Ballot Unit**.\n- **First used in 1982** in the **Paravur (North Paravur) Assembly constituency, Ernakulam, Kerala**, in 50 polling stations. The Supreme Court set that result aside because the law did not yet allow EVMs; Parliament amended the RP Act in **1989** (Section 61A).\n- Used in **all constituencies** from the **2004 Lok Sabha election**.\n\n**VVPAT** (Voter Verifiable Paper Audit Trail): prints a slip showing the symbol voted for, visible for about seven seconds. **First used** in the **Noksen** Assembly by-election, **Nagaland**, in **September 2013**; used with every EVM in the **2019 Lok Sabha election**.\n\n**NOTA** (None of the Above; നോട്ട)\n- Introduced after the Supreme Court's judgment in **PUCL v. Union of India** on **27 September 2013**, upholding the right to reject.\n- First used in the **2013 Assembly elections** (Chhattisgarh, Mizoram, Rajasthan, Madhya Pradesh, Delhi). Its symbol (a ballot paper with a cross) was designed by **NID, Ahmedabad**.\n- NOTA votes **do not affect the result**: the candidate with the most votes wins even if NOTA gets more.\n\n**Model Code of Conduct** (മാതൃകാ പെരുമാറ്റച്ചട്ടം)\n- A set of guidelines for parties and candidates, **first introduced in Kerala** for the **1960 Assembly election**.\n- Comes into force when the ECI **announces the election schedule**; it has **no statutory backing** but is enforced by the ECI.\n\n**Other reforms and tools**\n\n| Reform | Fact |\n|---|---|\n| **61st Amendment (1988)** | Voting age lowered from **21 to 18** (in force 1989) |\n| **EPIC** (1993) / **e-EPIC** | e-EPIC, a downloadable PDF version, launched on **25 January 2021** |\n| **cVIGIL** app | Citizens report Model Code violations with photos or videos |\n| **SVEEP** | Systematic Voters' Education and Electoral Participation programme |\n| **Electoral bonds** (2018) | Sold only through the **State Bank of India**; struck down by the Supreme Court on **15 February 2024** |\n| Dinesh Goswami Committee (1990) | Recommendations on electoral reforms |"
+    },
+    {
+     "heading": "Anti-defection law (Tenth Schedule)",
+     "body": "**Defection** means a legislator leaving the party on whose ticket they were elected, often for office or money. The phrase **\"Aaya Ram, Gaya Ram\"** comes from **Gaya Lal**, a Haryana MLA who changed parties several times in a single day in **1967**.\n\n**The law** (കൂറുമാറ്റ നിരോധന നിയമം)\n- Added by the **52nd Amendment (1985)**, under Prime Minister **Rajiv Gandhi**, as the **Tenth Schedule** of the Constitution.\n- Applies to members of **Parliament and state legislatures**.\n\n**Grounds for disqualification**\n\n| Member | Disqualified if |\n|---|---|\n| Elected on a party ticket | **Voluntarily gives up** party membership, or **votes or abstains** against the party whip without permission (unless the party condones it within **15 days**) |\n| Independent member | **Joins any political party** after the election |\n| Nominated member | Joins a party **after six months** from taking the seat |\n\n**Exception: merger.** No disqualification if **two-thirds** of the legislature party agree to merge with another party.\n\n**91st Amendment (2003)**\n- Deleted the old exception for a **split** by **one-third** of a legislature party.\n- Limited the size of the Council of Ministers to **15%** of the strength of the Lok Sabha or Assembly (minimum 12 in a state).\n- A disqualified defector cannot hold a ministerial or remunerative political post until re-elected.\n\n**Who decides:** the **Speaker** or **Chairman** of the House. In **Kihoto Hollohan v. Zachillhu (1992)** the Supreme Court upheld the law but held that the presiding officer's decision is open to **judicial review**.\n\n**Criticism:** it curbs a legislator's freedom to vote by conscience, the Speaker may delay decisions, and there is no time limit in the Constitution for deciding petitions.\n\n**Memory hook:** \"**52 brought it, 91 tightened it.**\" The 52nd Amendment (1985) created the law; the 91st (2003) removed the split loophole."
+    },
+    {
+     "heading": "Political parties and their recognition",
+     "body": "A **political party** (രാഷ്ട്രീയ പാർട്ടി) is an organised group that seeks to win elections and form a government on a programme. **Functions:** contesting elections, forming governments or acting as the opposition, shaping public opinion, **political socialisation and participation**, **integration** of diverse groups, recruiting leaders and **exercising political power**. India has a **multi-party system**.\n\n**Registration and recognition**\n- Parties **register** with the ECI under **Section 29A of the RP Act, 1951**. Recognition as a national or state party is given under the **Election Symbols Order, 1968** and brings a **reserved symbol**, free broadcast time and other benefits.\n- Since 2016, recognition is reviewed after **two consecutive elections**, not after every election.\n\n**Criteria for a national party** (any one)\n1. **6% of valid votes** in **four or more states** in a Lok Sabha or Assembly election, plus **four Lok Sabha seats**; or\n2. **2% of Lok Sabha seats** from at least **three states**; or\n3. Recognition as a **state party in four or more states**.\n\n**Criteria for a state party** (any one): 6% of votes and 2 Assembly seats; or 6% of votes and 1 Lok Sabha seat; or 3% of Assembly seats (at least 3); or 1 Lok Sabha seat for every 25 from the state; or 8% of the total valid votes.\n\n**National parties (6, as of 2026)**\n\n| Party | Symbol |\n|---|---|\n| **Bharatiya Janata Party** (BJP) | Lotus |\n| **Indian National Congress** (INC) | Hand |\n| **Communist Party of India (Marxist)** | Hammer, sickle and star |\n| **Bahujan Samaj Party** (BSP) | Elephant |\n| **Aam Aadmi Party** (AAP) | Broom (national status 10 April 2023) |\n| **National People's Party** (NPP) | Book (2019; **first party from the North-East** to become national) |\n\nIn **April 2023** the **CPI**, **NCP** and **Trinamool Congress** lost national party status. The CPI remains a recognised **state party in Kerala**. Other recognised state parties in Kerala include the **Indian Union Muslim League** (ladder) and **Kerala Congress (M)** (two leaves). The ECI listed **60 state parties** in March 2024; a few, such as Tamilaga Vettri Kazhagam (2026), have been added since."
+    }
+   ],
+   "keyPoints": [
+    "Montesquieu, The Spirit of the Laws (1748): separation of powers; India follows it functionally; Article 50 separates judiciary from executive.",
+    "Election Commission: Article 324; set up 25 January 1950 (National Voters' Day); multi-member since 1993.",
+    "CEC Act 2023: selection by PM, Leader of Opposition and a Cabinet Minister; term 6 years or 65.",
+    "CEC since 19 February 2025: Gyanesh Kumar (as of 2026); first CEC Sukumar Sen; T.N. Seshan (Palakkad) introduced EPIC in 1993.",
+    "EVM first used in 1982 at Paravur, Ernakulam (Kerala); in all constituencies from 2004.",
+    "VVPAT first used at Noksen, Nagaland (2013); NOTA after PUCL judgment of 27 September 2013.",
+    "Model Code of Conduct first introduced in Kerala's 1960 Assembly election.",
+    "61st Amendment (1988): voting age 21 to 18.",
+    "Anti-defection: 52nd Amendment 1985, Tenth Schedule; 91st Amendment 2003 removed split exception; merger needs two-thirds.",
+    "Kihoto Hollohan (1992): Speaker's decision on defection is subject to judicial review.",
+    "6 national parties (as of 2026): BJP, INC, CPI(M), BSP, AAP, NPP; CPI, NCP and TMC lost status in April 2023.",
+    "NPP (2019) was the first party from the North-East to become a national party."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – List of political parties in India",
+     "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_India"
+    },
+    {
+     "title": "Vajiram & Ravi – National Party in India 2026",
+     "url": "https://vajiramandravi.com/current-affairs/national-party-in-india/"
+    },
+    {
+     "title": "Kerala PSC – Degree Level Common Preliminary 2021 question paper (096/21)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2021-11/cpe_degree__malayalam__qp.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'ദ സ്പിരിറ്റ് ഓഫ് ലോസ്' എന്ന ഗ്രന്ഥത്തിലൂടെ അധികാര വിഭജന സിദ്ധാന്തം അവതരിപ്പിച്ചത് ആര്?\n\n*Who put forward the theory of separation of powers in 'The Spirit of the Laws'?*",
+     "options": [
+      "റൂസോ (Rousseau)",
+      "ജോൺ ലോക്ക് (John Locke)",
+      "മോണ്ടെസ്ക്യൂ (Montesquieu)",
+      "തോമസ് ഹോബ്സ് (Thomas Hobbes)"
+     ],
+     "answer": "C",
+     "explanation": "The French thinker Montesquieu explained the separation of powers (അധികാര വിഭജനം) in The Spirit of the Laws (1748). Rousseau wrote The Social Contract and Hobbes wrote Leviathan."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ വോട്ടിംഗ് പ്രായം 21-ൽ നിന്ന് 18 ആയി കുറച്ച ഭരണഘടനാ ഭേദഗതി?\n\n*Which Constitutional Amendment lowered the voting age in India from 21 to 18?*",
+     "options": [
+      "61-ാം ഭേദഗതി (61st Amendment)",
+      "52-ാം ഭേദഗതി (52nd Amendment)",
+      "73-ാം ഭേദഗതി (73rd Amendment)",
+      "42-ാം ഭേദഗതി (42nd Amendment)"
+     ],
+     "answer": "A",
+     "explanation": "The 61st Amendment (1988), in force from 1989, changed Article 326 so that citizens aged 18 can vote. The 52nd Amendment brought the anti-defection law (കൂറുമാറ്റ നിരോധന നിയമം)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ആദ്യമായി ഇലക്ട്രോണിക് വോട്ടിംഗ് മെഷീൻ ഉപയോഗിച്ച നിയമസഭാ മണ്ഡലം?\n\n*In which Assembly constituency was an Electronic Voting Machine first used in India?*",
+     "options": [
+      "നേമം (Nemom)",
+      "പറവൂർ (Paravur)",
+      "തൃശൂർ (Thrissur)",
+      "നോക്സെൻ (Noksen)"
+     ],
+     "answer": "B",
+     "explanation": "EVMs (ഇലക്ട്രോണിക് വോട്ടിംഗ് മെഷീൻ) were first used in 1982 in 50 polling stations of the Paravur (North Paravur) constituency in Ernakulam, Kerala. Noksen in Nagaland is where VVPAT was first used, in 2013."
+    },
+    {
+     "type": "mcq",
+     "q": "വി.വി.പാറ്റ് (VVPAT) ആദ്യമായി ഉപയോഗിച്ചത് ഏത് സംസ്ഥാനത്തെ ഉപതിരഞ്ഞെടുപ്പിലാണ്?\n\n*In which state's by-election was VVPAT first used?*",
+     "options": [
+      "കേരളം (Kerala)",
+      "ഗോവ (Goa)",
+      "മിസോറാം (Mizoram)",
+      "നാഗാലാൻഡ് (Nagaland)"
+     ],
+     "answer": "D",
+     "explanation": "The Voter Verifiable Paper Audit Trail was first used in the Noksen Assembly by-election in Nagaland in September 2013. By the 2019 Lok Sabha election, every EVM had a VVPAT attached."
+    },
+    {
+     "type": "mcq",
+     "q": "ഏത് വർഷത്തെ സുപ്രീംകോടതി വിധിയെ തുടർന്നാണ് വോട്ടിംഗ് യന്ത്രത്തിൽ 'നോട്ട' (NOTA) ഉൾപ്പെടുത്തിയത്?\n\n*Following a Supreme Court judgment of which year was 'NOTA' added to voting machines?*",
+     "options": [
+      "2009",
+      "2011",
+      "2013",
+      "2015"
+     ],
+     "answer": "C",
+     "explanation": "In PUCL v. Union of India (27 September 2013), the Supreme Court directed a 'None of the Above' (നോട്ട) option, first used in five Assembly elections later that year. Its symbol, a ballot paper with a cross, came in 2015."
+    },
+    {
+     "type": "mcq",
+     "q": "മാതൃകാ പെരുമാറ്റച്ചട്ടം ആദ്യമായി നിലവിൽ വന്നത് ഏത് സംസ്ഥാനത്തെ നിയമസഭാ തിരഞ്ഞെടുപ്പിലാണ്?\n\n*In which state's Assembly election was the Model Code of Conduct first introduced?*",
+     "options": [
+      "കേരളം (Kerala)",
+      "തമിഴ്നാട് (Tamil Nadu)",
+      "പശ്ചിമ ബംഗാൾ (West Bengal)",
+      "മഹാരാഷ്ട്ര (Maharashtra)"
+     ],
+     "answer": "A",
+     "explanation": "The Model Code of Conduct (മാതൃകാ പെരുമാറ്റച്ചട്ടം) began with Kerala's 1960 Assembly election, when parties agreed on a set of dos and don'ts. It has no statutory backing but comes into force once the ECI announces the schedule."
+    },
+    {
+     "type": "mcq",
+     "q": "കൂറുമാറ്റ നിരോധന നിയമം ഭരണഘടനയുടെ പത്താം പട്ടികയിൽ കൂട്ടിച്ചേർത്ത ഭേദഗതി?\n\n*Which Amendment added the anti-defection law as the Tenth Schedule of the Constitution?*",
+     "options": [
+      "42-ാം ഭേദഗതി (42nd Amendment)",
+      "44-ാം ഭേദഗതി (44th Amendment)",
+      "91-ാം ഭേദഗതി (91st Amendment)",
+      "52-ാം ഭേദഗതി (52nd Amendment)"
+     ],
+     "answer": "D",
+     "explanation": "The 52nd Amendment (1985), passed under Rajiv Gandhi, created the Tenth Schedule (പത്താം പട്ടിക). The 91st Amendment (2003) later tightened it by removing the one-third split exception."
+    },
+    {
+     "type": "mcq",
+     "q": "91-ാം ഭരണഘടനാ ഭേദഗതി (2003) കൂറുമാറ്റ നിരോധന നിയമത്തിൽ വരുത്തിയ മാറ്റം?\n\n*What change did the 91st Amendment (2003) make to the anti-defection law?*",
+     "options": [
+      "സ്പീക്കറുടെ തീരുമാനം അന്തിമമാക്കി (Made the Speaker's decision final)",
+      "മൂന്നിലൊന്ന് അംഗങ്ങളുടെ പിളർപ്പിനുള്ള ഇളവ് ഒഴിവാക്കി (Removed the exception for a split by one-third of members)",
+      "സ്വതന്ത്ര അംഗങ്ങളെ ഒഴിവാക്കി (Exempted independent members)",
+      "നിയമം രാജ്യസഭയ്ക്ക് ബാധകമല്ലാതാക്കി (Made it inapplicable to the Rajya Sabha)"
+     ],
+     "answer": "B",
+     "explanation": "The 91st Amendment removed the 'split' exception, so only a merger backed by two-thirds of a legislature party escapes disqualification. It also capped the Council of Ministers (മന്ത്രിസഭ) at 15% of the House."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ സമ്മതിദായക ദിനം (National Voters' Day) ആചരിക്കുന്നത് എന്ന്?\n\n*When is National Voters' Day observed?*",
+     "options": [
+      "ജനുവരി 25 (25 January)",
+      "ജനുവരി 26 (26 January)",
+      "നവംബർ 26 (26 November)",
+      "ഒക്ടോബർ 2 (2 October)"
+     ],
+     "answer": "A",
+     "explanation": "National Voters' Day (ദേശീയ സമ്മതിദായക ദിനം), observed since 2011, marks the founding of the Election Commission on 25 January 1950, a day before the Constitution came into force. The e-EPIC was launched on this day in 2021."
+    },
+    {
+     "type": "mcq",
+     "q": "2026-ലെ കണക്കനുസരിച്ച് താഴെ പറയുന്നവയിൽ ദേശീയ പാർട്ടി അല്ലാത്തത് ഏത്?\n\n*As of 2026, which of the following is NOT a national party?*",
+     "options": [
+      "ആം ആദ്മി പാർട്ടി (Aam Aadmi Party)",
+      "നാഷണൽ പീപ്പിൾസ് പാർട്ടി (National People's Party)",
+      "കമ്മ്യൂണിസ്റ്റ് പാർട്ടി ഓഫ് ഇന്ത്യ (Communist Party of India)",
+      "ബഹുജൻ സമാജ് പാർട്ടി (Bahujan Samaj Party)"
+     ],
+     "answer": "C",
+     "explanation": "The CPI lost national party (ദേശീയ പാർട്ടി) status in April 2023, along with the NCP and Trinamool Congress, though it is still a state party in Kerala. The six national parties are the BJP, INC, CPI(M), BSP, AAP and NPP."
+    },
+    {
+     "type": "mcq",
+     "q": "2023-ലെ നിയമപ്രകാരം മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണറെ തിരഞ്ഞെടുക്കുന്ന സമിതിയിൽ ഉൾപ്പെടാത്തത് ആര്?\n\n*Under the 2023 Act, who is NOT a member of the committee that selects the Chief Election Commissioner?*",
+     "options": [
+      "പ്രധാനമന്ത്രി (Prime Minister)",
+      "ലോക്‌സഭയിലെ പ്രതിപക്ഷ നേതാവ് (Leader of the Opposition in the Lok Sabha)",
+      "പ്രധാനമന്ത്രി നാമനിർദ്ദേശം ചെയ്യുന്ന കേന്ദ്ര മന്ത്രി (A Union Cabinet Minister nominated by the PM)",
+      "ചീഫ് ജസ്റ്റിസ് ഓഫ് ഇന്ത്യ (Chief Justice of India)"
+     ],
+     "answer": "D",
+     "explanation": "The Chief Election Commissioner and Other Election Commissioners Act, 2023 set up a committee of the PM, the Leader of the Opposition and a Cabinet Minister nominated by the PM. The Chief Justice, whom the Supreme Court had added in March 2023, is not part of it."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇലക്ടേഴ്സ് ഫോട്ടോ ഐഡന്റിറ്റി കാർഡ് (EPIC) ഏർപ്പെടുത്തിയ, പാലക്കാട് സ്വദേശിയായ മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണർ ആര്?\n\n*Which Chief Election Commissioner, a native of Palakkad, introduced the Electors Photo Identity Card (EPIC)?*",
+     "options": [
+      "സുകുമാർ സെൻ (Sukumar Sen)",
+      "ടി.എൻ. ശേഷൻ (T.N. Seshan)",
+      "എം.എസ്. ഗിൽ (M.S. Gill)",
+      "ജ്ഞാനേഷ് കുമാർ (Gyanesh Kumar)"
+     ],
+     "answer": "B",
+     "explanation": "T.N. Seshan, born at Thirunellai in Palakkad, was the 10th Chief Election Commissioner (മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണർ), from 1990 to 1996. He introduced voter ID cards in 1993 and strictly enforced the Model Code. Sukumar Sen was the first CEC."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "അധികാര വിഭജനം എന്ന ആശയം സൂചിപ്പിക്കുന്നത്:\n(i) ഒരേ വ്യക്തി ഭരണകൂടത്തിന്റെ ഒന്നിലധികം വിഭാഗങ്ങളുടെ ഭാഗമാകരുത്\n(ii) ഒരു വിഭാഗം മറ്റൊരു വിഭാഗത്തിന്റെ പ്രവർത്തനത്തെ നിയന്ത്രിക്കുകയോ തടസ്സപ്പെടുത്തുകയോ ചെയ്യരുത്\n(iii) ഒരു വിഭാഗം മറ്റൊരു വിഭാഗത്തിന്റെ ചുമതലകൾ നിർവഹിക്കരുത്\n\n*The idea of separation of powers implies: (i) the same person should not form part of more than one branch of government; (ii) one branch should not control or interfere with another; (iii) one branch should not exercise the functions of another.*",
+     "options": [
+      "(i), (ii) മാത്രം ((i) and (ii) only)",
+      "(i), (iii) മാത്രം ((i) and (iii) only)",
+      "(ii), (iii) മാത്രം ((ii) and (iii) only)",
+      "ഇവയെല്ലാം (All the above)"
+     ],
+     "answer": "D",
+     "explanation": "All three statements are the classic meaning of Montesquieu's separation of powers (അധികാര വിഭജനം). India follows it only functionally, since ministers sit in the legislature, but Article 50 separates the judiciary from the executive.",
+     "year": 2021,
+     "paper": "Degree Level Common Preliminary Exam 2021, Q.P. 096/21-M (30-10-2021), Q23; provisional key",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2021-11/cpe_degree__malayalam__qp.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഇന്ത്യൻ തിരഞ്ഞെടുപ്പ് കമ്മീഷന്റെ അധികാരത്തിൽ ഉൾപ്പെടാത്തത് ഏത്?\n\n*Which of the following does not form a right of the Election Commission of India?*",
+     "options": [
+      "രാഷ്ട്രീയ പാർട്ടികൾക്ക് ചിഹ്നം അനുവദിക്കാനുള്ള അധികാരം (Right to allot symbols to political parties)",
+      "തിരഞ്ഞെടുപ്പ് ചെലവിന് പരിധി നിശ്ചയിക്കാനുള്ള അധികാരം (Right to set limits on poll expenses)",
+      "തിരഞ്ഞെടുപ്പ് സമയക്രമം തീരുമാനിക്കാനുള്ള അധികാരം (Right to decide the schedule of elections)",
+      "തിരഞ്ഞെടുപ്പിൽ എത്ര പാർട്ടികൾ മത്സരിക്കാമെന്ന് തീരുമാനിക്കാനുള്ള അധികാരം (Right to decide how many parties can contest an election)"
+     ],
+     "answer": "D",
+     "explanation": "The Election Commission (തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ) allots symbols, fixes expenditure limits and announces schedules, but any registered party or individual may contest. Limiting the number of parties would violate democratic choice.",
+     "year": 2021,
+     "paper": "Degree Level Common Preliminary Exam 2021, Q.P. 096/21-M (30-10-2021), Q35; provisional key",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2021-11/cpe_degree__malayalam__qp.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "രാഷ്ട്രീയ പാർട്ടികളുടെ ധർമ്മങ്ങളിൽ ശരിയായവ ഏതെല്ലാം?\n(i) സാമൂഹീകരണവും പങ്കാളിത്തവും\n(ii) ഉദ്ഗ്രഥനം\n(iii) രാഷ്ട്രീയാധികാരം പ്രയോഗിക്കൽ\n\n*Which of the following functions of political parties are correct? (i) Socialisation and participation (ii) Integration (iii) Exercising political power*",
+     "options": [
+      "(i), (ii) മാത്രം (Only (i) and (ii))",
+      "(iii) മാത്രം (Only (iii))",
+      "(i), (iii) മാത്രം (Only (i) and (iii))",
+      "ഇവയെല്ലാം (All the above)"
+     ],
+     "answer": "D",
+     "explanation": "Political parties (രാഷ്ട്രീയ പാർട്ടികൾ) socialise citizens into politics and encourage participation, integrate diverse groups behind common programmes, and exercise power when they form governments. All three are standard functions.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage I, Q.P. 038/2024-M (11-05-2024), Q23; final key",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/038-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "civ-rights-labour-land",
+   "title": "Human Rights, Labour and Employment, and Land Reforms",
+   "summary": "The Universal Declaration of Human Rights and the UN system, India's human rights institutions, the ILO and the four Labour Codes, employment and social security schemes (from MGNREGA to VB-G RAM G, e-Shram), and land reforms in India and Kerala from the 1957 Agrarian Relations Bill to the 1969 amendment. PSC asks dates, numbers, founders and Kerala firsts.",
+   "syllabusPoints": [
+    "Civics: Human rights",
+    "Civics: Labour and employment",
+    "Civics: Land reforms"
+   ],
+   "sections": [
+    {
+     "heading": "Human rights and the Universal Declaration of 1948",
+     "body": "**Human rights** (മനുഷ്യാവകാശങ്ങൾ) are the rights every person has simply by being human: life, liberty, equality and dignity. They are **universal, inalienable and indivisible**.\n\n**Universal Declaration of Human Rights (UDHR)** (സാർവത്രിക മനുഷ്യാവകാശ പ്രഖ്യാപനം)\n\n| Point | Fact |\n|---|---|\n| Adopted | **10 December 1948** by the UN General Assembly at the **Palais de Chaillot, Paris** (Resolution 217 A) |\n| Vote | 48 in favour, none against, 8 abstentions |\n| Articles | **30** |\n| Drafting | UN Commission on Human Rights, chaired by **Eleanor Roosevelt** (USA); **René Cassin** (France) and **John Peters Humphrey** (Canada) did much of the drafting |\n| Indian contribution | **Hansa Mehta** got the words \"**all men** are born free and equal\" changed to \"**all human beings** are born free and equal\" in **Article 1** |\n| Day | **Human Rights Day: 10 December** |\n\nThe UDHR is not a treaty, so it is not legally binding by itself, but it is the **most translated document** in the world and inspired many constitutions, including the Fundamental Rights of India's Constitution.\n\n**International Bill of Human Rights** = UDHR + **International Covenant on Civil and Political Rights (ICCPR)** + **International Covenant on Economic, Social and Cultural Rights (ICESCR)** (both adopted **1966**, in force **1976**) and their optional protocols.\n\n**Three generations of rights** (classification by Karel Vasak)\n1. **First generation**: civil and political rights (liberty, vote, fair trial).\n2. **Second generation**: economic, social and cultural rights (work, education, health).\n3. **Third generation**: collective or solidarity rights (development, clean environment, peace).\n\n**UN bodies:** the **UN Human Rights Council** (**2006**, **Geneva**, 47 member states) replaced the Commission on Human Rights (1946); the **Office of the High Commissioner for Human Rights (OHCHR)** was set up in 1993, also in Geneva. Among NGOs, **Amnesty International** was founded in **London in 1961** and won the Nobel Peace Prize in 1977."
+    },
+    {
+     "heading": "Human rights institutions in India",
+     "body": "The detailed table on the NHRC and the Kerala SHRC is in the LDC Important Laws notes. Remember these points for the Degree exam.\n\n**Protection of Human Rights Act, 1993** (മനുഷ്യാവകാശ സംരക്ഷണ നിയമം)\n- Created the **National Human Rights Commission** (12 October 1993), **State Human Rights Commissions** and **Human Rights Courts** (a Sessions Court in each district).\n- Amended in **2006** and **2019** (term cut to **3 years**; a former Supreme Court judge, not only a former CJI, can head the NHRC).\n- The NHRC and SHRCs are **statutory bodies**, not constitutional ones. They follow the UN's **Paris Principles** (1991) for national human rights institutions.\n\n| Point | NHRC | Kerala SHRC |\n|---|---|---|\n| Formed | 12 October 1993, New Delhi | 11 December 1998, Thiruvananthapuram |\n| First chairperson | Justice **Ranganath Misra** | Justice **M.M. Pareed Pillay** |\n| Chairperson (as of 2026) | Justice **V. Ramasubramanian** | Justice **Alexander Thomas** |\n| Appointed by | President | Governor |\n| Removed by | President | President |\n\n**Limits:** the commissions **recommend** but cannot enforce; they cannot look into a matter more than **one year** old; for the armed forces, the NHRC can only seek a report from the Union government.\n\n**Constitutional guarantees of human rights:** Fundamental Rights (Part III), especially **Article 21** (life and personal liberty), widened by the courts to include the right to livelihood, privacy (Puttaswamy, 2017), a clean environment and dignity; Directive Principles (Part IV); and special commissions for SCs, STs, women, children and minorities.\n\n**Kerala angle:** the Kerala SHRC often takes **suo motu** cases on custodial violence, hospital negligence and the conditions of elderly people and migrant workers. Malayali **K.G. Balakrishnan**, a former Chief Justice of India, headed the NHRC from 2010 to 2015."
+    },
+    {
+     "heading": "Labour: ILO and the four Labour Codes",
+     "body": "**International Labour Organization (ILO)** (അന്താരാഷ്ട്ര തൊഴിൽ സംഘടന)\n\n| Point | Fact |\n|---|---|\n| Founded | **1919**, under the **Treaty of Versailles** |\n| Headquarters | **Geneva**, Switzerland |\n| Status | Became the **first specialised agency of the UN** in **1946** |\n| Structure | **Tripartite**: governments, employers and workers vote together |\n| Nobel Peace Prize | **1969**, on its 50th anniversary |\n| India | A **founding member** |\n| Director-General (as of 2026) | **Gilbert F. Houngbo** of Togo (since October 2022), the first African to head it |\n| Key document | **Declaration of Philadelphia** (1944): \"labour is not a commodity\" |\n\nIndia has not ratified the core Conventions **87** (freedom of association) and **98** (collective bargaining). **Convention 190** (2019) deals with violence and harassment at work.\n\n**Labour Codes** (തൊഴിൽ കോഡുകൾ)\nLabour is in the **Concurrent List**. Parliament merged **29 central labour laws** into **four codes**:\n\n| Code | Year passed | Laws merged | Highlights |\n|---|---|---|---|\n| **Code on Wages** | **2019** | 4 (Minimum Wages Act 1948, Payment of Wages Act 1936, Payment of Bonus Act 1965, Equal Remuneration Act 1976) | Universal minimum wage; a **national floor wage** |\n| **Industrial Relations Code** | 2020 | 3 (Trade Unions Act 1926, Industrial Employment (Standing Orders) Act 1946, Industrial Disputes Act 1947) | Government permission for lay-offs only in units with **300+** workers (was 100); fixed-term employment |\n| **Code on Social Security** | 2020 | 9 (including EPF, ESI, Maternity Benefit and Gratuity laws) | First legal recognition of **gig and platform workers** |\n| **Occupational Safety, Health and Working Conditions Code** | 2020 | 13 (including the Factories Act 1948 and Contract Labour Act) | Women may work night shifts with consent and safeguards |\n\nAll four codes **came into force on 21 November 2025**.\n\n**Memory hook:** \"**4-3-9-13 = 29**\": wages 4, relations 3, security 9, safety 13."
+    },
+    {
+     "heading": "Employment and social security schemes",
+     "body": "**Rural employment guarantee**\n- **MGNREGA** (തൊഴിലുറപ്പ് നിയമം): Act **2005**; scheme from **2 February 2006** (Anantapur, Andhra Pradesh); **100 days** of wage work per rural household; renamed after Mahatma Gandhi in **2009**. Its management software was **NREGAsoft**, and Gram Sabhas held **social audits**.\n- The **Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025** (**VB-G RAM G**) **repealed MGNREGA** and came into force on **1 July 2026**. It guarantees **125 days** of work; cost sharing between Centre and states is mostly **60:40**. (Details in the LDC Kerala administration and current affairs notes.)\n\n**Unorganised and new workers**\n\n| Scheme | Year | Feature |\n|---|---|---|\n| **e-Shram portal** | **26 August 2021** | National database of **unorganised workers**, by the **Ministry of Labour and Employment**; workers get a 12-digit UAN (e-Shram card) |\n| **Atal Pension Yojana** | 2015 | Pension of ₹1,000-5,000 a month after 60 for unorganised workers |\n| **PM Shram Yogi Maan-dhan (PM-SYM)** | 2019 | Contributory pension of **₹3,000 a month** after 60; for workers aged 18-40 earning up to ₹15,000 |\n| **Aatmanirbhar Bharat Rojgar Yojana (ABRY)** | **2020** | Paid EPF contributions to encourage **new jobs with social security** and to **restore jobs lost during COVID-19** |\n| PM Rojgar Protsahan Yojana | 2016 | Earlier EPF incentive for new hiring |\n\n**Kerala**\n- **Ayyankali Urban Employment Guarantee Scheme** (2010): 100 days of work in urban areas.\n- Kerala's welfare fund boards cover headload, toddy, coir, cashew, construction and other workers; **Kerala Agricultural Workers Act, 1974** and **Kerala Headload Workers Act, 1978** were early protective laws.\n- Migrant workers: Inter-State Migrant Workers Welfare Scheme (2010) and the **Aawaz** insurance scheme (2017).\n\n**Unemployment types PSC asks about:** **disguised** unemployment (more people than needed, common in agriculture), **seasonal**, **structural**, **frictional** and **educated** unemployment (high in Kerala, especially among women)."
+    },
+    {
+     "heading": "Land reforms in India",
+     "body": "**Land reforms** (ഭൂപരിഷ്കരണം) aim to give land to the tiller, end exploitation by landlords and reduce inequality. After independence they had four parts:\n\n1. **Abolition of intermediaries** (zamindari, jagirdari, jenmi systems): the first and most successful step; Uttar Pradesh's Zamindari Abolition and Land Reforms Act (1950) was an early law.\n2. **Tenancy reform**: regulating rent, giving **security of tenure** and **ownership to tenants**.\n3. **Land ceiling** (ഭൂപരിധി): fixing the maximum land a person or family may hold and giving the **surplus** to the landless.\n4. **Consolidation of holdings**: joining scattered plots into one.\n\n**Constitutional support**\n- **First Amendment (1951)** added **Articles 31A and 31B** and the **Ninth Schedule**, so that land reform laws could not be struck down for violating Fundamental Rights.\n- The **44th Amendment (1978)** removed the right to property from Part III; it is now a legal right under **Article 300A**.\n- Land reforms reflect **Article 39(b) and (c)** of the Directive Principles. Land and agriculture are **state subjects**.\n\n**Movements and programmes**\n\n| Movement | Leader / place | Year |\n|---|---|---|\n| **Bhoodan** (land gift) | **Acharya Vinoba Bhave**, at **Pochampally** (now Telangana) | **18 April 1951** |\n| Gramdan (whole village donated) | Vinoba Bhave; first at Mangroth (Uttar Pradesh) | 1952 |\n| **Operation Barga** | **West Bengal**, registering sharecroppers (bargadars) | **1978** |\n\n**Outcome:** intermediaries were largely abolished, but ceiling laws were weakly enforced in most states because of benami transfers and loopholes. **Kerala**, **West Bengal** and **Jammu and Kashmir** are cited as states where reforms went furthest."
+    },
+    {
+     "heading": "Land reforms in Kerala",
+     "body": "**Before 1956**\n- **Pattom Proclamation (1865)**, Travancore: tenants of government (*pandaravaka*) land became owners; it is called the **Magna Carta of Travancore's farmers**.\n- **Jenmi-Kudiyan Proclamation (1867)**, Travancore; **Malabar Tenancy Act (1929)**; Travancore Verumpattamdars Act (1943).\n\n**The first Kerala government (1957)**\n\n| Step | Fact |\n|---|---|\n| **Kerala Stay of Eviction Proceedings Ordinance, 1957** | Issued within days of the first E.M.S. ministry taking office; stopped the eviction of tenants and **kudikidappukar** |\n| **Kerala Agrarian Relations Bill, 1957** (കാർഷിക ബന്ധ ബിൽ) | Introduced by Revenue Minister **K.R. Gouri Amma**: fixity of tenure, fair rent, a ceiling on holdings |\n| Fate | Passed by the Assembly in **1959** and sent for the President's assent, but the government was **dismissed on 31 July 1959** after the **Vimochana Samaram**. A modified **Agrarian Relations Act (1960)** was largely struck down by the courts |\n\n**Kerala Land Reforms Act, 1963** (കേരള ഭൂപരിഷ്കരണ നിയമം)\n- Passed under the **R. Sankar** ministry; President's assent on **31 December 1963** (Act 1 of 1964). It set up the machinery for fair rent and ceilings, but left loopholes.\n\n**Kerala Land Reforms (Amendment) Act, 1969**\n- Passed by the second **E.M.S. Namboodiripad** ministry (Gouri Amma again Revenue Minister); came into force on **1 January 1970** and was implemented by the **C. Achutha Menon** government.\n- **Ended landlordism (jenmi system)**: cultivating tenants became **owners**, paying a small purchase price through **Land Tribunals**; landlords got compensation.\n- **Kudikidappukar** (കുടികിടപ്പുകാർ, hutment dwellers living on others' land) got ownership of their homestead, usually **3 to 10 cents** depending on the area.\n- **Ceiling**: roughly 12-15 acres per family; surplus land vested in the government (through **Taluk Land Boards**) for distribution to the landless, especially SCs and STs. **Plantations** (tea, coffee, rubber, cardamom) were exempt.\n\n**Results:** lakhs of tenant families became owners and the jenmi system disappeared, but the surplus land actually distributed was small, and agricultural labourers gained less than tenants (mainly homestead plots). Holdings also became fragmented.\n\n**Memory hook:** \"**57 bill, 63 Act, 69 amendment, 70 in force.**\""
+    }
+   ],
+   "keyPoints": [
+    "UDHR adopted 10 December 1948 in Paris; 30 articles; Eleanor Roosevelt chaired the drafting commission.",
+    "Hansa Mehta got 'all men' changed to 'all human beings' in Article 1 of the UDHR.",
+    "ICCPR and ICESCR adopted 1966; UN Human Rights Council formed 2006 in Geneva.",
+    "NHRC (12 October 1993) and SHRCs are statutory bodies under the Protection of Human Rights Act 1993.",
+    "ILO: 1919, Treaty of Versailles, Geneva; tripartite; Nobel Peace Prize 1969; DG Gilbert F. Houngbo (as of 2026).",
+    "Four Labour Codes merged 29 laws (4+3+9+13); in force from 21 November 2025.",
+    "Code on Social Security 2020 first recognised gig and platform workers.",
+    "VB-G RAM G Act 2025 repealed MGNREGA from 1 July 2026; 125 days of work.",
+    "e-Shram portal: 26 August 2021, Ministry of Labour and Employment.",
+    "Bhoodan: Vinoba Bhave, Pochampally, 18 April 1951; Operation Barga: West Bengal, 1978.",
+    "Kerala Agrarian Relations Bill 1957 introduced by K.R. Gouri Amma; Kerala Land Reforms Act 1963.",
+    "Kerala Land Reforms (Amendment) Act 1969 came into force 1 January 1970 and ended landlordism."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Land reform in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Land_reform_in_Kerala"
+    },
+    {
+     "title": "India Code – The Kerala Land Reforms Act, 1963",
+     "url": "https://www.indiacode.nic.in/handle/123456789/15605"
+    },
+    {
+     "title": "Onmanorama – VB-G RAM G Act comes into force on July 1",
+     "url": "https://www.onmanorama.com/upsc/current-affairs/2026/07/01/vb-g-ram-g-act-comes-into-force-on-july-1.html"
+    },
+    {
+     "title": "Kerala PSC – Degree Level Common Preliminary 2024 Stage I question paper (038/2024)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-05/038-2024-M-A.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഐക്യരാഷ്ട്ര പൊതുസഭ സാർവത്രിക മനുഷ്യാവകാശ പ്രഖ്യാപനം അംഗീകരിച്ചത് എന്ന്?\n\n*When did the UN General Assembly adopt the Universal Declaration of Human Rights?*",
+     "options": [
+      "1945 ഒക്ടോബർ 24 (24 October 1945)",
+      "1948 ഡിസംബർ 10 (10 December 1948)",
+      "1946 ഡിസംബർ 10 (10 December 1946)",
+      "1966 ഡിസംബർ 16 (16 December 1966)"
+     ],
+     "answer": "B",
+     "explanation": "The UDHR (സാർവത്രിക മനുഷ്യാവകാശ പ്രഖ്യാപനം) was adopted in Paris on 10 December 1948, now Human Rights Day. 24 October 1945 is UN Day, and 16 December 1966 is when the two International Covenants were adopted."
+    },
+    {
+     "type": "mcq",
+     "q": "സാർവത്രിക മനുഷ്യാവകാശ പ്രഖ്യാപനത്തിൽ എത്ര അനുച്ഛേദങ്ങളുണ്ട്?\n\n*How many articles does the Universal Declaration of Human Rights have?*",
+     "options": [
+      "25",
+      "28",
+      "30",
+      "32"
+     ],
+     "answer": "C",
+     "explanation": "The UDHR has 30 articles; Article 1 says all human beings are born free and equal in dignity and rights. Hook: 30 articles, 1948, December 10."
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യാവകാശ പ്രഖ്യാപനത്തിലെ ഒന്നാം അനുച്ഛേദത്തിൽ 'all men' എന്നത് 'all human beings' എന്നാക്കി മാറ്റാൻ പ്രേരിപ്പിച്ച ഇന്ത്യൻ വനിത?\n\n*Which Indian woman got 'all men' changed to 'all human beings' in Article 1 of the UDHR?*",
+     "options": [
+      "സരോജിനി നായിഡു (Sarojini Naidu)",
+      "ലക്ഷ്മി എൻ. മേനോൻ (Lakshmi N. Menon)",
+      "വിജയലക്ഷ്മി പണ്ഡിറ്റ് (Vijaya Lakshmi Pandit)",
+      "ഹൻസ മേത്ത (Hansa Mehta)"
+     ],
+     "answer": "D",
+     "explanation": "Hansa Mehta, India's delegate on the UN Commission on Human Rights, insisted on gender-neutral wording, so Article 1 reads 'All human beings are born free and equal'. Eleanor Roosevelt chaired the commission that drafted the declaration."
+    },
+    {
+     "type": "mcq",
+     "q": "ഐക്യരാഷ്ട്ര മനുഷ്യാവകാശ കൗൺസിലിന്റെ ആസ്ഥാനം?\n\n*Where is the headquarters of the UN Human Rights Council?*",
+     "options": [
+      "ജനീവ (Geneva)",
+      "ന്യൂയോർക്ക് (New York)",
+      "പാരീസ് (Paris)",
+      "ഹേഗ് (The Hague)"
+     ],
+     "answer": "A",
+     "explanation": "The UN Human Rights Council (മനുഷ്യാവകാശ കൗൺസിൽ), formed in 2006 with 47 member states, sits in Geneva, as does the ILO. The International Court of Justice is at The Hague."
+    },
+    {
+     "type": "mcq",
+     "q": "അന്താരാഷ്ട്ര തൊഴിൽ സംഘടനയ്ക്ക് (ILO) സമാധാനത്തിനുള്ള നൊബേൽ സമ്മാനം ലഭിച്ച വർഷം?\n\n*In which year did the International Labour Organization (ILO) receive the Nobel Peace Prize?*",
+     "options": [
+      "1919",
+      "1946",
+      "1969",
+      "1977"
+     ],
+     "answer": "C",
+     "explanation": "The ILO (അന്താരാഷ്ട്ര തൊഴിൽ സംഘടന) won the Nobel Peace Prize in 1969, its 50th year. It was founded in 1919 under the Treaty of Versailles and became the first UN specialised agency in 1946; Amnesty International won in 1977."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര സർക്കാരിന്റെ നാല് തൊഴിൽ കോഡുകളിൽ ആകെ എത്ര തൊഴിൽ നിയമങ്ങൾ ലയിപ്പിച്ചു?\n\n*How many central labour laws were merged into the four Labour Codes?*",
+     "options": [
+      "29",
+      "44",
+      "25",
+      "13"
+     ],
+     "answer": "A",
+     "explanation": "The four Labour Codes (തൊഴിൽ കോഡുകൾ) merged 29 laws: 4 into the Code on Wages, 3 into the Industrial Relations Code, 9 into the Social Security Code and 13 into the OSH Code. They came into force on 21 November 2025."
+    },
+    {
+     "type": "mcq",
+     "q": "ഗിഗ്, പ്ലാറ്റ്ഫോം തൊഴിലാളികൾക്ക് ആദ്യമായി നിയമപരമായ അംഗീകാരം നൽകിയ തൊഴിൽ കോഡ്?\n\n*Which Labour Code gave legal recognition to gig and platform workers for the first time?*",
+     "options": [
+      "വേതന കോഡ് (Code on Wages)",
+      "സാമൂഹിക സുരക്ഷാ കോഡ് (Code on Social Security)",
+      "വ്യവസായ ബന്ധ കോഡ് (Industrial Relations Code)",
+      "തൊഴിൽ സുരക്ഷാ, ആരോഗ്യ കോഡ് (OSH Code)"
+     ],
+     "answer": "B",
+     "explanation": "The Code on Social Security, 2020 (സാമൂഹിക സുരക്ഷാ കോഡ്) defines gig and platform workers, such as food-delivery and ride-hailing workers, and provides for social security funds for them. It merged nine laws, including those on EPF, ESI and maternity benefit."
+    },
+    {
+     "type": "mcq",
+     "q": "മഹാത്മാഗാന്ധി ദേശീയ ഗ്രാമീണ തൊഴിലുറപ്പ് നിയമത്തിന് (MGNREGA) പകരം വന്ന നിയമം?\n\n*Which Act replaced the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)?*",
+     "options": [
+      "ദേശീയ ഭക്ഷ്യസുരക്ഷാ നിയമം (National Food Security Act)",
+      "ദീനദയാൽ അന്ത്യോദയ യോജന നിയമം (Deendayal Antyodaya Yojana Act)",
+      "പി.എം. ശ്രമയോഗി മാൻധൻ നിയമം (PM Shram Yogi Maan-dhan Act)",
+      "വിബി-ജി റാം ജി നിയമം, 2025 (VB-G RAM G Act, 2025)"
+     ],
+     "answer": "D",
+     "explanation": "The Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025 repealed MGNREGA (തൊഴിലുറപ്പ് നിയമം) and came into force on 1 July 2026. It raises the guarantee from 100 to 125 days of work."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള കാർഷിക ബന്ധ ബിൽ (1957) നിയമസഭയിൽ അവതരിപ്പിച്ച റവന്യൂ മന്ത്രി?\n\n*Which Revenue Minister introduced the Kerala Agrarian Relations Bill (1957) in the Assembly?*",
+     "options": [
+      "കെ.ആർ. ഗൗരിയമ്മ (K.R. Gouri Amma)",
+      "സി. അച്യുതമേനോൻ (C. Achutha Menon)",
+      "ജോസഫ് മുണ്ടശ്ശേരി (Joseph Mundassery)",
+      "വി.ആർ. കൃഷ്ണയ്യർ (V.R. Krishna Iyer)"
+     ],
+     "answer": "A",
+     "explanation": "K.R. Gouri Amma, Revenue Minister in the first E.M.S. ministry, introduced the Agrarian Relations Bill (കാർഷിക ബന്ധ ബിൽ). Joseph Mundassery brought the Education Bill, which with this Bill provoked the Vimochana Samaram of 1959."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള ഭൂപരിഷ്കരണ (ഭേദഗതി) നിയമം, 1969 പ്രാബല്യത്തിൽ വന്നത് എന്ന്?\n\n*When did the Kerala Land Reforms (Amendment) Act, 1969 come into force?*",
+     "options": [
+      "1969 നവംബർ 1 (1 November 1969)",
+      "1964 ഏപ്രിൽ 1 (1 April 1964)",
+      "1970 ജനുവരി 1 (1 January 1970)",
+      "1971 ജനുവരി 26 (26 January 1971)"
+     ],
+     "answer": "C",
+     "explanation": "The 1969 amendment to the Kerala Land Reforms Act (കേരള ഭൂപരിഷ്കരണ നിയമം) came into force on 1 January 1970 and ended landlordism by making tenants owners. The C. Achutha Menon government carried it out."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂദാന പ്രസ്ഥാനം ആരംഭിച്ചത് എവിടെ?\n\n*Where did the Bhoodan movement begin?*",
+     "options": [
+      "സേവാഗ്രാം (Sevagram)",
+      "പോച്ചമ്പള്ളി (Pochampally)",
+      "ചമ്പാരൻ (Champaran)",
+      "ബർദോളി (Bardoli)"
+     ],
+     "answer": "B",
+     "explanation": "Acharya Vinoba Bhave began the Bhoodan (ഭൂദാനം, land gift) movement at Pochampally in present-day Telangana on 18 April 1951, when a landlord donated land to landless Dalits. Champaran and Bardoli were Gandhian peasant struggles before independence."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ഭൂപരിഷ്കരണവുമായി ബന്ധപ്പെട്ട 'കുടികിടപ്പുകാർ' എന്നത് ആരെ സൂചിപ്പിക്കുന്നു?\n\n*In Kerala's land reforms, who were the 'kudikidappukar'?*",
+     "options": [
+      "പാട്ടത്തിന് കൃഷി ചെയ്യുന്ന കുടിയാന്മാർ (Tenants cultivating land on lease)",
+      "ഭൂമിയുടെ ഉടമകളായ ജന്മിമാർ (Landlords owning the land)",
+      "മറ്റൊരാളുടെ ഭൂമിയിൽ കുടിൽ കെട്ടി താമസിക്കുന്നവർ (Hutment dwellers living on another's land)",
+      "തോട്ടം തൊഴിലാളികൾ (Plantation workers)"
+     ],
+     "answer": "C",
+     "explanation": "Kudikidappukar (കുടികിടപ്പുകാർ) were landless families, mostly agricultural labourers, living in huts on land owned by others. The 1969 amendment gave them ownership of their homestead plots, usually 3 to 10 cents."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ ഏതുതരം സ്ഥാപനമാണ്?\n\n*What is the status of the National Human Rights Commission?*",
+     "options": [
+      "നിയമാനുസൃത സ്ഥാപനം (Statutory body)",
+      "ഭരണഘടനാ സ്ഥാപനം (Constitutional body)",
+      "ഭരണഘടനാ സ്ഥാപനമോ നിയമാനുസൃത സ്ഥാപനമോ അല്ല (Neither a constitutional nor a statutory body)",
+      "ഭരണഘടനാതീത സ്ഥാപനം (Extra-constitutional body)"
+     ],
+     "answer": "A",
+     "explanation": "The NHRC (ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ) was created on 12 October 1993 under the Protection of Human Rights Act, 1993, an Act of Parliament, so it is a statutory body. It is not mentioned in the Constitution.",
+     "year": 2021,
+     "paper": "Degree Level Common Preliminary Exam 2021, Q.P. 075/21-M (13-11-2021), Q30; provisional key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-11/075_21_m__set_a_.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അസംഘടിത തൊഴിലാളികളുടെ കേന്ദ്രീകൃത ഡാറ്റാബേസ് തയ്യാറാക്കാൻ 'ഇ-ശ്രം' പോർട്ടൽ ആരംഭിച്ച കേന്ദ്ര മന്ത്രാലയം?\n\n*Which Union Ministry launched the e-Shram portal to build a centralised database of unorganised workers?*",
+     "options": [
+      "ധനകാര്യം (Finance)",
+      "നൈപുണ്യ വികസന, സംരംഭകത്വം (Skill Development and Entrepreneurship)",
+      "സാമൂഹിക നീതി, ശാക്തീകരണം (Social Justice and Empowerment)",
+      "തൊഴിൽ, ഉദ്യോഗം (Labour and Employment)"
+     ],
+     "answer": "D",
+     "explanation": "The Ministry of Labour and Employment launched the e-Shram (ഇ-ശ്രം) portal on 26 August 2021. Registered unorganised workers get a 12-digit Universal Account Number, which links them to social security schemes.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage I, Q.P. 038/2024-M (11-05-2024), Q20; final key",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/038-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സാമൂഹിക സുരക്ഷാ ആനുകൂല്യങ്ങളോടെ പുതിയ തൊഴിലുകൾ സൃഷ്ടിക്കാനും കോവിഡ്-19 കാലത്ത് നഷ്ടപ്പെട്ട തൊഴിലുകൾ പുനഃസ്ഥാപിക്കാനും പ്രോത്സാഹനം നൽകുന്ന കേന്ദ്ര പദ്ധതി?\n\n*Which central scheme incentivises the creation of new jobs with social security benefits and the restoration of jobs lost during COVID-19?*",
+     "options": [
+      "പി.എം. റോസ്ഗാർ പ്രോത്സാഹൻ യോജന (PM Rojgar Protsahan Yojana)",
+      "ആത്മനിർഭർ ഭാരത് റോസ്ഗാർ യോജന (Aatmanirbhar Bharat Rojgar Yojana)",
+      "ഉൽപ്പാദന ബന്ധിത പ്രോത്സാഹന പദ്ധതി (Production-Linked Incentive Scheme)",
+      "സ്റ്റാൻഡ് അപ്പ് ഇന്ത്യ പദ്ധതി (Stand Up India Scheme)"
+     ],
+     "answer": "B",
+     "explanation": "The Aatmanirbhar Bharat Rojgar Yojana (2020) paid EPF contributions through the EPFO for new employees and for workers re-hired after losing jobs in the pandemic. PM Rojgar Protsahan Yojana (2016) was an earlier hiring incentive not tied to COVID-19.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage I, Q.P. 038/2024-M (11-05-2024), Q24; final key",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/038-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "NREGAsoft ഏത് പദ്ധതിയുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?\n\n*NREGAsoft is related to:*",
+     "options": [
+      "ടിസ്സ് (TISS)",
+      "എൻ.ആർ.ഇ.ജി.എ. (NREGA)",
+      "കെൽട്രോൺ (Keltron)",
+      "ഐ.ബി.എസ്. (IBS)"
+     ],
+     "answer": "B",
+     "explanation": "NREGAsoft was the online management information system of the rural employment guarantee scheme (തൊഴിലുറപ്പ് പദ്ധതി), recording job cards, muster rolls, works and wage payments. MGNREGA was replaced by the VB-G RAM G Act from 1 July 2026.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage III, Q.P. 071/2024-M (15-06-2024), Q24; final key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "civ-welfare-groups",
+   "title": "Welfare of Women, Children and Older People",
+   "summary": "Constitutional provisions and commissions for women, children and senior citizens, national schemes (Beti Bachao Beti Padhao, Mission Shakti, PMMVY, ICDS, POSHAN, Mission Vatsalya, IGNOAPS, Vay Vandana), the Senior Citizens Act 2007 in brief, and Kerala's own schemes such as Vayomithram. PSC asks launch places and years, first chairpersons and what each scheme gives.",
+   "syllabusPoints": [
+    "Civics: Welfare of women, children and older people"
+   ],
+   "sections": [
+    {
+     "heading": "Constitutional basis and the welfare commissions",
+     "body": "**Constitutional provisions for welfare** (ക്ഷേമം)\n\n| Article | Provision |\n|---|---|\n| **15(3)** | The state may make **special provisions for women and children** |\n| 21A | Free and compulsory education for children aged **6-14** (86th Amendment, 2002) |\n| 24 | No child below **14** in factories, mines or hazardous work |\n| 39(e), (f) | Protect the health of workers and children; give children opportunities to develop in freedom and dignity |\n| **41** | Public assistance in case of **old age**, sickness, disability and unemployment |\n| **42** | Just and humane conditions of work and **maternity relief** |\n| 45 | Early childhood care and education for children below **6** |\n| 51A(k) | Duty of parents to give their children aged 6-14 opportunities for education |\n| 243D, 243T | **One-third** of seats in panchayats and municipalities reserved for women |\n\n**Ministry:** the **Ministry of Women and Child Development** became a separate ministry in **2006** (a department since 1985). Schemes for the elderly come under the **Ministry of Social Justice and Empowerment**.\n\n**Commissions**\n\n| Body | Law and year | First chairperson | Note |\n|---|---|---|---|\n| **National Commission for Women (NCW)** (ദേശീയ വനിതാ കമ്മീഷൻ) | NCW Act **1990**; set up **31 January 1992** | **Jayanti Patnaik** | Statutory; chairperson **Vijaya Rahatkar** since October 2024 (as of 2026) |\n| **National Commission for Protection of Child Rights (NCPCR)** | CPCR Act **2005**; set up **March 2007** | **Shantha Sinha** | Monitors the RTE, POCSO and Juvenile Justice Acts |\n| **Kerala Women's Commission** | Act 1990; constituted **1996** | **Sugathakumari** | |\n| **Kerala State Commission for Protection of Child Rights** | **2013** | | |\n| **Kerala State Senior Citizens Commission** | Act **2025** | **K. Somaprasad** | **First such commission in India** |\n\n**Women's political representation**\n- **Bihar** (2006) was the first state to reserve **50%** of local body seats for women; **Kerala** has had **50% reservation** in local bodies since **2010**.\n- The **106th Amendment (2023)**, the **Nari Shakti Vandan Adhiniyam**, reserves **one-third** of seats in the **Lok Sabha, state Assemblies and the Delhi Assembly** for women (new Articles 330A and 332A; amended 239AA). It takes effect after the delimitation that follows the next Census."
+    },
+    {
+     "heading": "Schemes for women",
+     "body": "**National schemes PSC asks about**\n\n| Scheme | Year | Key point |\n|---|---|---|\n| **Beti Bachao Beti Padhao** | **22 January 2015**, **Panipat** (Haryana) | To improve the **child sex ratio** and girls' education |\n| **Sukanya Samriddhi Yojana** | 2015 | Small-savings account for a **girl child** below 10 |\n| **One Stop Centres (Sakhi)** | 2015 | Medical, legal, police and shelter help under one roof for women facing violence |\n| **Women Helpline 181** | 2015 | 24-hour helpline, linked to emergency number 112 |\n| **Pradhan Mantri Ujjwala Yojana** | **1 May 2016**, **Ballia** (Uttar Pradesh) | Free LPG connections to women of poor households |\n| **Stand-Up India** | 2016 | Bank loans for SC/ST and **women entrepreneurs** |\n| **Pradhan Mantri Matru Vandana Yojana (PMMVY)** | 2017 | Maternity benefit of **₹5,000** for the first child (₹6,000 for a second child if a girl) |\n| **Nirbhaya Fund** | 2013 | For women's safety projects, set up after the December 2012 Delhi case |\n| **Mission Shakti** | 2022 | Umbrella scheme with two parts: **Sambal** (safety: One Stop Centres, 181, Beti Bachao Beti Padhao, Nari Adalats) and **Samarthya** (empowerment: PMMVY, Shakti Sadan, Sakhi Niwas, Palna creches) |\n\n**Laws to protect women** (details in the LDC Important Laws notes): Dowry Prohibition Act 1961, Protection of Women from Domestic Violence Act 2005, Sexual Harassment of Women at Workplace Act 2013 (Internal Committees), Maternity Benefit (Amendment) Act 2017 (**26 weeks** of paid leave), and the women-related offences in the Bharatiya Nyaya Sanhita, 2023.\n\n**Kerala**\n- **Kudumbashree** (1998): the women's network for poverty eradication; its **Snehitha** gender help desks give round-the-clock shelter and counselling to women in distress.\n- **Gender Park**, Kozhikode; **She Taxi** (2013), a taxi service run by women for women.\n- **Pink Police** patrols (2016) and the **Mitra 181** helpline.\n- **Kerala State Women's Development Corporation** (1988) gives loans to women's enterprises.\n- A separate **Women and Child Development Department** was formed in **2017**.\n\n**How PSC asks it:** \"Where was Beti Bachao Beti Padhao launched?\" (Panipat), \"Mission Shakti's two sub-schemes?\" (Sambal and Samarthya), \"Maternity leave under the 2017 amendment?\" (26 weeks)."
+    },
+    {
+     "heading": "Child welfare: ICDS, nutrition and protection",
+     "body": "**Integrated Child Development Services (ICDS)** (സംയോജിത ശിശു വികസന സേവന പദ്ധതി)\n- Launched on **2 October 1975**, in **33 blocks**; delivered through **Anganwadis** (അങ്കണവാടി) run by an **Anganwadi worker** and helper.\n- **Beneficiaries:** children aged **0-6**, **pregnant women**, **lactating mothers** and **adolescent girls**.\n- **Six services:** supplementary nutrition, pre-school non-formal education, nutrition and health education, immunisation, health check-up and referral services. Immunisation, check-ups and referrals are given with the health department.\n- Now part of **Mission Saksham Anganwadi and Poshan 2.0** (2021), which also covers the POSHAN Abhiyaan.\n\n**Nutrition**\n- **POSHAN Abhiyaan** (National Nutrition Mission): launched on **8 March 2018** at **Jhunjhunu** (Rajasthan) to reduce stunting, under-nutrition and anaemia. September is observed as **Poshan Maah**.\n- **PM POSHAN** (earlier the mid-day meal scheme): hot cooked meals in government schools; national programme from **15 August 1995**. Tamil Nadu was the pioneer.\n\n**Protection**\n\n| Measure | Fact |\n|---|---|\n| **Mission Vatsalya** | Umbrella child protection scheme (2021-22), replacing the Integrated Child Protection Scheme (2009); runs Child Welfare Committees and child care institutions |\n| **Juvenile Justice (Care and Protection of Children) Act, 2015** | Children aged 16-18 may be tried as adults for heinous offences |\n| **POCSO Act, 2012** | Protection from sexual offences (see LDC notes) |\n| **Child and Adolescent Labour Act** | 1986 Act, amended 2016: no child below 14 may work; no adolescent (14-18) in hazardous work |\n| **Childline 1098** | 24-hour helpline for children in distress, now integrated with **112** |\n| **PM CARES for Children** | 2021, for children orphaned by COVID-19 |\n\n**Kerala:** **Snehapoorvam** (educational aid to children who lost parents), **Hridyam** (free surgery for children with congenital heart disease), **Kaval** (support for children in conflict with the law), **Our Responsibility to Children** (prevention of risky behaviour in school children), and the **Thalolam** and **Mittayi** health schemes."
+    },
+    {
+     "heading": "Welfare of older people",
+     "body": "**Older persons** (വയോജനങ്ങൾ, മുതിർന്ന പൗരന്മാർ) are those aged **60 and above**. **Kerala** has the **highest share of elderly people** among Indian states: **12.6%** of its population was 60+ in the **2011 Census**, and the share keeps rising.\n\n**Policy and law**\n- **Article 41** asks the state to provide public assistance in old age.\n- **National Policy on Older Persons, 1999**: financial security, health care, shelter and protection.\n- **Maintenance and Welfare of Parents and Senior Citizens Act, 2007** (details in the LDC Important Laws notes): children and heirs must maintain parents and senior citizens; **Maintenance Tribunals** (RDO in Kerala) can order up to **₹10,000 a month**; abandoning a senior citizen is an offence.\n\n**Central schemes**\n\n| Scheme | Year | Feature |\n|---|---|---|\n| **National Social Assistance Programme (NSAP)** | **15 August 1995** | Umbrella for social pensions |\n| **Indira Gandhi National Old Age Pension Scheme (IGNOAPS)** | 2007 | Central share ₹200 a month for BPL persons aged 60-79 and ₹500 for 80+; states add their own share |\n| **Rashtriya Vayoshri Yojana** | 2017 | Free **aids and assistive devices** (walking sticks, hearing aids, spectacles, wheelchairs) to poor senior citizens |\n| **Atal Vayo Abhyuday Yojana (AVYAY)** | 2021 | Umbrella scheme for senior citizens' welfare |\n| **SACRED portal** | 2021 | Job portal for senior citizens seeking re-employment |\n| **Elderline 14567** | 2021 | National helpline for senior citizens |\n| **Ayushman Vay Vandana card** | **October 2024** | Ayushman Bharat PM-JAY health cover of **₹5 lakh** for **everyone aged 70+**, whatever their income |\n\n**Days:** **International Day of Older Persons: 1 October**; **World Elder Abuse Awareness Day: 15 June**. The UN has declared **2021-2030** the **Decade of Healthy Ageing**.\n\n**Kerala's institutions:** **Kerala Social Security Mission (KSSM)** (2008) runs most elderly schemes; old age homes and day-care centres are run by the Social Justice Department and local bodies; the **Kerala State Senior Citizens Commission** (2025) is the first of its kind in India.\n\n**Memory hook:** \"**60 senior, 70 Vay Vandana, 80 higher pension**\": 60 makes a senior citizen, 70 brings free ₹5 lakh cover, 80 raises the central pension share to ₹500."
+    },
+    {
+     "heading": "Kerala's schemes for older people",
+     "body": "Kerala's ageing population has led to many targeted schemes, mostly run by the **Kerala Social Security Mission (KSSM)** and the **Social Justice Department**. The LDC notes list them in brief; here is a fuller picture.\n\n| Scheme | Run by | What it gives |\n|---|---|---|\n| **Vayomithram** (വയോമിത്രം) | KSSM, since **2010-11** | Mobile clinics with a doctor, nurse and junior public health nurse, free medicines, palliative care and counselling for people aged **65+** in **municipal and corporation areas** |\n| **Vayomadhuram** | Social Justice Department | Free **glucometers** for diabetic elderly people from BPL families |\n| **Mandahasam** | Social Justice Department | Free **dentures** for elderly people from BPL families |\n| **Sayamprabha** | Social Justice Department | **Day homes** (pakal veedu) with recreation, food and health care for senior citizens |\n| **Vayoamritham** | Indian Systems of Medicine | **Ayurveda** treatment for residents of old age homes |\n| **Vayoraksha** | Social Justice Department | Emergency help (rescue, treatment, shelter) for elderly people who are abandoned or in crisis |\n| **Social security pensions** | Finance and LSG departments | Old age pension of **₹2,000 a month** (as of 2026), much of it delivered at home |\n\n**Other supports**\n- **Old age homes** (vrudha sadanam) and **pakal veedu** (day homes) are run by the government and local bodies; NGOs run more under registration with the Orphanage Control Board.\n- The **Kerala Senior Citizens Commission Act, 2025** set up a statutory commission to protect the rights of older persons, hear complaints and advise the government.\n- **Palliative care**: Kerala's community-based palliative care network, with local bodies and volunteers, is often cited as a model; much of its work is with elderly patients.\n\n**Why Kerala needs this:** long life expectancy, low birth rate and migration of young people abroad leave many elderly people living alone, a problem PSC questions sometimes frame as the \"greying of Kerala\".\n\n**How PSC asks it:** \"Vayomithram is implemented by?\" (Kerala Social Security Mission), \"Mandahasam provides?\" (dentures), \"Vayomadhuram provides?\" (glucometers), \"Which state has the highest proportion of elderly?\" (Kerala)."
+    }
+   ],
+   "keyPoints": [
+    "Article 15(3): special provisions for women and children; Article 41: assistance in old age; Article 42: maternity relief.",
+    "NCW set up 31 January 1992 (Act 1990); first chairperson Jayanti Patnaik; chairperson Vijaya Rahatkar (as of 2026).",
+    "NCPCR set up March 2007 under the CPCR Act 2005; first chairperson Shantha Sinha.",
+    "Bihar (2006) first gave 50% local body reservation to women; Kerala since 2010; 106th Amendment (2023) reserves one-third of Lok Sabha and Assembly seats.",
+    "Beti Bachao Beti Padhao: 22 January 2015, Panipat; Ujjwala: 1 May 2016, Ballia.",
+    "Mission Shakti (2022): Sambal (safety) and Samarthya (empowerment); PMMVY gives ₹5,000.",
+    "Maternity Benefit (Amendment) Act 2017: 26 weeks of paid leave.",
+    "ICDS: 2 October 1975, 33 blocks; children 0-6, pregnant and lactating women, adolescent girls; six services.",
+    "POSHAN Abhiyaan: 8 March 2018, Jhunjhunu (Rajasthan).",
+    "National Policy on Older Persons 1999; Senior Citizens Act 2007; Ayushman Vay Vandana (2024) covers all aged 70+.",
+    "Kerala had the highest share of elderly (12.6%, Census 2011).",
+    "Vayomithram (2010-11, KSSM): care for 65+ in urban areas; Mandahasam: dentures; Vayomadhuram: glucometers."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Vayomithram project",
+     "url": "https://en.wikipedia.org/wiki/Vayomithram_project"
+    },
+    {
+     "title": "Kerala Social Security Mission – official site",
+     "url": "https://socialsecuritymission.gov.in"
+    },
+    {
+     "title": "Kerala PSC – Degree Level Common Preliminary 2024 Stage III question paper (071/2024)",
+     "url": "https://keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "സംയോജിത ശിശു വികസന സേവന പദ്ധതി (ICDS) ആരംഭിച്ചത് എന്ന്?\n\n*When was the Integrated Child Development Services (ICDS) scheme launched?*",
+     "options": [
+      "1975 ഒക്ടോബർ 2 (2 October 1975)",
+      "1985 നവംബർ 14 (14 November 1985)",
+      "1995 ഓഗസ്റ്റ് 15 (15 August 1995)",
+      "2005 ഏപ്രിൽ 12 (12 April 2005)"
+     ],
+     "answer": "A",
+     "explanation": "ICDS (സംയോജിത ശിശു വികസന സേവന പദ്ധതി) began on 2 October 1975 in 33 blocks, working through Anganwadis. 15 August 1995 is the start of the national mid-day meal scheme and the NSAP."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവരിൽ ICDS പദ്ധതിയുടെ ഗുണഭോക്താക്കളിൽ ഉൾപ്പെടാത്തത്?\n\n*Who among the following are NOT beneficiaries of the ICDS scheme?*",
+     "options": [
+      "6 വയസ്സിൽ താഴെയുള്ള കുട്ടികൾ (Children below 6 years)",
+      "ഗർഭിണികൾ (Pregnant women)",
+      "മുതിർന്ന പൗരന്മാർ (Senior citizens)",
+      "മുലയൂട്ടുന്ന അമ്മമാർ (Lactating mothers)"
+     ],
+     "answer": "C",
+     "explanation": "ICDS serves children aged 0-6, pregnant women, lactating mothers and adolescent girls through Anganwadis (അങ്കണവാടി). Senior citizens are covered by schemes such as IGNOAPS and Vayomithram instead."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ വനിതാ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷ ആര്?\n\n*Who was the first chairperson of the National Commission for Women?*",
+     "options": [
+      "സുഗതകുമാരി (Sugathakumari)",
+      "ജയന്തി പട്നായിക് (Jayanti Patnaik)",
+      "ഗിരിജ വ്യാസ് (Girija Vyas)",
+      "രേഖ ശർമ്മ (Rekha Sharma)"
+     ],
+     "answer": "B",
+     "explanation": "Jayanti Patnaik headed the National Commission for Women (ദേശീയ വനിതാ കമ്മീഷൻ) when it was set up on 31 January 1992 under the NCW Act, 1990. Sugathakumari was the first chairperson of the Kerala Women's Commission."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ബാലാവകാശ സംരക്ഷണ കമ്മീഷൻ (NCPCR) നിലവിൽ വന്ന വർഷം?\n\n*In which year did the National Commission for Protection of Child Rights (NCPCR) come into being?*",
+     "options": [
+      "2005",
+      "2012",
+      "2013",
+      "2007"
+     ],
+     "answer": "D",
+     "explanation": "The NCPCR (ദേശീയ ബാലാവകാശ സംരക്ഷണ കമ്മീഷൻ) was set up in March 2007 under the Commissions for Protection of Child Rights Act, 2005, with Shantha Sinha as its first chairperson. Kerala's child rights commission came in 2013."
+    },
+    {
+     "type": "mcq",
+     "q": "'ബേട്ടി ബച്ചാവോ ബേട്ടി പഠാവോ' പദ്ധതി ഉദ്ഘാടനം ചെയ്തത് എവിടെ?\n\n*Where was the 'Beti Bachao Beti Padhao' scheme launched?*",
+     "options": [
+      "ബല്ലിയ (Ballia)",
+      "ജുൻജുനു (Jhunjhunu)",
+      "പാനിപ്പത്ത് (Panipat)",
+      "അനന്തപൂർ (Anantapur)"
+     ],
+     "answer": "C",
+     "explanation": "Beti Bachao Beti Padhao was launched at Panipat, Haryana, on 22 January 2015 to improve the child sex ratio (ശിശു ലിംഗാനുപാതം) and girls' education. Ballia is linked to Ujjwala, Jhunjhunu to POSHAN Abhiyaan and Anantapur to MGNREGA."
+    },
+    {
+     "type": "mcq",
+     "q": "പോഷൺ അഭിയാൻ (ദേശീയ പോഷകാഹാര ദൗത്യം) ആരംഭിച്ചത് എവിടെ?\n\n*Where was the POSHAN Abhiyaan (National Nutrition Mission) launched?*",
+     "options": [
+      "ജുൻജുനു, രാജസ്ഥാൻ (Jhunjhunu, Rajasthan)",
+      "പാനിപ്പത്ത്, ഹരിയാന (Panipat, Haryana)",
+      "വാരാണസി, ഉത്തർപ്രദേശ് (Varanasi, Uttar Pradesh)",
+      "ഗാന്ധിനഗർ, ഗുജറാത്ത് (Gandhinagar, Gujarat)"
+     ],
+     "answer": "A",
+     "explanation": "The Prime Minister launched POSHAN Abhiyaan (പോഷൺ അഭിയാൻ) at Jhunjhunu, Rajasthan, on 8 March 2018 to cut stunting, under-nutrition and anaemia. It now forms part of Mission Saksham Anganwadi and Poshan 2.0."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര സർക്കാരിന്റെ 'മിഷൻ ശക്തി' പദ്ധതിയുടെ രണ്ട് ഉപപദ്ധതികൾ ഏവ?\n\n*What are the two sub-schemes of the Union government's 'Mission Shakti'?*",
+     "options": [
+      "ഉജ്ജ്വല, സ്വാധാർ (Ujjwala and Swadhar)",
+      "പോഷൺ, വാത്സല്യ (Poshan and Vatsalya)",
+      "സക്ഷം, സമർഥ് (Saksham and Samarth)",
+      "സംബൽ, സാമർഥ്യ (Sambal and Samarthya)"
+     ],
+     "answer": "D",
+     "explanation": "Mission Shakti (2022) has Sambal for women's safety (One Stop Centres, helpline 181, Beti Bachao Beti Padhao, Nari Adalats) and Samarthya for empowerment (PMMVY, Shakti Sadan, Sakhi Niwas, Palna). Mission Vatsalya is the separate child protection scheme."
+    },
+    {
+     "type": "mcq",
+     "q": "2017-ലെ പ്രസവാനുകൂല്യ (ഭേദഗതി) നിയമപ്രകാരം ശമ്പളത്തോടു കൂടിയ പ്രസവാവധി എത്ര ആഴ്ച?\n\n*Under the Maternity Benefit (Amendment) Act, 2017, how many weeks of paid maternity leave are allowed?*",
+     "options": [
+      "12 ആഴ്ച (12 weeks)",
+      "18 ആഴ്ച (18 weeks)",
+      "26 ആഴ്ച (26 weeks)",
+      "30 ആഴ്ച (30 weeks)"
+     ],
+     "answer": "C",
+     "explanation": "The 2017 amendment raised paid maternity leave (പ്രസവാവധി) from 12 to 26 weeks for the first two children. This puts Article 42, which asks for maternity relief, into practice."
+    },
+    {
+     "type": "mcq",
+     "q": "മുതിർന്ന പൗരന്മാർക്കായുള്ള ദേശീയ നയം (National Policy on Older Persons) പ്രഖ്യാപിച്ച വർഷം?\n\n*In which year was the National Policy on Older Persons announced?*",
+     "options": [
+      "1995",
+      "2007",
+      "2011",
+      "1999"
+     ],
+     "answer": "D",
+     "explanation": "The National Policy on Older Persons (വയോജന നയം) came in January 1999, the UN's International Year of Older Persons. The Maintenance and Welfare of Parents and Senior Citizens Act followed in 2007."
+    },
+    {
+     "type": "mcq",
+     "q": "2024 ഒക്ടോബറിൽ ആരംഭിച്ച 'ആയുഷ്മാൻ വയ് വന്ദന' കാർഡ് പ്രകാരം ₹5 ലക്ഷത്തിന്റെ ആരോഗ്യ പരിരക്ഷ ലഭിക്കുന്നത് ഏത് പ്രായക്കാർക്ക്?\n\n*Under the 'Ayushman Vay Vandana' card launched in October 2024, people of what age get health cover of ₹5 lakh?*",
+     "options": [
+      "60 വയസ്സിന് മുകളിൽ (Above 60)",
+      "70 വയസ്സിന് മുകളിൽ (70 and above)",
+      "65 വയസ്സിന് മുകളിൽ (Above 65)",
+      "80 വയസ്സിന് മുകളിൽ (Above 80)"
+     ],
+     "answer": "B",
+     "explanation": "The Ayushman Vay Vandana card extends Ayushman Bharat PM-JAY cover of ₹5 lakh a year to every citizen aged 70 or above, whatever their income. Hook: 60 makes a senior citizen (മുതിർന്ന പൗരൻ), 70 brings free cover."
+    },
+    {
+     "type": "mcq",
+     "q": "2011 സെൻസസ് പ്രകാരം 60 വയസ്സിനു മുകളിലുള്ളവരുടെ അനുപാതം ഏറ്റവും കൂടുതലുള്ള സംസ്ഥാനം?\n\n*According to the 2011 Census, which state has the highest proportion of people aged 60 and above?*",
+     "options": [
+      "തമിഴ്നാട് (Tamil Nadu)",
+      "ഗോവ (Goa)",
+      "കേരളം (Kerala)",
+      "പഞ്ചാബ് (Punjab)"
+     ],
+     "answer": "C",
+     "explanation": "Kerala had 12.6% of its people aged 60+ in 2011, the highest among states, because of long life expectancy and low fertility. This 'greying' is why Kerala runs many schemes for the elderly (വയോജനങ്ങൾ) and set up India's first Senior Citizens Commission."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ 'വയോമിത്രം' പദ്ധതി നടപ്പാക്കുന്നത് ഏത് ഏജൻസി?\n\n*Which agency implements the 'Vayomithram' scheme in Kerala?*",
+     "options": [
+      "കേരള സാമൂഹിക സുരക്ഷാ മിഷൻ (Kerala Social Security Mission)",
+      "കുടുംബശ്രീ (Kudumbashree)",
+      "ദേശീയ ആരോഗ്യ ദൗത്യം (National Health Mission)",
+      "കേരള വനിതാ വികസന കോർപ്പറേഷൻ (Kerala Women's Development Corporation)"
+     ],
+     "answer": "A",
+     "explanation": "Vayomithram (വയോമിത്രം), begun in 2010-11, is run by the Kerala Social Security Mission. Its mobile clinics give free treatment, medicines and palliative care to people aged 65+ in municipal and corporation areas."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഗോത്രവർഗക്കാരെയും ദളിതരെയും ലക്ഷ്യമിട്ട് വാർധക്യ പെൻഷൻ പ്രായം 60-ൽ നിന്ന് 50 ആയി അടുത്തിടെ കുറച്ച സംസ്ഥാനം?\n\n*Which state recently reduced the old-age pension age from 60 to 50, focusing on tribals and Dalits?*",
+     "options": [
+      "ജാർഖണ്ഡ് (Jharkhand)",
+      "മഹാരാഷ്ട്ര (Maharashtra)",
+      "ഒഡീഷ (Orissa)",
+      "ഛത്തീസ്ഗഢ് (Chhattisgarh)"
+     ],
+     "answer": "A",
+     "explanation": "Jharkhand lowered the age for its universal old-age pension (വാർധക്യ പെൻഷൻ) to 50 for Scheduled Tribe and Dalit people in 2023, because life expectancy in these groups is lower. Current-affairs questions like this test recent state welfare decisions.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage I, Q.P. 038/2024-M (11-05-2024), Q25; final key",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/038-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തദ്ദേശ സ്ഥാപനങ്ങളിൽ സ്ത്രീകൾക്ക് 50% സംവരണം ആദ്യമായി ഏർപ്പെടുത്തിയ സംസ്ഥാനം?\n\n*Which state first introduced 50% reservation for women in local bodies?*",
+     "options": [
+      "ബിഹാർ (Bihar)",
+      "കേരളം (Kerala)",
+      "കർണാടക (Karnataka)",
+      "ഹിമാചൽ പ്രദേശ് (Himachal Pradesh)"
+     ],
+     "answer": "A",
+     "explanation": "Bihar reserved 50% of panchayat seats for women in 2006, the first state to do so. Kerala followed in 2010; the Constitution itself (Articles 243D and 243T) requires at least one-third reservation (സംവരണം) for women.",
+     "year": 2024,
+     "paper": "Degree Level Common Preliminary Exam 2024 Stage III, Q.P. 071/2024-M (15-06-2024), Q29; final key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    }
+   ]
+  }
+ ]
+}
