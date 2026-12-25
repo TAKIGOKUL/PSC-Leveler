@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Test, build and sign the APK here, then push main and publish the APK.
-# Use this instead of `git push`: nothing is pushed unless the APK is ready.
+# Test, build and sign the APK here, upload it, then push main and publish.
+# Use this instead of `git push`: nothing is pushed until the APK is uploaded.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -31,7 +31,9 @@ flutter pub get >/dev/null
 flutter test --reporter failures-only
 
 echo "Building build $build..."
-flutter build apk --release --build-number="$build"
+# Phones are ARM; leaving out x86_64 (emulators) saves about 50 MB.
+flutter build apk --release --build-number="$build" \
+  --target-platform android-arm,android-arm64
 
 sdk=$(sed -n 's/^sdk.dir=//p' android/local.properties)
 apksigner=$(find "$sdk/build-tools" -maxdepth 2 -name apksigner | sort -V | tail -n 1)
@@ -43,8 +45,25 @@ grep -q "$CERT" <<<"$certs" || die "the APK is signed with the wrong key."
   || die "the code changed during the build; run this again."
 cp "$APK" build/psc-blaster.apk
 
+# The release stays a hidden draft until main is pushed.
+echo "Uploading..."
+tag="build-$build"
+gh release create "$tag" -R "$REPO" --draft --title "PSC Blaster build $build" \
+  --notes "Android: download psc-blaster.apk and open it on the phone. It installs over build 10 or newer and keeps your progress."
+trap 'gh release delete "$tag" -R "$REPO" --yes || true' EXIT
+
+# A dropped connection can hang an upload for good, so limit each try.
+uploaded=
+for try in 1 2 3; do
+  if timeout 25m gh release upload "$tag" build/psc-blaster.apk -R "$REPO" --clobber; then
+    uploaded=1
+    break
+  fi
+  echo "Upload try $try failed."
+done
+[ -n "$uploaded" ] || die "the APK could not be uploaded. Nothing was pushed."
+
 echo "Pushing and publishing..."
 git push origin "$commit:refs/heads/main"
-gh release create "build-$build" build/psc-blaster.apk -R "$REPO" --target "$commit" --latest \
-  --title "PSC Blaster build $build" \
-  --notes "Android: download psc-blaster.apk and open it on the phone. It installs over build 10 or newer and keeps your progress."
+trap - EXIT
+gh release edit "$tag" -R "$REPO" --target "$commit" --draft=false --latest

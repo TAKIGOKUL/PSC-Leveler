@@ -20,7 +20,7 @@ Commit on `main`, then run this instead of `git push`:
 ./tool/release.sh
 ```
 
-It runs the tests, builds the APK, checks it has the permanent key, pushes `main`, and publishes the APK as the next release. If any step fails, nothing after it happens. It needs the key in `~/keystores/psc-blaster/`, which is only on the owner's laptop. Never commit the key.
+It runs the tests, builds the APK, checks it has the permanent key, uploads it, then pushes `main` and publishes the release. If any step fails, nothing after it happens. It needs the key in `~/keystores/psc-blaster/`, which is only on the owner's laptop. Never commit the key.
 
 ## Building it yourself
 
