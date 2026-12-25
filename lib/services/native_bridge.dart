@@ -35,6 +35,10 @@ class NativeBridge {
   /// (used only while the incoming study call screen is up).
   static Future<void> setShowOverLock(bool on) => _call<void>('setShowOverLock', {'on': on});
 
+  /// While [on], the screen follows the phone's tilt (portrait or landscape)
+  /// even if the system's auto-rotate is off. Used by read aloud.
+  static Future<void> setSensorRotation(bool on) => _call<void>('setSensorRotation', {'on': on});
+
   /// Asks the system to dismiss the keyguard (the user unlocks as usual).
   static Future<void> dismissKeyguard() => _call<void>('dismissKeyguard');
 }

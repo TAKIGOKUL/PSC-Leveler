@@ -1,3 +1,6 @@
+import 'package:flutter/services.dart' show SystemNavigator;
+
+import '../state/app_state.dart';
 import '../theme.dart';
 import '../ui.dart';
 import '../widgets/common.dart';
@@ -75,7 +78,37 @@ class _HomeShellState extends State<HomeShell> {
         navigationBar: PillNavBar(items: _items, selectedIndex: _index, onSelected: _select),
       );
     }
-    return DecoratedBox(decoration: BoxDecoration(gradient: pageGradient(context)), child: layout);
+    // Back on the home screen asks before closing the app.
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _confirmExit();
+      },
+      child: DecoratedBox(decoration: BoxDecoration(gradient: pageGradient(context)), child: layout),
+    );
+  }
+
+  bool _asking = false;
+
+  Future<void> _confirmExit() async {
+    if (_asking) return;
+    _asking = true;
+    final exit = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Exit PSC Blaster?'),
+        content: const Text('Your progress is saved.'),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Stay')),
+          FilledButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Exit')),
+        ],
+      ),
+    );
+    _asking = false;
+    if (exit == true) {
+      if (mounted) await AppScope.read(context).saveNow();
+      await SystemNavigator.pop();
+    }
   }
 }
 

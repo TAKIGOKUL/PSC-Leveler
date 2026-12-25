@@ -4,6 +4,7 @@ import android.app.ActivityManager
 import android.app.KeyguardManager
 import android.content.Context
 import android.content.Intent
+import android.content.pm.ActivityInfo
 import android.os.Build
 import android.os.Bundle
 import android.view.WindowManager
@@ -16,7 +17,9 @@ import io.flutter.plugin.common.MethodChannel
  *  - focus lock: startLockTask / stopLockTask (screen pinning; the system's own
  *    escape gesture stays available) and isInLockTask,
  *  - study calls: showing over the lock screen while the incoming-call screen
- *    is up, and asking the system to dismiss the keyguard on Accept.
+ *    is up, and asking the system to dismiss the keyguard on Accept,
+ *  - read aloud: following the phone's tilt into landscape even when the
+ *    system's auto-rotate is off, only while the listening view is in use.
  */
 class MainActivity : FlutterActivity() {
     companion object {
@@ -92,6 +95,14 @@ class MainActivity : FlutterActivity() {
                     }
                 }
                 "isInLockTask" -> result.success(isInLockTask())
+                "setSensorRotation" -> {
+                    requestedOrientation = if (call.argument<Boolean>("on") == true) {
+                        ActivityInfo.SCREEN_ORIENTATION_FULL_SENSOR
+                    } else {
+                        ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+                    }
+                    result.success(null)
+                }
                 "setShowOverLock" -> {
                     setShowOverLock(call.argument<Boolean>("on") == true)
                     result.success(null)

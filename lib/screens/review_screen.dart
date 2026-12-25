@@ -29,6 +29,8 @@ class _ReviewDeckState extends State<ReviewDeck> with AutomaticKeepAliveClientMi
   // A snapshot, so cards do not vanish while you answer them.
   List<String>? _ids;
   int _index = 0;
+  final QuestionController _qc = QuestionController();
+  final GlobalKey _nextKey = GlobalKey();
   final Map<String, bool> _session = {};
 
   @override
@@ -186,7 +188,13 @@ class _ReviewDeckState extends State<ReviewDeck> with AutomaticKeepAliveClientMi
             ],
           ),
           const SizedBox(height: Space.s),
-          QuestionCard(key: ValueKey('review-${q.id}'), question: q, title: null, onAttempt: (a) => setState(() => _session[q.id] = a.correct)),
+          QuestionCard(
+            key: ValueKey('review-${q.id}'),
+            question: q,
+            title: null,
+            controller: _qc..onChecked = () => scrollAnswerAndNextIntoView(_qc, _nextKey),
+            onAttempt: (a) => setState(() => _session[q.id] = a.correct),
+          ),
           const SizedBox(height: Space.l),
           Row(
             children: [
@@ -200,7 +208,11 @@ class _ReviewDeckState extends State<ReviewDeck> with AutomaticKeepAliveClientMi
               const SizedBox(width: Space.m),
               Expanded(
                 child: FilledButton.icon(
-                  onPressed: () => setState(() => _index++),
+                  key: _nextKey,
+                  onPressed: () {
+                    if (_qc.checkPending()) return;
+                    setState(() => _index++);
+                  },
                   icon: Icon(_index == deck.length - 1 ? Icons.flag_outlined : Icons.arrow_forward_rounded, size: 18),
                   label: Text(_index == deck.length - 1 ? 'Finish' : 'Next'),
                 ),

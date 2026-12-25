@@ -12,6 +12,7 @@ import '../reader/highlight_sheet.dart';
 import '../reader/reading_doc.dart';
 import '../reader/reflow_zoom.dart';
 import '../services/links.dart';
+import '../services/native_bridge.dart';
 import '../services/saved_store.dart';
 import '../services/tts_service.dart';
 import '../state/app_state.dart';
@@ -63,6 +64,10 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
   final _viewportKey = GlobalKey();
   final _tViewportKey = GlobalKey();
   final _pyqKey = GlobalKey();
+  // One key per past question, so "past questions" can land on the first
+  // one not tried yet instead of the end of the page.
+  final Map<String, GlobalKey> _pyqTileKeys = {};
+  GlobalKey _pyqTileKey(String id) => _pyqTileKeys.putIfAbsent(id, () => GlobalKey());
   final Map<int, GlobalKey> _keys = {};
   final Map<int, GlobalKey> _tKeys = {};
 
@@ -80,6 +85,11 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
   bool _transcript = false;
   /// The full-screen read-aloud player, opened from the headphones button.
   bool _player = false;
+  // Read aloud follows the phone's tilt, and a short hint asks for it each
+  // time listening starts in portrait.
+  bool _sensorOn = false;
+  bool _tiltHint = false;
+  Timer? _tiltTimer;
   DateTime _sentenceAt = DateTime.now();
   DateTime _userScrolledAt = DateTime.fromMillisecondsSinceEpoch(0);
   Map<int, HighlightMark> _marks = const {};
@@ -144,6 +154,8 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
   void dispose() {
     _timer?.cancel();
     _flashTimer?.cancel();
+    _tiltTimer?.cancel();
+    if (_sensorOn) NativeBridge.setSensorRotation(false);
     WidgetsBinding.instance.removeObserver(this);
     final a = _app;
     if (a != null && _topic != null) {
@@ -178,13 +190,87 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
 
   void _checkMode() {
     final want = _wantsTranscript();
+    _syncRotation();
     if (want == _transcript || _doc == null) return;
     // Remember where we are in the old layout before switching.
     final anchor = _active.value >= 0 ? _active.value : _firstVisibleSentence();
     _transcript = want;
+    if (_isLandscapePhone) _hideTiltHint();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted && anchor >= 0) _reveal(anchor, force: true, animate: false, align: 0.2);
     });
+  }
+
+  bool get _isPhone {
+    final mq = MediaQuery.maybeOf(context);
+    final mobile = !kIsWeb && (defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS);
+    return mobile && mq != null && mq.size.shortestSide < 600;
+  }
+
+  bool get _isLandscapePhone {
+    final mq = MediaQuery.maybeOf(context);
+    return _isPhone && mq != null && mq.orientation == Orientation.landscape;
+  }
+
+  /// While listening, the screen turns with the phone even if auto-rotate
+  /// is off, so tilting is all it takes to reach the landscape view.
+  void _syncRotation() {
+    final want = _player || _ttsMine || _transcript;
+    if (want == _sensorOn) return;
+    _sensorOn = want;
+    NativeBridge.setSensorRotation(want);
+  }
+
+  /// Shows the "tilt your phone" hint for a few seconds. It comes back each
+  /// time listening starts in portrait, not only the first time.
+  void _showTiltHint() {
+    if (!_isPhone || _isLandscapePhone) return;
+    _tiltTimer?.cancel();
+    setState(() => _tiltHint = true);
+    _tiltTimer = Timer(const Duration(seconds: 8), _hideTiltHint);
+  }
+
+  void _hideTiltHint() {
+    _tiltTimer?.cancel();
+    if (_tiltHint && mounted) setState(() => _tiltHint = false);
+  }
+
+  Widget _tiltHintPill(BuildContext context) {
+    final theme = Theme.of(context);
+    return AnimatedSwitcher(
+      duration: const Duration(milliseconds: 220),
+      child: !_tiltHint
+          ? const SizedBox(width: double.infinity)
+          : Padding(
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
+              child: Center(
+                child: Material(
+                  color: theme.colorScheme.inverseSurface,
+                  shape: const StadiumBorder(),
+                  child: InkWell(
+                    customBorder: const StadiumBorder(),
+                    onTap: _hideTiltHint,
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(Icons.screen_rotation_rounded, size: 18, color: theme.colorScheme.onInverseSurface),
+                          const SizedBox(width: 10),
+                          Flexible(
+                            child: Text(
+                              'Tilt your phone sideways for the full-screen listening view',
+                              style: TextStyle(color: theme.colorScheme.onInverseSurface, fontSize: 13.5, fontWeight: FontWeight.w500),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+    );
   }
 
   // ------------------------------------------------------------- listeners
@@ -279,7 +365,11 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
     final t = _topic;
     if (t == null) return;
     final mine = tts.ownerId == t.id && tts.isActive;
-    if (mine != _ttsMine) setState(() => _ttsMine = mine);
+    if (mine != _ttsMine) {
+      setState(() => _ttsMine = mine);
+      _syncRotation();
+      if (mine) _showTiltHint();
+    }
     final s = mine ? tts.sentence : -1;
     if (mine || _flashTimer == null || !_flashTimer!.isActive) {
       if (s != _active.value) {
@@ -374,9 +464,20 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
   }
 
   void _scrollToPyqs() {
-    final ctx = _pyqKey.currentContext;
+    final t = _topic;
+    BuildContext? ctx;
+    if (t != null && app.gateOpen(t.id)) {
+      // The first past question not tried yet; the section header if all are.
+      for (final q in t.pyqs) {
+        if (!app.isAttempted(q.id)) {
+          ctx = _pyqTileKeys[q.id]?.currentContext;
+          break;
+        }
+      }
+    }
+    ctx ??= _pyqKey.currentContext;
     if (ctx != null) {
-      Scrollable.ensureVisible(ctx, alignment: 0.05, duration: const Duration(milliseconds: 600), curve: Curves.easeInOut);
+      Scrollable.ensureVisible(ctx, alignment: 0.08, duration: const Duration(milliseconds: 600), curve: Curves.easeInOut);
     }
   }
 
@@ -399,6 +500,7 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
       _player = true;
       _checkMode();
     });
+    _showTiltHint();
   }
 
   void _closePlayer() {
@@ -410,6 +512,7 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
       _player = false;
       _checkMode();
     });
+    _hideTiltHint();
   }
 
   /// Duration of sentence [i], measured if it was already read, else estimated.
@@ -685,7 +788,9 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
           const SizedBox(width: 4),
         ],
       ),
-      bottomNavigationBar: ttsActive ? _ttsBar(context) : null,
+      bottomNavigationBar: ttsActive
+          ? Column(mainAxisSize: MainAxisSize.min, children: [_tiltHintPill(context), _ttsBar(context)])
+          : null,
       body: _zoomable(
         controller: _scroll,
         viewportKey: _viewportKey,
@@ -1018,6 +1123,7 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
             Text('No past questions for this topic yet.', style: TextStyle(color: c.muted)),
           for (final q in t.pyqs)
             Padding(
+              key: _pyqTileKey(q.id),
               padding: const EdgeInsets.only(bottom: 10),
               child: _PyqTile(question: q),
             ),
@@ -1221,30 +1327,39 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop && _player) _closePlayer();
       },
-      child: Scaffold(
-        backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-        body: SafeArea(
-          child: Padding(
-            padding: EdgeInsets.all(wide ? 8 : 12),
-            child: Center(
-              child: ConstrainedBox(
-                constraints: BoxConstraints(maxWidth: wide ? 1100 : 560),
-                child: Container(
-                  clipBehavior: Clip.antiAlias,
-                  decoration: BoxDecoration(
-                    color: card,
-                    borderRadius: BorderRadius.circular(wide ? 28 : 36),
-                    border: Border.all(color: border),
+      // Sideways on a phone: only the text and the playback controls, edge
+      // to edge, with no frame, border or header around them.
+      child: wide
+          ? Scaffold(
+              backgroundColor: card,
+              body: SafeArea(
+                top: false,
+                bottom: false,
+                child: Row(children: [Expanded(child: text), SizedBox(width: 168, child: deck)]),
+              ),
+            )
+          : Scaffold(
+              backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+              body: SafeArea(
+                child: Padding(
+                  padding: const EdgeInsets.all(12),
+                  child: Center(
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(maxWidth: 560),
+                      child: Container(
+                        clipBehavior: Clip.antiAlias,
+                        decoration: BoxDecoration(
+                          color: card,
+                          borderRadius: BorderRadius.circular(36),
+                          border: Border.all(color: border),
+                        ),
+                        child: Column(children: [Expanded(child: text), deck]),
+                      ),
+                    ),
                   ),
-                  child: wide
-                      ? Row(children: [Expanded(child: text), SizedBox(width: 168, child: deck)])
-                      : Column(children: [Expanded(child: text), deck]),
                 ),
               ),
             ),
-          ),
-        ),
-      ),
     );
   }
 
@@ -1257,12 +1372,14 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
     final ink = theme.colorScheme.onSurface;
 
     final children = <Widget>[
-      SizedBox(height: wide ? 4 : 18),
-      Text(
-        [if (subject != null) sectionShortName(subject.title), Exams.shortName(t.exam)].join(' · ').toUpperCase(),
-        style: TextStyle(color: c.muted, fontSize: 11.5, letterSpacing: 1.4, fontWeight: FontWeight.w600),
-      ),
-      const SizedBox(height: 10),
+      SizedBox(height: wide ? 28 : 18),
+      if (!wide) ...[
+        Text(
+          [if (subject != null) sectionShortName(subject.title), Exams.shortName(t.exam)].join(' · ').toUpperCase(),
+          style: TextStyle(color: c.muted, fontSize: 11.5, letterSpacing: 1.4, fontWeight: FontWeight.w600),
+        ),
+        const SizedBox(height: 10),
+      ],
       Text(t.title, style: TextStyle(fontSize: wide ? 30 : 34, height: 1.08, fontWeight: FontWeight.w600, letterSpacing: -0.6, color: ink)),
       const SizedBox(height: 22),
     ];
@@ -1304,6 +1421,7 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
       child: scroller,
     );
 
+    if (wide) return faded;
     return Column(
       children: [
         Padding(
@@ -1321,6 +1439,7 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
             ],
           ),
         ),
+        _tiltHintPill(context),
         Expanded(child: faded),
       ],
     );

@@ -157,6 +157,8 @@ class _QuestionDeckState extends State<_QuestionDeck> with AutomaticKeepAliveCli
   List<String> _order = [];
   String _orderKey = '';
   int _index = 0;
+  final QuestionController _qc = QuestionController();
+  final GlobalKey _nextKey = GlobalKey();
   final Map<String, bool> _session = {};
   int _seed = 0;
 
@@ -358,6 +360,7 @@ class _QuestionDeckState extends State<_QuestionDeck> with AutomaticKeepAliveCli
           QuestionCard(
             key: ValueKey('deck-${q.id}-$_seed'),
             question: q,
+            controller: _qc..onChecked = () => scrollAnswerAndNextIntoView(_qc, _nextKey),
             onAttempted: () => setState(() => _session[q.id] = app.lastResult[q.id] ?? false),
           ),
           const SizedBox(height: Space.l),
@@ -373,7 +376,13 @@ class _QuestionDeckState extends State<_QuestionDeck> with AutomaticKeepAliveCli
               const SizedBox(width: Space.m),
               Expanded(
                 child: FilledButton.icon(
-                  onPressed: () => setState(() => _index++),
+                  key: _nextKey,
+                  // A picked answer that was not checked is checked first,
+                  // so its answer and explanation show before moving on.
+                  onPressed: () {
+                    if (_qc.checkPending()) return;
+                    setState(() => _index++);
+                  },
                   icon: Icon(_index == pool.length - 1 ? Icons.flag_outlined : Icons.arrow_forward_rounded, size: 18),
                   label: Text(_index == pool.length - 1 ? 'Finish' : 'Next'),
                 ),

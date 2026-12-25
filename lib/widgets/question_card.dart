@@ -1,3 +1,7 @@
+import 'dart:math' as math;
+
+import 'package:flutter/rendering.dart';
+
 import '../models/attempt.dart';
 import '../models/content.dart';
 import '../services/links.dart';
@@ -10,6 +14,64 @@ import 'common.dart';
 import 'markdown_view.dart';
 import 'mistake_tags.dart';
 
+/// Lets the screen around a [QuestionBody] see whether an option is picked
+/// but not yet checked, check it from its own Next button, and find the
+/// feedback box so it can scroll the answer and Next into view.
+class QuestionController extends ChangeNotifier {
+  _QuestionBodyState? _state;
+  final GlobalKey feedbackKey = GlobalKey();
+
+  /// Called each time the question is checked or its answer shown.
+  VoidCallback? onChecked;
+
+  /// An answer is picked or typed but has not been checked yet.
+  bool get hasPendingAnswer {
+    final s = _state;
+    return s != null && s.mounted && !s._checked && s._canCheck;
+  }
+
+  /// The question has been checked or its answer shown.
+  bool get isChecked => _state?._checked ?? false;
+
+  /// Checks a picked answer that has not been checked yet. Returns true when
+  /// it did, so a Next button knows to stay on this question and show it.
+  bool checkPending() {
+    if (!hasPendingAnswer) return false;
+    _state!._check();
+    return true;
+  }
+
+  void _changed() => notifyListeners();
+}
+
+/// Scrolls the page so the answer feedback and the Next button are both on
+/// screen, after a question has been checked. If both cannot fit, the
+/// feedback goes to the top and as much below it as fits.
+void scrollAnswerAndNextIntoView(QuestionController qc, GlobalKey nextKey) {
+  WidgetsBinding.instance.addPostFrameCallback((_) {
+    Future<void>.delayed(const Duration(milliseconds: 60), () {
+      final fbCtx = qc.feedbackKey.currentContext;
+      final nextCtx = nextKey.currentContext;
+      if (fbCtx == null || nextCtx == null || !fbCtx.mounted || !nextCtx.mounted) return;
+      final fbBox = fbCtx.findRenderObject();
+      final nextBox = nextCtx.findRenderObject();
+      final scrollable = Scrollable.maybeOf(nextCtx);
+      if (fbBox == null || nextBox == null || scrollable == null) return;
+      final viewport = RenderAbstractViewport.maybeOf(nextBox);
+      if (viewport == null) return;
+      final pos = scrollable.position;
+      final fbTop = viewport.getOffsetToReveal(fbBox, 0).offset - 12;
+      final nextBottom = viewport.getOffsetToReveal(nextBox, 1).offset + 16;
+      final current = pos.pixels;
+      // Already both on screen: leave the page where it is.
+      if (fbTop >= current && nextBottom <= current) return;
+      final target = math.min(fbTop, nextBottom).clamp(pos.minScrollExtent, pos.maxScrollExtent);
+      if ((target - current).abs() < 4) return;
+      pos.animateTo(target, duration: const Duration(milliseconds: 320), curve: Curves.easeOutCubic);
+    });
+  });
+}
+
 /// The full answering UI for one question: options / number field, Check,
 /// feedback, explanation, mistake tagging, source and Google AI Mode.
 class QuestionBody extends StatefulWidget {
@@ -18,7 +80,8 @@ class QuestionBody extends StatefulWidget {
   final VoidCallback? onAttempted;
   /// Called with the recorded attempt (once per card).
   final ValueChanged<Attempt>? onAttempt;
-  const QuestionBody({super.key, required this.question, this.showMeta = true, this.onAttempted, this.onAttempt});
+  final QuestionController? controller;
+  const QuestionBody({super.key, required this.question, this.showMeta = true, this.onAttempted, this.onAttempt, this.controller});
 
   @override
   State<QuestionBody> createState() => _QuestionBodyState();
@@ -37,15 +100,33 @@ class _QuestionBodyState extends State<QuestionBody> {
   Question get q => widget.question;
 
   @override
+  void initState() {
+    super.initState();
+    widget.controller?._state = this;
+  }
+
+  @override
   void didUpdateWidget(covariant QuestionBody old) {
     super.didUpdateWidget(old);
+    if (old.controller != widget.controller) {
+      if (old.controller?._state == this) old.controller!._state = null;
+      widget.controller?._state = this;
+    }
     if (old.question.id != widget.question.id) _reset(full: true);
   }
 
   @override
   void dispose() {
+    if (widget.controller?._state == this) widget.controller!._state = null;
     _nat.dispose();
     super.dispose();
+  }
+
+  void _notify() {
+    final ctl = widget.controller;
+    if (ctl == null) return;
+    // Let the screen rebuild its buttons after this frame.
+    WidgetsBinding.instance.addPostFrameCallback((_) => ctl._changed());
   }
 
   void _reset({bool full = false}) {
@@ -61,6 +142,7 @@ class _QuestionBodyState extends State<QuestionBody> {
         _attempt = null;
       }
     });
+    _notify();
   }
 
   bool get _canCheck => q.type == QType.nat ? parseNumber(_nat.text) != null : _selected.isNotEmpty;
@@ -85,6 +167,8 @@ class _QuestionBodyState extends State<QuestionBody> {
       widget.onAttempt?.call(_attempt!);
       widget.onAttempted?.call();
     }
+    _notify();
+    widget.controller?.onChecked?.call();
   }
 
   void _reveal() {
@@ -99,6 +183,8 @@ class _QuestionBodyState extends State<QuestionBody> {
       widget.onAttempt?.call(_attempt!);
       widget.onAttempted?.call();
     }
+    _notify();
+    widget.controller?.onChecked?.call();
   }
 
   @override
@@ -138,7 +224,7 @@ class _QuestionBodyState extends State<QuestionBody> {
         _buttons(context),
         if (_checked) ...[
           const SizedBox(height: 14),
-          _feedback(context),
+          KeyedSubtree(key: widget.controller?.feedbackKey, child: _feedback(context)),
           if (!_correct && _attempt != null && !_tagDismissed) ...[
             const SizedBox(height: 14),
             MistakeTagChips(
@@ -187,7 +273,10 @@ class _QuestionBodyState extends State<QuestionBody> {
       enabled: !_checked,
       keyboardType: const TextInputType.numberWithOptions(decimal: true, signed: true),
       textInputAction: TextInputAction.done,
-      onChanged: (_) => setState(() {}),
+      onChanged: (_) {
+        setState(() {});
+        _notify();
+      },
       onSubmitted: (_) => _check(),
       style: const TextStyle(fontSize: 17),
       decoration: InputDecoration(
@@ -243,6 +332,7 @@ class _QuestionBodyState extends State<QuestionBody> {
                       } else {
                         sel ? _selected.remove(letter) : _selected.add(letter);
                       }
+                      _notify();
                     }),
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
@@ -351,7 +441,8 @@ class QuestionCard extends StatelessWidget {
   final VoidCallback? onAttempted;
   final ValueChanged<Attempt>? onAttempt;
   final String? title;
-  const QuestionCard({super.key, required this.question, this.onAttempted, this.onAttempt, this.title});
+  final QuestionController? controller;
+  const QuestionCard({super.key, required this.question, this.onAttempted, this.onAttempt, this.title, this.controller});
 
   @override
   Widget build(BuildContext context) => Card(
@@ -364,7 +455,7 @@ class QuestionCard extends StatelessWidget {
                 Text(title!, style: Theme.of(context).textTheme.titleMedium),
                 const SizedBox(height: 10),
               ],
-              QuestionBody(question: question, onAttempted: onAttempted, onAttempt: onAttempt),
+              QuestionBody(question: question, onAttempted: onAttempted, onAttempt: onAttempt, controller: controller),
             ],
           ),
         ),

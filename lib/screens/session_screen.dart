@@ -41,6 +41,15 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
   late final List<QuestionClock> _clocks = [for (final _ in _qs) QuestionClock(allowanceSeconds: _exam.secondsPerQuestion)];
   late final Duration _planned = _exam.sessionLength(_qs.length);
   final Map<int, Attempt> _results = {};
+  final Map<int, QuestionController> _qcs = {};
+  final Map<int, GlobalKey> _nextKeys = {};
+
+  QuestionController _qcFor(int i) => _qcs.putIfAbsent(i, () {
+        final qc = QuestionController();
+        qc.onChecked = () => scrollAnswerAndNextIntoView(qc, _nextKeyFor(i));
+        return qc;
+      });
+  GlobalKey _nextKeyFor(int i) => _nextKeys.putIfAbsent(i, () => GlobalKey());
   final PageController _pages = PageController();
   final ValueNotifier<int> _tick = ValueNotifier(0);
 
@@ -327,30 +336,13 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                           QuestionCard(
                             key: ValueKey('session-${_qs[i].id}'),
                             question: _qs[i],
+                            controller: _qcFor(i),
                             onAttempt: (a) => _onAttempt(i, a),
                           ),
                           const SizedBox(height: 14),
-                          Row(
-                            children: [
-                              OutlinedButton.icon(
-                                onPressed: i > 0 ? () => _goTo(i - 1) : null,
-                                icon: const Icon(Icons.arrow_back_rounded, size: 18),
-                                label: const Text('Previous'),
-                              ),
-                              const Spacer(),
-                              if (i < _qs.length - 1)
-                                FilledButton.icon(
-                                  onPressed: () => _goTo(i + 1),
-                                  icon: const Icon(Icons.arrow_forward_rounded, size: 18),
-                                  label: Text(_results.containsKey(i) ? 'Next' : 'Skip for now'),
-                                )
-                              else
-                                FilledButton.icon(
-                                  onPressed: _askFinish,
-                                  icon: const Icon(Icons.flag_outlined, size: 18),
-                                  label: const Text('Finish'),
-                                ),
-                            ],
+                          ListenableBuilder(
+                            listenable: _qcFor(i),
+                            builder: (context, _) => _navRow(context, i),
                           ),
                         ],
                       ),
@@ -362,6 +354,57 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
           ),
         ],
       ),
+    );
+  }
+
+  /// Previous on the left, Next (or Finish) on the right. While nothing is
+  /// picked, a plain "Skip for now" sits in the middle. A picked answer that
+  /// was not checked is checked by Next or Finish first, so its answer and
+  /// explanation show before moving on.
+  Widget _navRow(BuildContext context, int i) {
+    final qc = _qcFor(i);
+    final last = i >= _qs.length - 1;
+    final showSkip = !last && !_results.containsKey(i) && !qc.hasPendingAnswer && !qc.isChecked;
+    void onNext() {
+      if (qc.checkPending()) return;
+      last ? _askFinish() : _goTo(i + 1);
+    }
+
+    return Row(
+      children: [
+        Expanded(
+          child: Align(
+            alignment: Alignment.centerLeft,
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: OutlinedButton.icon(
+                onPressed: i > 0 ? () => _goTo(i - 1) : null,
+                icon: const Icon(Icons.arrow_back_rounded, size: 18),
+                label: const Text('Previous'),
+              ),
+            ),
+          ),
+        ),
+        if (showSkip)
+          TextButton(
+            onPressed: () => _goTo(i + 1),
+            child: const Text('Skip for now'),
+          ),
+        Expanded(
+          child: Align(
+            alignment: Alignment.centerRight,
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: FilledButton.icon(
+                key: _nextKeyFor(i),
+                onPressed: onNext,
+                icon: Icon(last ? Icons.flag_outlined : Icons.arrow_forward_rounded, size: 18),
+                label: Text(last ? 'Finish' : 'Next'),
+              ),
+            ),
+          ),
+        ),
+      ],
     );
   }
 
