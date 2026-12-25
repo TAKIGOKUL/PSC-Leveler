@@ -1,0 +1,1128 @@
+{
+ "id": "bio",
+ "exam": "LDC",
+ "title": "Biology and Public Health (ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും)",
+ "topics": [
+  {
+   "id": "bio-human-body",
+   "title": "The Human Body: Systems, Organs, Blood and Glands",
+   "summary": "How the main body systems work: skeleton and muscles, digestion, breathing, excretion, the heart and blood, the nervous system and sense organs, and the endocrine glands. PSC asks short 'largest / smallest / which organ / which hormone' questions, so learn the record-holders and the organ–function pairs.",
+   "syllabusPoints": [
+    "Human body",
+    "Basic health science"
+   ],
+   "sections": [
+    {
+     "heading": "Cells, skeleton and muscles",
+     "body": "The **cell (കോശം)** is the basic structural and functional unit of life. Robert Hooke first saw cells in cork in 1665. The largest human cell is the **ovum (അണ്ഡം)**, and the longest is the **neuron (നാഡീകോശം)**.\n\nThe adult **skeleton (അസ്ഥികൂടം)** has **206 bones**; a newborn baby has about 300, which fuse as the child grows. Bones are made mainly of calcium phosphate, and red blood cells are produced in the **bone marrow (അസ്ഥിമജ്ജ)**.\n\n| Record | Answer |\n|---|---|\n| Longest and strongest bone | Femur, thigh bone (തുടയെല്ല്) |\n| Smallest bone | Stapes, in the middle ear |\n| Smallest muscle | Stapedius (middle ear) |\n| Largest muscle | Gluteus maximus (buttock) |\n| Largest organ | Skin (ത്വക്ക്) |\n| Largest internal organ and largest gland | Liver (കരൾ) |\n| Hardest substance in the body | Tooth enamel |\n\nThe three tiny bones of the middle ear are the **malleus, incus and stapes**. An adult has 32 permanent teeth and a child has 20 milk teeth.\n\nJoints link bones. A ball-and-socket joint (shoulder, hip) allows movement in all directions, while a hinge joint (elbow, knee) moves in one plane. Muscles are of three kinds: skeletal (voluntary), smooth (involuntary, in the gut wall) and cardiac (heart muscle, which never tires)."
+    },
+    {
+     "heading": "Digestion, respiration and excretion",
+     "body": "**Digestion (ദഹനം)** starts in the mouth. Saliva contains **salivary amylase (ptyalin)**, which turns starch into maltose. In the stomach, hydrochloric acid kills germs and the enzyme **pepsin** begins protein digestion. The liver makes **bile (പിത്തരസം)**, stored in the gall bladder; bile has no enzyme but **emulsifies fats**. The pancreas pours in trypsin, lipase and amylase. Most absorption happens in the **small intestine (ചെറുകുടൽ)**, the longest part of the alimentary canal, through finger-like **villi**.\n\n**Respiration (ശ്വസനം)**: air passes through the nose, trachea and bronchi into millions of tiny sacs called **alveoli (വായു അറകൾ)**, where oxygen enters the blood. The dome-shaped **diaphragm** helps breathing. An adult breathes about 12–18 times a minute; the **tidal volume** (air taken in one normal breath) is about 500 mL. **Haemoglobin** in red cells carries oxygen.\n\n**Excretion (വിസർജനം)**: the **kidneys (വൃക്കകൾ)** filter blood and make urine. The functional unit of the kidney is the **nephron**. Urea is made in the liver and removed by the kidneys. Kidney failure is treated by **dialysis** or transplant. The skin (sweat) and lungs (carbon dioxide) are also excretory organs."
+    },
+    {
+     "heading": "Heart, blood and circulation",
+     "body": "The **heart (ഹൃദയം)** has four chambers: two auricles (atria) above and two ventricles below. The **SA node** is the natural **pacemaker**. A normal adult heart beats about **72 times a minute**, and normal blood pressure is about **120/80 mm Hg**, measured with a **sphygmomanometer**. William Harvey described blood circulation in 1628. Arteries carry blood away from the heart; veins bring it back. The pulmonary artery is the only artery carrying impure blood.\n\nAn adult has about 5–6 litres of **blood (രക്തം)**; its pH is about 7.4.\n\n| Part | Fact |\n|---|---|\n| Plasma | About 55% of blood; mostly water |\n| Red blood cells, RBC (അരുണരക്താണുക്കൾ) | Carry oxygen; live about 120 days; spleen is their 'graveyard' |\n| White blood cells, WBC (ശ്വേതരക്താണുക്കൾ) | Fight infection; 'soldiers of the body' |\n| Platelets (പ്ലേറ്റ്‌ലെറ്റുകൾ) | Help blood clot; fall sharply in dengue |\n\n**Blood groups (രക്തഗ്രൂപ്പുകൾ)** A, B, AB and O were discovered by **Karl Landsteiner** (1900–01), who also co-discovered the Rh factor in 1940. Group **O negative** is the universal donor and **AB positive** the universal recipient. World Blood Donor Day, 14 June, marks Landsteiner's birthday. Vitamin K and calcium are needed for clotting; haemophilia is an inherited bleeding disorder."
+    },
+    {
+     "heading": "Nervous system and sense organs",
+     "body": "The **nervous system (നാഡീവ്യവസ്ഥ)** controls and coordinates the body. Its unit is the **neuron**. A nerve impulse begins when **sodium ions** rush into the neuron (depolarisation); potassium ions moving out restore the resting state.\n\n| Part of the brain | Main job |\n|---|---|\n| Cerebrum (സെറിബ്രം), largest part | Thinking, memory, intelligence, voluntary actions |\n| Cerebellum (ചെറുമസ്തിഷ്കം) | Balance and muscle coordination |\n| Medulla oblongata | Involuntary actions: heartbeat, breathing, coughing, sneezing |\n| Hypothalamus | Body temperature, hunger, thirst; links to the pituitary |\n\nThe brain is protected by the skull and three membranes called **meninges**; their inflammation is **meningitis**. A **reflex action** (pulling the hand from a flame) is controlled by the **spinal cord**.\n\n**Eye (കണ്ണ്)**: light passes through the cornea and a convex lens to form a real, inverted image on the **retina**. **Rods** work in dim light and need vitamin A; **cones** see colour. The cornea is the part most commonly transplanted.\n\n**Ear (ചെവി)**: the **cochlea** handles hearing and the **semicircular canals** keep balance. **Nose**: smell; **tongue**: taste; **skin**: touch, heat, pain."
+    },
+    {
+     "heading": "Endocrine glands and hormones",
+     "body": "**Endocrine glands (അന്തഃസ്രാവി ഗ്രന്ഥികൾ)** pour **hormones (ഹോർമോണുകൾ)** directly into the blood; they have no ducts. Exocrine glands such as sweat and salivary glands use ducts. The **pancreas (ആഗ്നേയഗ്രന്ഥി)** is a mixed gland: it makes digestive juice and also hormones.\n\n| Gland | Hormone | Remember |\n|---|---|---|\n| Pituitary (പിറ്റ്യൂട്ടറി) | Growth hormone and many others | 'Master gland', at the base of the brain; excess growth hormone causes gigantism, too little causes dwarfism |\n| Thyroid (തൈറോയ്ഡ്) | Thyroxine | Needs iodine; deficiency causes goitre, and cretinism in children |\n| Parathyroid | Parathormone | Controls calcium in blood |\n| Adrenal (അഡ്രീനൽ) | Adrenaline | 'Emergency' or 'fight or flight' hormone |\n| Pancreas – islets of Langerhans | Insulin (beta cells), glucagon (alpha cells) | Insulin lowers blood sugar; lack causes diabetes |\n| Pineal | Melatonin | Sleep–wake rhythm |\n| Thymus | Thymosin | Immunity in children; shrinks in adults |\n| Testes / ovaries | Testosterone / oestrogen, progesterone | Sex characters |\n\n**Insulin** was discovered in 1921 by Frederick Banting and Charles Best. Hormones act slowly and over the long term, while nerves give quick responses; together they keep the body's internal balance (**homeostasis**)."
+    }
+   ],
+   "keyPoints": [
+    "Adult human skeleton: 206 bones; femur is the longest, stapes the smallest.",
+    "Skin is the largest organ; the liver is the largest gland and largest internal organ.",
+    "Bile is made in the liver, stored in the gall bladder and emulsifies fats.",
+    "The nephron is the functional unit of the kidney; the neuron is the unit of the nervous system.",
+    "Normal heartbeat about 72 per minute; normal BP about 120/80 mm Hg.",
+    "RBCs live about 120 days; the spleen is the graveyard of RBCs.",
+    "Karl Landsteiner discovered ABO blood groups; O negative is the universal donor, AB positive the universal recipient.",
+    "Cerebellum keeps balance; medulla oblongata controls heartbeat and breathing.",
+    "Pituitary is the master gland; adrenaline is the emergency hormone.",
+    "Insulin comes from beta cells of the islets of Langerhans; discovered by Banting and Best (1921).",
+    "Thyroxine needs iodine; iodine deficiency causes goitre.",
+    "Sodium ions entering the neuron cause depolarisation during a nerve impulse."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Blood type",
+     "url": "https://en.wikipedia.org/wiki/Blood_type"
+    },
+    {
+     "title": "Wikipedia – ABO blood group system",
+     "url": "https://en.wikipedia.org/wiki/ABO_blood_group_system"
+    },
+    {
+     "title": "Wikipedia – Karl Landsteiner",
+     "url": "https://en.wikipedia.org/wiki/Karl_Landsteiner"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യശരീരത്തിലെ ഏറ്റവും വലിയ ഗ്രന്ഥി ഏത്?\n\n*Which is the largest gland in the human body?*",
+     "options": [
+      "കരൾ (Liver)",
+      "ആഗ്നേയഗ്രന്ഥി (Pancreas)",
+      "തൈറോയ്ഡ് (Thyroid)",
+      "പിറ്റ്യൂട്ടറി (Pituitary)"
+     ],
+     "answer": "A",
+     "explanation": "The liver (കരൾ) is both the largest gland and the largest internal organ. It makes bile and stores glycogen. Do not confuse it with the largest organ overall, which is the skin."
+    },
+    {
+     "type": "mcq",
+     "q": "'മാസ്റ്റർ ഗ്രന്ഥി' എന്നറിയപ്പെടുന്നത്?\n\n*Which gland is known as the 'master gland'?*",
+     "options": [
+      "അഡ്രീനൽ ഗ്രന്ഥി (Adrenal gland)",
+      "തൈമസ് (Thymus)",
+      "പിറ്റ്യൂട്ടറി ഗ്രന്ഥി (Pituitary gland)",
+      "പീനിയൽ ഗ്രന്ഥി (Pineal gland)"
+     ],
+     "answer": "C",
+     "explanation": "The pituitary (പിറ്റ്യൂട്ടറി) controls several other endocrine glands through its hormones, so it is called the master gland. It sits at the base of the brain under the hypothalamus."
+    },
+    {
+     "type": "mcq",
+     "q": "വൃക്കയുടെ ഘടനാപരവും ധർമപരവുമായ അടിസ്ഥാന ഘടകം ഏത്?\n\n*What is the structural and functional unit of the kidney?*",
+     "options": [
+      "ന്യൂറോൺ (Neuron)",
+      "നെഫ്രോൺ (Nephron)",
+      "ആൽവിയോളസ് (Alveolus)",
+      "വില്ലസ് (Villus)"
+     ],
+     "answer": "B",
+     "explanation": "Each kidney (വൃക്ക) has about a million nephrons that filter blood and form urine. Memory hook: Nephron – kidNey; Neuron – Nerve; Alveolus – Air (lungs)."
+    },
+    {
+     "type": "mcq",
+     "q": "ശരീരത്തിന്റെ തുലനനില (balance) നിലനിർത്തുന്ന മസ്തിഷ്കഭാഗം ഏത്?\n\n*Which part of the brain maintains the body's balance?*",
+     "options": [
+      "സെറിബ്രം (Cerebrum)",
+      "മെഡുല്ല ഒബ്ലോംഗേറ്റ (Medulla oblongata)",
+      "ഹൈപ്പോതലാമസ് (Hypothalamus)",
+      "സെറിബെല്ലം (Cerebellum)"
+     ],
+     "answer": "D",
+     "explanation": "The cerebellum (ചെറുമസ്തിഷ്കം) coordinates muscles and keeps balance; alcohol affects it, which is why a drunk person staggers. The cerebrum handles thinking and the medulla controls heartbeat and breathing."
+    },
+    {
+     "type": "mcq",
+     "q": "അരുണരക്താണുക്കളുടെ ശരാശരി ആയുസ്സ് എത്ര?\n\n*What is the average lifespan of red blood cells?*",
+     "options": [
+      "30 ദിവസം (30 days)",
+      "60 ദിവസം (60 days)",
+      "120 ദിവസം (120 days)",
+      "365 ദിവസം (365 days)"
+     ],
+     "answer": "C",
+     "explanation": "Red blood cells (അരുണരക്താണുക്കൾ) are made in the bone marrow and live about 120 days. Old RBCs are destroyed in the spleen, called the graveyard of RBCs."
+    },
+    {
+     "type": "mcq",
+     "q": "രക്തഗ്രൂപ്പുകൾ കണ്ടെത്തിയത് ആര്?\n\n*Who discovered the blood groups?*",
+     "options": [
+      "കാൾ ലാൻഡ്സ്റ്റെയ്നർ (Karl Landsteiner)",
+      "വില്യം ഹാർവി (William Harvey)",
+      "റോബർട്ട് കോക്ക് (Robert Koch)",
+      "എഡ്വേർഡ് ജെന്നർ (Edward Jenner)"
+     ],
+     "answer": "A",
+     "explanation": "Karl Landsteiner identified the ABO blood groups in 1900–01 and won the 1930 Nobel Prize. William Harvey described blood circulation. World Blood Donor Day, 14 June, is Landsteiner's birthday."
+    },
+    {
+     "type": "mcq",
+     "q": "'അടിയന്തര ഹോർമോൺ' (emergency hormone) എന്നറിയപ്പെടുന്നത്?\n\n*Which is known as the 'emergency hormone'?*",
+     "options": [
+      "ഇൻസുലിൻ (Insulin)",
+      "അഡ്രിനാലിൻ (Adrenaline)",
+      "തൈറോക്സിൻ (Thyroxine)",
+      "മെലറ്റോണിൻ (Melatonin)"
+     ],
+     "answer": "B",
+     "explanation": "Adrenaline (അഡ്രിനാലിൻ) from the adrenal gland raises heart rate and blood sugar to prepare the body to fight or run, so it is also called the 'fight or flight' hormone."
+    },
+    {
+     "type": "mcq",
+     "q": "കൊഴുപ്പിനെ ചെറുകണികകളാക്കി (emulsify) ദഹനത്തെ സഹായിക്കുന്ന ദഹനരസം ഏത്?\n\n*Which digestive juice emulsifies fats?*",
+     "options": [
+      "ഉമിനീർ (Saliva)",
+      "ആമാശയരസം (Gastric juice)",
+      "പെപ്സിൻ (Pepsin)",
+      "പിത്തരസം (Bile)"
+     ],
+     "answer": "D",
+     "explanation": "Bile (പിത്തരസം) is made in the liver and stored in the gall bladder. It contains no enzyme, but it breaks fat into tiny droplets so that lipase can act on them."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇൻസുലിൻ ഉത്പാദിപ്പിക്കുന്നത് ആഗ്നേയഗ്രന്ഥിയിലെ ഏത് കോശങ്ങളാണ്?\n\n*Which cells of the pancreas produce insulin?*",
+     "options": [
+      "ബീറ്റ കോശങ്ങൾ (Beta cells)",
+      "ആൽഫ കോശങ്ങൾ (Alpha cells)",
+      "ഡെൽറ്റ കോശങ്ങൾ (Delta cells)",
+      "ന്യൂറോണുകൾ (Neurons)"
+     ],
+     "answer": "A",
+     "explanation": "Insulin comes from beta cells of the islets of Langerhans and lowers blood sugar; glucagon from alpha cells raises it. Memory hook: Beta – Brings sugar down."
+    },
+    {
+     "type": "mcq",
+     "q": "തൈറോക്സിൻ നിർമ്മാണത്തിന് ആവശ്യമായ മൂലകം ഏത്?\n\n*Which element is needed to make thyroxine?*",
+     "options": [
+      "ഇരുമ്പ് (Iron)",
+      "കാൽസ്യം (Calcium)",
+      "അയഡിൻ (Iodine)",
+      "സോഡിയം (Sodium)"
+     ],
+     "answer": "C",
+     "explanation": "The thyroid gland uses iodine (അയഡിൻ) to make thyroxine. Iodine deficiency enlarges the thyroid (goitre) and causes cretinism in children, which is why salt is iodised."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹൃദയത്തിന്റെ സ്വാഭാവിക പേസ്മേക്കർ ഏത്?\n\n*What is the natural pacemaker of the heart?*",
+     "options": [
+      "എ.വി. നോഡ് (AV node)",
+      "എസ്.എ. നോഡ് (SA node)",
+      "വെൻട്രിക്കിൾ (Ventricle)",
+      "പൾമണറി ആർട്ടറി (Pulmonary artery)"
+     ],
+     "answer": "B",
+     "explanation": "The sinoatrial (SA) node in the right auricle starts each heartbeat, so it is called the pacemaker. When it fails, an artificial pacemaker is implanted."
+    },
+    {
+     "type": "mcq",
+     "q": "രക്തസമ്മർദ്ദം അളക്കുന്ന ഉപകരണം ഏത്?\n\n*Which instrument measures blood pressure?*",
+     "options": [
+      "സ്റ്റെതസ്കോപ്പ് (Stethoscope)",
+      "ഹൈഗ്രോമീറ്റർ (Hygrometer)",
+      "ഇലക്ട്രോകാർഡിയോഗ്രാഫ് (ECG)",
+      "സ്ഫിഗ്മോമാനോമീറ്റർ (Sphygmomanometer)"
+     ],
+     "answer": "D",
+     "explanation": "A sphygmomanometer measures blood pressure (രക്തസമ്മർദ്ദം); normal adult BP is about 120/80 mm Hg. The stethoscope (invented by Laennec) is for listening to heart and lung sounds, and the ECG records the heart's electrical activity."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യശരീരത്തിലെ ഏറ്റവും വലിയ അസ്ഥിയും ഏറ്റവും ചെറിയ അസ്ഥിയും ഏതെല്ലാം?\n\n*Which are the largest and the smallest bones of the human body?*",
+     "options": [
+      "ടിബിയ, ഇൻകസ് (Tibia and Incus)",
+      "ഫീമർ, സ്റ്റേപ്പിസ് (Femur and Stapes)",
+      "ഫീമർ, ഇൻകസ് (Femur and Incus)",
+      "ടിബിയ, സ്റ്റേപ്പിസ് (Tibia and Stapes)"
+     ],
+     "answer": "B",
+     "explanation": "The femur (തുടയെല്ല്) is the largest bone and the stapes, one of the three middle-ear bones, is the smallest. The incus is also an ear ossicle but slightly larger than the stapes.",
+     "year": 2024,
+     "paper": "Marketing Organizer (KCMMF) Main Exam – Q.P. 152/2024 (test 05-11-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നാഡീകോശത്തിലെ ആക്ഷൻ പൊട്ടൻഷ്യലിന്റെ ഡിപോളറൈസേഷൻ ഘട്ടത്തിൽ ഏറ്റവും നിർണായകമായ അയോൺ ഏത്?\n\n*Which ion is most crucial for the depolarisation phase of a neuron's action potential?*",
+     "options": [
+      "സോഡിയം (Sodium)",
+      "പൊട്ടാസ്യം (Potassium)",
+      "കാൽസ്യം (Calcium)",
+      "ക്ലോറൈഡ് (Chloride)"
+     ],
+     "answer": "A",
+     "explanation": "When a neuron (നാഡീകോശം) is stimulated, sodium channels open and Na⁺ ions rush in, making the inside positive; this is depolarisation. Potassium ions then move out to bring the cell back to rest (repolarisation).",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആരോഗ്യമുള്ള ഒരു മുതിർന്ന വ്യക്തിയുടെ വിശ്രമാവസ്ഥയിലെ സാധാരണ ടൈഡൽ വോളിയം എത്ര?\n\n*What is the normal resting tidal volume of a healthy adult?*",
+     "options": [
+      "200–300 mL",
+      "400–600 mL",
+      "700–900 mL",
+      "1000–1200 mL"
+     ],
+     "answer": "B",
+     "explanation": "Tidal volume is the air breathed in or out in one normal, quiet breath (ശ്വസനം), about 500 mL in an adult. With deep breathing much more air can be moved.",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bio-vitamins-minerals",
+   "title": "Vitamins, Minerals and Deficiency Diseases",
+   "summary": "The nutrients our body needs, the fat- and water-soluble vitamins with their chemical names, sources and deficiency diseases, the key minerals, and protein–energy malnutrition. PSC loves 'deficiency of which vitamin causes…' and 'chemical name of vitamin…' questions, often as match-the-following.",
+   "syllabusPoints": [
+    "Vitamins and minerals",
+    "Deficiency diseases"
+   ],
+   "sections": [
+    {
+     "heading": "Nutrients and the discovery of vitamins",
+     "body": "Food gives us six kinds of **nutrients (പോഷകങ്ങൾ)**: carbohydrates, proteins, fats, vitamins, minerals and water. Fibre (roughage) is not digested but keeps the bowels healthy.\n\n| Nutrient | Main role | Rich sources |\n|---|---|---|\n| Carbohydrates (അന്നജം) | Main energy source | Rice, wheat, tapioca, sugar |\n| Proteins (മാംസ്യം) | Body building and repair | Pulses, egg, fish, milk, meat |\n| Fats (കൊഴുപ്പ്) | Concentrated energy; carry fat-soluble vitamins | Oils, butter, ghee, nuts |\n| Vitamins (ജീവകങ്ങൾ) | Protect and regulate | Fruits, vegetables, milk |\n| Minerals (ധാതുലവണങ്ങൾ) | Bones, blood, nerves | Milk, leafy greens, salt, seafood |\n\nOne gram of fat gives about 9 kcal, while one gram of carbohydrate or protein gives about 4 kcal.\n\n**Vitamins** are needed only in tiny amounts but the body cannot make most of them, so they must come from food. The Polish scientist **Casimir Funk** coined the word 'vitamine' in 1912. Vitamins are grouped by what they dissolve in:\n\n- **Fat-soluble (കൊഴുപ്പിൽ ലയിക്കുന്നവ)**: A, D, E, K. They are stored in the body (mostly the liver), so an excess can be harmful.\n- **Water-soluble (ജലത്തിൽ ലയിക്കുന്നവ)**: the B group and C. They are not stored and are lost in urine, so we need them daily.\n\nMemory hook for fat-soluble: **'ADEK'** (say 'a deck').\n\nA disease caused by a lack of a nutrient is a **deficiency disease (അപര്യാപ്തതാരോഗം)**. Such diseases are not infectious and are cured by correcting the diet."
+    },
+    {
+     "heading": "Fat-soluble vitamins: A, D, E, K",
+     "body": "| Vitamin | Chemical name | Deficiency disease | Sources / notes |\n|---|---|---|---|\n| A | Retinol | **Night blindness (നിശാന്ധത)**, xerophthalmia (dry eyes) | Carrot, papaya, mango, leafy greens, fish-liver oil; carrot's orange pigment beta-carotene is turned into vitamin A |\n| D | Calciferol | **Rickets (കണ)** in children, osteomalacia in adults | Made in the skin in sunlight – the 'sunshine vitamin'; fish, egg yolk, milk |\n| E | Tocopherol | Infertility; weak muscles | Vegetable oils, nuts; antioxidant, called the 'anti-sterility vitamin' |\n| K | Phylloquinone | Blood does not clot; excessive bleeding | Leafy greens; also made by gut bacteria; 'anti-haemorrhagic vitamin' |\n\n**Vitamin A** forms rhodopsin (visual purple) in the rods of the retina, which lets us see in dim light. That is why its lack first shows as night blindness.\n\n**Vitamin D** helps the body absorb calcium and phosphorus; without it bones become soft and bent (bow legs in rickets). Because the body can make it, vitamin D is often described as a hormone too.\n\n**Vitamin K** is given to newborn babies to prevent bleeding. 'K' comes from the German word *Koagulation*.\n\nExcess vitamin A or D taken as supplements can be toxic, because fat-soluble vitamins build up in the body."
+    },
+    {
+     "heading": "Water-soluble vitamins: B group and C",
+     "body": "| Vitamin | Chemical name | Deficiency disease |\n|---|---|---|\n| B1 | Thiamine | **Beriberi** (nerve and heart problems; common where polished rice is the main food) |\n| B2 | Riboflavin | Ariboflavinosis: cracked lips and mouth corners, sore tongue |\n| B3 | Niacin (nicotinic acid) | **Pellagra** – the '3 Ds': dermatitis, diarrhoea, dementia |\n| B5 | Pantothenic acid | Rare: burning feet |\n| B6 | Pyridoxine | Anaemia, nerve problems |\n| B7 | Biotin (vitamin H) | Hair loss, skin problems |\n| B9 | Folic acid | Megaloblastic anaemia; neural-tube defects in babies, so it is given in pregnancy |\n| B12 | Cyanocobalamin | **Pernicious anaemia**; contains the metal **cobalt** |\n| C | Ascorbic acid | **Scurvy (സ്കർവി)** – bleeding, swollen gums, slow wound healing |\n\n**Vitamin C** is found in amla (Indian gooseberry, നെല്ലിക്ക – one of the richest sources), guava, citrus fruits and tomato. It is easily **destroyed by heat** and by long storage, so raw fruits are the best source. Sailors on long voyages once suffered scurvy until James Lind showed in 1747 that citrus fruit prevented it.\n\n**Vitamin B12** comes almost only from animal foods (milk, egg, meat, fish), so strict vegetarians are at risk of deficiency. It is the only vitamin containing a metal.\n\nRice polishing removes the thiamine-rich outer layer; parboiling rice (as is common in Kerala) helps keep it."
+    },
+    {
+     "heading": "Minerals and their deficiencies",
+     "body": "**Minerals (ധാതുലവണങ്ങൾ)** are inorganic elements the body needs. Major minerals are needed in larger amounts (calcium, phosphorus, sodium, potassium, magnesium); trace elements in tiny amounts (iron, iodine, zinc, fluorine, cobalt, copper).\n\n| Mineral | Role | Deficiency / excess |\n|---|---|---|\n| Calcium | Bones and teeth, blood clotting, muscle contraction | Weak bones, osteoporosis, rickets |\n| Phosphorus | Bones, teeth, energy molecule ATP | Weak bones |\n| Iron (ഇരുമ്പ്) | Part of haemoglobin | **Anaemia (വിളർച്ച)** – the most common deficiency in India |\n| Iodine (അയഡിൻ) | Part of thyroxine | **Goitre (ഗളഗണ്ഡം)**; cretinism in children |\n| Sodium and potassium | Nerve impulses, water balance | Muscle cramps; excess sodium raises blood pressure |\n| Fluorine | Hard tooth enamel | Too little: tooth decay; too much: **fluorosis** (mottled teeth, stiff bones) |\n| Zinc | Immunity, growth, wound healing | Stunted growth |\n| Cobalt | Part of vitamin B12 | Anaemia |\n| Magnesium | Enzymes; in plants it is the central atom of chlorophyll | Muscle weakness |\n\nIndia fights iodine deficiency by **iodised salt** (National Iodine Deficiency Disorders Control Programme) and anaemia through iron and folic acid tablets (Anaemia Mukt Bharat). Iron from plant food is absorbed better when eaten with vitamin C."
+    },
+    {
+     "heading": "Protein–energy malnutrition and balanced diet",
+     "body": "**Malnutrition (പോഷകാഹാരക്കുറവ്)** means too little or too much of nutrients. In young children, a lack of protein and energy causes two classic diseases:\n\n| | Kwashiorkor (ക്വാഷിയോർക്കർ) | Marasmus (മരാസ്മസ്) |\n|---|---|---|\n| Cause | Mainly **protein** deficiency, with some calories | Deficiency of **both protein and calories** |\n| Look | Swollen belly and legs (oedema), skin and hair changes, 'moon face' | Extreme thinness, 'skin and bones', wrinkled old-man face |\n| Usual age | 1–3 years, after weaning | Under 1 year |\n\nThe word kwashiorkor comes from Ghana and means roughly 'the disease of the displaced child' (the older child weaned when a new baby arrives).\n\nA **balanced diet (സമീകൃതാഹാരം)** gives all nutrients in the right amounts. Over-nutrition leads to obesity and lifestyle diseases, so malnutrition includes both under- and over-eating.\n\n**Programmes to remember**\n\n- **POSHAN Abhiyaan** (National Nutrition Mission), launched in 2018.\n- **PM POSHAN** – the school midday meal scheme (earlier Mid-Day Meal Scheme).\n- **ICDS** (Integrated Child Development Services, 1975) – runs anganwadis.\n- **National Nutrition Week**: 1–7 September.\n\nTypical PSC pairs: night blindness – A; rickets – D; scurvy – C; beriberi – B1; pellagra – B3; pernicious anaemia – B12; goitre – iodine; anaemia – iron; kwashiorkor – protein."
+    }
+   ],
+   "keyPoints": [
+    "Fat-soluble vitamins: A, D, E, K ('ADEK'); water-soluble: B group and C.",
+    "Vitamin A (retinol) – night blindness and xerophthalmia.",
+    "Vitamin D (calciferol) – rickets; called the sunshine vitamin.",
+    "Vitamin C (ascorbic acid) – scurvy; destroyed by heat; amla is a rich source.",
+    "Vitamin B1 (thiamine) – beriberi; B3 (niacin) – pellagra.",
+    "Vitamin B12 (cobalamin) contains cobalt; deficiency causes pernicious anaemia.",
+    "Vitamin K (phylloquinone) – needed for blood clotting.",
+    "Vitamin E (tocopherol) – anti-sterility vitamin.",
+    "Iron deficiency – anaemia; iodine deficiency – goitre; excess fluorine – fluorosis.",
+    "Kwashiorkor – protein deficiency; marasmus – protein and calorie deficiency.",
+    "Casimir Funk coined the word 'vitamine' (1912)."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Deficiency (medicine)",
+     "url": "https://en.wikipedia.org/wiki/Deficiency_(medicine)"
+    },
+    {
+     "title": "Merck Manual – Overview of Vitamins",
+     "url": "https://www.merckmanuals.com/home/disorders-of-nutrition/vitamins/overview-of-vitamins?media=print"
+    },
+    {
+     "title": "Wikipedia – Kwashiorkor",
+     "url": "https://en.wikipedia.org/wiki/Kwashiorkor"
+    },
+    {
+     "title": "Wikipedia – Pellagra",
+     "url": "https://en.wikipedia.org/wiki/Pellagra"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ജീവകം സി-യുടെ രാസനാമം എന്ത്?\n\n*What is the chemical name of vitamin C?*",
+     "options": [
+      "റെറ്റിനോൾ (Retinol)",
+      "അസ്കോർബിക് ആസിഡ് (Ascorbic acid)",
+      "കാൽസിഫെറോൾ (Calciferol)",
+      "ടോക്കോഫെറോൾ (Tocopherol)"
+     ],
+     "answer": "B",
+     "explanation": "Vitamin C (ജീവകം സി) is ascorbic acid; 'a-scorbic' literally means 'against scurvy'. Retinol is A, calciferol is D and tocopherol is E."
+    },
+    {
+     "type": "mcq",
+     "q": "സ്കർവി രോഗത്തിന് കാരണം ഏത് ജീവകത്തിന്റെ അപര്യാപ്തതയാണ്?\n\n*Scurvy is caused by the deficiency of which vitamin?*",
+     "options": [
+      "ജീവകം എ (Vitamin A)",
+      "ജീവകം ഡി (Vitamin D)",
+      "ജീവകം സി (Vitamin C)",
+      "ജീവകം കെ (Vitamin K)"
+     ],
+     "answer": "C",
+     "explanation": "Scurvy (സ്കർവി) causes bleeding, swollen gums and poor wound healing. It is prevented by fresh fruits rich in vitamin C, such as amla, guava and citrus."
+    },
+    {
+     "type": "mcq",
+     "q": "'സൂര്യപ്രകാശ ജീവകം' (sunshine vitamin) എന്നറിയപ്പെടുന്നത്?\n\n*Which vitamin is known as the 'sunshine vitamin'?*",
+     "options": [
+      "ജീവകം ഡി (Vitamin D)",
+      "ജീവകം ബി12 (Vitamin B12)",
+      "ജീവകം ഇ (Vitamin E)",
+      "ജീവകം സി (Vitamin C)"
+     ],
+     "answer": "A",
+     "explanation": "The skin makes vitamin D (ജീവകം ഡി) when exposed to sunlight. It helps absorb calcium; its deficiency causes rickets (കണ) in children."
+    },
+    {
+     "type": "mcq",
+     "q": "കൊബാൾട്ട് അടങ്ങിയിരിക്കുന്ന ജീവകം ഏത്?\n\n*Which vitamin contains cobalt?*",
+     "options": [
+      "ജീവകം ബി1 (Vitamin B1)",
+      "ജീവകം എ (Vitamin A)",
+      "ജീവകം കെ (Vitamin K)",
+      "ജീവകം ബി12 (Vitamin B12)"
+     ],
+     "answer": "D",
+     "explanation": "Vitamin B12 (cyanocobalamin) is the only vitamin with a metal, cobalt, in it. Its deficiency causes pernicious anaemia, and it comes mainly from animal foods."
+    },
+    {
+     "type": "mcq",
+     "q": "രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്ന ജീവകം ഏത്?\n\n*Which vitamin helps blood to clot?*",
+     "options": [
+      "ജീവകം കെ (Vitamin K)",
+      "ജീവകം ഇ (Vitamin E)",
+      "ജീവകം സി (Vitamin C)",
+      "ജീവകം ബി2 (Vitamin B2)"
+     ],
+     "answer": "A",
+     "explanation": "Vitamin K (phylloquinone) is needed to make clotting factors, so it is called the anti-haemorrhagic vitamin. Gut bacteria also make some vitamin K, and newborns are given a dose at birth."
+    },
+    {
+     "type": "mcq",
+     "q": "പെല്ലഗ്ര ഏത് ജീവകത്തിന്റെ അപര്യാപ്തത മൂലമാണ്?\n\n*Pellagra is caused by the deficiency of which vitamin?*",
+     "options": [
+      "തയാമിൻ – ജീവകം ബി1 (Thiamine – B1)",
+      "നിയാസിൻ – ജീവകം ബി3 (Niacin – B3)",
+      "റൈബോഫ്ലേവിൻ – ജീവകം ബി2 (Riboflavin – B2)",
+      "ഫോളിക് ആസിഡ് – ജീവകം ബി9 (Folic acid – B9)"
+     ],
+     "answer": "B",
+     "explanation": "Pellagra shows the '3 Ds': dermatitis, diarrhoea and dementia. It is due to lack of niacin (B3). Thiamine (B1) deficiency causes beriberi instead."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ കൊഴുപ്പിൽ ലയിക്കുന്ന ജീവകം ഏത്?\n\n*Which of the following is a fat-soluble vitamin?*",
+     "options": [
+      "ജീവകം സി (Vitamin C)",
+      "ജീവകം ബി1 (Vitamin B1)",
+      "ജീവകം ഇ (Vitamin E)",
+      "ജീവകം ബി12 (Vitamin B12)"
+     ],
+     "answer": "C",
+     "explanation": "Fat-soluble vitamins are A, D, E and K – memory hook 'ADEK'. They are stored in the body, while B-group and C vitamins dissolve in water and must be taken daily."
+    },
+    {
+     "type": "mcq",
+     "q": "ഗോയിറ്റർ (ഗളഗണ്ഡം) ഏത് മൂലകത്തിന്റെ കുറവു മൂലമാണ്?\n\n*Goitre is caused by the deficiency of which element?*",
+     "options": [
+      "ഇരുമ്പ് (Iron)",
+      "ഫ്ലൂറിൻ (Fluorine)",
+      "സിങ്ക് (Zinc)",
+      "അയഡിൻ (Iodine)"
+     ],
+     "answer": "D",
+     "explanation": "Without iodine (അയഡിൻ) the thyroid cannot make enough thyroxine and swells up, which is goitre. Iodised salt is India's main tool against it."
+    },
+    {
+     "type": "mcq",
+     "q": "മാംസ്യത്തിന്റെ (protein) കുറവുമൂലം കുട്ടികളിൽ ഉണ്ടാകുന്ന, വയറും കാലുകളും നീരുവയ്ക്കുന്ന രോഗം ഏത്?\n\n*Which disease in children, caused mainly by protein deficiency, shows a swollen belly and legs?*",
+     "options": [
+      "ക്വാഷിയോർക്കർ (Kwashiorkor)",
+      "മരാസ്മസ് (Marasmus)",
+      "കണ (Rickets)",
+      "ബെറിബെറി (Beriberi)"
+     ],
+     "answer": "A",
+     "explanation": "Kwashiorkor (ക്വാഷിയോർക്കർ) is mainly protein deficiency and causes oedema (swelling). Marasmus is a lack of both protein and calories and causes extreme wasting without swelling."
+    },
+    {
+     "type": "mcq",
+     "q": "അമിതമായ ഫ്ലൂറൈഡ് അടങ്ങിയ ജലം കുടിക്കുന്നതുമൂലം ഉണ്ടാകുന്ന രോഗം ഏത്?\n\n*Which disease is caused by drinking water with excess fluoride?*",
+     "options": [
+      "ഗോയിറ്റർ (Goitre)",
+      "ഫ്ലൂറോസിസ് (Fluorosis)",
+      "വിളർച്ച (Anaemia)",
+      "സ്കർവി (Scurvy)"
+     ],
+     "answer": "B",
+     "explanation": "A little fluorine protects tooth enamel, but too much causes fluorosis (ഫ്ലൂറോസിസ്): mottled teeth and stiff, brittle bones. BIS sets 1 mg per litre as the acceptable limit for fluoride in drinking water."
+    },
+    {
+     "type": "mcq",
+     "q": "'വൈറ്റമിൻ' എന്ന പദം ആദ്യമായി ഉപയോഗിച്ച ശാസ്ത്രജ്ഞൻ?\n\n*Which scientist first coined the term 'vitamin'?*",
+     "options": [
+      "ലൂയി പാസ്ചർ (Louis Pasteur)",
+      "ജെയിംസ് ലിൻഡ് (James Lind)",
+      "കാസിമിർ ഫങ്ക് (Casimir Funk)",
+      "അലക്സാണ്ടർ ഫ്ലെമിങ് (Alexander Fleming)"
+     ],
+     "answer": "C",
+     "explanation": "Casimir Funk coined 'vitamine' (vital amine) in 1912. James Lind is remembered for showing that citrus fruit prevents scurvy (1747)."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഏത് ജീവകത്തിന്റെ അപര്യാപ്തതയാണ് നിശാന്ധതയ്ക്ക് ഏറ്റവും സാധ്യതയുള്ള കാരണം?\n\n*Deficiency of which vitamin is most likely to cause night blindness?*",
+     "options": [
+      "അസ്കോർബിക് ആസിഡ് (Ascorbic acid)",
+      "റൈബോഫ്ലേവിൻ (Riboflavin)",
+      "റെറ്റിനോൾ (Retinol)",
+      "ഫൈലോക്വിനോൺ (Phylloquinone)"
+     ],
+     "answer": "C",
+     "explanation": "Retinol is vitamin A, which forms the visual pigment rhodopsin in the rods of the retina; without it we cannot see in dim light (നിശാന്ധത). Ascorbic acid is C, riboflavin is B2 and phylloquinone is K.",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bio-communicable-diseases",
+   "title": "Communicable Diseases, Pathogens and Vaccines",
+   "summary": "Diseases that spread from person to person or from animals and insects: their pathogens (bacteria, viruses, protozoa, fungi, worms), how they spread, the vectors, and the vaccines and scientists behind them. PSC asks 'pathogen of…', 'spread by which mosquito', 'who invented the vaccine' and Kerala-outbreak questions.",
+   "syllabusPoints": [
+    "Communicable diseases and their pathogens",
+    "Basic health science"
+   ],
+   "sections": [
+    {
+     "heading": "Pathogens and how diseases spread",
+     "body": "A **communicable disease (സാംക്രമികരോഗം)** passes from one host to another. The organism that causes it is the **pathogen (രോഗകാരി)**. Louis Pasteur and Robert Koch established the **germ theory of disease** in the 19th century.\n\n| Pathogen type | Examples |\n|---|---|\n| Bacteria (ബാക്ടീരിയ) | Tuberculosis, cholera, typhoid, diphtheria, tetanus, whooping cough, leprosy, leptospirosis, plague, syphilis |\n| Virus (വൈറസ്) | Polio, measles, mumps, chickenpox, rabies, hepatitis, dengue, chikungunya, AIDS, COVID-19, Nipah, influenza |\n| Protozoa (പ്രോട്ടോസോവ) | Malaria, amoebic dysentery, kala-azar, sleeping sickness |\n| Fungi (ഫംഗസ്) | Ringworm, athlete's foot, candidiasis |\n| Worms (helminths) | Filariasis, roundworm, hookworm |\n\n**Modes of spread**\n\n- **Air / droplets**: TB, influenza, measles, chickenpox, COVID-19.\n- **Contaminated water and food**: cholera, typhoid, hepatitis A and E, amoebic dysentery, polio.\n- **Vectors (രോഗവാഹകർ)** – insects that carry the pathogen: mosquitoes, sandflies, fleas, tsetse flies.\n- **Blood and body fluids / sexual contact**: HIV, hepatitis B and C, syphilis.\n- **Animals to humans – zoonoses (ജന്തുജന്യരോഗങ്ങൾ)**: rabies, leptospirosis, plague, Nipah, Kyasanur forest disease, mpox.\n\nAntibiotics kill bacteria but are useless against viruses. Alexander Fleming discovered the first antibiotic, **penicillin**, in 1928. Misuse of antibiotics leads to **antimicrobial resistance (AMR)**, a growing concern; Kerala was the first state to frame an action plan on AMR (KARSAP, 2018)."
+    },
+    {
+     "heading": "Bacterial diseases",
+     "body": "| Disease | Bacterium | Key facts |\n|---|---|---|\n| Tuberculosis, TB (ക്ഷയം) | *Mycobacterium tuberculosis* | Discovered by Robert Koch, 24 March 1882 (World TB Day); BCG vaccine; Mantoux test; DOTS treatment; mainly attacks lungs |\n| Cholera (കോളറ) | *Vibrio cholerae* | Severe watery diarrhoea and dehydration; treated with ORS |\n| Typhoid | *Salmonella typhi* | Water/food-borne; Widal test |\n| Diphtheria | *Corynebacterium diphtheriae* | Throat infection; Schick test; part of DPT vaccine |\n| Whooping cough (pertussis) | *Bordetella pertussis* | Children; 'P' in DPT |\n| Tetanus | *Clostridium tetani* | Enters through wounds (rusty nails, soil); causes lockjaw; TT vaccine |\n| Leprosy (കുഷ്ഠം) | *Mycobacterium leprae* | Discovered by G.H.A. Hansen (Hansen's disease); affects skin and nerves; Anti-Leprosy Day 30 January |\n| Leptospirosis (എലിപ്പനി) | *Leptospira* | 'Rat fever'; spreads through water or soil polluted with urine of rats and other animals; a major monsoon killer in Kerala |\n| Plague | *Yersinia pestis* | Spread by rat fleas; the 'Black Death' of medieval Europe |\n| Syphilis | *Treponema pallidum* | Sexually transmitted |\n\n**Leptospirosis** is a classic PSC topic: farm workers and people wading through flood water are at risk, and doxycycline tablets are given as prevention. **DPT** is the triple vaccine against diphtheria, pertussis and tetanus."
+    },
+    {
+     "heading": "Viral diseases",
+     "body": "| Disease | Virus / spread | Key facts |\n|---|---|---|\n| Polio | Poliovirus; faecal–oral | Affects nerves, causes paralysis; vaccines by Salk (injected, IPV) and Sabin (oral, OPV) |\n| Rabies (പേവിഷബാധ) | Rabies virus; bite of infected dogs, cats, bats | Fear of water – 'hydrophobia'; vaccine by Louis Pasteur (1885); almost always fatal once symptoms start |\n| Dengue (ഡെങ്കിപ്പനി) | Dengue virus; *Aedes* mosquito | 'Break-bone fever'; platelet count falls |\n| Chikungunya | *Aedes* mosquito | Severe joint pain |\n| Hepatitis (മഞ്ഞപ്പിത്തം) | A and E by water/food; B and C by blood | Attacks the liver; vaccine available for hepatitis B |\n| AIDS | HIV, a retrovirus; blood, sexual contact, mother to child | First recognised in 1981; ELISA screening test; World AIDS Day 1 December |\n| Chickenpox | Varicella-zoster virus | Itchy blisters |\n| Measles, mumps, rubella | Air-borne | MMR vaccine; mumps swells the parotid salivary gland |\n| COVID-19 | SARS-CoV-2; droplets | First reported in Wuhan, China (2019); WHO declared a pandemic on 11 March 2020; India's first case was in Thrissur, Kerala, on 30 January 2020 |\n| Nipah | Nipah virus; fruit bats (*Pteropus*) are the natural host | Named after a village in Malaysia (1998–99); Kerala's first outbreak was in Kozhikode in May 2018 |\n\n**Nipah in Kerala**: the 2018 Kozhikode outbreak killed 17 people, including nurse **Lini Puthussery**, who caught it while caring for patients. Kerala has seen repeated Nipah cases since, and the Institute of Advanced Virology at Thonnakkal, Thiruvananthapuram, was set up to strengthen virus research.\n\nCovaxin (Bharat Biotech) and Covishield (Serum Institute of India) were India's main COVID-19 vaccines."
+    },
+    {
+     "heading": "Protozoan, fungal, worm and vector-borne diseases",
+     "body": "| Disease | Pathogen | Vector / spread |\n|---|---|---|\n| Malaria (മലമ്പനി) | *Plasmodium* (protozoan) | Female *Anopheles* mosquito |\n| Amoebic dysentery | *Entamoeba histolytica* | Contaminated water and food |\n| Kala-azar | *Leishmania donovani* | Sandfly |\n| Sleeping sickness | *Trypanosoma* | Tsetse fly |\n| Filariasis, elephantiasis (മന്ത്) | *Wuchereria bancrofti* (worm) | *Culex* mosquito |\n| Japanese encephalitis | Virus | *Culex* mosquito |\n| Dengue, chikungunya, Zika, yellow fever | Viruses | *Aedes aegypti* (tiger mosquito; bites by day) |\n| Ringworm, athlete's foot | Fungi | Contact, damp skin |\n\n**Malaria facts**: Charles Laveran found the *Plasmodium* parasite (1880). **Ronald Ross** proved in 1897, while working at Secunderabad, that mosquitoes transmit malaria, and won the Nobel Prize in 1902. Quinine from the bark of the cinchona tree was the first anti-malarial drug. World Malaria Day is 25 April and World Mosquito Day is 20 August (Ross's discovery).\n\n**Mosquito memory hook**: **A**nopheles – **A**gue (malaria fever); **Ae**des – d**e**ngue, chikungunya, Zika; **C**ulex – filariasis and Japanese en**c**ephalitis.\n\n**Amoebic meningoencephalitis**, caused by the free-living amoeba *Naegleria fowleri* (the 'brain-eating amoeba'), enters through the nose when people swim or bathe in contaminated fresh water. Kerala reported several cases from 2024, and health officials advise avoiding stagnant ponds.\n\nSource reduction (removing stagnant water), mosquito nets and dry days are the main vector-control steps; 'Dry Day' every week is a Kerala campaign against dengue."
+    },
+    {
+     "heading": "Vaccines and immunisation",
+     "body": "**Immunity (പ്രതിരോധശേഷി)** is the body's power to resist disease. A **vaccine (വാക്സിൻ)** contains killed or weakened pathogens or their parts, which train the immune system without causing illness. The study of immunity is **immunology**.\n\n| Scientist | Contribution |\n|---|---|\n| **Edward Jenner** (1796) | First vaccine – against smallpox, using cowpox; 'Father of Immunology' |\n| **Louis Pasteur** | Rabies vaccine (1885); pasteurisation; anthrax vaccine |\n| Jonas Salk | Injectable polio vaccine (IPV), 1955 |\n| Albert Sabin | Oral polio vaccine (OPV) |\n| Robert Koch | Found TB and cholera bacteria |\n| Alexander Fleming | Penicillin, 1928 |\n\n**Milestones**\n\n- **Smallpox (വസൂരി)** was declared eradicated by WHO in **1980** – the first human disease wiped out.\n- **India** was certified **polio-free on 27 March 2014**, along with the WHO South-East Asia Region; India's last wild polio case was in Howrah, West Bengal, on 13 January 2011.\n- **Pulse Polio** campaign began in 1995.\n- **Universal Immunisation Programme (UIP)** started in 1985.\n- **Mission Indradhanush** was launched on 25 December 2014 to cover children who missed vaccines.\n\n**Common vaccines**: BCG (TB, given at birth), OPV and IPV (polio), DPT/Pentavalent (diphtheria, pertussis, tetanus, hepatitis B, Hib), MMR/MR (measles, rubella), Rotavirus, PCV (pneumonia), JE, TT/Td.\n\nActive immunity is produced by the body after infection or vaccination; passive immunity comes ready-made, such as antibodies from mother's milk (colostrum) or antiserum injections for snake bite and rabies."
+    }
+   ],
+   "keyPoints": [
+    "Robert Koch discovered the TB bacterium (24 March 1882 – World TB Day).",
+    "BCG vaccine protects against tuberculosis; DPT against diphtheria, pertussis and tetanus.",
+    "Leptospirosis (rat fever) is a bacterial zoonosis spread through rat urine in water.",
+    "Malaria: Plasmodium spread by female Anopheles; Ronald Ross proved mosquito transmission (1897).",
+    "Aedes mosquito spreads dengue, chikungunya and Zika; Culex spreads filariasis and Japanese encephalitis.",
+    "Edward Jenner made the first vaccine (smallpox, 1796); Pasteur made the rabies vaccine (1885).",
+    "Smallpox was declared eradicated in 1980; India was certified polio-free on 27 March 2014.",
+    "Salk – injectable polio vaccine; Sabin – oral polio vaccine.",
+    "India's first COVID-19 case: Thrissur, Kerala, 30 January 2020.",
+    "Kerala's first Nipah outbreak: Kozhikode, 2018; fruit bats are the natural host.",
+    "Penicillin, the first antibiotic, was discovered by Alexander Fleming (1928).",
+    "Syphilis is caused by Treponema pallidum; leprosy by Mycobacterium leprae."
+   ],
+   "references": [
+    {
+     "title": "WHO – South-East Asia Region certified polio-free (27-03-2014)",
+     "url": "https://www.who.int/southeastasia/news/detail/27-03-2014-who-south-east-asia-region-certified-polio-free"
+    },
+    {
+     "title": "Wikipedia – Nipah virus outbreaks in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Nipah_virus_outbreaks_in_Kerala"
+    },
+    {
+     "title": "Wikipedia – Smallpox vaccine",
+     "url": "https://en.wikipedia.org/wiki/Smallpox_vaccine"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ക്ഷയരോഗത്തിന് കാരണമായ ബാക്ടീരിയയെ കണ്ടെത്തിയത് ആര്?\n\n*Who discovered the bacterium that causes tuberculosis?*",
+     "options": [
+      "ലൂയി പാസ്ചർ (Louis Pasteur)",
+      "റോബർട്ട് കോക്ക് (Robert Koch)",
+      "എഡ്വേർഡ് ജെന്നർ (Edward Jenner)",
+      "റൊണാൾഡ് റോസ് (Ronald Ross)"
+     ],
+     "answer": "B",
+     "explanation": "Robert Koch announced the discovery of *Mycobacterium tuberculosis* on 24 March 1882, which is why World TB Day falls on 24 March. TB (ക്ഷയം) is prevented by the BCG vaccine."
+    },
+    {
+     "type": "mcq",
+     "q": "എലിപ്പനിക്ക് കാരണമായ രോഗകാരി ഏത്?\n\n*Which pathogen causes leptospirosis (rat fever)?*",
+     "options": [
+      "ലെപ്റ്റോസ്പൈറ ബാക്ടീരിയ (Leptospira bacteria)",
+      "പ്ലാസ്മോഡിയം (Plasmodium)",
+      "ഡെങ്കി വൈറസ് (Dengue virus)",
+      "ഫംഗസ് (Fungus)"
+     ],
+     "answer": "A",
+     "explanation": "Leptospirosis (എലിപ്പനി) is caused by the bacterium *Leptospira*. It spreads when skin cuts touch water or soil polluted with the urine of rats and other animals, so it rises after floods and paddy work."
+    },
+    {
+     "type": "mcq",
+     "q": "മലമ്പനി പരത്തുന്ന കൊതുക് ഏത്?\n\n*Which mosquito spreads malaria?*",
+     "options": [
+      "ഈഡിസ് ഈജിപ്തി (Aedes aegypti)",
+      "ക്യൂലക്സ് (Culex)",
+      "ആൺ അനോഫിലിസ് (Male Anopheles)",
+      "പെൺ അനോഫിലിസ് (Female Anopheles)"
+     ],
+     "answer": "D",
+     "explanation": "Only female *Anopheles* mosquitoes bite for blood and carry the *Plasmodium* parasite of malaria (മലമ്പനി). Male mosquitoes feed on plant juices. Aedes spreads dengue; Culex spreads filariasis."
+    },
+    {
+     "type": "mcq",
+     "q": "ഡെങ്കിപ്പനി, ചിക്കുൻഗുനിയ, സിക എന്നിവ പരത്തുന്ന കൊതുക്?\n\n*Which mosquito spreads dengue, chikungunya and Zika?*",
+     "options": [
+      "അനോഫിലിസ് (Anopheles)",
+      "ക്യൂലക്സ് (Culex)",
+      "ഈഡിസ് (Aedes)",
+      "മാൻസോണിയ (Mansonia)"
+     ],
+     "answer": "C",
+     "explanation": "*Aedes aegypti*, the striped 'tiger mosquito', bites during the day and breeds in small collections of clean water such as tyres and coconut shells. Removing such water is the main way to prevent dengue (ഡെങ്കിപ്പനി)."
+    },
+    {
+     "type": "mcq",
+     "q": "വസൂരിക്കെതിരായ ആദ്യ വാക്സിൻ വികസിപ്പിച്ചത് ആര്?\n\n*Who developed the first vaccine, against smallpox?*",
+     "options": [
+      "എഡ്വേർഡ് ജെന്നർ (Edward Jenner)",
+      "ജോനസ് സാൽക്ക് (Jonas Salk)",
+      "അലക്സാണ്ടർ ഫ്ലെമിങ് (Alexander Fleming)",
+      "റോബർട്ട് കോക്ക് (Robert Koch)"
+     ],
+     "answer": "A",
+     "explanation": "Edward Jenner used material from cowpox in 1796 to protect against smallpox (വസൂരി); the word vaccine comes from Latin *vacca*, cow. Smallpox was declared eradicated in 1980."
+    },
+    {
+     "type": "mcq",
+     "q": "പേവിഷബാധയ്ക്കെതിരെ വാക്സിൻ കണ്ടുപിടിച്ചത് ആര്?\n\n*Who invented the vaccine against rabies?*",
+     "options": [
+      "എഡ്വേർഡ് ജെന്നർ (Edward Jenner)",
+      "ലൂയി പാസ്ചർ (Louis Pasteur)",
+      "ആൽബർട്ട് സാബിൻ (Albert Sabin)",
+      "കാൾ ലാൻഡ്സ്റ്റെയ്നർ (Karl Landsteiner)"
+     ],
+     "answer": "B",
+     "explanation": "Louis Pasteur first used his rabies (പേവിഷബാധ) vaccine on a boy in 1885. He also invented pasteurisation. Rabies is a viral zoonosis spread mainly by dog bites."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയെ ലോകാരോഗ്യ സംഘടന പോളിയോ വിമുക്തമായി പ്രഖ്യാപിച്ചത് എന്ന്?\n\n*When did WHO certify India as polio-free?*",
+     "options": [
+      "2011 ജനുവരി 13 (13 January 2011)",
+      "1995 ഒക്ടോബർ 2 (2 October 1995)",
+      "2014 മാർച്ച് 27 (27 March 2014)",
+      "2012 ഫെബ്രുവരി 25 (25 February 2012)"
+     ],
+     "answer": "C",
+     "explanation": "WHO certified the South-East Asia Region, including India, polio-free on 27 March 2014. India's last wild polio case was on 13 January 2011 in Howrah; the Pulse Polio campaign began in 1995."
+    },
+    {
+     "type": "mcq",
+     "q": "ബി.സി.ജി. വാക്സിൻ ഏത് രോഗത്തിനെതിരെയാണ്?\n\n*The BCG vaccine is given against which disease?*",
+     "options": [
+      "പോളിയോ (Polio)",
+      "ടെറ്റനസ് (Tetanus)",
+      "അഞ്ചാംപനി (Measles)",
+      "ക്ഷയം (Tuberculosis)"
+     ],
+     "answer": "D",
+     "explanation": "BCG (Bacillus Calmette–Guérin) protects against tuberculosis (ക്ഷയം) and is given at birth. Polio has OPV/IPV, tetanus has TT, and measles has MR/MMR vaccines."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ ആദ്യമായി നിപ വൈറസ് ബാധ സ്ഥിരീകരിച്ച ജില്ല ഏത്?\n\n*In which district of Kerala was the Nipah virus first confirmed?*",
+     "options": [
+      "കോഴിക്കോട് (Kozhikode)",
+      "മലപ്പുറം (Malappuram)",
+      "എറണാകുളം (Ernakulam)",
+      "തൃശൂർ (Thrissur)"
+     ],
+     "answer": "A",
+     "explanation": "Kerala's first Nipah outbreak was in Kozhikode in May 2018, and nurse Lini Puthussery died serving patients. Fruit bats are the natural host of the Nipah virus. Thrissur, not Kozhikode, had India's first COVID-19 case."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ വൈറസ് മൂലമല്ലാത്ത രോഗം ഏത്?\n\n*Which of the following is NOT caused by a virus?*",
+     "options": [
+      "പോളിയോ (Polio)",
+      "കോളറ (Cholera)",
+      "ചിക്കൻപോക്സ് (Chickenpox)",
+      "എയ്ഡ്സ് (AIDS)"
+     ],
+     "answer": "B",
+     "explanation": "Cholera (കോളറ) is caused by the bacterium *Vibrio cholerae*, which is why antibiotics and ORS are used. Polio, chickenpox and AIDS are all viral diseases."
+    },
+    {
+     "type": "mcq",
+     "q": "മന്ത് (ഫൈലേറിയാസിസ്) രോഗം പരത്തുന്നത്?\n\n*What spreads filariasis (elephantiasis)?*",
+     "options": [
+      "ഈച്ച (Housefly)",
+      "സാൻഡ്ഫ്ലൈ (Sandfly)",
+      "ക്യൂലക്സ് കൊതുക് (Culex mosquito)",
+      "എലിച്ചെള്ള് (Rat flea)"
+     ],
+     "answer": "C",
+     "explanation": "Filariasis (മന്ത്) is caused by the worm *Wuchereria bancrofti* and spread by *Culex* mosquitoes, leading to swollen limbs. Sandflies spread kala-azar and rat fleas spread plague."
+    },
+    {
+     "type": "mcq",
+     "q": "പെനിസിലിൻ കണ്ടുപിടിച്ചത് ആര്?\n\n*Who discovered penicillin?*",
+     "options": [
+      "ജോസഫ് ലിസ്റ്റർ (Joseph Lister)",
+      "ലൂയി പാസ്ചർ (Louis Pasteur)",
+      "ജോനസ് സാൽക്ക് (Jonas Salk)",
+      "അലക്സാണ്ടർ ഫ്ലെമിങ് (Alexander Fleming)"
+     ],
+     "answer": "D",
+     "explanation": "Alexander Fleming discovered penicillin, the first antibiotic, from the *Penicillium* mould in 1928. Antibiotics act against bacteria, not viruses."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "*ട്രെപ്പോനിമ പല്ലിഡം* എന്ന ബാക്ടീരിയ മൂലം ഉണ്ടാകുന്നതും പ്രധാനമായും ലൈംഗികബന്ധത്തിലൂടെ പകരുന്നതുമായ രോഗം ഏത്?\n\n*Which disease is caused by *Treponema pallidum* and spreads mainly through sexual contact?*",
+     "options": [
+      "സിഫിലിസ് (Syphilis)",
+      "ഗൊണോറിയ (Gonorrhoea)",
+      "ക്ലമീഡിയ (Chlamydia)",
+      "ഹെർപ്പിസ് (Herpes)"
+     ],
+     "answer": "A",
+     "explanation": "Syphilis is a bacterial sexually transmitted disease caused by *Treponema pallidum*. Gonorrhoea is caused by *Neisseria gonorrhoeae*, chlamydia by *Chlamydia trachomatis*, and herpes by a virus.",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bio-lifestyle-health",
+   "title": "Lifestyle Diseases and Basic Health Science",
+   "summary": "Non-communicable 'lifestyle' diseases – diabetes, hypertension, obesity, heart disease, cancer – their causes and prevention, plus basic health science: the WHO definition of health, normal body values, first aid, ORS, medical inventions and important health days. PSC asks normal values, BMI, health days and 'who invented' questions.",
+   "syllabusPoints": [
+    "Lifestyle diseases",
+    "Basic health science"
+   ],
+   "sections": [
+    {
+     "heading": "What lifestyle diseases are",
+     "body": "**Lifestyle diseases (ജീവിതശൈലീരോഗങ്ങൾ)** are **non-communicable diseases (NCDs, സാംക്രമികമല്ലാത്ത രോഗങ്ങൾ)** linked to the way people live: unhealthy diet, physical inactivity, tobacco, alcohol, stress and poor sleep. They do not spread from person to person, develop slowly and usually last for life. According to WHO, NCDs cause about three in four deaths worldwide.\n\nThe main ones are **diabetes, hypertension (high blood pressure), obesity, heart disease, stroke, cancer, chronic lung disease and fatty liver**. Kerala has some of the highest rates of diabetes and hypertension in India, the flip side of its long life expectancy and changed diet.\n\n**Hypokinetic diseases** are disorders caused by too little physical activity ('hypo' = less, 'kinetic' = movement), such as obesity, type 2 diabetes, back pain and heart disease. WHO advises adults to get at least 150 minutes of moderate exercise a week.\n\n**Risk factors**\n\n| Modifiable (can change) | Non-modifiable |\n|---|---|\n| Diet high in salt, sugar, fat; junk and ultra-processed food | Age |\n| Physical inactivity | Family history (genes) |\n| Tobacco and alcohol | Sex |\n| Stress, poor sleep | |\n\nThe good news is that most lifestyle diseases can be prevented or delayed by regular exercise, a diet rich in vegetables and fibre, less salt and sugar, no tobacco, limited alcohol and regular check-ups. India's **NP-NCD** (National Programme for Prevention and Control of Non-Communicable Diseases) screens adults above 30 for diabetes, hypertension and common cancers."
+    },
+    {
+     "heading": "Diabetes and hypertension",
+     "body": "**Diabetes mellitus (പ്രമേഹം)** is a high level of glucose in the blood because the body makes too little **insulin** or cannot use it properly.\n\n| | Type 1 | Type 2 |\n|---|---|---|\n| Cause | Pancreas makes little or no insulin (autoimmune) | Body resists insulin (insulin resistance) |\n| Usual age | Children and young people ('juvenile diabetes') | Adults; increasingly the young |\n| Treatment | Insulin injections | Diet, exercise, tablets; insulin later if needed |\n| Share | Small | About 90% of cases |\n\nNormal fasting blood sugar is about **70–100 mg/dL**; a fasting value of **126 mg/dL or more** indicates diabetes. The **HbA1c** test shows the average sugar level of the past 2–3 months. Long-term uncontrolled diabetes damages the eyes (it can cause blindness), kidneys, nerves and heart, and regular exercise reduces insulin resistance. **World Diabetes Day is 14 November**, the birthday of Frederick Banting, co-discoverer of insulin. Kerala's **Mittayi** project gives free treatment and insulin pumps to children with type 1 diabetes.\n\n**Hypertension (രക്താതിമർദം)** is blood pressure persistently at or above **140/90 mm Hg** (normal is about 120/80). It often has no symptoms, so it is called the **'silent killer'**. It raises the risk of heart attack, stroke and kidney failure. Too much salt, obesity, stress, alcohol and smoking are major causes. **World Hypertension Day is 17 May**, and the global screening campaign 'May Measurement Month' is about blood pressure."
+    },
+    {
+     "heading": "Obesity, heart disease, stroke and cancer",
+     "body": "**Obesity (പൊണ്ണത്തടി)** is judged by the **Body Mass Index (BMI)** = weight in kg ÷ (height in metres)².\n\n| BMI (WHO) | Category |\n|---|---|\n| Below 18.5 | Underweight |\n| 18.5 – 24.9 | Normal |\n| 25 – 29.9 | Overweight |\n| 30 and above | Obese |\n\nExample: a person of 70 kg and 1.75 m has BMI 70 ÷ 3.06 ≈ 22.9 (normal).\n\n**Heart disease (ഹൃദ്രോഗം)**: fat and cholesterol deposits narrow the arteries (**atherosclerosis**). When a coronary artery is blocked, part of the heart muscle dies – a **heart attack (myocardial infarction)**. Angioplasty and bypass surgery restore blood flow. The first human heart transplant was done by **Christiaan Barnard** in South Africa in 1967; India's first was performed at AIIMS, New Delhi, in 1994 by Dr P. Venugopal. World Heart Day is 29 September.\n\n**Stroke (പക്ഷാഘാതം)** happens when blood supply to part of the brain is blocked or a vessel bursts, causing sudden weakness of one side of the body or loss of speech. Quick treatment saves brain tissue.\n\n**Cancer (അർബുദം)** is uncontrolled growth of cells; the study of cancer is **oncology**. Substances that cause cancer are **carcinogens** – tobacco is the biggest. Treatment includes surgery, chemotherapy and radiotherapy. World Cancer Day is 4 February and National Cancer Awareness Day is 7 November (birthday of Marie Curie). Kerala's Regional Cancer Centre (RCC), Thiruvananthapuram, was set up in 1981.\n\n**Tobacco**: nicotine is the addictive substance. India's COTPA (2003) bans smoking in public places; World No Tobacco Day is 31 May."
+    },
+    {
+     "heading": "Basic health science: health, normal values and first aid",
+     "body": "WHO (founded **7 April 1948**, headquarters **Geneva** – 7 April is World Health Day) defines **health (ആരോഗ്യം)** as *'a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity'*. Physical, mental and social health are its classic dimensions; emotional and spiritual health are often added.\n\n| Normal value (healthy adult) | Figure |\n|---|---|\n| Body temperature | 37 °C (98.6 °F) |\n| Heart rate / pulse | About 72 per minute (60–100) |\n| Blood pressure | About 120/80 mm Hg |\n| Breathing rate | 12–18 per minute |\n| Blood volume | About 5–6 litres |\n| Blood pH | About 7.4 |\n| Haemoglobin | About 13–17 g/dL (men), 12–15 g/dL (women) |\n| Fasting blood sugar | 70–100 mg/dL |\n\n**First aid (പ്രഥമശുശ്രൂഷ)**\n\n- **ORS (Oral Rehydration Solution)** – water, salt (sodium chloride) and glucose – replaces fluid lost in diarrhoea and cholera. It has saved millions of children's lives.\n- **CPR** (cardio-pulmonary resuscitation): chest compressions at about 100–120 a minute for a person whose heart has stopped.\n- For burns, cool the area under running water; for snake bite, keep the person still and reach a hospital quickly (anti-snake venom is the treatment).\n\n**Medical inventions**\n\n| Invention | Inventor |\n|---|---|\n| Stethoscope | René Laennec (1816) |\n| X-rays | Wilhelm Röntgen (1895) |\n| ECG | Willem Einthoven |\n| Blood groups | Karl Landsteiner |\n| Insulin | Banting and Best (1921) |\n\nNational Doctors' Day in India is 1 July, the birth and death anniversary of Dr B.C. Roy."
+    }
+   ],
+   "keyPoints": [
+    "Lifestyle diseases are non-communicable: diabetes, hypertension, obesity, heart disease, stroke, cancer.",
+    "Hypokinetic diseases are caused by lack of physical activity.",
+    "Type 1 diabetes: no insulin; type 2: insulin resistance (about 90% of cases).",
+    "Hypertension (≥140/90 mm Hg) is called the 'silent killer'.",
+    "BMI = weight (kg) ÷ height² (m²); 18.5–24.9 normal, 30 and above obese.",
+    "World Diabetes Day 14 November (Banting's birthday); World Health Day 7 April.",
+    "WHO was founded on 7 April 1948; headquarters Geneva.",
+    "Normal body temperature is 37 °C or 98.6 °F.",
+    "ORS contains water, sodium chloride and glucose.",
+    "First heart transplant: Christiaan Barnard, 1967; in India: Dr P. Venugopal, AIIMS, 1994.",
+    "World No Tobacco Day 31 May; World Cancer Day 4 February; World Heart Day 29 September."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Lifestyle disease",
+     "url": "https://en.wikipedia.org/wiki/Lifestyle_disease"
+    },
+    {
+     "title": "Wikipedia – Non-communicable disease",
+     "url": "https://en.wikipedia.org/wiki/Non-communicable_disease"
+    },
+    {
+     "title": "Wikipedia – Type 2 diabetes",
+     "url": "https://en.wikipedia.org/wiki/NIDDM"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'നിശ്ശബ്ദ കൊലയാളി' (silent killer) എന്നറിയപ്പെടുന്ന ജീവിതശൈലീരോഗം ഏത്?\n\n*Which lifestyle disease is called the 'silent killer'?*",
+     "options": [
+      "രക്താതിമർദം (Hypertension)",
+      "പ്രമേഹം (Diabetes)",
+      "ആസ്മ (Asthma)",
+      "ക്ഷയം (Tuberculosis)"
+     ],
+     "answer": "A",
+     "explanation": "Hypertension (രക്താതിമർദം) usually gives no warning symptoms while it slowly damages the heart, brain and kidneys, so it is called the silent killer. Regular BP checks are the only way to catch it early."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക പ്രമേഹ ദിനം എന്ന്?\n\n*When is World Diabetes Day?*",
+     "options": [
+      "ഏപ്രിൽ 7 (7 April)",
+      "മെയ് 31 (31 May)",
+      "നവംബർ 14 (14 November)",
+      "ഡിസംബർ 1 (1 December)"
+     ],
+     "answer": "C",
+     "explanation": "World Diabetes Day (14 November) marks the birthday of Frederick Banting, who co-discovered insulin with Charles Best in 1921. 7 April is World Health Day and 1 December is World AIDS Day."
+    },
+    {
+     "type": "mcq",
+     "q": "ബോഡി മാസ് ഇൻഡക്സ് (BMI) കണക്കാക്കുന്ന സൂത്രവാക്യം ഏത്?\n\n*Which formula gives the Body Mass Index (BMI)?*",
+     "options": [
+      "ഉയരം (m) ÷ ഭാരം (kg)",
+      "ഭാരം (kg) ÷ ഉയരം² (m²)",
+      "ഭാരം (kg) × ഉയരം (m)",
+      "ഭാരം (kg) ÷ ഉയരം (cm)"
+     ],
+     "answer": "B",
+     "explanation": "BMI is weight in kilograms divided by the square of height in metres. A BMI of 18.5–24.9 is normal, 25–29.9 overweight and 30 or above obese (പൊണ്ണത്തടി) by WHO standards."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകാരോഗ്യ സംഘടനയുടെ (WHO) ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of the World Health Organization?*",
+     "options": [
+      "ന്യൂയോർക്ക് (New York)",
+      "പാരീസ് (Paris)",
+      "വിയന്ന (Vienna)",
+      "ജനീവ (Geneva)"
+     ],
+     "answer": "D",
+     "explanation": "WHO was set up on 7 April 1948 with its headquarters in Geneva, Switzerland; its founding day is celebrated as World Health Day. UNESCO is in Paris and the UN headquarters is in New York."
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യന്റെ സാധാരണ ശരീരതാപനില ഫാരൻഹീറ്റിൽ എത്ര?\n\n*What is normal human body temperature in Fahrenheit?*",
+     "options": [
+      "98.6 °F",
+      "37 °F",
+      "100.4 °F",
+      "96.8 °F"
+     ],
+     "answer": "A",
+     "explanation": "Normal body temperature is 37 °C, which equals 98.6 °F (37 × 9/5 + 32). A temperature above about 100.4 °F (38 °C) is usually taken as fever."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒ.ആർ.എസ്. (ORS) ലായനിയിലെ പ്രധാന ഘടകങ്ങൾ ഏതെല്ലാം?\n\n*What are the main ingredients of ORS solution?*",
+     "options": [
+      "ജലം, പഞ്ചസാര, നാരങ്ങനീര് (Water, sugar, lemon)",
+      "ജലം, ആന്റിബയോട്ടിക്, ഉപ്പ് (Water, antibiotic, salt)",
+      "ജലം, ഉപ്പ്, ഗ്ലൂക്കോസ് (Water, salt, glucose)",
+      "പാൽ, ഉപ്പ്, ഗ്ലൂക്കോസ് (Milk, salt, glucose)"
+     ],
+     "answer": "C",
+     "explanation": "Oral Rehydration Solution replaces water and salts lost in diarrhoea and cholera; glucose helps the intestine absorb sodium and water. It contains no antibiotic."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ആദ്യത്തെ ഹൃദയം മാറ്റിവയ്ക്കൽ ശസ്ത്രക്രിയ നടത്തിയത് ആര്?\n\n*Who performed the world's first human heart transplant?*",
+     "options": [
+      "പി. വേണുഗോപാൽ (P. Venugopal)",
+      "ക്രിസ്റ്റ്യൻ ബർണാഡ് (Christiaan Barnard)",
+      "വില്യം ഹാർവി (William Harvey)",
+      "റെനെ ലെനക് (René Laennec)"
+     ],
+     "answer": "B",
+     "explanation": "Christiaan Barnard performed the first heart transplant in Cape Town, South Africa, in 1967. Dr P. Venugopal did India's first at AIIMS in 1994; Laennec invented the stethoscope."
+    },
+    {
+     "type": "mcq",
+     "q": "ടൈപ്പ് 1 പ്രമേഹമുള്ള കുട്ടികൾക്കായി കേരള സർക്കാർ നടപ്പാക്കുന്ന പദ്ധതി ഏത്?\n\n*Which Kerala scheme supports children with type 1 diabetes?*",
+     "options": [
+      "ഹൃദ്യം (Hridyam)",
+      "വയോമിത്രം (Vayomithram)",
+      "കനിവ് (Kanivu)",
+      "മിഠായി (Mittayi)"
+     ],
+     "answer": "D",
+     "explanation": "Mittayi gives free insulin, insulin pumps and care to children with type 1 diabetes (പ്രമേഹം). Hridyam is for children with congenital heart disease, Vayomithram for the elderly and Kanivu 108 is the ambulance service."
+    },
+    {
+     "type": "mcq",
+     "q": "കാൻസറിനെക്കുറിച്ചുള്ള പഠനശാഖ ഏത്?\n\n*What is the study of cancer called?*",
+     "options": [
+      "ഓങ്കോളജി (Oncology)",
+      "കാർഡിയോളജി (Cardiology)",
+      "നെഫ്രോളജി (Nephrology)",
+      "ന്യൂറോളജി (Neurology)"
+     ],
+     "answer": "A",
+     "explanation": "Oncology studies cancer (അർബുദം). Cardiology is about the heart, nephrology the kidneys and neurology the nervous system."
+    },
+    {
+     "type": "mcq",
+     "q": "സ്റ്റെതസ്കോപ്പ് കണ്ടുപിടിച്ചത് ആര്?\n\n*Who invented the stethoscope?*",
+     "options": [
+      "വില്യം റോൺട്ജൻ (Wilhelm Röntgen)",
+      "വില്യം ഐന്തോവൻ (Willem Einthoven)",
+      "റെനെ ലെനക് (René Laennec)",
+      "ലൂയി പാസ്ചർ (Louis Pasteur)"
+     ],
+     "answer": "C",
+     "explanation": "French doctor René Laennec invented the stethoscope in 1816. Röntgen discovered X-rays (1895) and Einthoven developed the electrocardiograph (ECG)."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക പുകയില വിരുദ്ധ ദിനം എന്ന്?\n\n*When is World No Tobacco Day?*",
+     "options": [
+      "ഫെബ്രുവരി 4 (4 February)",
+      "മെയ് 31 (31 May)",
+      "സെപ്റ്റംബർ 29 (29 September)",
+      "ജൂൺ 5 (5 June)"
+     ],
+     "answer": "B",
+     "explanation": "World No Tobacco Day is observed on 31 May. Tobacco is the leading preventable cause of cancer. 4 February is World Cancer Day, 29 September World Heart Day and 5 June World Environment Day."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "'ഹൈപ്പോകൈനറ്റിക് രോഗം' എന്നതുകൊണ്ട് അർത്ഥമാക്കുന്നത് എന്ത്?\n\n*What is meant by 'hypokinetic disease'?*",
+     "options": [
+      "താഴ്ന്ന ഉപാപചയനിരക്ക് മൂലമുള്ള രോഗം (Disease due to a low metabolic rate)",
+      "താഴ്ന്ന രക്തസമ്മർദം മൂലമുള്ള രോഗം (Disease due to hypotension)",
+      "നിഷ്ക്രിയത്വം അഥവാ കുറഞ്ഞ ശാരീരിക പ്രവർത്തനം മൂലമുള്ള രോഗം (Disease due to inactivity or low habitual physical activity)",
+      "ഉയർന്ന ഉപാപചയനിരക്ക് മൂലമുള്ള രോഗം (Disease due to a high metabolic rate)"
+     ],
+     "answer": "C",
+     "explanation": "'Hypo' means less and 'kinetic' means movement, so hypokinetic diseases are those caused by too little physical activity, such as obesity, type 2 diabetes and heart disease. They are classic lifestyle diseases (ജീവിതശൈലീരോഗങ്ങൾ).",
+     "year": 2024,
+     "paper": "Marketing Organizer (KCMMF) Main Exam – Q.P. 152/2024 (test 05-11-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ടൈപ്പ് 2 പ്രമേഹത്തെക്കുറിച്ചുള്ള ശരിയായ പ്രസ്താവനകൾ ഏവ?\n(1) പ്രധാനമായും ഭാരക്കുറവുള്ളവരെ ബാധിക്കുന്നു\n(2) ഇൻസുലിൻ പ്രതിരോധം സാധാരണമാണ്\n(3) ദീർഘകാലം നിയന്ത്രിക്കാത്ത പ്രമേഹം അന്ധതയ്ക്ക് കാരണമാകാം\n(4) പതിവ് വ്യായാമം ഇൻസുലിൻ പ്രതിരോധം കുറയ്ക്കും\n\n*Which statements about type 2 diabetes are correct? (1) It mainly affects underweight people (2) Insulin resistance is common (3) Long-term unmanaged diabetes can cause blindness (4) Regular exercise can reduce insulin resistance*",
+     "options": [
+      "1, 2",
+      "2, 3, 4",
+      "2, 4",
+      "1, 3"
+     ],
+     "answer": "B",
+     "explanation": "Type 2 diabetes (പ്രമേഹം) is linked to overweight and inactivity, not underweight, so statement 1 is wrong. Insulin resistance is its hallmark, uncontrolled sugar damages the retina, and exercise improves insulin sensitivity.",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bio-kerala-health-environment",
+   "title": "Kerala Health Programmes and the Environment",
+   "summary": "Kerala's health model, its key institutions and state health schemes (Aardram, Arogyakiranam, Hridyam, Code Grey and more), followed by environment basics: ecology, pollution, global environmental issues, treaties, laws and Kerala's environmental movements. PSC mixes scheme–purpose matching with environment firsts and dates.",
+   "syllabusPoints": [
+    "Health activities in Kerala",
+    "Environment and environmental issues"
+   ],
+   "sections": [
+    {
+     "heading": "The Kerala health model and institutions",
+     "body": "Kerala's health indicators are among the best in India: the **lowest infant mortality rate**, low maternal mortality, the highest life expectancy and near-universal hospital births. This success, achieved with modest income, is called the **'Kerala model'** of development. Its new challenges are lifestyle diseases, an ageing population and fresh infectious threats such as Nipah.\n\n| Institution | Place / fact |\n|---|---|\n| Government Medical College, Thiruvananthapuram | Kerala's first medical college (1951) |\n| Regional Cancer Centre (RCC) | Thiruvananthapuram, 1981 |\n| Sree Chitra Tirunal Institute for Medical Sciences and Technology (SCTIMST) | Thiruvananthapuram; an Institute of National Importance |\n| Malabar Cancer Centre | Thalassery, Kannur |\n| Kerala University of Health Sciences (KUHS) | Thrissur, 2010 |\n| Institute of Advanced Virology (IAV) | Thonnakkal, Thiruvananthapuram |\n| National Institute of Virology – Kerala unit | Alappuzha |\n| Rajiv Gandhi Centre for Biotechnology (RGCB) | Thiruvananthapuram |\n| Arya Vaidya Sala | Kottakkal, Malappuram; founded by Vaidyaratnam P.S. Varier (1902) |\n\n**Arogyakeralam** is the name of the National Health Mission (NHM) in Kerala. **ASHA** workers link villages with the health system. Kerala was the **first Indian state to adopt a palliative care policy (2008)**, building on the community-based Neighbourhood Network in Palliative Care that grew in Malappuram. The **Kerala Medical Services Corporation (KMSCL)** buys and supplies medicines to government hospitals.\n\nKerala's public response to the 2018 Nipah outbreak and to COVID-19 (India's first case, Thrissur, 30 January 2020) was widely studied as a model of contact tracing and community participation."
+    },
+    {
+     "heading": "Kerala health schemes",
+     "body": "| Scheme | Purpose |\n|---|---|\n| **Aardram Mission** (2016) | One of the Nava Kerala missions; makes government hospitals people-friendly and turns Primary Health Centres into **Family Health Centres** |\n| **Arogyakiranam** | Free treatment for all children below 18 years in government hospitals (under NHM) |\n| **Hridyam** | Free detection and surgery for children with **congenital heart disease** |\n| **Mittayi** | Care, insulin and insulin pumps for children with **type 1 diabetes** |\n| **Thalolam** | Free treatment for children below 18 with serious illnesses such as kidney and heart disease, cerebral palsy (Kerala Social Security Mission) |\n| **Sruthitharangam** | Free cochlear implant surgery for children with hearing loss |\n| **Vayomithram** | Health care and support for elderly people in urban areas |\n| **Snehasanthwanam** | Financial help for victims of endosulfan poisoning in Kasaragod |\n| **Karunya Arogya Suraksha Padhathi (KASP)** | Health insurance of up to ₹5 lakh per family per year; runs together with the central PM-JAY |\n| **Kanivu 108** | Free emergency ambulance service |\n| **Code Grey protocol** (2024) | Protocol to prevent and respond to **violence against health workers** in hospitals |\n\nThe **Code Grey protocol** was brought in after attacks on doctors, including the killing of young doctor Vandana Das at Kottarakkara taluk hospital in May 2023. In 2023 Kerala also amended its law on violence against healthcare workers to make punishments stricter.\n\nPSC often asks the scheme from its purpose: heart disease in children – Hridyam; type 1 diabetes – Mittayi; under-18 free treatment – Arogyakiranam; people-friendly hospitals – Aardram."
+    },
+    {
+     "heading": "Ecology and environmental problems",
+     "body": "**Environment (പരിസ്ഥിതി)** is everything around a living being. **Ecology (പരിസ്ഥിതിശാസ്ത്രം)** studies the links between organisms and their surroundings; the word was coined by Ernst Haeckel. An **ecosystem** has living parts (producers, consumers, decomposers) and non-living parts (air, water, soil). Energy flows through **food chains** – grass → grasshopper → frog → snake → eagle – and only about 10% passes to each next level (Lindeman's ten per cent law).\n\n**Biodiversity (ജൈവവൈവിധ്യം)** is the variety of life. The **Western Ghats** (with Sri Lanka) is one of the world's biodiversity hotspots; India has four: the Himalaya, Indo-Burma, Western Ghats–Sri Lanka and Sundaland (Nicobar Islands).\n\n| Problem | Cause / fact |\n|---|---|\n| **Global warming (ആഗോളതാപനം)** | Greenhouse gases – carbon dioxide, methane, nitrous oxide, CFCs, water vapour – trap heat |\n| **Ozone depletion** | CFCs destroy the ozone layer in the stratosphere, which blocks ultraviolet rays; ozone is measured in Dobson units |\n| **Acid rain** | Sulphur dioxide and nitrogen oxides; rain with pH below 5.6 |\n| **Eutrophication** | Excess nitrogen and phosphorus (fertilisers, sewage) cause algal blooms that use up oxygen in water |\n| **Biomagnification** | Persistent poisons like DDT and mercury become more concentrated up the food chain |\n\n**Pollution diseases**\n\n| Disease | Cause |\n|---|---|\n| Minamata disease (Japan) | Mercury |\n| Itai-itai disease (Japan) | Cadmium |\n| Blue baby syndrome | Nitrates in drinking water |\n| Fluorosis | Excess fluoride |\n| Silicosis / black lung | Silica / coal dust |\n\nThe **Bhopal gas tragedy** (2–3 December 1984) was caused by **methyl isocyanate** leaking from the Union Carbide factory."
+    },
+    {
+     "heading": "Treaties, laws and environmental days",
+     "body": "**International milestones**\n\n| Year | Event |\n|---|---|\n| 1972 | UN Conference on the Human Environment, Stockholm; led to UNEP (HQ Nairobi) and World Environment Day (5 June) |\n| 1987 | **Montreal Protocol** – phase-out of ozone-depleting substances such as CFCs |\n| 1992 | **Earth Summit**, Rio de Janeiro; climate convention (UNFCCC) and biodiversity convention |\n| 1997 | **Kyoto Protocol** – binding cuts in greenhouse gases for developed countries |\n| 2015 | **Paris Agreement** (COP21) – keep warming well below 2 °C, aim for 1.5 °C |\n\n**Indian environmental laws**\n\n| Law | Year |\n|---|---|\n| Wildlife (Protection) Act | 1972 |\n| Water (Prevention and Control of Pollution) Act | 1974 |\n| Air (Prevention and Control of Pollution) Act | 1981 |\n| Environment (Protection) Act (after Bhopal) | 1986 |\n| Biological Diversity Act | 2002 |\n| National Green Tribunal Act | 2010 |\n\n**Days to remember**: World Wetlands Day 2 February; World Water Day 22 March; Earth Day 22 April; World Biodiversity Day 22 May; **World Environment Day 5 June**; World Ozone Day 16 September.\n\n**Ramsar sites** are wetlands of international importance under the Ramsar Convention (1971, Iran). Kerala's three – **Vembanad–Kol, Ashtamudi and Sasthamkotta** – were all designated in 2002; Vembanad–Kol is the largest. Sasthamkotta is Kerala's largest freshwater lake."
+    },
+    {
+     "heading": "Environmental movements and issues in Kerala and India",
+     "body": "| Movement | Place / leader |\n|---|---|\n| **Chipko** (1973) | Uttarakhand; villagers hugged trees; Sunderlal Bahuguna, Chandi Prasad Bhatt, Gaura Devi |\n| **Appiko** (1983) | Karnataka; Panduranga Hegde – the 'Chipko of the south' |\n| **Narmada Bachao Andolan** | Against big dams on the Narmada; Medha Patkar |\n| **Save Silent Valley** | Kerala; against a hydroelectric dam on the **Kunthipuzha** river in Palakkad |\n| **Plachimada** | Palakkad; against the Coca-Cola plant draining and polluting groundwater; Mayilamma |\n| **Endosulfan struggle** | Kasaragod; against aerial spraying of the pesticide endosulfan on cashew plantations |\n\n**Silent Valley**: the Kerala Sasthra Sahithya Parishad (KSSP), poet **Sugathakumari** and scientists campaigned to save the evergreen forest, home of the endangered **lion-tailed macaque**. The dam was dropped, and Silent Valley was declared a **national park in 1984**. Sugathakumari wrote the poem 'Marathinu Stuthi' for the movement.\n\n**Endosulfan**: years of spraying left many people in Kasaragod with birth defects and other illnesses. The Supreme Court banned the pesticide across India in 2011, the year it was added to the Stockholm Convention list.\n\n**Western Ghats reports**: the **Madhav Gadgil committee** (Western Ghats Ecology Expert Panel, 2011) and the **K. Kasturirangan** High-Level Working Group (2013) proposed ecologically sensitive areas.\n\n**Disasters**: the August **2018 Kerala floods** were the worst in a century. The **Wayanad landslides** of 30 July 2024 destroyed Mundakkai and Chooralmala. Kerala's **Haritha Keralam Mission** (2016) works on waste, water and farming, and **Suchitwa Mission** on sanitation."
+    }
+   ],
+   "keyPoints": [
+    "Aardram Mission (2016) makes hospitals people-friendly and converts PHCs into Family Health Centres.",
+    "Arogyakiranam: free treatment for children below 18; Hridyam: congenital heart disease in children.",
+    "Code Grey protocol (2024) deals with violence against health workers.",
+    "Kerala was the first state to adopt a palliative care policy (2008).",
+    "RCC Thiruvananthapuram 1981; KUHS Thrissur 2010; first medical college Thiruvananthapuram 1951.",
+    "Montreal Protocol (1987) – ozone; Kyoto Protocol (1997) and Paris Agreement (2015) – climate.",
+    "World Environment Day 5 June; Ozone Day 16 September; Earth Day 22 April.",
+    "Bhopal gas tragedy (1984) – methyl isocyanate; Minamata disease – mercury.",
+    "Silent Valley became a national park in 1984 after the Save Silent Valley movement (Kunthipuzha).",
+    "Kerala's Ramsar sites: Vembanad–Kol, Ashtamudi, Sasthamkotta (2002).",
+    "Chipko 1973 (Sunderlal Bahuguna); Appiko 1983 (Panduranga Hegde).",
+    "Gadgil committee 2011, Kasturirangan committee 2013 – Western Ghats."
+   ],
+   "references": [
+    {
+     "title": "Arogyakeralam (NHM Kerala) – Aardram",
+     "url": "https://arogyakeralam.gov.in/2020/04/01/aardram/"
+    },
+    {
+     "title": "Onmanorama – Kerala Code Grey protocol (2024)",
+     "url": "https://www.onmanorama.com/lifestyle/health/2024/03/17/kerala-code-grey-protocol-hospitals-health-department-veena-george.html"
+    },
+    {
+     "title": "Wikipedia – Save Silent Valley",
+     "url": "https://en.wikipedia.org/wiki/Save_Silent_Valley"
+    },
+    {
+     "title": "Wikipedia – Endosulfan tragedy in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Endosulfan_tragedy_in_Kerala"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ജന്മനാ ഹൃദ്രോഗമുള്ള കുട്ടികൾക്ക് സൗജന്യ ചികിത്സ നൽകുന്ന കേരള സർക്കാർ പദ്ധതി ഏത്?\n\n*Which Kerala scheme gives free treatment to children with congenital heart disease?*",
+     "options": [
+      "ഹൃദ്യം (Hridyam)",
+      "ആരോഗ്യകിരണം (Arogyakiranam)",
+      "മിഠായി (Mittayi)",
+      "ശ്രുതിതരംഗം (Sruthitharangam)"
+     ],
+     "answer": "A",
+     "explanation": "Hridyam (ഹൃദ്യം) registers children with heart defects present from birth and arranges free surgery. Sruthitharangam provides cochlear implants and Mittayi helps children with type 1 diabetes."
+    },
+    {
+     "type": "mcq",
+     "q": "ആരോഗ്യപ്രവർത്തകർക്കെതിരായ അതിക്രമങ്ങൾ തടയാൻ കേരളത്തിലെ ആശുപത്രികളിൽ നടപ്പാക്കിയ പ്രോട്ടോക്കോൾ ഏത്?\n\n*Which protocol was introduced in Kerala hospitals to deal with violence against health workers?*",
+     "options": [
+      "കോഡ് ബ്ലൂ (Code Blue)",
+      "കോഡ് റെഡ് (Code Red)",
+      "കോഡ് ഗ്രേ (Code Grey)",
+      "കോഡ് ഓറഞ്ച് (Code Orange)"
+     ],
+     "answer": "C",
+     "explanation": "The Code Grey protocol (2024) sets out how hospitals prevent and respond to attacks on health workers. In hospital codes, Code Blue usually means a cardiac emergency and Code Red a fire."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യത്തെ മെഡിക്കൽ കോളേജ് സ്ഥാപിതമായ വർഷം?\n\n*In which year was Kerala's first medical college established?*",
+     "options": [
+      "1947",
+      "1951",
+      "1956",
+      "1960"
+     ],
+     "answer": "B",
+     "explanation": "Government Medical College, Thiruvananthapuram, Kerala's first, opened in 1951 in the Travancore–Cochin state. The Kerala University of Health Sciences at Thrissur came much later, in 2010."
+    },
+    {
+     "type": "mcq",
+     "q": "ഓസോൺ പാളിയുടെ ശോഷണത്തിന് പ്രധാന കാരണമായ രാസവസ്തു ഏത്?\n\n*Which chemicals are the main cause of ozone layer depletion?*",
+     "options": [
+      "കാർബൺ മോണോക്സൈഡ് (Carbon monoxide)",
+      "സൾഫർ ഡയോക്സൈഡ് (Sulphur dioxide)",
+      "അമോണിയ (Ammonia)",
+      "ക്ലോറോഫ്ലൂറോ കാർബണുകൾ (CFCs)"
+     ],
+     "answer": "D",
+     "explanation": "Chlorofluorocarbons (CFCs), once used in refrigerators and sprays, release chlorine that breaks down ozone in the stratosphere. The Montreal Protocol (1987) phased them out; Ozone Day is 16 September."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭോപ്പാൽ ദുരന്തത്തിന് കാരണമായ വാതകം ഏത്?\n\n*Which gas caused the Bhopal disaster?*",
+     "options": [
+      "മീഥൈൽ ഐസോസയനേറ്റ് (Methyl isocyanate)",
+      "ക്ലോറിൻ (Chlorine)",
+      "ഫോസ്ജീൻ (Phosgene)",
+      "ഹൈഡ്രജൻ സൾഫൈഡ് (Hydrogen sulphide)"
+     ],
+     "answer": "A",
+     "explanation": "On the night of 2–3 December 1984, methyl isocyanate leaked from the Union Carbide pesticide plant in Bhopal, killing thousands. The disaster led to the Environment (Protection) Act, 1986."
+    },
+    {
+     "type": "mcq",
+     "q": "സൈലന്റ് വാലി ദേശീയോദ്യാനമായി പ്രഖ്യാപിച്ച വർഷം?\n\n*In which year was Silent Valley declared a national park?*",
+     "options": [
+      "1973",
+      "1980",
+      "1984",
+      "1992"
+     ],
+     "answer": "C",
+     "explanation": "After the Save Silent Valley movement stopped the proposed dam on the Kunthipuzha, the forest was declared a national park in 1984. It protects the lion-tailed macaque."
+    },
+    {
+     "type": "mcq",
+     "q": "മിനമാറ്റ രോഗത്തിന് കാരണമായ ലോഹം ഏത്?\n\n*Which metal causes Minamata disease?*",
+     "options": [
+      "കാഡ്മിയം (Cadmium)",
+      "മെർക്കുറി (Mercury)",
+      "ലെഡ് (Lead)",
+      "ആർസെനിക് (Arsenic)"
+     ],
+     "answer": "B",
+     "explanation": "Minamata disease was first seen in Minamata, Japan, where a factory released mercury compounds that built up in fish. Cadmium causes itai-itai disease, also first reported in Japan."
+    },
+    {
+     "type": "mcq",
+     "q": "ചിപ്കോ പ്രസ്ഥാനവുമായി ബന്ധപ്പെട്ട വ്യക്തി ആര്?\n\n*Who is associated with the Chipko movement?*",
+     "options": [
+      "മേധാ പട്കർ (Medha Patkar)",
+      "പാണ്ഡുരംഗ ഹെഗ്ഡെ (Panduranga Hegde)",
+      "സുഗതകുമാരി (Sugathakumari)",
+      "സുന്ദർലാൽ ബഹുഗുണ (Sunderlal Bahuguna)"
+     ],
+     "answer": "D",
+     "explanation": "Chipko (1973, Uttarakhand), where villagers hugged trees to stop felling, is linked to Sunderlal Bahuguna and Chandi Prasad Bhatt. Medha Patkar led Narmada Bachao Andolan, Panduranga Hegde led Appiko, and Sugathakumari was a voice of Save Silent Valley."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക പരിസ്ഥിതി ദിനം എന്ന്?\n\n*When is World Environment Day?*",
+     "options": [
+      "ജൂൺ 5 (5 June)",
+      "ഏപ്രിൽ 22 (22 April)",
+      "സെപ്റ്റംബർ 16 (16 September)",
+      "മാർച്ച് 22 (22 March)"
+     ],
+     "answer": "A",
+     "explanation": "World Environment Day (ലോക പരിസ്ഥിതി ദിനം) is 5 June, the opening day of the 1972 Stockholm Conference. 22 April is Earth Day, 16 September Ozone Day and 22 March World Water Day."
+    },
+    {
+     "type": "mcq",
+     "q": "2002-ൽ റാംസർ സൈറ്റായി പ്രഖ്യാപിക്കപ്പെട്ടവയിൽ ഉൾപ്പെടാത്ത കേരളത്തിലെ തണ്ണീർത്തടം ഏത്?\n\n*Which of these Kerala wetlands was NOT among the Ramsar sites designated in 2002?*",
+     "options": [
+      "വേമ്പനാട്–കോൾ (Vembanad–Kol)",
+      "പൂക്കോട് തടാകം (Pookode Lake)",
+      "അഷ്ടമുടി (Ashtamudi)",
+      "ശാസ്താംകോട്ട (Sasthamkotta)"
+     ],
+     "answer": "B",
+     "explanation": "Kerala's three Ramsar sites – Vembanad–Kol, Ashtamudi and Sasthamkotta – were all designated in 2002. Pookode Lake in Wayanad is a well-known freshwater lake but is not a Ramsar site."
+    },
+    {
+     "type": "mcq",
+     "q": "പശ്ചിമഘട്ട പരിസ്ഥിതി വിദഗ്ധ സമിതിയുടെ (WGEEP, 2011) അധ്യക്ഷൻ ആരായിരുന്നു?\n\n*Who chaired the Western Ghats Ecology Expert Panel (WGEEP, 2011)?*",
+     "options": [
+      "കെ. കസ്തൂരിരംഗൻ (K. Kasturirangan)",
+      "എം.എസ്. സ്വാമിനാഥൻ (M.S. Swaminathan)",
+      "മാധവ് ഗാഡ്ഗിൽ (Madhav Gadgil)",
+      "സലിം അലി (Salim Ali)"
+     ],
+     "answer": "C",
+     "explanation": "The Madhav Gadgil panel reported in 2011 on protecting the Western Ghats. Its recommendations were reviewed by the High-Level Working Group under K. Kasturirangan in 2013."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആർദ്രം മിഷന്റെ പ്രാഥമിക ലക്ഷ്യം എന്ത്?\n\n*What is the primary objective of Kerala's Aardram Mission?*",
+     "options": [
+      "സൗജന്യ കാൻസർ ചികിത്സ നൽകുക (Free cancer treatment)",
+      "പൊതുആരോഗ്യ സ്ഥാപനങ്ങളെ ജനസൗഹൃദമാക്കുക (Making public health facilities people-friendly)",
+      "മുതിർന്ന പൗരന്മാർക്ക് സാമ്പത്തിക സഹായം (Financial support for senior citizens)",
+      "ഗർഭിണികൾക്ക് സമഗ്ര ആരോഗ്യപരിചരണം (Comprehensive healthcare for pregnant women)"
+     ],
+     "answer": "B",
+     "explanation": "Aardram (ആർദ്രം), launched in 2016 as one of the Nava Kerala missions, aims to make government hospitals patient-friendly, for example by turning Primary Health Centres into Family Health Centres with better facilities and longer hours.",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    }
+   ]
+  }
+ ]
+}

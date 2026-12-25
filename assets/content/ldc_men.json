@@ -1,0 +1,1069 @@
+{
+ "id": "men",
+ "exam": "LDC",
+ "title": "Mental Ability (മാനസികശേഷി)",
+ "topics": [
+  {
+   "id": "men-series-analogy",
+   "title": "Number and Letter Series, Analogy and Odd One Out",
+   "summary": "Finding the rule in number series (സംഖ്യാശ്രേണി) and letter series (അക്ഷരശ്രേണി), completing analogies (സാമ്യബന്ധം), and picking the odd one out. PSC gives one or two such questions; a fixed checklist of patterns solves almost all of them.",
+   "syllabusPoints": [
+    "Number series",
+    "Letter series",
+    "Analogy",
+    "Odd one out"
+   ],
+   "sections": [
+    {
+     "heading": "Number series: the checklist",
+     "body": "In a **number series** (സംഖ്യാശ്രേണി) you find the rule and apply it to get the missing term. Try these patterns in order:\n\n1. **Differences.** Subtract each term from the next. 3, 7, 11, 15 → differences 4, 4, 4 (an AP).\n2. **Differences of differences.** 2, 6, 12, 20, 30 → differences 4, 6, 8, 10 → next difference 12 → **42**.\n3. **Ratios.** 5, 10, 20, 40 → × 2 each time (a GP).\n4. **Squares and cubes.** 1, 4, 9, 16 (n²); 1, 8, 27, 64 (n³); 2, 5, 10, 17 (n² + 1); 0, 7, 26, 63 (n³ − 1).\n5. **Primes.** 2, 3, 5, 7, 11, 13 ...; squares of primes 4, 9, 25, 49, 121, 169.\n6. **Mixed operations.** 3, 5, 9, 17, 33 → each term × 2 − 1 → **65**. 1, 2, 6, 24, 120 → × 2, × 3, × 4, × 5.\n7. **Alternate series.** Two series woven together: 1, 10, 3, 20, 5, 30 → odd places 1, 3, 5 and even places 10, 20, 30.\n\n**Products of consecutive numbers** are common: 2, 6, 12, 20, 30 is also 1×2, 2×3, 3×4, 4×5, 5×6, so the next is 6×7 = 42.\n\n**Figurate numbers** sometimes appear by name:\n\n| Name | Malayalam | Series |\n|---|---|---|\n| Triangular numbers | ത്രികോണസംഖ്യകൾ | 1, 3, 6, 10, 15 |\n| Square numbers | സമചതുരസംഖ്യകൾ | 1, 4, 9, 16, 25 |\n| Square pyramidal numbers | സ്തൂപികാസംഖ്യകൾ | 1, 5, 14, 30, 55 |\n| Tetrahedral numbers | ചതുർമുഖസംഖ്യകൾ | 1, 4, 10, 20, 35 |\n\nSquare pyramidal numbers are running totals of squares: 1, 1 + 4, 1 + 4 + 9, and so on. A 2024 PSC paper asked for the name of 1, 5, 14, ...\n\n**Wrong term questions.** Find the rule with most of the terms, then spot the one that breaks it."
+    },
+    {
+     "heading": "Letter series and alphabet positions",
+     "body": "Letter questions become number questions once you know the **position** of each letter.\n\n| Letter | A | E | J | O | T | Y |\n|---|---|---|---|---|---|---|\n| Position | 1 | 5 | 10 | 15 | 20 | 25 |\n\nMemory hook **EJOTY**: E = 5, J = 10, O = 15, T = 20, Y = 25. From these you can reach any letter in a step or two (M = 13 is two before O).\n\n**Reverse position** = 27 − position. A ↔ Z, B ↔ Y, C ↔ X, M ↔ N. Pairs that add to 27 are 'opposite letters'.\n\n**Common letter patterns:**\n- Equal gaps: B, E, H, K, N → +3 each → **Q**.\n- Growing gaps: A, C, F, J, O → +2, +3, +4, +5 → next +6 → **U** (15 + 6 = 21).\n- Opposite pairs: AZ, BY, CX → **DW**.\n- Groups: ABC, EFG, IJK → each group starts 4 letters after the last start → **MNO**.\n- Two letters moving differently: AZ, CX, EV → first letter +2, second letter −2 → **GT**.\n\n**Letter-gap series in groups** (like 'aab_cca_bbc_') are solved by trying to split the string into equal repeating blocks.\n\nWorked example: what comes next in Z, X, U, Q, L, ? Positions 26, 24, 21, 17, 12 → gaps −2, −3, −4, −5 → next −6 → 6 = **F**.\n\nWrite the positions above the letters on your rough sheet; most letter series then show a simple number pattern."
+    },
+    {
+     "heading": "Analogy (സാമ്യബന്ധം)",
+     "body": "An **analogy** (സാമ്യബന്ധം) question gives a pair with a relation, A : B, and asks for the word or number that has the same relation with C. Read it as 'A is to B as C is to ?'.\n\n**Word analogies.** Name the relationship in a sentence, then test each option with the same sentence.\n\n| Relation | Example |\n|---|---|\n| Organ : function | Eye : Seeing :: Ear : Hearing |\n| Worker : place | Doctor : Hospital :: Teacher : School |\n| Worker : tool | Carpenter : Saw :: Tailor : Needle |\n| Young one | Cow : Calf :: Dog : Puppy |\n| Unit : quantity | Kilogram : Mass :: Metre : Length |\n| Instrument : measures | Thermometer : Temperature :: Barometer : Pressure |\n| State : capital | Kerala : Thiruvananthapuram :: Karnataka : Bengaluru |\n\n**Number analogies.** Look for squares, cubes, multiples or digit sums.\n- 3 : 27 :: 5 : ? → 3³ = 27, so 5³ = **125**.\n- 4 : 17 :: 6 : ? → 4² + 1 = 17, so 6² + 1 = **37**.\n- 12 : 3 :: 20 : ? → 12 ÷ 4 = 3, so 20 ÷ 4 = **5**.\n\n**Letter analogies.** Compare letter positions. ACE : BDF → each letter +1, so GIK : **HJL**. CAT : DBU → +1 each, so DOG : EPH.\n\nA useful habit: if two options seem to fit, the relation you wrote is too loose. Make it more exact (for example 'place where the worker works' rather than 'related to the worker') and test again."
+    },
+    {
+     "heading": "Odd one out (ഒറ്റയാൻ)",
+     "body": "In **odd one out** (കൂട്ടത്തിൽ പെടാത്തത്) questions, three options share a property and one does not. The trick is to know the usual properties.\n\n**Number properties to test:**\n- prime or not: 13, 17, 21, 29 → 21 = 3 × 7 is not prime;\n- perfect square or cube: 121, 169, 196, 210 → 210 is not a square;\n- even or odd, multiples (of 3, 7, 11 ...);\n- digit sum: 234, 567, 891, 345 → digit sums 9, 18, 18, 12 → 345 is the odd one (others divisible by 9);\n- pattern inside a number pair: 3-9, 4-16, 5-25, 6-30 → 6-30 breaks the square rule.\n\n**Letter groups:**\n- consecutive letters: BCD, FGH, JKL, NPQ → NPQ;\n- vowels and consonants: A, E, I, M → M is a consonant;\n- equal gaps: ACE, BDF, GIK, LNQ → LNQ has gaps 2 and 3.\n\n**Word groups** (classification): Rose, Lotus, Jasmine, Mango → Mango is a fruit; Mercury, Venus, Moon, Mars → Moon is not a planet; Kochi, Kozhikode, Kannur, Madurai → Madurai is not in Kerala.\n\n**Method:**\n1. Find a property shared by any two options.\n2. Check whether a third option has it.\n3. If three share it, the fourth is the answer; if not, try a new property.\n\nWhen two answers seem possible, choose the one based on the more basic property (prime, square, category) rather than a far-fetched one."
+    }
+   ],
+   "keyPoints": [
+    "Check differences first, then second differences, then ratios.",
+    "Squares, cubes, n² ± 1 and n³ ± 1 are the most common hidden patterns.",
+    "2, 6, 12, 20, 30 is n(n + 1); next is 42.",
+    "EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25.",
+    "Opposite letter = 27 − position (A ↔ Z, M ↔ N).",
+    "1, 5, 14, 30 are square pyramidal numbers (running sums of squares).",
+    "Triangular numbers: 1, 3, 6, 10, 15; tetrahedral numbers: 1, 4, 10, 20.",
+    "In an analogy, state the relation in a sentence and test each option with it.",
+    "Odd one out: test prime, square, cube, even/odd, digit sum and category.",
+    "Alternate series: split the odd-place and even-place terms."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Square pyramidal number",
+     "url": "https://en.wikipedia.org/wiki/Square_pyramidal_number"
+    },
+    {
+     "title": "Wikipedia – Arithmetic progression",
+     "url": "https://en.wikipedia.org/wiki/Arithmetic_progression"
+    },
+    {
+     "title": "Kerala PSC – Question paper 078/2024 (Woman Police Constable)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏത്? 2, 6, 12, 20, 30, ?\n\n*Find the next number: 2, 6, 12, 20, 30, ?*",
+     "options": [
+      "36",
+      "42",
+      "40",
+      "44"
+     ],
+     "answer": "B",
+     "explanation": "The differences are 4, 6, 8, 10, so the next difference is 12 and 30 + 12 = 42. The terms are also 1×2, 2×3, 3×4, 4×5, 5×6, so the next is 6×7 = 42 (സംഖ്യാശ്രേണി)."
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏത്? 3, 5, 9, 17, 33, ?\n\n*Find the next number: 3, 5, 9, 17, 33, ?*",
+     "options": [
+      "49",
+      "57",
+      "66",
+      "65"
+     ],
+     "answer": "D",
+     "explanation": "Each term is double the previous one minus 1: 3×2−1 = 5, 5×2−1 = 9, and so on. So 33 × 2 − 1 = 65. The differences 2, 4, 8, 16, 32 confirm it."
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏത്? 4, 9, 25, 49, 121, ?\n\n*Find the next number: 4, 9, 25, 49, 121, ?*",
+     "options": [
+      "169",
+      "144",
+      "196",
+      "225"
+     ],
+     "answer": "A",
+     "explanation": "These are squares of consecutive prime numbers: 2², 3², 5², 7², 11². The next prime is 13, so the answer is 13² = 169. 144 = 12² is a trap because 12 is not prime."
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിലെ അടുത്ത അക്ഷരം ഏത്? A, C, F, J, O, ?\n\n*Find the next letter: A, C, F, J, O, ?*",
+     "options": [
+      "S",
+      "T",
+      "U",
+      "V"
+     ],
+     "answer": "C",
+     "explanation": "Positions are 1, 3, 6, 10, 15, with gaps +2, +3, +4, +5. The next gap is +6, so 15 + 6 = 21 = U (അക്ഷരശ്രേണി). Use EJOTY: T = 20, so 21 is U."
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിൽ അടുത്തത് ഏത്? AZ, BY, CX, ?\n\n*What comes next: AZ, BY, CX, ?*",
+     "options": [
+      "EW",
+      "DV",
+      "DW",
+      "DX"
+     ],
+     "answer": "C",
+     "explanation": "The first letter moves forward (A, B, C, D) and the second moves backward (Z, Y, X, W). Each pair is a letter and its opposite, whose positions add up to 27. So the next pair is DW."
+    },
+    {
+     "type": "mcq",
+     "q": "3 : 27 :: 5 : ?\n\n*3 : 27 :: 5 : ?*",
+     "options": [
+      "125",
+      "75",
+      "100",
+      "25"
+     ],
+     "answer": "A",
+     "explanation": "27 is the cube of 3 (3 × 3 × 3). By the same relation (സാമ്യബന്ധം), the answer is the cube of 5 = 125. Always test squares and cubes first in number analogies."
+    },
+    {
+     "type": "mcq",
+     "q": "ACE : BDF :: GIK : ?\n\n*ACE : BDF :: GIK : ?*",
+     "options": [
+      "HJK",
+      "HIJ",
+      "IKM",
+      "HJL"
+     ],
+     "answer": "D",
+     "explanation": "Each letter of ACE moves one step forward to give BDF (A→B, C→D, E→F). Applying the same shift to GIK gives H, J, L. So the answer is HJL."
+    },
+    {
+     "type": "mcq",
+     "q": "കണ്ണ് : കാഴ്ച :: ചെവി : ?\n\n*Eye : Sight :: Ear : ?*",
+     "options": [
+      "ശബ്ദം (Sound)",
+      "കേൾവി (Hearing)",
+      "സംഗീതം (Music)",
+      "മൂക്ക് (Nose)"
+     ],
+     "answer": "B",
+     "explanation": "The relation is organ : its function. The eye's function is sight, and the ear's function is hearing (കേൾവി). Sound is what the ear receives, not its function, so it does not match the relation exactly."
+    },
+    {
+     "type": "mcq",
+     "q": "കൂട്ടത്തിൽ പെടാത്ത സംഖ്യ ഏത്?\n\n*Which number is the odd one out?*",
+     "options": [
+      "210",
+      "169",
+      "196",
+      "121"
+     ],
+     "answer": "A",
+     "explanation": "121 = 11², 169 = 13² and 196 = 14² are perfect squares. 210 lies between 14² = 196 and 15² = 225, so it is not a square and is the odd one out (ഒറ്റയാൻ)."
+    },
+    {
+     "type": "mcq",
+     "q": "കൂട്ടത്തിൽ പെടാത്ത സംഖ്യ ഏത്?\n\n*Which number does not belong to the group: 13, 17, 21, 29?*",
+     "options": [
+      "13",
+      "17",
+      "21",
+      "29"
+     ],
+     "answer": "C",
+     "explanation": "13, 17 and 29 are prime numbers (അഭാജ്യസംഖ്യകൾ). 21 = 3 × 7 has factors other than 1 and itself, so it is the odd one out."
+    },
+    {
+     "type": "mcq",
+     "q": "കൂട്ടത്തിൽ പെടാത്തത് ഏത്?\n\n*Which letter group is the odd one out?*",
+     "options": [
+      "BCD",
+      "NPQ",
+      "JKL",
+      "FGH"
+     ],
+     "answer": "B",
+     "explanation": "BCD, FGH and JKL are three consecutive letters of the alphabet. In NPQ the letter O is skipped between N and P, so it breaks the pattern."
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏത്? 2, 5, 10, 17, 26, ?\n\n*Find the next number: 2, 5, 10, 17, 26, ?*",
+     "options": [
+      "35",
+      "36",
+      "39",
+      "37"
+     ],
+     "answer": "D",
+     "explanation": "The terms are n² + 1: 1+1, 4+1, 9+1, 16+1, 25+1. The next is 6² + 1 = 37. The differences 3, 5, 7, 9 (odd numbers) give the same answer: 26 + 11 = 37."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "1, 5, 14, .... എന്ന സംഖ്യാശ്രേണിക്ക് പറയുന്ന പേര്\n\n*What is the name given to the number sequence 1, 5, 14, ....?*",
+     "options": [
+      "സ്തൂപികാ സംഖ്യകൾ (Pyramidal numbers)",
+      "ത്രികോണ സംഖ്യകൾ (Triangular numbers)",
+      "ചതുർമുഖ സംഖ്യകൾ (Tetrahedral numbers)",
+      "സമചതുര സംഖ്യകൾ (Square numbers)"
+     ],
+     "answer": "A",
+     "explanation": "1, 5, 14 are running totals of squares: 1, 1 + 4, 1 + 4 + 9. These are square pyramidal numbers (സ്തൂപികാ സംഖ്യകൾ), the number of balls in a pyramid with a square base. Triangular numbers are 1, 3, 6, tetrahedral numbers 1, 4, 10, and square numbers 1, 4, 9. PSC answer key: A.",
+     "year": 2024,
+     "paper": "Woman Police Constable (Cat. 248/2023 and others), question code 078/2024, 29.06.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "men-signs-coding",
+   "title": "Mathematical Signs and Coding-Decoding",
+   "summary": "Questions where the usual signs are replaced by other symbols, equations that must be corrected by swapping signs, and coding-decoding (കോഡിങ്–ഡീകോഡിങ്) of letters, numbers and words. Substitute carefully, apply BODMAS, and look for a letter shift, reversal or position rule.",
+   "syllabusPoints": [
+    "Mathematical signs",
+    "Coding-decoding"
+   ],
+   "sections": [
+    {
+     "heading": "Substituting signs (ഗണിതചിഹ്നങ്ങൾ)",
+     "body": "In a **mathematical signs** question the symbols do not mean what they normally mean. For example: '+ means ×, − means ÷, × means −, ÷ means +'. Find the value of 8 + 6 − 3 × 4 ÷ 2.\n\n**Method:**\n1. Rewrite the whole expression with the real signs before calculating. 8 + 6 − 3 × 4 ÷ 2 becomes 8 × 6 ÷ 3 − 4 + 2.\n2. Apply **BODMAS** (ക്രിയാക്രമം): division and multiplication first, from left to right: 8 × 6 = 48, 48 ÷ 3 = 16.\n3. Then addition and subtraction from left to right: 16 − 4 + 2 = 14.\n\nNever calculate while you are still substituting; doing both together is where most errors happen. Write the new expression on your rough sheet first.\n\n**Letters as signs.** 'P means ÷, Q means ×, R means +, S means −. Find 18 P 3 Q 4 R 6 S 2.' Rewrite: 18 ÷ 3 × 4 + 6 − 2 = 6 × 4 + 6 − 2 = 24 + 6 − 2 = 28.\n\n**A quick table helps when there are four substitutions:**\n\n| Written | Means |\n|---|---|\n| × | + |\n| + | ÷ |\n| − | × |\n| ÷ | − |\n\nWith this table, 15 × 3 − 4 ÷ 8 + 2 becomes 15 + 3 × 4 − 8 ÷ 2 = 15 + 12 − 4 = 23.\n\n**Remember BODMAS order:** Brackets, Of, Division and Multiplication (left to right), Addition and Subtraction (left to right)."
+    },
+    {
+     "heading": "Interchanging signs and defined operations",
+     "body": "**Interchange questions.** 'Which two signs must be interchanged to make the equation correct?' Try each option on the left side and compute with BODMAS.\n\nWorked example: 16 + 4 × 2 − 6 ÷ 3 = 5.\n- Swap + and −: 16 − 4 × 2 + 6 ÷ 3 = 16 − 8 + 2 = 10 ✗\n- Swap × and ÷: 16 + 4 ÷ 2 − 6 × 3 = 16 + 2 − 18 = 0 ✗\n- Swap − and ×: 16 + 4 − 2 × 6 ÷ 3 = 16 + 4 − 4 = 16 ✗\n- Swap + and ÷: 16 ÷ 4 × 2 − 6 + 3 = 8 − 6 + 3 = 5 ✓\n\nTip: the answer must reach the right-hand value exactly, so if the target is small, look for a swap that brings a division to the front.\n\n**Defined operations.** A new symbol is defined by examples, and you must find the rule.\n- 3 # 4 = 25 and 5 # 12 = 169 → 3² + 4² = 25 and 5² + 12² = 169 → 6 # 8 = 36 + 64 = **100**.\n- 2 * 3 = 13 and 3 * 4 = 25 → a² + b² again → 4 * 5 = 41.\n- 5 $ 3 = 16 and 7 $ 2 = 45 → (a + b)(a − b) gives 16 and 45 → 9 $ 4 = 13 × 5 = 65.\n\nCommon rules to test: a² + b², a² − b², (a + b)², a × b + a + b, and digits written side by side (for example 3 @ 4 = 712 from 3 + 4 = 7 and 3 × 4 = 12).\n\n**Balancing with symbols.** 'Choose the correct set of signs for 12 _ 4 _ 2 = 6': 12 ÷ 4 × 2 = 6. Test each option with BODMAS."
+    },
+    {
+     "heading": "Letter coding (അക്ഷര കോഡിങ്)",
+     "body": "In **coding–decoding** (കോഡിങ്–ഡീകോഡിങ്) a word is changed by a fixed rule. Find the rule from the example, then apply it to the new word. Write letter positions above the letters.\n\n**The usual rules:**\n\n| Rule | Example |\n|---|---|\n| Shift each letter forward | CAT → DBU (+1) |\n| Shift backward | DOG → CNF (−1) |\n| Different shifts by place | +1, +2, +3, ... |\n| Reverse the word | MANGO → OGNAM |\n| Reverse each half | COMPUTER → PMOC + RETU |\n| Opposite letter (27 − position) | GOLD → TLOW |\n| Swap neighbouring letters | KEDGY → EKDYG |\n\nWorked example 1: SCHOOL → TDIPPM. Each letter moves one step forward. So COLLEGE → DPMMFHF.\n\nWorked example 2: COMPUTER → PMOCRETU. Split into COMP and UTER, reverse each half: PMOC and RETU. So DECIPHER → DECI | PHER → ICED | REHP → **ICEDREHP**. (A 2024 PSC paper asked exactly this.)\n\nWorked example 3: KEDGY → EKDYG. The first two letters swap (KE → EK), the middle stays (D), and the last two swap (GY → YG). So LIGHT → IL + G + TH = **ILGTH**.\n\nWorked example 4: if A = Z, B = Y, then GOLD → G(7) → T(20), O(15) → L(12), L(12) → O(15), D(4) → W(23): **TLOW**.\n\nCheck your rule on **every** letter of the example before using it. A rule that works for the first two letters but not the third is the wrong rule."
+    },
+    {
+     "heading": "Number coding and word substitution",
+     "body": "**Letters to numbers.** Often a word's code is the sum of its letter positions.\n- COVER = 3 + 15 + 22 + 5 + 18 = 63, so BASIS = 2 + 1 + 19 + 9 + 19 = **50**.\n- Other versions use the product of positions, the number of letters × something, or reverse positions (A = 26).\n\n**Numbers to letters.** If 1 = A, 2 = B, then 8-5-12-16 decodes to HELP. When the code uses reverse positions (A = 26), 19-22-15 decodes to HEL (19 → H, 22 → E, 15 → L).\n\n**Word substitution (പദം മാറ്റിവിളിക്കൽ).** 'If sky is called sea, sea is called water, water is called air, and air is called cloud, where do fish live?' Fish really live in the sea, and the sea is called **water** here. The trick is to find the real answer first, and then give its new name.\n\n**Sentence codes.** 'In a code, \"pit nar sa\" means \"good sweet fruit\", \"nar tok lin\" means \"sweet red rose\", and \"sa lin mo\" means \"fruit and rose\".' Compare sentences that share words:\n1. Sentences 1 and 2 share only 'sweet' and only the code 'nar', so nar = sweet.\n2. Sentences 1 and 3 share 'fruit' and the code 'sa', so sa = fruit, and the remaining code of sentence 1 gives pit = good.\n3. Sentences 2 and 3 share 'rose' and 'lin', so lin = rose and tok = red.\n\nThe rule: a word common to two sentences has its code common to both codes.\n\n**Symbol codes.** Digits replaced by symbols (for example 4 = @, 7 = #) are decoded one character at a time, so write the table down before you start."
+    }
+   ],
+   "keyPoints": [
+    "Substitute all the signs first, then apply BODMAS.",
+    "BODMAS: division and multiplication left to right, then addition and subtraction.",
+    "In interchange questions, test each option on the left side until it equals the right side.",
+    "Common defined-operation rules: a² + b², a² − b², (a + b)².",
+    "Opposite letter code: position becomes 27 − position (GOLD → TLOW).",
+    "COMPUTER → PMOCRETU reverses each half of the word.",
+    "Word code = sum of letter positions is a frequent number rule (COVER = 63).",
+    "In word substitution, find the real answer first, then give its new name.",
+    "In sentence codes, a word common to two sentences has its code common to both.",
+    "Check a coding rule on every letter of the example."
+   ],
+   "references": [
+    {
+     "title": "Kerala PSC – Question paper 078/2024 (Woman Police Constable)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    },
+    {
+     "title": "Kerala PSC – Question paper 152/2024 (Marketing Organizer)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "title": "Kerala PSC – Provisional answer key 152/2024",
+     "url": "https://keralapsc.gov.in/sites/default/files/2024-11/AnswerKeysFromJumpledm.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "+ എന്നാൽ ×, − എന്നാൽ ÷, × എന്നാൽ −, ÷ എന്നാൽ + ആയാൽ 8 + 6 − 3 × 4 ÷ 2 ന്റെ വില എത്ര?\n\n*If + means ×, − means ÷, × means − and ÷ means +, what is the value of 8 + 6 − 3 × 4 ÷ 2?*",
+     "options": [
+      "10",
+      "12",
+      "14",
+      "18"
+     ],
+     "answer": "C",
+     "explanation": "1. Substitute the real signs: 8 × 6 ÷ 3 − 4 + 2.\n2. Multiplication and division first, left to right: 8 × 6 = 48, 48 ÷ 3 = 16.\n3. Then 16 − 4 + 2 = 14."
+    },
+    {
+     "type": "mcq",
+     "q": "P എന്നാൽ ÷, Q എന്നാൽ ×, R എന്നാൽ +, S എന്നാൽ − ആയാൽ 18 P 3 Q 4 R 6 S 2 ന്റെ വില എത്ര?\n\n*If P means ÷, Q means ×, R means + and S means −, what is the value of 18 P 3 Q 4 R 6 S 2?*",
+     "options": [
+      "24",
+      "26",
+      "28",
+      "32"
+     ],
+     "answer": "C",
+     "explanation": "1. Rewrite: 18 ÷ 3 × 4 + 6 − 2.\n2. Left to right for ÷ and ×: 18 ÷ 3 = 6, 6 × 4 = 24.\n3. 24 + 6 − 2 = 28."
+    },
+    {
+     "type": "mcq",
+     "q": "× എന്നാൽ +, + എന്നാൽ ÷, − എന്നാൽ ×, ÷ എന്നാൽ − ആയാൽ 15 × 3 − 4 ÷ 8 + 2 ന്റെ വില എത്ര?\n\n*If × means +, + means ÷, − means × and ÷ means −, what is the value of 15 × 3 − 4 ÷ 8 + 2?*",
+     "options": [
+      "23",
+      "21",
+      "19",
+      "27"
+     ],
+     "answer": "A",
+     "explanation": "1. Rewrite with the real signs: 15 + 3 × 4 − 8 ÷ 2.\n2. Multiplication and division first: 3 × 4 = 12 and 8 ÷ 2 = 4.\n3. 15 + 12 − 4 = 23."
+    },
+    {
+     "type": "mcq",
+     "q": "16 + 4 × 2 − 6 ÷ 3 = 5 എന്ന സമവാക്യം ശരിയാകാൻ ഏത് രണ്ട് ചിഹ്നങ്ങൾ പരസ്പരം മാറ്റണം?\n\n*Which two signs must be interchanged to make the equation 16 + 4 × 2 − 6 ÷ 3 = 5 correct?*",
+     "options": [
+      "+ , −",
+      "× , ÷",
+      "− , ×",
+      "+ , ÷"
+     ],
+     "answer": "D",
+     "explanation": "1. Swap + and ÷: 16 ÷ 4 × 2 − 6 + 3.\n2. 16 ÷ 4 = 4, 4 × 2 = 8, then 8 − 6 + 3 = 5 ✓.\n3. The other swaps give 10, 0 and 16, so only + and ÷ work."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കോഡ് ഭാഷയിൽ CAT എന്നത് DBU എന്ന് എഴുതുന്നു. എങ്കിൽ DOG എങ്ങനെ എഴുതാം?\n\n*In a code language CAT is written as DBU. How is DOG written?*",
+     "options": [
+      "CNF",
+      "EPH",
+      "EPG",
+      "FQI"
+     ],
+     "answer": "B",
+     "explanation": "Each letter moves one place forward: C→D, A→B, T→U. Applying +1 to DOG gives D→E, O→P, G→H, so the code is EPH (കോഡിങ്)."
+    },
+    {
+     "type": "mcq",
+     "q": "MANGO എന്നതിനെ OGNAM എന്ന് കോഡ് ചെയ്താൽ APPLE എങ്ങനെ കോഡ് ചെയ്യാം?\n\n*If MANGO is coded as OGNAM, how is APPLE coded?*",
+     "options": [
+      "ELPPA",
+      "ELPAP",
+      "EPLPA",
+      "PPAEL"
+     ],
+     "answer": "A",
+     "explanation": "OGNAM is MANGO written backwards. Writing APPLE backwards gives E-L-P-P-A, so the code is ELPPA."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കോഡിൽ COVER = 63 ആണെങ്കിൽ BASIS = ?\n\n*In a code, COVER = 63. Then BASIS = ?*",
+     "options": [
+      "48",
+      "52",
+      "50",
+      "54"
+     ],
+     "answer": "C",
+     "explanation": "COVER = 3 + 15 + 22 + 5 + 18 = 63, the sum of letter positions. BASIS = 2 + 1 + 19 + 9 + 19 = 50. Use EJOTY to find positions quickly (S is one before T = 20, so 19)."
+    },
+    {
+     "type": "mcq",
+     "q": "A = Z, B = Y, C = X എന്ന രീതിയിൽ കോഡ് ചെയ്താൽ GOLD എങ്ങനെ എഴുതാം?\n\n*If A is coded as Z, B as Y, C as X and so on, how is GOLD written?*",
+     "options": [
+      "TMOW",
+      "TLOW",
+      "TLPW",
+      "SLOW"
+     ],
+     "answer": "B",
+     "explanation": "Each letter is replaced by its opposite letter, position 27 − n. G(7)→T(20), O(15)→L(12), L(12)→O(15), D(4)→W(23). So GOLD → TLOW."
+    },
+    {
+     "type": "mcq",
+     "q": "SCHOOL എന്നതിനെ TDIPPM എന്ന് എഴുതിയാൽ COLLEGE എങ്ങനെ എഴുതാം?\n\n*If SCHOOL is written as TDIPPM, how is COLLEGE written?*",
+     "options": [
+      "BNKKDFD",
+      "DPNMFHF",
+      "DPMMGHF",
+      "DPMMFHF"
+     ],
+     "answer": "D",
+     "explanation": "Every letter of SCHOOL moves one step forward (S→T, C→D, H→I, ...). COLLEGE shifted by +1 is C→D, O→P, L→M, L→M, E→F, G→H, E→F = DPMMFHF."
+    },
+    {
+     "type": "mcq",
+     "q": "3 # 4 = 25, 5 # 12 = 169 ആയാൽ 6 # 8 = ?\n\n*If 3 # 4 = 25 and 5 # 12 = 169, then 6 # 8 = ?*",
+     "options": [
+      "48",
+      "100",
+      "96",
+      "196"
+     ],
+     "answer": "B",
+     "explanation": "The rule is a² + b²: 9 + 16 = 25 and 25 + 144 = 169. So 6 # 8 = 36 + 64 = 100. (These are Pythagorean triples, 3-4-5 and 5-12-13.)"
+    },
+    {
+     "type": "mcq",
+     "q": "ആകാശത്തെ കടൽ എന്നും, കടലിനെ വെള്ളം എന്നും, വെള്ളത്തെ വായു എന്നും, വായുവിനെ മേഘം എന്നും വിളിച്ചാൽ മത്സ്യം ജീവിക്കുന്നത് എവിടെ?\n\n*If sky is called sea, sea is called water, water is called air and air is called cloud, where does a fish live?*",
+     "options": [
+      "കടൽ (Sea)",
+      "മേഘം (Cloud)",
+      "വായു (Air)",
+      "വെള്ളം (Water)"
+     ],
+     "answer": "D",
+     "explanation": "First find the real answer: fish live in the sea. In this code the sea is called 'water', so the answer is വെള്ളം (water). In word substitution, always translate the real answer into the new name."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "KEDGY എന്നത് EKDYG എന്ന് കോഡ് ചെയ്താൽ LIGHT എങ്ങനെ കോഡ് ചെയ്യാം?\n\n*If KEDGY is coded as EKDYG, then LIGHT will be coded as*",
+     "options": [
+      "THGIL",
+      "ILGTH",
+      "ILHTG",
+      "ILGHT"
+     ],
+     "answer": "B",
+     "explanation": "In KEDGY → EKDYG, the first two letters swap (KE → EK), the middle letter D stays, and the last two swap (GY → YG). Doing the same to LIGHT: LI → IL, G stays, HT → TH, giving ILGTH. PSC answer key: B.",
+     "year": 2024,
+     "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "COMPUTER എന്ന വാക്കിനെ PMOCRETU എന്ന് എഴുതാമെങ്കിൽ DECIPHER എന്ന വാക്കിനെ എങ്ങനെ എഴുതാം?\n\n*If COMPUTER is written as PMOCRETU, how can DECIPHER be written?*",
+     "options": [
+      "ICEDREHP",
+      "CEDREHPI",
+      "PICEDHER",
+      "PICDEREH"
+     ],
+     "answer": "A",
+     "explanation": "COMPUTER splits into COMP and UTER; each half is reversed to give PMOC and RETU. DECIPHER splits into DECI and PHER, which reverse to ICED and REHP. So the code is ICEDREHP. PSC answer key: A.",
+     "year": 2024,
+     "paper": "Woman Police Constable (Cat. 248/2023 and others), question code 078/2024, 29.06.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "men-direction-ranking-family",
+   "title": "Direction Sense, Ranking and Family Relations",
+   "summary": "Direction sense (ദിശാബോധം) with turns, distances and shadows; ranking and order in a row or class; and family or blood relations (കുടുംബബന്ധങ്ങൾ). Draw a quick sketch or family tree; almost every question is solved in under a minute that way.",
+   "syllabusPoints": [
+    "Direction sense",
+    "Ranking",
+    "Family relations"
+   ],
+   "sections": [
+    {
+     "heading": "Directions and turns (ദിശകൾ)",
+     "body": "There are four main directions and four in-between directions:\n\n| English | Malayalam |\n|---|---|\n| North | വടക്ക് |\n| South | തെക്ക് |\n| East | കിഴക്ക് |\n| West | പടിഞ്ഞാറ് |\n| North-east | വടക്കുകിഴക്ക് |\n| North-west | വടക്കുപടിഞ്ഞാറ് |\n| South-east | തെക്കുകിഴക്ക് |\n| South-west | തെക്കുപടിഞ്ഞാറ് |\n\n**Turns.** A right turn is 90° clockwise; a left turn is 90° anticlockwise. Facing North, a right turn makes you face East; facing East, a right turn makes you face South.\n\n**Turning by degrees.** Add clockwise turns and subtract anticlockwise ones, using North = 0°, East = 90°, South = 180°, West = 270°. Facing South (180°) and turning 135° clockwise gives 315°, which is North-west. Turning 270° anticlockwise is the same as 90° clockwise: facing East, you end up facing South.\n\n**Shadows.** The sun rises in the east, so in the **morning** shadows fall towards the **west**; in the **evening** they fall towards the **east**. At noon there is almost no shadow.\n\nWorked example: in the morning a man's shadow falls to his right. The shadow points west, so west is on his right. Facing South, your right hand is west, so he is facing **South**.\n\nDraw a small cross with N at the top before every question, and mark each move as an arrow. Do not try to keep the turns in your head."
+    },
+    {
+     "heading": "Distance from the starting point",
+     "body": "When a person walks along straight lines and turns, find the final position as a net east–west distance and a net north–south distance, then combine them.\n\n**Method:**\n1. Treat North and East as positive, South and West as negative.\n2. Add up the east–west moves and the north–south moves separately.\n3. If one of them is zero, the distance is the other one.\n4. If both are non-zero, use Pythagoras: distance = √(x² + y²).\n\nWorked example 1: walk 4 km North, turn right and walk 3 km. Net: 3 km East, 4 km North. Distance = √(9 + 16) = **5 km**, towards the North-east.\n\nWorked example 2: walk 10 m East, 6 m North, then 10 m West. East–west: 10 − 10 = 0. North–south: 6 m North. He is **6 m North** of the start.\n\nWorked example 3: walk 25 ft North, turn right and walk 25 ft, turn right again and walk 50 ft. After the first right turn he faces East; after the second he faces South. Net: 25 ft East and 25 ft South (25 − 50). Distance = 25√2 ft towards the **South-east**.\n\n**Useful triples:** 3-4-5, 6-8-10, 5-12-13, 8-15-17. Equal net moves in both directions always give side × √2.\n\n**Direction of the start from the person** is the opposite of the person's direction from the start. If he is North-east of the start, the start is South-west of him."
+    },
+    {
+     "heading": "Ranking and order (റാങ്കും സ്ഥാനവും)",
+     "body": "**Position from both ends.** If a person is p-th from the top (or left) and q-th from the bottom (or right):\n\n**Total = p + q − 1** (the person is counted twice, so subtract 1).\n\nWorked example: Anu is 12th from the top and 18th from the bottom. Total = 12 + 18 − 1 = **29**.\n\n**Position from the other end** = total − position + 1. In a row of 40, Rahul is 15th from the left, so he is 40 − 15 + 1 = **26th** from the right.\n\n**People between two persons.** In a row, A is 10th from the left and B is 6th from the right in a row of 25. B is 25 − 6 + 1 = 20th from the left, so there are 20 − 10 − 1 = 9 people between them.\n\n**Swapping places.** A and B swap places. A was 8th from the left and is now 15th from the left, so B was 15th and is now 8th from the left. If B is now 10th from the right, the row has 8 + 10 − 1 = 17 people.\n\n**Comparison (tallest, heaviest, richest).** Turn each statement into a chain using > and <.\n- A is taller than B: A > B.\n- C is shorter than B: B > C.\n- D is taller than A: D > A.\n- Chain: D > A > B > C → D is the tallest and C the shortest.\n\nIf a statement does not link to the chain, the answer may be 'cannot be determined', so check before you choose."
+    },
+    {
+     "heading": "Family relations (കുടുംബബന്ധങ്ങൾ)",
+     "body": "Learn the common relationship words in both languages:\n\n| Relation | Malayalam |\n|---|---|\n| Father / Mother | അച്ഛൻ / അമ്മ |\n| Son / Daughter | മകൻ / മകൾ |\n| Brother / Sister | സഹോദരൻ / സഹോദരി |\n| Grandfather / Grandmother | മുത്തച്ഛൻ / മുത്തശ്ശി |\n| Grandson / Granddaughter | പേരക്കുട്ടി (ചെറുമകൻ / ചെറുമകൾ) |\n| Husband / Wife | ഭർത്താവ് / ഭാര്യ |\n| Maternal uncle | അമ്മാവൻ |\n| Paternal aunt | അമ്മായി |\n| Nephew / Niece | അനന്തരവൻ / അനന്തരവൾ |\n| Brother-in-law | അളിയൻ |\n\n**Draw a family tree.** Put each generation on its own level, show males as squares (or +) and females as circles (or −), marriages with a double line and children with a vertical line.\n\n**Break long sentences from the end.** 'He is the son of my father's only son' (spoken by Meena):\n1. My father's only son → Meena's brother (Meena is a woman, so the only son is not her).\n2. The son of her brother → her **nephew** (അനന്തരവൻ).\n\n'Her mother is the only daughter of my mother' (spoken by a man): my mother's only daughter is my sister; the woman is my sister's daughter, my **niece**.\n\n**Gender is not always given.** 'A is the brother of B' tells you A is male, but says nothing about B. Never assume a gender that the question does not state; it may lead to 'cannot be determined'."
+    }
+   ],
+   "keyPoints": [
+    "Right turn = 90° clockwise; left turn = 90° anticlockwise.",
+    "270° anticlockwise is the same as 90° clockwise.",
+    "Morning shadows fall to the west; evening shadows fall to the east.",
+    "Distance from start = √(east–west² + north–south²).",
+    "Total in a row = position from one end + position from the other end − 1.",
+    "Position from the other end = total − position + 1.",
+    "Turn comparison statements into a chain with > and <.",
+    "In family puzzles, read long phrases from the end and draw a family tree.",
+    "'My father's only son' (said by a woman) is her brother.",
+    "Never assume a gender that the question does not give."
+   ],
+   "references": [
+    {
+     "title": "Wiktionary – Appendix: Cardinal directions",
+     "url": "https://en.wiktionary.org/wiki/Appendix:Cardinal_directions"
+    },
+    {
+     "title": "Wikipedia – Kinship terminology",
+     "url": "https://www.Wikipedia.com/wiki/Kin_term"
+    },
+    {
+     "title": "Kerala PSC – Question paper 041/2024 (LDC/Junior Assistant)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "രവി 4 km വടക്കോട്ട് നടന്നശേഷം വലത്തോട്ട് തിരിഞ്ഞ് 3 km നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്ന് അയാൾ എത്ര അകലെയാണ്?\n\n*Ravi walks 4 km north, then turns right and walks 3 km. How far is he from the starting point?*",
+     "options": [
+      "1 km",
+      "6 km",
+      "7 km",
+      "5 km"
+     ],
+     "answer": "D",
+     "explanation": "1. After a right turn from North he faces East, so he is 4 km North and 3 km East of the start.\n2. Distance = √(4² + 3²) = √25.\n3. = 5 km, in the North-east (വടക്കുകിഴക്ക്) direction."
+    },
+    {
+     "type": "mcq",
+     "q": "വടക്കോട്ട് നോക്കി നിൽക്കുന്ന ഒരാൾ വലത്തോട്ടും, വീണ്ടും വലത്തോട്ടും, പിന്നീട് ഇടത്തോട്ടും തിരിഞ്ഞു. ഇപ്പോൾ അയാൾ ഏത് ദിശയിലേക്കാണ് നോക്കുന്നത്?\n\n*A man facing north turns right, then right again, and then left. Which direction is he facing now?*",
+     "options": [
+      "വടക്ക് (North)",
+      "കിഴക്ക് (East)",
+      "തെക്ക് (South)",
+      "പടിഞ്ഞാറ് (West)"
+     ],
+     "answer": "B",
+     "explanation": "1. North → right → East.\n2. East → right → South.\n3. South → left → East (കിഴക്ക്)."
+    },
+    {
+     "type": "mcq",
+     "q": "തെക്കോട്ട് നോക്കി നിൽക്കുന്ന ഒരാൾ ഘടികാരദിശയിൽ 135° തിരിഞ്ഞു. ഇപ്പോൾ അയാൾ ഏത് ദിശയിലേക്കാണ് നോക്കുന്നത്?\n\n*A man facing south turns 135° clockwise. Which direction is he facing now?*",
+     "options": [
+      "വടക്കുപടിഞ്ഞാറ് (North-west)",
+      "തെക്കുപടിഞ്ഞാറ് (South-west)",
+      "വടക്കുകിഴക്ക് (North-east)",
+      "തെക്കുകിഴക്ക് (South-east)"
+     ],
+     "answer": "A",
+     "explanation": "1. Take North = 0°, so South = 180°.\n2. Clockwise adds: 180° + 135° = 315°.\n3. 315° lies halfway between West (270°) and North (360°): North-west (വടക്കുപടിഞ്ഞാറ്)."
+    },
+    {
+     "type": "mcq",
+     "q": "രാവിലെ സൂര്യോദയസമയത്ത് ഒരാളുടെ നിഴൽ അയാളുടെ വലതുവശത്തേക്ക് വീഴുന്നു. അയാൾ ഏത് ദിശയിലേക്കാണ് നോക്കുന്നത്?\n\n*In the morning at sunrise, a man's shadow falls to his right. Which direction is he facing?*",
+     "options": [
+      "വടക്ക് (North)",
+      "കിഴക്ക് (East)",
+      "തെക്ക് (South)",
+      "പടിഞ്ഞാറ് (West)"
+     ],
+     "answer": "C",
+     "explanation": "In the morning the sun is in the east, so shadows fall to the west. The shadow is on his right, so west is on his right. A person facing South (തെക്ക്) has west on the right."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരാൾ 10 m കിഴക്കോട്ടും, 6 m വടക്കോട്ടും, പിന്നീട് 10 m പടിഞ്ഞാറോട്ടും നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്ന് അയാൾ എവിടെയാണ്?\n\n*A man walks 10 m east, 6 m north and then 10 m west. Where is he with respect to the starting point?*",
+     "options": [
+      "6 m തെക്ക് (6 m South)",
+      "6 m വടക്ക് (6 m North)",
+      "10 m കിഴക്ക് (10 m East)",
+      "16 m വടക്ക് (16 m North)"
+     ],
+     "answer": "B",
+     "explanation": "1. East–west: 10 m East − 10 m West = 0.\n2. North–south: 6 m North.\n3. So he is 6 m North (വടക്ക്) of the start."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ക്ലാസിൽ അനു മുകളിൽനിന്ന് 12-ാമതും താഴെനിന്ന് 18-ാമതും ആണ്. ക്ലാസിൽ എത്ര കുട്ടികളുണ്ട്?\n\n*In a class, Anu is 12th from the top and 18th from the bottom. How many students are there in the class?*",
+     "options": [
+      "28",
+      "31",
+      "30",
+      "29"
+     ],
+     "answer": "D",
+     "explanation": "1. Total = position from top + position from bottom − 1.\n2. = 12 + 18 − 1.\n3. = 29 (Anu is counted in both positions, so subtract 1)."
+    },
+    {
+     "type": "mcq",
+     "q": "40 പേരുള്ള ഒരു വരിയിൽ രാഹുൽ ഇടത്തുനിന്ന് 15-ാമതാണ്. വലത്തുനിന്ന് അയാളുടെ സ്ഥാനം എത്ര?\n\n*In a row of 40 people, Rahul is 15th from the left. What is his position from the right?*",
+     "options": [
+      "24",
+      "26",
+      "25",
+      "27"
+     ],
+     "answer": "B",
+     "explanation": "1. Position from the other end = total − position + 1.\n2. = 40 − 15 + 1.\n3. = 26th from the right."
+    },
+    {
+     "type": "mcq",
+     "q": "A, B യെക്കാൾ ഉയരമുള്ളയാളാണ്. C, B യെക്കാൾ ഉയരം കുറഞ്ഞയാളാണ്. D, A യെക്കാൾ ഉയരമുള്ളയാളാണ്. ഏറ്റവും ഉയരമുള്ളയാൾ ആര്?\n\n*A is taller than B. C is shorter than B. D is taller than A. Who is the tallest?*",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": "D",
+     "explanation": "Write the facts as a chain: A > B, B > C and D > A give D > A > B > C. So D is the tallest and C the shortest."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു പുരുഷനെ ചൂണ്ടിക്കാട്ടി മീന പറഞ്ഞു: 'അദ്ദേഹം എന്റെ അച്ഛന്റെ ഏക മകന്റെ മകനാണ്.' ആ പുരുഷന് മീനയുമായുള്ള ബന്ധം എന്ത്?\n\n*Pointing to a man, Meena said, 'He is the son of my father's only son.' How is the man related to Meena?*",
+     "options": [
+      "അനന്തരവൻ (Nephew)",
+      "സഹോദരൻ (Brother)",
+      "മകൻ (Son)",
+      "അമ്മാവൻ (Uncle)"
+     ],
+     "answer": "A",
+     "explanation": "Meena is a woman, so her father's only son is her brother. The man is her brother's son, that is, her nephew (അനന്തരവൻ). Break such sentences from the end."
+    },
+    {
+     "type": "mcq",
+     "q": "A, B യുടെ സഹോദരനാണ്. C, A യുടെ അമ്മയാണ്. D, C യുടെ അച്ഛനാണ്. D യ്ക്ക് B യുമായുള്ള ബന്ധം എന്ത്?\n\n*A is the brother of B. C is the mother of A. D is the father of C. How is D related to B?*",
+     "options": [
+      "അച്ഛൻ (Father)",
+      "അമ്മാവൻ (Uncle)",
+      "മുത്തച്ഛൻ (Grandfather)",
+      "സഹോദരൻ (Brother)"
+     ],
+     "answer": "C",
+     "explanation": "A and B are siblings, so C is the mother of both. D is C's father, which makes D the grandfather (മുത്തച്ഛൻ) of A and B, on the mother's side."
+    },
+    {
+     "type": "mcq",
+     "q": "X, Y യുടെ സഹോദരനാണ്. Y, Z ന്റെ സഹോദരിയാണ്. Z, W ന്റെ മകനാണ്. X ന് W യുമായുള്ള ബന്ധം എന്ത്?\n\n*X is the brother of Y. Y is the sister of Z. Z is the son of W. How is X related to W?*",
+     "options": [
+      "അച്ഛൻ (Father)",
+      "സഹോദരൻ (Brother)",
+      "മകൻ (Son)",
+      "അനന്തരവൻ (Nephew)"
+     ],
+     "answer": "C",
+     "explanation": "X, Y and Z are siblings, and Z is W's son, so all three are W's children. X is a brother, so X is male. Therefore X is W's son (മകൻ)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സ്ത്രീയെ പരിചയപ്പെടുത്തി ഒരു പുരുഷൻ പറഞ്ഞു: 'ഇവരുടെ അമ്മ എന്റെ അമ്മയുടെ ഏക മകളാണ്.' ആ സ്ത്രീക്ക് പുരുഷനുമായുള്ള ബന്ധം എന്ത്?\n\n*Introducing a woman, a man said, 'Her mother is the only daughter of my mother.' How is the woman related to the man?*",
+     "options": [
+      "അനന്തരവൾ (Niece)",
+      "മകൾ (Daughter)",
+      "സഹോദരി (Sister)",
+      "അമ്മായി (Aunt)"
+     ],
+     "answer": "A",
+     "explanation": "The only daughter of the man's mother is his sister. The woman's mother is therefore his sister, so the woman is his sister's daughter, his niece (അനന്തരവൾ)."
+    }
+   ],
+   "pyqs": []
+  },
+  {
+   "id": "men-clocks-calendars",
+   "title": "Clocks (Angles, Mirror Images) and Calendars",
+   "summary": "The angle between clock hands, when the hands coincide or are at right angles, mirror images of clocks (ദർപ്പണപ്രതിബിംബം), and calendar questions using odd days and leap years (അധിവർഷം). PSC asks one clock or calendar question in most papers, and a single formula covers each.",
+   "syllabusPoints": [
+    "Clock angles",
+    "Mirror images of clocks",
+    "Calendars"
+   ],
+   "sections": [
+    {
+     "heading": "Angle between the hands (കോണളവ്)",
+     "body": "The minute hand moves 360° in 60 minutes, which is **6° per minute**. The hour hand moves 30° in an hour, which is **0.5° per minute**. So the minute hand gains 5.5° every minute.\n\n**Formula:** angle at H hours M minutes = **|30H − 5.5M|**.\n\nIf the result is more than 180°, subtract it from 360° to get the smaller angle.\n\n| Time | Working | Angle |\n|---|---|---|\n| 3:20 | |90 − 110| | 20° |\n| 4:40 | |120 − 220| | 100° |\n| 7:30 | |210 − 165| | 45° |\n| 2:15 | |60 − 82.5| | 22.5° |\n| 9:00 | |270 − 0| = 270 → 360 − 270 | 90° |\n| 6:00 | |180 − 0| | 180° |\n\nWorked example (from the 2024 LDC/Junior Assistant paper): at 3:20, 30 × 3 = 90 and 5.5 × 20 = 110, so the angle is |90 − 110| = **20°**.\n\n**Why the hour hand matters.** At 3:20 the hour hand is not on 3; it has moved 20 × 0.5 = 10° past 3. Forgetting this movement is the most common mistake: the minute hand is at 120° and the hour hand at 100°, which again gives 20°.\n\n**Each minute space on the dial is 6°**, and each hour mark is 30°. At 12:00 both hands are at 0°."
+    },
+    {
+     "heading": "When hands coincide, are opposite or at right angles",
+     "body": "In **12 hours**:\n\n| Position of hands | Times in 12 hours | Times in a day |\n|---|---|---|\n| Coincide (0°) | 11 | 22 |\n| Opposite (180°) | 11 | 22 |\n| At right angles (90°) | 22 | 44 |\n| In a straight line (0° or 180°) | 22 | 44 |\n\nWhy only 11 and not 12? Between 11 and 1 o'clock the hands meet only once (at 12:00), so one meeting is 'lost' every 12 hours.\n\n**Time of coinciding between H and H + 1 o'clock:** M = 60H/11 = (30H)/5.5 minutes past H.\n\nWorked example: between 3 and 4 o'clock the hands coincide at 90/5.5 = 180/11 = **16 4/11 minutes past 3**.\n\n**Right angle between H and H + 1:** solve |30H − 5.5M| = 90. Between 3 and 4: 90 − 5.5M = −90 gives M = 180/5.5 = 32 8/11 minutes past 3; the other right angle is at 3:00 itself.\n\n**Opposite between H and H + 1:** solve |30H − 5.5M| = 180. Between 7 and 8: 210 − 5.5M = 180 gives M = 30/5.5 = 5 5/11 minutes past 7.\n\n**Gaining and losing clocks.** A clock that gains 5 minutes every hour shows 2 hours (120 minutes) extra after 24 hours. When asked 'when will it show the correct time again?', find when the total gain reaches 12 hours (720 minutes)."
+    },
+    {
+     "heading": "Mirror and water images of a clock (ദർപ്പണപ്രതിബിംബം)",
+     "body": "A plane mirror held beside the clock reverses left and right. The mirror image (ദർപ്പണപ്രതിബിംബം) of a time is found with one subtraction:\n\n**Mirror time = 11:60 − actual time** (for times between 1:00 and 11:59).\n\nWorked examples:\n- 3:40 → 11:60 − 3:40 = **8:20**\n- 10:10 → 11:60 − 10:10 = **1:50**\n- 9:15 → 11:60 − 9:15 = **2:45**\n\nThe same rule works backwards: if the mirror shows 9:15, the actual time is 11:60 − 9:15 = 2:45. The two times always add up to 12:00.\n\n**Times after 12:00.** For 12:01 to 12:59 use 23:60 − time. So 12:30 → 23:60 − 12:30 = 11:30.\n\n**Times that look the same in a mirror:** 12:00 and 6:00 (the hands are on the vertical line).\n\n**Why it works.** A mirror beside the clock turns a hand at angle θ (measured clockwise from 12) into a hand at 360° − θ. For the minute hand, 40 minutes (240°) becomes 120°, which is 20 minutes. For the whole time, this is the same as 12:00 minus the time.\n\n| Actual time | Mirror image |\n|---|---|\n| 1:25 | 10:35 |\n| 4:45 | 7:15 |\n| 6:30 | 5:30 |\n| 11:05 | 12:55 |\n\nCheck: in any mirror question the actual time and the mirror time add up to 12:00, so test each option quickly by adding."
+    },
+    {
+     "heading": "Calendars: odd days and leap years",
+     "body": "**Leap year** (അധിവർഷം) rule: a year divisible by 4 is a leap year, **except** century years, which must be divisible by **400**. So 2024 and 2000 are leap years, but 1900 and 2100 are not.\n\n**Odd days** (ഒറ്റദിവസങ്ങൾ) are the days left over after complete weeks.\n\n| Period | Days | Odd days |\n|---|---|---|\n| Ordinary year | 365 | 1 |\n| Leap year | 366 | 2 |\n| 100 years | 76 ordinary + 24 leap | 5 |\n| 200 years | | 3 |\n| 300 years | | 1 |\n| 400 years | | 0 |\n\n**Month odd days:** 31-day months give 3, 30-day months give 2, February gives 0 (or 1 in a leap year).\n\n**Moving forward in time.** A date one ordinary year later falls 1 day later in the week; one leap year (with 29 February in between) moves it 2 days. 1 January 2025 was a Wednesday; 2025 is an ordinary year, so 1 January 2026 is a **Thursday**.\n\n**Days after n days.** Divide n by 7 and move forward by the remainder. 61 days after a Monday: 61 = 7 × 8 + 5, so move 5 days → **Saturday**.\n\n**Day codes:** Sunday = 0, Monday = 1, ..., Saturday = 6. Some known dates for checking: 15 August 1947 was a Friday, and 15 August 2026 is a Saturday."
+    },
+    {
+     "heading": "Finding a day and repeating calendars",
+     "body": "**Finding the day for a date by odd days.**\n1. Count complete centuries (use 400-year cycles: 0 odd days).\n2. Add odd days for the remaining complete years (1 per ordinary year, 2 per leap year).\n3. Add odd days for the complete months of the given year, then the date itself.\n4. Take the total modulo 7: 0 = Sunday, 1 = Monday, ... 6 = Saturday.\n\nWorked example: 1 January 2000. Up to 1999 there are 1600 years (0) + 300 years (1) + 99 years (24 leap → 99 + 24 = 123 → 123 mod 7 = 4). Total = 0 + 1 + 4 = 5, plus 1 for the date = 6 → **Saturday**. (1 January 2000 was indeed a Saturday.)\n\n**Repeating calendars.** Two years have the same calendar when they start on the same day and are both leap or both ordinary.\n- After an ordinary year, the calendar usually repeats after **11 years** or **6 years**, depending on where the next leap years fall. Check by counting odd days until the total is a multiple of 7.\n- A leap year's calendar repeats after **28 years**.\n\nWorked example: 2021 (ordinary). Odd days: 2021 → 1, 2022 → 1, 2023 → 1, 2024 → 2, 2025 → 1, 2026 → 1; total = 7. So **2027** starts on the same day as 2021 and is also ordinary, so it uses the same calendar.\n\n**The last day of a century** can only be Monday, Wednesday, Friday or Sunday (31 December 2000 was a Sunday, 31 December 1900 a Monday). It can never be a Tuesday, Thursday or Saturday."
+    }
+   ],
+   "keyPoints": [
+    "Angle between the hands = |30H − 5.5M|; take 360° minus it if over 180°.",
+    "The minute hand moves 6° per minute; the hour hand 0.5° per minute.",
+    "Hands coincide 11 times in 12 hours and 22 times in a day.",
+    "Hands are at right angles 22 times in 12 hours and 44 times in a day.",
+    "Between H and H + 1 o'clock, the hands coincide at 60H/11 minutes past H.",
+    "Mirror image time = 11:60 − actual time; for 12:xx use 23:60.",
+    "A century year is a leap year only if divisible by 400 (2000 yes, 1900 no).",
+    "Ordinary year = 1 odd day; leap year = 2 odd days; 100 years = 5 odd days; 400 years = 0.",
+    "1 January 2026 is a Thursday.",
+    "The calendar of 2021 repeats in 2027."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Clock angle problem",
+     "url": "https://en.wikipedia.org/wiki/Clock_angle_problem"
+    },
+    {
+     "title": "Brilliant – Clocks",
+     "url": "https://brilliant.org/wiki/clocks/"
+    },
+    {
+     "title": "HandWiki – Determination of the day of the week",
+     "url": "https://handwiki.org/wiki/Determination_of_the_day_of_the_week"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ക്ലോക്കിലെ സമയം 4:40 ആകുമ്പോൾ സൂചികൾക്കിടയിലുള്ള കോണളവ് എത്ര?\n\n*What is the angle between the hands of a clock at 4:40?*",
+     "options": [
+      "90°",
+      "110°",
+      "100°",
+      "120°"
+     ],
+     "answer": "C",
+     "explanation": "1. Angle = |30H − 5.5M| with H = 4, M = 40.\n2. 30 × 4 = 120 and 5.5 × 40 = 220.\n3. |120 − 220| = 100°."
+    },
+    {
+     "type": "mcq",
+     "q": "ക്ലോക്കിലെ സമയം 7:30 ആകുമ്പോൾ സൂചികൾക്കിടയിലുള്ള കോണളവ് എത്ര?\n\n*What is the angle between the hands of a clock at 7:30?*",
+     "options": [
+      "30°",
+      "45°",
+      "60°",
+      "75°"
+     ],
+     "answer": "B",
+     "explanation": "1. 30 × 7 = 210 and 5.5 × 30 = 165.\n2. |210 − 165| = 45°.\n3. Check: the minute hand is on 6 (180°) and the hour hand halfway between 7 and 8 (225°)."
+    },
+    {
+     "type": "mcq",
+     "q": "ക്ലോക്കിലെ സമയം 2:15 ആകുമ്പോൾ സൂചികൾക്കിടയിലുള്ള കോണളവ് എത്ര?\n\n*What is the angle between the hands of a clock at 2:15?*",
+     "options": [
+      "15°",
+      "30°",
+      "27.5°",
+      "22.5°"
+     ],
+     "answer": "D",
+     "explanation": "1. 30 × 2 = 60 and 5.5 × 15 = 82.5.\n2. |60 − 82.5| = 22.5°.\n3. The hour hand has moved 7.5° past 2, so it is not 30°."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ദിവസം ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും എത്ര തവണ ഒന്നിക്കും?\n\n*How many times do the hour and minute hands of a clock coincide in a day?*",
+     "options": [
+      "24",
+      "22",
+      "44",
+      "48"
+     ],
+     "answer": "B",
+     "explanation": "The hands coincide 11 times in 12 hours, because between 11 and 1 o'clock they meet only once, at 12:00. In 24 hours that is 2 × 11 = 22 times."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ദിവസം ക്ലോക്കിലെ സൂചികൾ എത്ര തവണ പരസ്പരം ലംബമാകും (90°)?\n\n*How many times are the hands of a clock at right angles in a day?*",
+     "options": [
+      "22",
+      "24",
+      "48",
+      "44"
+     ],
+     "answer": "D",
+     "explanation": "Twice in every hour would give 24 right angles in 12 hours, but the right angle at 3:00 and the one at 9:00 are each shared between two hours, so the count is 22. In a day that is 2 × 22 = 44 times."
+    },
+    {
+     "type": "mcq",
+     "q": "ക്ലോക്കിലെ സമയം 3:40 ആണ്. കണ്ണാടിയിൽ അതിന്റെ പ്രതിബിംബം കാണിക്കുന്ന സമയം എത്ര?\n\n*A clock shows 3:40. What time does its mirror image show?*",
+     "options": [
+      "8:20",
+      "9:20",
+      "8:40",
+      "7:20"
+     ],
+     "answer": "A",
+     "explanation": "1. Mirror time (ദർപ്പണപ്രതിബിംബം) = 11:60 − actual time.\n2. 11:60 − 3:40 = 8:20.\n3. Check: 3:40 + 8:20 = 12:00."
+    },
+    {
+     "type": "mcq",
+     "q": "കണ്ണാടിയിൽ ഒരു ക്ലോക്കിന്റെ പ്രതിബിംബം 9:15 കാണിക്കുന്നു. യഥാർത്ഥ സമയം എത്ര?\n\n*The mirror image of a clock shows 9:15. What is the actual time?*",
+     "options": [
+      "2:15",
+      "3:45",
+      "2:45",
+      "3:15"
+     ],
+     "answer": "C",
+     "explanation": "1. Actual time = 11:60 − mirror time.\n2. 11:60 − 9:15 = 2:45.\n3. Check: 9:15 + 2:45 = 12:00."
+    },
+    {
+     "type": "mcq",
+     "q": "3 മണിക്കും 4 മണിക്കും ഇടയിൽ ഏത് സമയത്താണ് ക്ലോക്കിലെ സൂചികൾ ഒന്നിക്കുന്നത്?\n\n*At what time between 3 and 4 o'clock do the hands of a clock coincide?*",
+     "options": [
+      "3:15",
+      "3:16 1/2",
+      "3:16 4/11",
+      "3:17 3/11"
+     ],
+     "answer": "C",
+     "explanation": "1. At 3:00 the hour hand is 90° ahead of the minute hand.\n2. The minute hand gains 5.5° per minute, so it catches up in 90 ÷ 5.5 = 180/11 minutes.\n3. 180/11 = 16 4/11 minutes, so the hands meet at 16 4/11 minutes past 3."
+    },
+    {
+     "type": "mcq",
+     "q": "2025 ജനുവരി 1 ബുധനാഴ്ച ആയിരുന്നു. എങ്കിൽ 2026 ജനുവരി 1 ഏത് ദിവസം?\n\n*1 January 2025 was a Wednesday. What day of the week is 1 January 2026?*",
+     "options": [
+      "വ്യാഴം (Thursday)",
+      "ബുധൻ (Wednesday)",
+      "ചൊവ്വ (Tuesday)",
+      "വെള്ളി (Friday)"
+     ],
+     "answer": "A",
+     "explanation": "2025 is an ordinary year with 365 days, which is 52 weeks and 1 odd day (ഒറ്റദിവസം). So the same date moves one weekday forward: Wednesday → Thursday."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ അധിവർഷം ഏത്?\n\n*Which of the following is a leap year?*",
+     "options": [
+      "1900",
+      "2200",
+      "2100",
+      "2000"
+     ],
+     "answer": "D",
+     "explanation": "Century years are leap years only when divisible by 400. 2000 ÷ 400 = 5, so 2000 is a leap year (അധിവർഷം). 1900, 2100 and 2200 are divisible by 4 and 100 but not by 400, so they are not."
+    },
+    {
+     "type": "mcq",
+     "q": "100 വർഷത്തിൽ എത്ര ഒറ്റദിവസങ്ങളുണ്ട്?\n\n*How many odd days are there in 100 years?*",
+     "options": [
+      "2",
+      "5",
+      "3",
+      "6"
+     ],
+     "answer": "B",
+     "explanation": "1. 100 years have 24 leap years and 76 ordinary years (the 100th year is not a leap year).\n2. Odd days = 76 × 1 + 24 × 2 = 124.\n3. 124 ÷ 7 leaves remainder 5, so there are 5 odd days."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ന് തിങ്കളാഴ്ചയാണ്. 61 ദിവസം കഴിഞ്ഞാൽ ഏത് ദിവസമായിരിക്കും?\n\n*Today is Monday. What day will it be after 61 days?*",
+     "options": [
+      "ശനി (Saturday)",
+      "വെള്ളി (Friday)",
+      "വ്യാഴം (Thursday)",
+      "ഞായർ (Sunday)"
+     ],
+     "answer": "A",
+     "explanation": "1. 61 ÷ 7 = 8 weeks, remainder 5.\n2. Complete weeks do not change the day, so move 5 days forward from Monday.\n3. Tuesday, Wednesday, Thursday, Friday, Saturday → Saturday (ശനി)."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ക്ലോക്കിലെ സമയം 3:20 ആകുമ്പോൾ മിനിറ്റ് സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോണളവ് എത്ര?\n\n*The angle between the minute hand and hour hand of clock when time is 3:20 is*",
+     "options": [
+      "20°",
+      "30°",
+      "40°",
+      "50°"
+     ],
+     "answer": "A",
+     "explanation": "1. Angle = |30H − 5.5M| with H = 3 and M = 20.\n2. 30 × 3 = 90 and 5.5 × 20 = 110.\n3. |90 − 110| = 20° (PSC answer key: A). The hour hand has moved 10° past 3, which is why the answer is not 30°.",
+     "year": 2024,
+     "paper": "Junior Assistant / LDC / Senior Superintendent (Cat. 010/2023, 270/2023, 480/2023), question code 041/2024, 18.04.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "men-clerical",
+   "title": "Clerical Ability",
+   "summary": "Clerical ability (ക്ലറിക്കൽ ശേഷി) tests speed and accuracy in office-type tasks: dictionary order, comparing names and numbers, counting characters, letter positions and forming words. PSC sets one such question; it needs care rather than calculation.",
+   "syllabusPoints": [
+    "Clerical ability"
+   ],
+   "sections": [
+    {
+     "heading": "What clerical ability questions test",
+     "body": "A clerk spends the day filing, checking and copying. **Clerical ability** (ക്ലറിക്കൽ ശേഷി) questions test the same skills on paper:\n\n| Type | What you do |\n|---|---|\n| Alphabetical (dictionary) order | Arrange words or names; find which comes 1st, 3rd or last |\n| Comparison | Decide whether two names, numbers or addresses are exactly the same |\n| Counting | Count a digit, a letter or a pattern in a string |\n| Letter position | Find the n-th letter, letters between two letters, positions from the right |\n| Word formation | Which word can or cannot be made from the letters of a given word |\n| Arrangement | Rearrange the letters of a word in alphabetical order |\n\nNone of these needs mathematics; they need a **steady method**. Speed comes from never re-doing work:\n- point with your pen at each character as you check it;\n- tick items off as you count them;\n- write the letter positions you use (EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25).\n\nThese questions are among the easiest marks in Part III, but careless mistakes are common because candidates rush. A wrong answer also costs negative marks (one-third of a mark in Kerala PSC objective tests), so check once before marking."
+    },
+    {
+     "heading": "Alphabetical and dictionary order",
+     "body": "To put words in **dictionary order** (നിഘണ്ടു ക്രമം), compare them letter by letter from the left.\n\n**Rules:**\n1. Compare the first letters; the earlier letter in the alphabet comes first.\n2. If the first letters are the same, compare the second letters, and so on.\n3. If one word is the start of another (Pen, Pencil), the **shorter word comes first**.\n\nWorked example 1: arrange Pencil, Pen, Pent, Penny.\n- All start with P-E-N.\n- 'Pen' is the shortest and is the start of the others, so it comes first.\n- The fourth letters: Pen**c**il, Pen**n**y, Pen**t** → c < n < t.\n- Order: **Pen, Pencil, Penny, Pent**. The third word is Penny.\n\nWorked example 2: Abandon, Abate, Abacus, Abbey. The third letters are a, a, a, b, so Abbey is last. Among aba-n-don, aba-t-e and aba-c-us, compare the fourth letters: c < n < t. Order: **Abacus, Abandon, Abate, Abbey**.\n\n**Names.** Arrange by the letter-by-letter rule too: Thahir, Thampi, Thankam, Thomas (the third letter a comes before o; then h < m < n at the fourth letter).\n\n**Telephone directory style** questions arrange people by surname first and then by first name. Read the question to see which rule it wants.\n\nTip: underline the first letter where the words differ. That letter alone decides the order."
+    },
+    {
+     "heading": "Comparison and error spotting",
+     "body": "**Comparison** questions give pairs of names, numbers, codes or addresses and ask how many pairs are exactly the same, or which item is different.\n\n**Method:**\n1. Compare the **length** first; different lengths mean different entries.\n2. Compare in small chunks of 2–3 characters, left to right.\n3. Watch for swapped neighbours (47021 vs 47012), doubled letters (Pillai vs Pilai), and look-alike characters (0 and O, 1 and I, 5 and S, 8 and B).\n\nWorked example: how many pairs are exactly the same?\n\n| Pair | Same? |\n|---|---|\n| 58392 – 58392 | yes |\n| 47021 – 47012 | no (last two digits swapped) |\n| KERALA – KERALA | yes |\n| 90815 – 90851 | no (last two digits swapped) |\n\nAnswer: **2** pairs.\n\n**Spot the odd entry in a list.** For a list like 4587926, 4587926, 4589726, 4587926, compare each to the first one in chunks: 458-79-26 vs 458-97-26 → the third is different.\n\n**Addresses and dates.** Check the house number, the PIN code and the spelling of the place separately. In dates, check day, month and year as separate chunks (12-07-2024 vs 12-07-2042).\n\nThis is exactly the checking skill an LDC uses when verifying files and registers, which is why PSC includes it."
+    },
+    {
+     "heading": "Counting and letter positions",
+     "body": "**Counting a character.** Go through the string once from left to right, tapping each match. In '5 3 5 7 5 9 5 2 5 8 5' there are **6** fives.\n\n**Counting a pattern.** 'How many 7s are immediately followed by 3?' In 7 3 4 7 3 7 8 3 7 3 1 7, look at each 7 and the very next number: 7-3 ✓, 7-3 ✓, 7-8 ✗, 7-3 ✓, and the last 7 has nothing after it → **3**. Read the condition carefully: 'followed by', 'preceded by' and 'both' give different answers.\n\n**Letter positions** (EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25).\n- n-th letter from the right = (27 − n)-th from the left. The 5th from the right is the 22nd from the left, V.\n- 7th letter to the right of the 15th letter from the left = 15 + 7 = 22nd = **V**.\n- Letters **between** M (13) and T (20) = 20 − 13 − 1 = **6** (N, O, P, Q, R, S).\n\n**Vowels and consonants.** ADMINISTRATION has the vowels A, I, I, A, I, O → **6** vowels and 8 consonants.\n\n**Rearranging a word.** Arrange the letters of PRINTER alphabetically: E, I, N, P, R, R, T. The middle (4th) letter is **P**.\n\n**Counting digits in a range.** From 1 to 100 the digit 9 appears 20 times (9, 19, ..., 99 in the units place and 90–99 in the tens place). A 2024 PSC paper asked how often 2 appears in the first 52 whole numbers (0 to 51): **15** times."
+    },
+    {
+     "heading": "Word formation",
+     "body": "**Can the word be made?** A new word can use each letter only as many times as it appears in the given word.\n\n**Method:**\n1. Write the letters of the given word with their counts.\n2. For each option, check every letter, including repeated ones.\n\nWorked example: which word cannot be formed from **EXAMINATION**? Letter counts: E 1, X 1, A 2, M 1, I 2, N 2, T 1, O 1.\n\n| Option | Check | Possible? |\n|---|---|---|\n| TAXI | T, A, X, I all present | yes |\n| NATION | N 2, A, T, I, O | yes |\n| NOTE | N, O, T, E | yes |\n| MOTION | needs O twice, only one O | **no** |\n\n**Making a meaningful word from jumbled letters.** Try common endings (-TION, -ING, -ER, -LY) and common starts (RE-, UN-, PRE-). For example, 'R T E A H' → HEART or EARTH.\n\n**First and last letters.** 'If the first and last letters of the word KERALA are swapped, what is the 4th letter from the left?' → AERALK → the 4th letter is A. Write the new word down before answering.\n\n**Clerical speed tips:**\n- Do counting questions with your pen on the paper, not by eye alone.\n- In word-formation questions, look first for a doubled letter in each option; it is usually where the impossible option fails.\n- Keep your answer within the four options; if your count is not among them, recount once rather than guessing."
+    }
+   ],
+   "keyPoints": [
+    "Dictionary order is decided by the first letter where the words differ.",
+    "If one word is the start of another (Pen, Pencil), the shorter one comes first.",
+    "Compare entries in chunks of 2–3 characters, left to right.",
+    "Watch for swapped neighbouring digits and look-alikes (0/O, 1/I, 5/S).",
+    "EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25.",
+    "n-th letter from the right = (27 − n)-th letter from the left.",
+    "Letters between two letters = difference of positions − 1.",
+    "A word can be formed only if each letter is available as many times as needed.",
+    "Kerala PSC objective tests deduct one-third of a mark for a wrong answer.",
+    "From 1 to 100 any non-zero digit appears 20 times (the digit 1 appears 21 times, counting 100)."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Alphabetical order",
+     "url": "https://en.wikipedia.org/wiki/Alphabetical_order"
+    },
+    {
+     "title": "Kerala PSC – Question paper 041/2024 (LDC/Junior Assistant)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്ന വാക്കുകൾ നിഘണ്ടുവിലെ ക്രമത്തിൽ എഴുതിയാൽ മൂന്നാമതായി വരുന്ന വാക്ക് ഏത്? Pencil, Pen, Pent, Penny\n\n*If the words Pencil, Pen, Pent, Penny are arranged in dictionary order, which word comes third?*",
+     "options": [
+      "Pen",
+      "Penny",
+      "Pencil",
+      "Pent"
+     ],
+     "answer": "B",
+     "explanation": "All four begin with PEN. 'Pen' is the start of the others, so it comes first. The fourth letters c, n, t decide the rest: Pencil, Penny, Pent. The order is Pen, Pencil, Penny, Pent, so the third word is Penny (നിഘണ്ടു ക്രമം)."
+    },
+    {
+     "type": "mcq",
+     "q": "നിഘണ്ടുവിൽ ആദ്യം വരുന്ന വാക്ക് ഏത്?\n\n*Which word comes first in a dictionary?*",
+     "options": [
+      "Abandon",
+      "Abate",
+      "Abbey",
+      "Abacus"
+     ],
+     "answer": "D",
+     "explanation": "The first two letters are AB in all four. At the third letter, Abbey has b while the others have a, so Abbey is last. At the fourth letter, Abacus has c, Abandon n and Abate t; c comes first, so Abacus is first."
+    },
+    {
+     "type": "mcq",
+     "q": "5 3 5 7 5 9 5 2 5 8 5 എന്ന നിരയിൽ 5 എന്ന സംഖ്യ എത്ര തവണ വരുന്നു?\n\n*How many times does 5 appear in the series 5 3 5 7 5 9 5 2 5 8 5?*",
+     "options": [
+      "6",
+      "5",
+      "7",
+      "4"
+     ],
+     "answer": "A",
+     "explanation": "Go through the string once and tick each 5: positions 1, 3, 5, 7, 9 and 11. That is 6 times. Counting with a pen on each character avoids double counting."
+    },
+    {
+     "type": "mcq",
+     "q": "7 3 4 7 3 7 8 3 7 3 1 7 എന്ന നിരയിൽ 3 തൊട്ടുപിന്നാലെ വരുന്ന എത്ര 7 ഉണ്ട്?\n\n*In the series 7 3 4 7 3 7 8 3 7 3 1 7, how many 7s are immediately followed by 3?*",
+     "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+     ],
+     "answer": "C",
+     "explanation": "Check the number right after each 7: 7-3 (yes), 7-3 (yes), 7-8 (no), 7-3 (yes), and the last 7 has nothing after it. So 3 sevens are immediately followed by 3."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇടത്തുനിന്ന് 15-ാമത്തെ അക്ഷരത്തിന്റെ വലത്തുവശത്തുള്ള 7-ാമത്തെ അക്ഷരം ഏത്? (ഇംഗ്ലീഷ് അക്ഷരമാല)\n\n*In the English alphabet, which letter is 7th to the right of the 15th letter from the left?*",
+     "options": [
+      "U",
+      "W",
+      "V",
+      "H"
+     ],
+     "answer": "C",
+     "explanation": "The 15th letter from the left is O. Moving 7 places to the right gives position 15 + 7 = 22. Using EJOTY, T = 20, so 22 is V."
+    },
+    {
+     "type": "mcq",
+     "q": "EXAMINATION എന്ന വാക്കിലെ അക്ഷരങ്ങൾ ഉപയോഗിച്ച് ഉണ്ടാക്കാൻ കഴിയാത്ത വാക്ക് ഏത്?\n\n*Which word cannot be formed from the letters of EXAMINATION?*",
+     "options": [
+      "MOTION",
+      "NATION",
+      "TAXI",
+      "NOTE"
+     ],
+     "answer": "A",
+     "explanation": "EXAMINATION has only one O. MOTION needs two Os, so it cannot be formed. TAXI, NATION (two Ns are available) and NOTE can all be formed."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇംഗ്ലീഷ് അക്ഷരമാലയിൽ M നും T യ്ക്കും ഇടയിൽ എത്ര അക്ഷരങ്ങളുണ്ട്?\n\n*How many letters are there between M and T in the English alphabet?*",
+     "options": [
+      "5",
+      "8",
+      "7",
+      "6"
+     ],
+     "answer": "D",
+     "explanation": "M is the 13th letter and T the 20th. Letters between them = 20 − 13 − 1 = 6: N, O, P, Q, R, S."
+    },
+    {
+     "type": "mcq",
+     "q": "PRINTER എന്ന വാക്കിലെ അക്ഷരങ്ങൾ അക്ഷരമാലാക്രമത്തിൽ എഴുതിയാൽ നടുവിൽ വരുന്ന അക്ഷരം ഏത്?\n\n*If the letters of the word PRINTER are arranged in alphabetical order, which letter is in the middle?*",
+     "options": [
+      "N",
+      "P",
+      "R",
+      "I"
+     ],
+     "answer": "B",
+     "explanation": "The letters in alphabetical order are E, I, N, P, R, R, T. There are 7 letters, so the middle one is the 4th, which is P."
+    },
+    {
+     "type": "mcq",
+     "q": "ADMINISTRATION എന്ന വാക്കിൽ എത്ര സ്വരാക്ഷരങ്ങളുണ്ട് (vowels)?\n\n*How many vowels are there in the word ADMINISTRATION?*",
+     "options": [
+      "6",
+      "5",
+      "7",
+      "8"
+     ],
+     "answer": "A",
+     "explanation": "The vowels are A (1st letter), I, I, A, I and O: A-D-M-I-N-I-S-T-R-A-T-I-O-N. That is 6 vowels and 8 consonants."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്ന ജോടികളിൽ എത്രയെണ്ണം പൂർണമായും ഒരുപോലെയാണ്? 58392 – 58392, 47021 – 47012, KERALA – KERALA, 90815 – 90851\n\n*How many of the following pairs are exactly the same? 58392 – 58392, 47021 – 47012, KERALA – KERALA, 90815 – 90851*",
+     "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+     ],
+     "answer": "C",
+     "explanation": "58392 – 58392 and KERALA – KERALA match exactly. In 47021 – 47012 and 90815 – 90851 the last two digits are swapped. So 2 pairs are identical. Compare in small chunks to catch swaps."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്ന പേരുകൾ അക്ഷരമാലാക്രമത്തിൽ എഴുതിയാൽ രണ്ടാമതായി വരുന്നത് ഏത്? Thomas, Thampi, Thankam, Thahir\n\n*If the names Thomas, Thampi, Thankam and Thahir are arranged in alphabetical order, which comes second?*",
+     "options": [
+      "Thomas",
+      "Thampi",
+      "Thankam",
+      "Thahir"
+     ],
+     "answer": "B",
+     "explanation": "All begin with TH. At the third letter Thomas has o and the rest have a, so Thomas is last. At the fourth letter Thahir has h, Thampi m and Thankam n. The order is Thahir, Thampi, Thankam, Thomas, so Thampi is second."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ആദ്യത്തെ 52 അഖണ്ഡസംഖ്യകളിൽ 2 എന്ന അക്കം എത്ര തവണ വരുന്നു?\n\n*How many times the digit 2 appears in the first 52 whole numbers ?*",
+     "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+     ],
+     "answer": "B",
+     "explanation": "Whole numbers start at 0, so the first 52 are 0 to 51. The digit 2 appears in the units place in 2, 12, 22, 32, 42 (5 times) and in the tens place in 20 to 29 (10 times), 15 in all. PSC answer key: B.",
+     "year": 2024,
+     "paper": "Junior Assistant / LDC / Senior Superintendent (Cat. 010/2023, 270/2023, 480/2023), question code 041/2024, 18.04.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  }
+ ]
+}

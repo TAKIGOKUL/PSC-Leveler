@@ -1,0 +1,18 @@
+{"subjects":[
+ {"id": "his", "exam": "LDC", "title": "History (ചരിത്രം)", "file": "ldc_his.json"},
+ {"id": "geo", "exam": "LDC", "title": "Geography (ഭൂമിശാസ്ത്രം)", "file": "ldc_geo.json"},
+ {"id": "eco", "exam": "LDC", "title": "Economics (സാമ്പത്തിക ശാസ്ത്രം)", "file": "ldc_eco.json"},
+ {"id": "con", "exam": "LDC", "title": "Indian Constitution (ഇന്ത്യൻ ഭരണഘടന)", "file": "ldc_con.json"},
+ {"id": "kad", "exam": "LDC", "title": "Kerala Administration and Governance (കേരളം: ഭരണവും ഭരണസംവിധാനവും)", "file": "ldc_kad.json"},
+ {"id": "bio", "exam": "LDC", "title": "Biology and Public Health (ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും)", "file": "ldc_bio.json"},
+ {"id": "phy", "exam": "LDC", "title": "Physics (ഭൗതികശാസ്ത്രം)", "file": "ldc_phy.json"},
+ {"id": "che", "exam": "LDC", "title": "Chemistry (രസതന്ത്രം)", "file": "ldc_che.json"},
+ {"id": "art", "exam": "LDC", "title": "Arts, Sports, Literature and Culture (കല, കായികം, സാഹിത്യം, സംസ്കാരം)", "file": "ldc_art.json"},
+ {"id": "cmp", "exam": "LDC", "title": "Computer Basics (കമ്പ്യൂട്ടർ)", "file": "ldc_cmp.json"},
+ {"id": "law", "exam": "LDC", "title": "Important Laws (പ്രധാന നിയമങ്ങൾ)", "file": "ldc_law.json"},
+ {"id": "cur", "exam": "LDC", "title": "Current Affairs (ആനുകാലികം)", "file": "ldc_cur.json"},
+ {"id": "mat", "exam": "LDC", "title": "Elementary Mathematics (ലഘുഗണിതം)", "file": "ldc_mat.json"},
+ {"id": "men", "exam": "LDC", "title": "Mental Ability (മാനസികശേഷി)", "file": "ldc_men.json"},
+ {"id": "eng", "exam": "LDC", "title": "General English", "file": "ldc_eng.json"},
+ {"id": "mal", "exam": "LDC", "title": "Malayalam (മലയാളം)", "file": "ldc_mal.json"}
+]}

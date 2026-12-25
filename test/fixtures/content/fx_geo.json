@@ -1,0 +1,42 @@
+{
+ "id": "geo",
+ "exam": "LDC",
+ "title": "Geography (ഭൂമിശാസ്ത്രം)",
+ "topics": [
+  {
+   "id": "geo-rivers",
+   "title": "Rivers of Kerala",
+   "summary": "Test fixture: rivers.",
+   "syllabusPoints": [],
+   "sections": [
+    {
+     "heading": "Rivers",
+     "body": "Kerala has 44 rivers (നദികൾ). 41 flow west and 3 flow east."
+    },
+    {
+     "heading": "The longest",
+     "body": "The Periyar (പെരിയാർ) is the longest river of Kerala."
+    }
+   ],
+   "keyPoints": [
+    "Kerala has 44 rivers."
+   ],
+   "references": [],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി ഏത്?\n\n*Which is the longest river in Kerala?*",
+     "options": [
+      "ഭാരതപ്പുഴ (Bharathapuzha)",
+      "പമ്പ (Pamba)",
+      "പെരിയാർ (Periyar)",
+      "ചാലിയാർ (Chaliyar)"
+     ],
+     "answer": "C",
+     "explanation": "The Periyar (പെരിയാർ) is the longest."
+    }
+   ],
+   "pyqs": []
+  }
+ ]
+}

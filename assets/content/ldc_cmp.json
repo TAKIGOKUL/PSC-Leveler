@@ -1,0 +1,1191 @@
+{
+ "id": "cmp",
+ "exam": "LDC",
+ "title": "Computer Basics (കമ്പ്യൂട്ടർ)",
+ "topics": [
+  {
+   "id": "cmp-hardware",
+   "title": "Hardware: Input and Output Devices and Memory",
+   "summary": "This topic covers the parts of a computer, the history of computer generations, input and output devices with their uses, and primary and secondary memory. PSC asks which device does what (OMR, MICR, plotter), which memory is volatile, storage units and capacities, and famous firsts.",
+   "syllabusPoints": [
+    "Hardware – Input Devices (Names and uses)",
+    "Output Devices (Names and uses/features)",
+    "Memory devices – Primary and Secondary (Examples, Features)"
+   ],
+   "sections": [
+    {
+     "heading": "What a computer is, and its history",
+     "body": "A **computer (കമ്പ്യൂട്ടർ)** is an electronic machine that takes **input**, **processes** it according to instructions, **stores** data and gives **output**. This is the **IPO cycle** (Input – Process – Output). The physical parts you can touch are **hardware (ഹാർഡ്‌വെയർ)**; the programs that run on it are **software (സോഫ്റ്റ്‌വെയർ)**.\n\n**Charles Babbage** is the **father of the computer**; he designed the **Difference Engine** and the **Analytical Engine**. **Ada Lovelace** wrote programs for the Analytical Engine and is called the **first programmer**. **Alan Turing** is the father of modern computer science and artificial intelligence.\n\n| Generation | Period (approx.) | Technology | Examples / notes |\n|---|---|---|---|\n| First | 1940s–1956 | **Vacuum tubes** | **ENIAC** (1946, first general-purpose electronic computer, by Eckert and Mauchly), **UNIVAC I** (first commercial computer) |\n| Second | 1956–1963 | **Transistors** | Smaller, cooler; FORTRAN and COBOL |\n| Third | 1964–1971 | **Integrated Circuits (IC)** | IC invented by **Jack Kilby**; keyboards, monitors, operating systems |\n| Fourth | 1971–present | **Microprocessors** (VLSI) | **Intel 4004** (1971), the first microprocessor; personal computers |\n| Fifth | Present and future | **Artificial Intelligence**, ULSI, parallel processing | Voice recognition, robotics |\n\n**Types by size and power:** supercomputer (fastest, used for weather forecasting and research), mainframe (banks, railways), minicomputer, and microcomputer (desktops, laptops, tablets, smartphones).\n\n**India:** **PARAM 8000** (1991), built by **C-DAC, Pune**, was India's first supercomputer; **Vijay Bhatkar** is called the father of Indian supercomputing. **Pratyush** (IITM Pune) and **Mihir** (NCMRWF) are used for weather forecasting, and **AIRAWAT** at C-DAC is India's AI supercomputer."
+    },
+    {
+     "heading": "The CPU and the motherboard",
+     "body": "The **Central Processing Unit (CPU) (സെൻട്രൽ പ്രോസസിംഗ് യൂണിറ്റ്)** is the **brain of the computer**. In a modern computer it is a single chip called the **microprocessor**. It has three parts:\n\n| Part | Job |\n|---|---|\n| **Arithmetic Logic Unit (ALU)** | Does calculations (+, −, ×, ÷) and logical comparisons (greater than, equal to) |\n| **Control Unit (CU)** | Directs and coordinates all parts of the computer; fetches and decodes instructions; it is the 'manager' |\n| **Registers** | Very small, very fast memory locations inside the CPU that hold the data being worked on |\n\nThe CPU repeats the **machine cycle**: **fetch** an instruction, **decode** it, **execute** it and **store** the result. CPU speed is measured in **hertz** – today in **gigahertz (GHz)**. Leading CPU makers are **Intel** and **AMD**; phones use chips based on **ARM** designs.\n\n**Other hardware inside the cabinet:**\n\n- **Motherboard** – the main circuit board that connects the CPU, memory and other parts.\n- **SMPS (Switched Mode Power Supply)** – converts AC mains to the low DC voltages the computer uses.\n- **Graphics card (GPU)** – processes images and video.\n- **Ports** – **USB** (Universal Serial Bus) for most devices, **HDMI** for high-definition video and audio, **VGA** for older monitors, **RJ-45** for network cables.\n- **UPS (Uninterruptible Power Supply)** – keeps the computer running for a while during a power cut.\n\n**Booting** is the process of starting a computer and loading the operating system. A **cold boot** starts a computer that was switched off; a **warm boot** restarts one that is already on (for example with Ctrl + Alt + Del). The startup instructions are stored in the **BIOS**, kept in ROM or flash memory on the motherboard."
+    },
+    {
+     "heading": "Input devices",
+     "body": "**Input devices (ഇൻപുട്ട് ഉപകരണങ്ങൾ)** send data and commands into the computer.\n\n| Device | Use / feature |\n|---|---|\n| **Keyboard** | Most common input device; standard layout is **QWERTY** |\n| **Mouse** | Pointing device invented by **Douglas Engelbart**; left click, right click, scroll wheel |\n| **Trackball, touchpad** | Pointing devices on laptops |\n| **Joystick** | Games, simulators, controlling cranes and robots |\n| **Light pen** | Draws or selects directly on a screen |\n| **Scanner** | Converts paper documents and photos into digital images |\n| **MICR (Magnetic Ink Character Recognition)** | Reads the magnetic-ink numbers on **bank cheques** |\n| **OCR (Optical Character Recognition)** | Converts printed or handwritten text into editable text |\n| **OMR (Optical Mark Reader)** | Reads pencil or pen marks on **answer sheets** – such as **PSC OMR sheets** – and survey forms |\n| **Barcode reader** | Reads barcodes on goods in supermarkets and libraries |\n| **QR code scanner** | Reads two-dimensional QR codes (UPI payments) |\n| **Microphone** | Voice input |\n| **Webcam, digital camera** | Captures pictures and video |\n| **Graphics tablet (digitizer)** | Drawing and design work |\n| **Biometric scanner** | Reads fingerprints, iris or face for identity (Aadhaar, attendance) |\n| **Touch screen** | Works as **both input and output** |\n\n**Hooks:** **MICR = Money** (cheques), **OMR = Marks** (exam sheets), **OCR = Characters** (text). A **modem**, a **touch screen** and a **headset with microphone** are examples of devices that do both input and output."
+    },
+    {
+     "heading": "Output devices",
+     "body": "**Output devices (ഔട്ട്പുട്ട് ഉപകരണങ്ങൾ)** show or give the results of processing. Output on a screen is **soft copy**; output on paper is **hard copy**.\n\n**Monitors (Visual Display Unit, VDU):** older monitors used a **CRT** (Cathode Ray Tube); modern ones use **LCD**, **LED** or **OLED** panels. The picture is made of tiny dots called **pixels** (picture elements). **Resolution** is the number of pixels, such as 1920 × 1080.\n\n**Printers:**\n\n| Type | Examples | Feature |\n|---|---|---|\n| **Impact** (strike a ribbon onto paper) | **Dot matrix**, daisy wheel, **line printer** | Noisy; can print carbon copies; dot matrix speed in **characters per second (cps)**, line printer in **lines per minute (lpm)** |\n| **Non-impact** | **Inkjet**, **laser**, thermal | Quiet and high quality; laser speed in **pages per minute (ppm)**; thermal printers print bills and receipts |\n\nPrint quality is measured in **dots per inch (dpi)**. A **laser printer** works like a photocopier, using **toner** powder.\n\n**Plotter:** prints **large drawings** such as maps, building plans and engineering designs, using pens or inkjets. It is a classic PSC answer.\n\n**Other output devices:**\n\n- **Speakers and headphones** – sound output.\n- **Projector** – shows the screen on a large surface for classes and meetings.\n- **3D printer** – builds solid objects layer by layer.\n- **Braille embosser** – produces Braille output for visually impaired people.\n\n**Hook:** 'cps – lpm – ppm' grows with the printer: dot matrix counts characters, line printers count lines, laser printers count pages."
+    },
+    {
+     "heading": "Primary memory",
+     "body": "**Memory (മെമ്മറി)** stores data and instructions. **Primary memory** (main memory) is directly accessed by the CPU.\n\n**Memory hierarchy (fastest and costliest at the top):** Registers → **Cache** → **RAM** → Secondary storage.\n\n**RAM (Random Access Memory)**\n\n- Holds the programs and data currently in use.\n- **Volatile**: its contents are **lost when power is switched off**.\n- **DRAM (Dynamic RAM)** must be refreshed constantly and is used as main memory.\n- **SRAM (Static RAM)** is faster and costlier and is used for **cache memory**.\n\n**ROM (Read Only Memory)**\n\n- **Non-volatile**: keeps data without power.\n- Stores permanent instructions such as the **BIOS** (Basic Input Output System) used for booting.\n\n| ROM type | Feature |\n|---|---|\n| PROM | Programmable **once** by the user |\n| **EPROM** | Erasable using **ultraviolet (UV) light**, then reprogrammable |\n| **EEPROM** | Erasable **electrically** |\n| **Flash memory** | A fast type of EEPROM, used in **pen drives, memory cards and SSDs** |\n\n**Cache memory** is a small, very fast memory between the CPU and RAM. It keeps frequently used data close to the CPU and speeds up processing.\n\n**Virtual memory** is a part of the hard disk used as if it were RAM when RAM is full.\n\n**Hooks:** RAM is like a **whiteboard** – quick to write, wiped when you leave. ROM is like a **printed book** – permanent. **E**PROM is erased by **UV**, **EE**PROM by **electricity**."
+    },
+    {
+     "heading": "Secondary storage and memory units",
+     "body": "**Secondary storage (സെക്കൻഡറി സ്റ്റോറേജ്)** keeps data permanently (non-volatile) and holds much more than RAM, but is slower.\n\n| Type | Examples | Notes |\n|---|---|---|\n| **Magnetic** | **Hard Disk Drive (HDD)**, floppy disk, **magnetic tape** | HDD has spinning platters divided into tracks and sectors; floppy held **1.44 MB**; tape is **sequential access**, used for backup |\n| **Optical** (read by laser) | **CD** (about **700 MB**), **DVD** (**4.7 GB** single layer), **Blu-ray** (**25 GB** single layer) | Blu-ray uses a **blue-violet laser** with a shorter wavelength, so it stores more |\n| **Solid state** (flash, no moving parts) | **SSD**, **pen drive**, memory card | Faster, silent, shock-resistant |\n| **Cloud storage** | Google Drive, OneDrive, DigiLocker | Data stored on remote servers over the internet |\n\n**Memory units:**\n\n| Unit | Equals |\n|---|---|\n| **Bit** (binary digit, 0 or 1) | Smallest unit of data |\n| **Nibble** | **4 bits** |\n| **Byte** | **8 bits** (one character) |\n| Kilobyte (KB) | **1024 bytes** |\n| Megabyte (MB) | 1024 KB |\n| Gigabyte (GB) | 1024 MB |\n| Terabyte (TB) | 1024 GB |\n| Petabyte (PB) | 1024 TB |\n| Exabyte (EB), Zettabyte (ZB), **Yottabyte (YB)** | Each 1024 times the one before |\n\nComputers work in the **binary** number system (base 2). **ASCII** codes characters in 7 bits; **Unicode** covers all scripts, including **Malayalam**.\n\n**Hook for the order:** 'Kind Men Give Toys Proudly Every Zany Year' – K, M, G, T, P, E, Z, Y."
+    }
+   ],
+   "keyPoints": [
+    "Charles Babbage is the father of the computer; Ada Lovelace was the first programmer.",
+    "Generations: vacuum tubes, transistors, ICs, microprocessors, artificial intelligence.",
+    "ENIAC (1946) was the first general-purpose electronic computer; Intel 4004 (1971) the first microprocessor.",
+    "PARAM 8000 (1991, C-DAC Pune) was India's first supercomputer; Vijay Bhatkar is the father of Indian supercomputing.",
+    "The CPU has the ALU, the Control Unit and registers; the CU coordinates all parts.",
+    "MICR reads cheques, OMR reads answer sheets, OCR converts printed text into editable text.",
+    "A plotter prints large drawings such as maps and building plans.",
+    "Touch screen is both an input and an output device.",
+    "RAM is volatile; ROM is non-volatile and holds the BIOS.",
+    "EPROM is erased with ultraviolet light, EEPROM electrically; flash memory is used in pen drives and SSDs.",
+    "Cache memory sits between the CPU and RAM and is the fastest memory after registers.",
+    "1 nibble = 4 bits, 1 byte = 8 bits, 1 KB = 1024 bytes; a CD holds about 700 MB, a DVD 4.7 GB, a Blu-ray 25 GB."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – History of computing hardware",
+     "url": "https://en.wikipedia.org/wiki/History_of_computing_hardware"
+    },
+    {
+     "title": "Wikipedia – Computer memory",
+     "url": "https://en.wikipedia.org/wiki/Computer_memory"
+    },
+    {
+     "title": "Wikipedia – PARAM",
+     "url": "https://en.wikipedia.org/wiki/PARAM"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "കമ്പ്യൂട്ടറിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നത് ആര്?\n\n*Who is known as the father of the computer?*",
+     "options": [
+      "അലൻ ട്യൂറിംഗ് (Alan Turing)",
+      "ജോൺ വോൺ ന്യൂമാൻ (John von Neumann)",
+      "ചാൾസ് ബാബേജ് (Charles Babbage)",
+      "ടിം ബെർണേഴ്സ് ലീ (Tim Berners-Lee)"
+     ],
+     "answer": "C",
+     "explanation": "Charles Babbage designed the Difference Engine and the Analytical Engine, so he is called the father of the computer. Alan Turing is the father of computer science and AI, and Tim Berners-Lee invented the World Wide Web."
+    },
+    {
+     "type": "mcq",
+     "q": "മൂന്നാം തലമുറ കമ്പ്യൂട്ടറുകളിൽ ഉപയോഗിച്ച സാങ്കേതികവിദ്യ ഏത്?\n\n*Which technology was used in third-generation computers?*",
+     "options": [
+      "ഇന്റഗ്രേറ്റഡ് സർക്യൂട്ട് (Integrated Circuit)",
+      "വാക്വം ട്യൂബ് (Vacuum tube)",
+      "ട്രാൻസിസ്റ്റർ (Transistor)",
+      "മൈക്രോപ്രൊസസർ (Microprocessor)"
+     ],
+     "answer": "A",
+     "explanation": "Third-generation computers (1964–1971) used Integrated Circuits (ഇന്റഗ്രേറ്റഡ് സർക്യൂട്ട്). The order is vacuum tubes, transistors, ICs, microprocessors – hook 'V-T-I-M'."
+    },
+    {
+     "type": "mcq",
+     "q": "ബാങ്ക് ചെക്കുകളിലെ അക്കങ്ങൾ വായിക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം ഏത്?\n\n*Which device is used to read the numbers on bank cheques?*",
+     "options": [
+      "OMR",
+      "OCR",
+      "ബാർകോഡ് റീഡർ (Barcode reader)",
+      "MICR"
+     ],
+     "answer": "D",
+     "explanation": "MICR (Magnetic Ink Character Recognition) reads the characters printed in magnetic ink at the bottom of cheques. Hook: MICR for Money. OMR reads marks on answer sheets."
+    },
+    {
+     "type": "mcq",
+     "q": "PSC പരീക്ഷകളുടെ ഉത്തരക്കടലാസ് പരിശോധിക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം?\n\n*Which device is used to evaluate PSC answer sheets?*",
+     "options": [
+      "MICR",
+      "OMR",
+      "പ്ലോട്ടർ (Plotter)",
+      "ലൈറ്റ് പെൻ (Light pen)"
+     ],
+     "answer": "B",
+     "explanation": "An Optical Mark Reader (OMR) detects the bubbles shaded on answer sheets, which is how PSC OMR sheets are valued. Hook: OMR for Marks."
+    },
+    {
+     "type": "mcq",
+     "q": "കെട്ടിടങ്ങളുടെ പ്ലാൻ, ഭൂപടങ്ങൾ പോലുള്ള വലിയ ചിത്രങ്ങൾ പ്രിന്റ് ചെയ്യാൻ ഉപയോഗിക്കുന്ന ഔട്ട്പുട്ട് ഉപകരണം?\n\n*Which output device is used to print large drawings such as building plans and maps?*",
+     "options": [
+      "ഡോട്ട് മാട്രിക്സ് പ്രിന്റർ (Dot matrix printer)",
+      "സ്കാനർ (Scanner)",
+      "പ്ലോട്ടർ (Plotter)",
+      "പ്രൊജക്ടർ (Projector)"
+     ],
+     "answer": "C",
+     "explanation": "A plotter (പ്ലോട്ടർ) draws large, precise drawings such as maps, building plans and engineering designs. A scanner is an input device, not an output device."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇൻപുട്ട് ഉപകരണമായും ഔട്ട്പുട്ട് ഉപകരണമായും പ്രവർത്തിക്കുന്നത് ഏത്?\n\n*Which of these works as both an input and an output device?*",
+     "options": [
+      "കീബോർഡ് (Keyboard)",
+      "പ്രിന്റർ (Printer)",
+      "ടച്ച് സ്ക്രീൻ (Touch screen)",
+      "സ്കാനർ (Scanner)"
+     ],
+     "answer": "C",
+     "explanation": "A touch screen (ടച്ച് സ്ക്രീൻ) displays output and also takes input when you touch it. A keyboard and scanner are only input devices, and a printer is only an output device."
+    },
+    {
+     "type": "mcq",
+     "q": "ലേസർ പ്രിന്ററിന്റെ വേഗത അളക്കുന്ന യൂണിറ്റ്?\n\n*In what unit is the speed of a laser printer measured?*",
+     "options": [
+      "പേജസ് പെർ മിനിറ്റ് (Pages per minute)",
+      "ക്യാരക്ടേഴ്സ് പെർ സെക്കൻഡ് (Characters per second)",
+      "ലൈൻസ് പെർ മിനിറ്റ് (Lines per minute)",
+      "ഡോട്ട്സ് പെർ ഇഞ്ച് (Dots per inch)"
+     ],
+     "answer": "A",
+     "explanation": "Laser printer speed is measured in pages per minute (ppm). Dot matrix printers use characters per second and line printers use lines per minute. Dots per inch measures print quality, not speed."
+    },
+    {
+     "type": "mcq",
+     "q": "വൈദ്യുതി നിലച്ചാൽ ഉള്ളടക്കം നഷ്ടപ്പെടുന്ന മെമ്മറി ഏത്?\n\n*Which memory loses its contents when the power is switched off?*",
+     "options": [
+      "ROM",
+      "RAM",
+      "EPROM",
+      "ഹാർഡ് ഡിസ്ക് (Hard disk)"
+     ],
+     "answer": "B",
+     "explanation": "RAM is volatile memory (വോളറ്റൈൽ മെമ്മറി), so its contents vanish when power is off. ROM, EPROM and the hard disk are non-volatile and keep their data."
+    },
+    {
+     "type": "mcq",
+     "q": "അൾട്രാവയലറ്റ് രശ്മികൾ ഉപയോഗിച്ച് മായ്ക്കാവുന്ന മെമ്മറി?\n\n*Which memory can be erased using ultraviolet light?*",
+     "options": [
+      "EEPROM",
+      "PROM",
+      "SRAM",
+      "EPROM"
+     ],
+     "answer": "D",
+     "explanation": "EPROM (Erasable Programmable ROM) is erased by exposing the chip to ultraviolet light. EEPROM is erased electrically, and PROM can be written only once."
+    },
+    {
+     "type": "mcq",
+     "q": "CPU-നും RAM-നും ഇടയിൽ പ്രവർത്തിക്കുന്ന അതിവേഗ മെമ്മറി ഏത്?\n\n*Which high-speed memory works between the CPU and RAM?*",
+     "options": [
+      "വെർച്വൽ മെമ്മറി (Virtual memory)",
+      "ഫ്ലാഷ് മെമ്മറി (Flash memory)",
+      "സെക്കൻഡറി മെമ്മറി (Secondary memory)",
+      "കാഷെ മെമ്മറി (Cache memory)"
+     ],
+     "answer": "D",
+     "explanation": "Cache memory (കാഷെ മെമ്മറി), made of SRAM, holds frequently used data close to the CPU so the CPU does not wait for slower RAM. Virtual memory is the opposite idea: slow disk space used as extra RAM."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു നിബിൾ എത്ര ബിറ്റുകൾക്ക് തുല്യമാണ്?\n\n*One nibble is equal to how many bits?*",
+     "options": [
+      "4",
+      "8",
+      "2",
+      "16"
+     ],
+     "answer": "A",
+     "explanation": "A nibble is 4 bits, half a byte. A byte is 8 bits, and 1 kilobyte is 1024 bytes. Hook: a nibble is a small bite of a byte."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ സൂപ്പർ കമ്പ്യൂട്ടർ ഏത്?\n\n*Which was India's first supercomputer?*",
+     "options": [
+      "പ്രത്യുഷ് (Pratyush)",
+      "മിഹിർ (Mihir)",
+      "പരം 8000 (PARAM 8000)",
+      "ഐരാവത് (AIRAWAT)"
+     ],
+     "answer": "C",
+     "explanation": "PARAM 8000, built by C-DAC Pune in 1991 under Vijay Bhatkar, was India's first supercomputer. Pratyush and Mihir came later for weather forecasting, and AIRAWAT is the AI supercomputer."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഏറ്റവും വേഗത കൂടിയ സൂപ്പർ കമ്പ്യൂട്ടർ ഏതാണ്?\n\n*Which is the fastest supercomputer in India?*",
+     "options": [
+      "പരം (PARAM)",
+      "ഫ്യൂഗക് (Fugaku)",
+      "ഐരാവത് (AIRAWAT)",
+      "പദ്മ (Padma)"
+     ],
+     "answer": "C",
+     "explanation": "The 2024 final answer key gives AIRAWAT (ഐരാവത്), the AI supercomputer at C-DAC Pune, which was then India's top-ranked system in the global TOP500 list. Fugaku is a Japanese supercomputer, so it cannot be India's. Such 'fastest' facts change, so check current affairs before the exam.",
+     "year": 2024,
+     "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
+     "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cmp-software",
+   "title": "Software, Operating Systems, Application Packages and Programming Basics",
+   "summary": "This topic covers the kinds of software, what an operating system does with examples, the popular application packages – word processors, spreadsheets, databases, presentations and image editors – and the basic types of program instructions. PSC asks for examples, file extensions, key features and simple 'which software does what' questions.",
+   "syllabusPoints": [
+    "Software – Classification – System software and Application software",
+    "Operating System – Functions and examples",
+    "Popular Application software packages – Word processors, Spreadsheets, Database packages, Presentation, Image editors (Uses, features and fundamental concepts of each)",
+    "Basics of programming – Types of instructions (Input, Output, Store, Control transfer)"
+   ],
+   "sections": [
+    {
+     "heading": "Classification of software",
+     "body": "**Software (സോഫ്റ്റ്‌വെയർ)** is a set of programs that tells the hardware what to do. It is divided into two main groups.\n\n| Type | Purpose | Examples |\n|---|---|---|\n| **System software (സിസ്റ്റം സോഫ്റ്റ്‌വെയർ)** | Runs and manages the computer itself | Operating systems, device drivers, utility programs, language translators, firmware (BIOS) |\n| **Application software (ആപ്ലിക്കേഷൻ സോഫ്റ്റ്‌വെയർ)** | Helps the user do a particular task | Word processors, spreadsheets, browsers, games, media players, Tally (accounting) |\n\n**Parts of system software:**\n\n- **Operating system** – the most important system software.\n- **Device drivers** – small programs that let the OS talk to a device such as a printer.\n- **Utility software** – maintains the computer: antivirus, disk cleanup, **disk defragmenter**, file compression (WinZip, 7-Zip), backup tools.\n- **Language translators** turn programs into **machine language** (0s and 1s):\n\n| Translator | Converts | How |\n|---|---|---|\n| **Assembler** | Assembly language → machine code | Mnemonics like ADD, MOV |\n| **Compiler** | High-level language → machine code | Translates the **whole program at once**; faster to run (C, C++) |\n| **Interpreter** | High-level language → machine code | Translates and runs **line by line**; easier to debug (Python, BASIC) |\n\n**Software by licence:**\n\n- **Proprietary** – owned by a company; source code is secret (MS Windows, MS Office).\n- **Free and open source software (FOSS)** – users may use, study, change and share it (Linux, LibreOffice, GIMP, Firefox). **Richard Stallman** started the **GNU Project** and the **Free Software Foundation (1985)**.\n- **Freeware** – free to use but not to modify; **shareware** – free to try for a period, then paid.\n\nKerala promotes free software in schools through **KITE** (formerly **IT@School**), and **ICFOSS** in Thiruvananthapuram works on free and open source software."
+    },
+    {
+     "heading": "Operating systems: functions and examples",
+     "body": "An **operating system (OS) (ഓപ്പറേറ്റിംഗ് സിസ്റ്റം)** is the system software that manages hardware and software and acts as the **interface between the user and the computer**. The computer cannot be used without it. The core of the OS is the **kernel**; the part that takes the user's commands is the **shell**.\n\n**Functions of an OS:**\n\n- **Process management** – running programs, sharing CPU time.\n- **Memory management** – allotting RAM to programs.\n- **File management** – creating, saving, organising and deleting files and folders.\n- **Device management** – controlling input and output devices through drivers.\n- **Security** – passwords, user accounts, permissions.\n- **User interface** – either a **CLI** (Command Line Interface, typed commands, as in **MS-DOS**) or a **GUI** (Graphical User Interface, icons and windows, as in Windows).\n\n**Types of OS:** single-user, **multi-user**, **multitasking** (several programs at once), **batch**, **time-sharing**, **real-time** (instant response, used in missiles, robots and medical machines), network and distributed.\n\n| OS | Developer / notes |\n|---|---|\n| **MS-DOS** | Microsoft (1981), command line |\n| **Windows** | Microsoft (1985 onwards); Windows 11 |\n| **macOS**, **iOS** | Apple (computers and iPhones) |\n| **Unix** | Bell Labs (1969), Ken Thompson and Dennis Ritchie |\n| **Linux** | **Linus Torvalds** (1991); free and open source; mascot **Tux** the penguin; versions (distributions) include **Ubuntu**, Fedora, Debian |\n| **Android** | **Google**; based on the **Linux kernel**; most used mobile OS |\n| **BOSS Linux** | **Bharat Operating System Solutions**, an Indian Linux developed by **C-DAC** |\n\nAndroid and Ubuntu are both Linux-based; Windows and macOS are proprietary."
+    },
+    {
+     "heading": "Word processors and spreadsheets",
+     "body": "**Word processor (വേഡ് പ്രോസസർ)** – for typing, editing, formatting and printing documents such as letters and reports.\n\n- Examples: **MS Word**, **LibreOffice Writer**, Google Docs, WordPad; WordStar was an early one.\n- File types: **.docx** (Word), **.odt** (Writer), .txt (plain text), .pdf (for sharing).\n- Features: fonts and formatting, spell and grammar check, **find and replace**, tables, header and footer, page numbers, **mail merge** (one letter sent to many addresses), templates.\n\n| Shortcut | Action |\n|---|---|\n| Ctrl + C / X / V | Copy / Cut / Paste |\n| Ctrl + Z / Y | Undo / Redo |\n| Ctrl + B / I / U | **Bold** / *Italic* / Underline |\n| Ctrl + S / P | Save / Print |\n| Ctrl + A | Select all |\n| Ctrl + F | Find |\n\n**Spreadsheet (സ്പ്രെഡ്ഷീറ്റ്)** – for tables of numbers, calculations, charts and data analysis.\n\n- Examples: **MS Excel**, **LibreOffice Calc**, Google Sheets; **VisiCalc** (1979) was the first spreadsheet program and **Lotus 1-2-3** was popular later.\n- A file is a **workbook** made of **worksheets**. Columns are named by letters, rows by numbers. The box where a row and column meet is a **cell**, named by its **cell address**, such as **B3**.\n- A **formula** always starts with **=**, for example =A1+A2.\n- **Functions:** **SUM**, **AVERAGE**, **MAX**, **MIN**, **COUNT**, IF.\n- **Relative reference** (A1) changes when copied; **absolute reference** ($A$1) does not.\n- Charts: bar, column, **pie**, line.\n- File types: **.xlsx** (Excel), **.ods** (Calc), .csv.\n\n**Hook:** =SUM(A1:A5) adds cells A1 to A5; the colon means 'to'."
+    },
+    {
+     "heading": "Databases, presentations and image editors",
+     "body": "**Database packages (ഡാറ്റാബേസ്)** store large amounts of organised data and find it quickly. The software is a **DBMS (Database Management System)**.\n\n- Examples: **MS Access**, **LibreOffice Base**, **Oracle**, **MySQL**, PostgreSQL.\n- A **table** stores data in rows and columns. A **row** is a **record** (tuple); a **column** is a **field** (attribute).\n- A **primary key** is a field that **uniquely identifies** each record, such as a register number.\n- **Queries** retrieve data, written in **SQL (Structured Query Language)**. **Forms** are used to enter data; **reports** present it for printing.\n- Uses: railway reservation, bank accounts, PSC candidate records, library catalogues.\n\n**Presentation software (പ്രസന്റേഷൻ)** makes **slide shows** for classes and meetings.\n\n- Examples: **MS PowerPoint**, **LibreOffice Impress**, Google Slides.\n- A file is made of **slides**; each can hold text, images, charts, audio and video.\n- **Transitions** are effects between slides; **animations** are effects on objects within a slide.\n- Views: normal, **slide sorter**, notes, **slide show** (started with **F5**).\n- File types: **.pptx** (PowerPoint), **.odp** (Impress).\n\n**Image editors (ഇമേജ് എഡിറ്റർ)** create and change pictures.\n\n- **Raster (bitmap)** images are made of pixels; editors include **GIMP** (free and open source), **Adobe Photoshop** and MS Paint.\n- **Vector** images are made of lines and curves and can be enlarged without losing quality; editors include **Inkscape** and **CorelDRAW**.\n- Common tools: crop, resize, rotate, brightness and contrast, **layers**, filters, clone.\n- Image formats: **JPEG** (photos, compressed), **PNG** (transparency), **GIF** (simple animation), BMP, TIFF, SVG (vector).\n\n| Package | Microsoft Office | LibreOffice |\n|---|---|---|\n| Word processor | Word | Writer |\n| Spreadsheet | Excel | Calc |\n| Presentation | PowerPoint | Impress |\n| Database | Access | Base |"
+    },
+    {
+     "heading": "Basics of programming: types of instructions",
+     "body": "A **program (പ്രോഗ്രാം)** is a set of instructions written in order to solve a problem. Before writing a program, the steps are planned as an **algorithm** (step-by-step method) or drawn as a **flowchart**.\n\nThe syllabus asks for four types of instructions (the language does not matter):\n\n| Type | What it does | Example |\n|---|---|---|\n| **Input** | Takes data from an input device into the computer | Read two numbers A and B from the keyboard |\n| **Output** | Gives results to the user through an output device | Print or display the SUM |\n| **Store** | Saves a value or result in memory (a variable); also called **assignment** | SUM = A + B |\n| **Control transfer** | Changes the normal order in which instructions run | IF A > B THEN go to step 6; repeat steps 2–4 ten times |\n\nNormally instructions run one after another (**sequence**). **Control transfer** instructions break this order:\n\n- **Unconditional transfer** – always jumps to another instruction (GO TO).\n- **Conditional transfer (selection)** – jumps only if a condition is true (IF … THEN … ELSE).\n- **Loops (iteration)** – repeat a group of instructions (FOR, WHILE).\n\n**Flowchart symbols:**\n\n| Symbol | Meaning |\n|---|---|\n| **Oval** (terminal) | Start / Stop |\n| **Parallelogram** | **Input / Output** |\n| **Rectangle** | Process (calculation, store) |\n| **Diamond** | **Decision** (yes/no) |\n| Arrow | Flow of control |\n\n**Example – find the larger of two numbers:**\n\n1. Start.\n2. **Input** A, B.\n3. If A > B, go to step 6 (**control transfer**).\n4. **Store** BIG = B.\n5. Go to step 7.\n6. **Store** BIG = A.\n7. **Output** BIG.\n8. Stop.\n\nAn error in a program is a **bug**, and finding and fixing it is **debugging**."
+    },
+    {
+     "heading": "Quick facts for revision",
+     "body": "| Fact | Answer |\n|---|---|\n| Interface between user and computer | Operating system |\n| Translates the whole program at once | Compiler |\n| Translates line by line | Interpreter |\n| Converts assembly language | Assembler |\n| Linux developed by | Linus Torvalds (1991) |\n| Linux mascot | Tux the penguin |\n| Android developed by | Google (Linux kernel) |\n| Indian Linux by C-DAC | BOSS |\n| GNU and Free Software Foundation | Richard Stallman |\n| First spreadsheet | VisiCalc |\n| Formula in a spreadsheet starts with | = |\n| Intersection of a row and a column | Cell |\n| Field that uniquely identifies a record | Primary key |\n| Language used for database queries | SQL |\n| Key to start a slide show | F5 |\n| Free raster image editor | GIMP |\n| Mail merge is a feature of | Word processor |\n| Flowchart symbol for decision | Diamond |\n| Flowchart symbol for input/output | Parallelogram |\n\n**Common traps:**\n\n- A **browser** (Firefox, Chrome) is **application** software, not an operating system.\n- **Antivirus** and **disk defragmenter** are **utility** (system) software.\n- **Android** is an operating system; **Google Play** is an app store.\n- In a database, a **row = record** and a **column = field**. In a spreadsheet, rows are numbered and columns are lettered.\n- **.odt / .ods / .odp** are LibreOffice (OpenDocument) formats; **.docx / .xlsx / .pptx** are Microsoft formats.\n\n**Hook for instruction types – 'I-O-S-C':** **I**nput, **O**utput, **S**tore, **C**ontrol transfer – like a cashier who takes money (input), gives a bill (output), puts cash in the drawer (store) and calls the next customer only if the queue is not empty (control transfer)."
+    }
+   ],
+   "keyPoints": [
+    "Software is of two kinds: system software (OS, drivers, utilities, translators) and application software.",
+    "A compiler translates the whole program at once; an interpreter translates line by line; an assembler converts assembly language.",
+    "The operating system is the interface between the user and the computer; it manages processes, memory, files, devices and security.",
+    "Linux was created by Linus Torvalds in 1991; Android (Google) is based on the Linux kernel; BOSS is C-DAC's Indian Linux.",
+    "MS-DOS has a command line interface; Windows has a graphical user interface.",
+    "Word processors: MS Word, LibreOffice Writer; mail merge sends one letter to many addresses.",
+    "Spreadsheets: MS Excel, LibreOffice Calc; formulas start with '='; VisiCalc was the first spreadsheet.",
+    "Databases: MS Access, LibreOffice Base, Oracle, MySQL; a primary key uniquely identifies each record.",
+    "Presentations: MS PowerPoint, LibreOffice Impress; F5 starts the slide show.",
+    "GIMP is a free raster image editor; Inkscape is a free vector editor.",
+    "Program instruction types: Input, Output, Store and Control transfer.",
+    "Flowchart: oval for start/stop, parallelogram for input/output, rectangle for process, diamond for decision."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Operating system",
+     "url": "https://en.wikipedia.org/wiki/Operating_system"
+    },
+    {
+     "title": "Wikipedia – Application software",
+     "url": "https://en.wikipedia.org/wiki/Application_software"
+    },
+    {
+     "title": "Kerala PSC – LD Clerk syllabus (computer section)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/inline-files/23.%20L%20D%20Clerks.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ സിസ്റ്റം സോഫ്റ്റ്‌വെയർ ഏത്?\n\n*Which of the following is system software?*",
+     "options": [
+      "ഓപ്പറേറ്റിംഗ് സിസ്റ്റം (Operating system)",
+      "വേഡ് പ്രോസസർ (Word processor)",
+      "വെബ് ബ്രൗസർ (Web browser)",
+      "മീഡിയ പ്ലെയർ (Media player)"
+     ],
+     "answer": "A",
+     "explanation": "The operating system is the main system software (സിസ്റ്റം സോഫ്റ്റ്‌വെയർ) because it runs the computer itself. Word processors, browsers and media players are application software that help the user with a task."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു പ്രോഗ്രാമിനെ മുഴുവനായി ഒറ്റയടിക്ക് മെഷീൻ ഭാഷയിലേക്ക് മാറ്റുന്നത് ഏത്?\n\n*Which translator converts a whole program into machine language at once?*",
+     "options": [
+      "ഇന്റർപ്രെട്ടർ (Interpreter)",
+      "കംപൈലർ (Compiler)",
+      "അസംബ്ലർ (Assembler)",
+      "ലോഡർ (Loader)"
+     ],
+     "answer": "B",
+     "explanation": "A compiler (കംപൈലർ) translates the entire high-level program in one go before it runs. An interpreter translates and executes line by line, and an assembler converts assembly language."
+    },
+    {
+     "type": "mcq",
+     "q": "ലിനക്സ് ഓപ്പറേറ്റിംഗ് സിസ്റ്റം വികസിപ്പിച്ചത് ആര്?\n\n*Who developed the Linux operating system?*",
+     "options": [
+      "റിച്ചാർഡ് സ്റ്റാൾമാൻ (Richard Stallman)",
+      "ബിൽ ഗേറ്റ്സ് (Bill Gates)",
+      "ഡെന്നിസ് റിച്ചി (Dennis Ritchie)",
+      "ലിനസ് ടോർവാൾഡ്സ് (Linus Torvalds)"
+     ],
+     "answer": "D",
+     "explanation": "Linus Torvalds, a Finnish student, released the Linux kernel in 1991. Richard Stallman founded the GNU Project and Free Software Foundation, and Dennis Ritchie co-created Unix and the C language."
+    },
+    {
+     "type": "mcq",
+     "q": "ആൻഡ്രോയിഡ് ഓപ്പറേറ്റിംഗ് സിസ്റ്റം ഏത് കേർണലിനെ അടിസ്ഥാനമാക്കിയുള്ളതാണ്?\n\n*The Android operating system is based on which kernel?*",
+     "options": [
+      "വിൻഡോസ് (Windows)",
+      "MS-DOS",
+      "മാക് (Mac)",
+      "ലിനക്സ് (Linux)"
+     ],
+     "answer": "D",
+     "explanation": "Android, developed by Google, is built on the Linux kernel. That is why Android is counted among Linux-based operating systems, like Ubuntu."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ C-DAC വികസിപ്പിച്ച ലിനക്സ് അധിഷ്ഠിത ഓപ്പറേറ്റിംഗ് സിസ്റ്റം?\n\n*Which Linux-based operating system was developed in India by C-DAC?*",
+     "options": [
+      "BOSS",
+      "ഉബുണ്ടു (Ubuntu)",
+      "ഫെഡോറ (Fedora)",
+      "ഡെബിയൻ (Debian)"
+     ],
+     "answer": "A",
+     "explanation": "BOSS stands for Bharat Operating System Solutions, an Indian Linux distribution developed by C-DAC. Ubuntu, Fedora and Debian are Linux distributions developed abroad."
+    },
+    {
+     "type": "mcq",
+     "q": "സ്പ്രെഡ്ഷീറ്റിൽ ഒരു വരിയും നിരയും കൂടിച്ചേരുന്ന ഭാഗം അറിയപ്പെടുന്നത്?\n\n*In a spreadsheet, the intersection of a row and a column is called a:*",
+     "options": [
+      "റെക്കോർഡ് (Record)",
+      "ഫീൽഡ് (Field)",
+      "സെൽ (Cell)",
+      "സ്ലൈഡ് (Slide)"
+     ],
+     "answer": "C",
+     "explanation": "The box where a row and a column meet is a cell (സെൽ), named by an address such as B3. Record and field are database terms, and a slide belongs to presentation software."
+    },
+    {
+     "type": "mcq",
+     "q": "സ്പ്രെഡ്ഷീറ്റിൽ ഫോർമുല ആരംഭിക്കുന്നത് ഏത് ചിഹ്നം ഉപയോഗിച്ചാണ്?\n\n*With which symbol does a formula begin in a spreadsheet?*",
+     "options": [
+      "# (ഹാഷ് / hash)",
+      "= (സമചിഹ്നം / equals sign)",
+      "@ (അറ്റ് / at sign)",
+      "$ (ഡോളർ / dollar)"
+     ],
+     "answer": "B",
+     "explanation": "Every spreadsheet formula starts with the equals sign, as in =SUM(A1:A5). The dollar sign is used inside a formula to make an absolute reference such as $A$1."
+    },
+    {
+     "type": "mcq",
+     "q": "ഡാറ്റാബേസിൽ ഓരോ റെക്കോർഡിനെയും അദ്വിതീയമായി തിരിച്ചറിയുന്ന ഫീൽഡ്?\n\n*In a database, which field uniquely identifies each record?*",
+     "options": [
+      "പ്രൈമറി കീ (Primary key)",
+      "ക്വറി (Query)",
+      "ഫോം (Form)",
+      "റിപ്പോർട്ട് (Report)"
+     ],
+     "answer": "A",
+     "explanation": "A primary key (പ്രൈമറി കീ) has a unique value for every record, like a register number. Queries find data, forms enter data and reports print it."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ സ്വതന്ത്ര സോഫ്റ്റ്‌വെയറായ ഇമേജ് എഡിറ്റർ ഏത്?\n\n*Which of the following is a free and open source image editor?*",
+     "options": [
+      "അഡോബി ഫോട്ടോഷോപ്പ് (Adobe Photoshop)",
+      "MS എക്സൽ (MS Excel)",
+      "GIMP",
+      "കോറൽഡ്രോ (CorelDRAW)"
+     ],
+     "answer": "C",
+     "explanation": "GIMP (GNU Image Manipulation Program) is a free and open source raster image editor. Photoshop and CorelDRAW are proprietary, and Excel is a spreadsheet."
+    },
+    {
+     "type": "mcq",
+     "q": "പവർപോയിന്റിൽ സ്ലൈഡ് ഷോ ആരംഭിക്കാനുള്ള കീ?\n\n*Which key starts a slide show in PowerPoint?*",
+     "options": [
+      "F1",
+      "F7",
+      "F12",
+      "F5"
+     ],
+     "answer": "D",
+     "explanation": "F5 starts the slide show from the first slide in PowerPoint and Impress. F1 opens Help, F7 runs spell check and F12 opens Save As in Office programs."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു പ്രോഗ്രാമിലെ നിർദ്ദേശങ്ങൾ പ്രവർത്തിക്കുന്ന സാധാരണ ക്രമം മാറ്റുന്ന നിർദ്ദേശങ്ങൾ ഏത് വിഭാഗത്തിൽ പെടുന്നു?\n\n*Instructions that change the normal order in which a program's instructions run belong to which type?*",
+     "options": [
+      "ഇൻപുട്ട് (Input)",
+      "കൺട്രോൾ ട്രാൻസ്ഫർ (Control transfer)",
+      "ഔട്ട്പുട്ട് (Output)",
+      "സ്റ്റോർ (Store)"
+     ],
+     "answer": "B",
+     "explanation": "Control transfer instructions, such as IF … THEN jumps and loops, change the sequence of execution. Input reads data, output shows results and store saves values in memory."
+    },
+    {
+     "type": "mcq",
+     "q": "ഫ്ലോചാർട്ടിൽ തീരുമാനം (decision) സൂചിപ്പിക്കുന്ന ചിഹ്നം?\n\n*Which flowchart symbol represents a decision?*",
+     "options": [
+      "ഓവൽ (Oval)",
+      "സമാന്തരികം (Parallelogram)",
+      "ചതുരം (Rectangle)",
+      "ഡയമണ്ട് (Diamond)"
+     ],
+     "answer": "D",
+     "explanation": "A diamond shows a decision with yes/no branches, where control transfer happens. The oval marks start and stop, the parallelogram shows input or output, and the rectangle shows a process."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ചേരുംപടി ചേർക്കുക :\n(i) ഓപ്പറേറ്റിംഗ് സിസ്റ്റം — (1) ഫയർഫോക്സ്\n(ii) ബ്രൗസർ — (2) പ്ലോട്ടർ\n(iii) ഇൻപുട്ട് ഡിവൈസ് — (3) ആൻഡ്രോയിഡ്\n(iv) ഔട്ട്പുട്ട് ഡിവൈസ് — (4) ജോയ് സ്റ്റിക്ക്\n\n*Match the following: (i) Operating system – (1) Firefox; (ii) Browser – (2) Plotter; (iii) Input device – (3) Android; (iv) Output device – (4) Joystick*",
+     "options": [
+      "(i)-(1), (ii)-(2), (iii)-(3), (iv)-(4)",
+      "(i)-(4), (ii)-(3), (iii)-(2), (iv)-(1)",
+      "(i)-(3), (ii)-(4), (iii)-(2), (iv)-(1)",
+      "(i)-(3), (ii)-(1), (iii)-(4), (iv)-(2)"
+     ],
+     "answer": "D",
+     "explanation": "Android is an operating system (ഓപ്പറേറ്റിംഗ് സിസ്റ്റം), Firefox is a web browser, a joystick is an input device and a plotter is an output device. So the match is (i)-(3), (ii)-(1), (iii)-(4), (iv)-(2).",
+     "year": 2024,
+     "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
+     "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cmp-networks",
+   "title": "Computer Networks: LAN, MAN, WAN, Media and Network Devices",
+   "summary": "This topic covers what a computer network is, the types of networks (PAN, LAN, MAN, WAN) with their features and uses, transmission media, and network devices such as hub, switch, router, bridge, gateway, repeater and modem. PSC asks which device does what, which network covers what area, and basic terms like topology, IP and MAC address.",
+   "syllabusPoints": [
+    "Computer Networks – Types of networks – LAN, WAN, MAN (Features and application area)",
+    "Network Devices – Media, Switch, Hub, Router, Bridge, Gateway (Uses of each)"
+   ],
+   "sections": [
+    {
+     "heading": "What is a computer network?",
+     "body": "A **computer network (കമ്പ്യൂട്ടർ ശൃംഖല / നെറ്റ്‌വർക്ക്)** is two or more computers and devices connected together to **share data, resources and communication**. Each connected device is called a **node**.\n\n**Why networks?**\n\n- **Resource sharing** – many computers can use one printer, scanner or internet connection.\n- **Data sharing** – files and databases can be used by all, such as a bank's central accounts.\n- **Communication** – e-mail, chat, video calls.\n- **Centralised backup and security**, and lower cost.\n\n**Basic terms:**\n\n| Term | Meaning |\n|---|---|\n| **Server** | A powerful computer that provides services (files, web pages, mail) to others |\n| **Client** | A computer that uses the services of a server |\n| **Peer-to-peer** | All computers are equal and share directly, without a central server |\n| **Protocol** | A set of rules for communication, such as **TCP/IP**, HTTP, FTP, SMTP |\n| **Bandwidth** | The amount of data that can be sent per second, measured in **bits per second (bps)**, Mbps, Gbps |\n| **NIC (Network Interface Card)** | Hardware that connects a computer to a network; it has a unique **MAC address** |\n| **MAC address** | A **48-bit** physical address burnt into the NIC |\n| **IP address** | A logical address of a device on a network; **IPv4 is 32-bit** (e.g. 192.168.1.1), **IPv6 is 128-bit** |\n\nThe **OSI model** describes networking in **7 layers**: Physical, Data Link, Network, Transport, Session, Presentation, Application. Hook: **'Please Do Not Throw Sausage Pizza Away'**. The internet itself runs on the simpler **TCP/IP** model, whose creators **Vint Cerf and Bob Kahn** are called the fathers of the internet."
+    },
+    {
+     "heading": "Types of networks by area",
+     "body": "Networks are classified by the area they cover.\n\n| Type | Full form | Area covered | Features | Examples / application area |\n|---|---|---|---|---|\n| **PAN** | Personal Area Network | Around a person, about **10 metres** | Very small, often wireless | **Bluetooth** headset, phone-to-laptop link |\n| **LAN** | **Local Area Network** | A room, building or campus (up to about 1 km) | **High speed**, low error rate, privately owned, cheap to set up; usually uses **Ethernet** cables or **Wi-Fi** | Computer lab of a school, office, Akshaya centre, hospital |\n| **MAN** | **Metropolitan Area Network** | A **city** or town (up to about 50 km) | Connects several LANs in a city; often owned by a company or government | **Cable TV network**, city-wide Wi-Fi, a bank's branches in one city |\n| **WAN** | **Wide Area Network** | A **country, continent or the whole world** | Lower speed than LAN, costly, uses telephone lines, optical fibre, microwave and **satellites**; usually public or leased | **The Internet (the largest WAN)**, railway reservation network, ATM networks, KSWAN |\n\n**Order by size:** PAN < LAN < MAN < WAN.\n\n**Other terms:**\n\n- **WLAN** – a wireless LAN using **Wi-Fi** (IEEE 802.11 standard).\n- **CAN** – Campus Area Network, joining LANs of one university campus.\n- **Intranet** – a private network inside an organisation that uses internet technology; **extranet** – an intranet partly opened to outside partners.\n- **VPN (Virtual Private Network)** – a secure, encrypted connection over a public network.\n\n**Kerala:** the **Kerala State Wide Area Network (KSWAN)** links government offices across the state, and **KFON** (Kerala Fibre Optic Network) is building an optical fibre network to give internet to homes and offices."
+    },
+    {
+     "heading": "Transmission media",
+     "body": "**Transmission media (സംപ്രേഷണ മാധ്യമം)** carry data from one device to another. They are either **wired (guided)** or **wireless (unguided)**.\n\n**Wired media:**\n\n| Medium | Feature | Use |\n|---|---|---|\n| **Twisted pair cable** | Two insulated copper wires twisted together to reduce interference; cheapest; **RJ-45** connector for Ethernet, RJ-11 for telephones | LANs, telephone lines |\n| **Coaxial cable** | A central copper wire with insulation and a metal shield; better protection from noise | **Cable TV**, older LANs |\n| **Optical fibre cable** | Carries data as **light pulses** through thin glass or plastic fibres, using **total internal reflection** | **Fastest**, highest bandwidth, no electromagnetic interference, long distances; internet backbones, undersea cables, KFON |\n\n**Wireless media:**\n\n| Medium | Feature | Use |\n|---|---|---|\n| **Radio waves** | Travel in all directions, pass through walls | Wi-Fi, FM radio, mobile phones |\n| **Microwaves** | **Line of sight**; need towers in view of each other | Mobile towers, long-distance links |\n| **Infrared** | Very short range, cannot pass through walls | **TV remote**, older phone-to-phone transfer |\n| **Satellite** | Uses communication satellites in space as relays | TV broadcasting, GPS, remote-area internet |\n| **Bluetooth** | Short-range radio (about 10 m) | Headsets, file sharing |\n\n**Bluetooth** was developed by **Ericsson** and named after a Danish king, Harald Bluetooth. **Wi-Fi** follows the **IEEE 802.11** standards; wired **Ethernet** follows **IEEE 802.3** and was invented by **Robert Metcalfe**.\n\n**Hook:** Fibre is fastest because **light** is fastest; infrared is for the **remote** on your sofa."
+    },
+    {
+     "heading": "Network devices",
+     "body": "**Network devices (നെറ്റ്‌വർക്ക് ഉപകരണങ്ങൾ)** connect computers and networks and move data between them.\n\n| Device | What it does | Remember |\n|---|---|---|\n| **Hub** | Connects computers in a LAN; **sends incoming data to all** connected computers (broadcast) | 'Dumb' device; works at the **physical layer** |\n| **Switch** | Connects computers in a LAN but **sends data only to the destination** computer, using its **MAC address** | 'Intelligent hub'; works at the **data link layer**; reduces traffic |\n| **Repeater** | **Regenerates and amplifies** a weak signal so it can travel farther | Extends cable length |\n| **Bridge** | Connects **two LAN segments** of the **same type**; filters traffic using MAC addresses | Divides a large LAN into parts |\n| **Router** | Connects **different networks** (for example a LAN to the internet) and chooses the **best path** for data packets using **IP addresses** | Works at the **network layer**; your home Wi-Fi router |\n| **Gateway** | Connects networks that use **different protocols**; acts as a **protocol converter** | Can work at all layers; the 'entry gate' of a network |\n| **Modem** | **Mo**dulator–**dem**odulator: converts **digital** signals to **analog** for telephone lines, and back | Used for dial-up and DSL internet |\n| **Access point** | Lets wireless devices join a wired network | Wi-Fi hotspots |\n\n**Hub vs switch** – a favourite PSC question:\n\n- A **hub** copies every message to every computer, which wastes bandwidth and is less secure.\n- A **switch** learns which computer is on which port and sends the message only to the intended computer.\n\n**Router vs gateway:** a router joins networks that speak the **same** protocol; a gateway joins networks that speak **different** protocols.\n\n**Hook:** **H**ub **H**ollers to all; **S**witch **S**elects; **R**outer finds the **R**oute; **G**ateway **G**ives translation; **M**odem **M**odulates."
+    },
+    {
+     "heading": "Network topologies",
+     "body": "**Topology (ടോപ്പോളജി)** is the physical or logical layout in which the devices of a network are connected.\n\n| Topology | Layout | Advantages | Disadvantages |\n|---|---|---|---|\n| **Bus** | All devices on one main cable (backbone) with terminators at both ends | Simple, less cable, cheap | If the main cable fails, the whole network fails; slow with heavy traffic |\n| **Star** | Every device connects to a **central hub or switch** | Easy to add devices; one cable failing affects only one device; most common in LANs | If the central hub fails, the network fails |\n| **Ring** | Each device connects to two neighbours, forming a circle; data travels in one direction (token passing) | Orderly, no collisions | One break can stop the network |\n| **Mesh** | Every device connects to **every other** device | Most reliable; many paths for data | Very costly; lots of cable |\n| **Tree** | Star networks joined to a bus backbone (hierarchy) | Easy to expand | Depends on the backbone |\n| **Hybrid** | A mix of two or more topologies | Flexible | Complex |\n\nIn a full mesh with *n* devices, the number of links is **n(n − 1) / 2**. For example, 5 computers need 10 links.\n\n**Data transmission modes:**\n\n| Mode | Direction | Example |\n|---|---|---|\n| **Simplex** | One way only | Keyboard to computer, radio broadcast, TV |\n| **Half duplex** | Both ways, but **one at a time** | Walkie-talkie |\n| **Full duplex** | Both ways **at the same time** | Telephone, mobile phone |\n\n**Hooks:**\n\n- **Star** = a teacher (hub) with students around; if the teacher leaves, class stops.\n- **Mesh** = everyone knows everyone; safest but most expensive.\n- **Walkie-talkie** = half duplex – say 'over' before the other speaks."
+    }
+   ],
+   "keyPoints": [
+    "A network connects computers to share data, resources and communication; each device is a node.",
+    "PAN about 10 m (Bluetooth); LAN covers a building or campus; MAN covers a city; WAN covers a country or the world.",
+    "LAN is high speed and privately owned; cable TV is an example of a MAN; the Internet is the largest WAN.",
+    "Optical fibre carries data as light using total internal reflection and is the fastest medium.",
+    "Twisted pair uses RJ-45 connectors for Ethernet; coaxial cable is used for cable TV.",
+    "Infrared is used in TV remotes; microwaves need line of sight.",
+    "A hub sends data to all computers; a switch sends data only to the destination using MAC addresses.",
+    "A router connects different networks and finds the best path using IP addresses.",
+    "A gateway connects networks with different protocols; a bridge joins two LAN segments of the same type.",
+    "A repeater regenerates weak signals; a modem converts digital to analog and back.",
+    "IPv4 addresses are 32-bit, IPv6 are 128-bit; a MAC address is 48-bit.",
+    "Star topology uses a central hub or switch; mesh is the most reliable; simplex, half duplex and full duplex are the transmission modes."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Computer network",
+     "url": "https://en.wikipedia.org/wiki/Computer_network"
+    },
+    {
+     "title": "Wikipedia – Networking hardware",
+     "url": "https://en.wikipedia.org/wiki/Networking_hardware"
+    },
+    {
+     "title": "Wikipedia – Network topology",
+     "url": "https://en.wikipedia.org/wiki/Network_topology"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഒരു കെട്ടിടത്തിലോ ക്യാമ്പസിലോ ഉള്ള കമ്പ്യൂട്ടറുകളെ ബന്ധിപ്പിക്കുന്ന നെറ്റ്‌വർക്ക്?\n\n*Which network connects computers within a building or campus?*",
+     "options": [
+      "MAN",
+      "WAN",
+      "LAN",
+      "PAN"
+     ],
+     "answer": "C",
+     "explanation": "A Local Area Network (LAN) covers a room, building or campus and is fast and privately owned. A MAN covers a city and a WAN a country or the world."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ഏറ്റവും വലിയ WAN ഏത്?\n\n*Which is the largest WAN in the world?*",
+     "options": [
+      "ഇൻട്രാനെറ്റ് (Intranet)",
+      "ഇന്റർനെറ്റ് (Internet)",
+      "എതർനെറ്റ് (Ethernet)",
+      "KSWAN"
+     ],
+     "answer": "B",
+     "explanation": "The Internet (ഇന്റർനെറ്റ്) is a network of networks spread across the globe, the largest Wide Area Network. An intranet is a private network inside one organisation, and KSWAN covers only Kerala."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു നഗരത്തിലെ കേബിൾ ടിവി നെറ്റ്‌വർക്ക് ഏത് തരം നെറ്റ്‌വർക്കിന് ഉദാഹരണമാണ്?\n\n*A city's cable TV network is an example of which type of network?*",
+     "options": [
+      "MAN",
+      "LAN",
+      "PAN",
+      "WAN"
+     ],
+     "answer": "A",
+     "explanation": "A Metropolitan Area Network (MAN) covers a city or town, so a city-wide cable TV network is the standard example. Hook: Metropolitan = city."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രകാശ തരംഗങ്ങളായി ഡാറ്റ കൈമാറുന്ന സംപ്രേഷണ മാധ്യമം?\n\n*Which transmission medium carries data as light pulses?*",
+     "options": [
+      "കോക്സിയൽ കേബിൾ (Coaxial cable)",
+      "ട്വിസ്റ്റഡ് പെയർ കേബിൾ (Twisted pair cable)",
+      "ഒപ്റ്റിക്കൽ ഫൈബർ (Optical fibre)",
+      "റേഡിയോ തരംഗങ്ങൾ (Radio waves)"
+     ],
+     "answer": "C",
+     "explanation": "Optical fibre (ഒപ്റ്റിക്കൽ ഫൈബർ) sends data as light through glass fibres by total internal reflection. It is the fastest medium and is not affected by electromagnetic interference."
+    },
+    {
+     "type": "mcq",
+     "q": "ടിവി റിമോട്ട് കൺട്രോളിൽ ഉപയോഗിക്കുന്ന തരംഗങ്ങൾ?\n\n*Which waves are used in a TV remote control?*",
+     "options": [
+      "മൈക്രോവേവ് (Microwave)",
+      "അൾട്രാവയലറ്റ് (Ultraviolet)",
+      "റേഡിയോ തരംഗങ്ങൾ (Radio waves)",
+      "ഇൻഫ്രാറെഡ് (Infrared)"
+     ],
+     "answer": "D",
+     "explanation": "TV remotes use infrared (ഇൻഫ്രാറെഡ്) light, which works over short distances and cannot pass through walls. That is why you must point the remote at the TV."
+    },
+    {
+     "type": "mcq",
+     "q": "ലഭിക്കുന്ന ഡാറ്റ ബന്ധിപ്പിച്ച എല്ലാ കമ്പ്യൂട്ടറുകളിലേക്കും അയയ്ക്കുന്ന നെറ്റ്‌വർക്ക് ഉപകരണം?\n\n*Which network device sends incoming data to all connected computers?*",
+     "options": [
+      "സ്വിച്ച് (Switch)",
+      "ഹബ് (Hub)",
+      "റൂട്ടർ (Router)",
+      "ഗേറ്റ്‌വേ (Gateway)"
+     ],
+     "answer": "B",
+     "explanation": "A hub (ഹബ്) broadcasts every message to all its ports. A switch sends data only to the destination computer using its MAC address, so it is called an intelligent hub."
+    },
+    {
+     "type": "mcq",
+     "q": "വ്യത്യസ്ത നെറ്റ്‌വർക്കുകളെ ബന്ധിപ്പിക്കുകയും ഡാറ്റയ്ക്ക് ഏറ്റവും നല്ല പാത കണ്ടെത്തുകയും ചെയ്യുന്ന ഉപകരണം?\n\n*Which device connects different networks and finds the best path for data?*",
+     "options": [
+      "ഹബ് (Hub)",
+      "റിപ്പീറ്റർ (Repeater)",
+      "മോഡം (Modem)",
+      "റൂട്ടർ (Router)"
+     ],
+     "answer": "D",
+     "explanation": "A router (റൂട്ടർ) joins different networks, such as a home LAN and the internet, and chooses the best route for each data packet using IP addresses. Hook: Router finds the Route."
+    },
+    {
+     "type": "mcq",
+     "q": "വ്യത്യസ്ത പ്രോട്ടോക്കോളുകൾ ഉപയോഗിക്കുന്ന നെറ്റ്‌വർക്കുകളെ ബന്ധിപ്പിക്കുന്ന ഉപകരണം?\n\n*Which device connects networks that use different protocols?*",
+     "options": [
+      "ബ്രിഡ്ജ് (Bridge)",
+      "സ്വിച്ച് (Switch)",
+      "ഗേറ്റ്‌വേ (Gateway)",
+      "ഹബ് (Hub)"
+     ],
+     "answer": "C",
+     "explanation": "A gateway (ഗേറ്റ്‌വേ) acts as a protocol converter between networks that follow different rules. A bridge joins two LAN segments of the same type."
+    },
+    {
+     "type": "mcq",
+     "q": "ഡിജിറ്റൽ സിഗ്നലുകളെ അനലോഗ് സിഗ്നലുകളാക്കിയും തിരിച്ചും മാറ്റുന്ന ഉപകരണം?\n\n*Which device converts digital signals to analog signals and back?*",
+     "options": [
+      "മോഡം (Modem)",
+      "റൂട്ടർ (Router)",
+      "റിപ്പീറ്റർ (Repeater)",
+      "ബ്രിഡ്ജ് (Bridge)"
+     ],
+     "answer": "A",
+     "explanation": "A modem (മോഡം) is a modulator-demodulator: it modulates digital data into analog signals for telephone lines and demodulates them back. A repeater only boosts the signal."
+    },
+    {
+     "type": "mcq",
+     "q": "ദുർബലമായ സിഗ്നലിനെ പുനർജനിപ്പിച്ച് കൂടുതൽ ദൂരത്തേക്ക് എത്തിക്കുന്ന ഉപകരണം?\n\n*Which device regenerates a weak signal so it can travel farther?*",
+     "options": [
+      "ഗേറ്റ്‌വേ (Gateway)",
+      "റിപ്പീറ്റർ (Repeater)",
+      "ഹബ് (Hub)",
+      "മോഡം (Modem)"
+     ],
+     "answer": "B",
+     "explanation": "A repeater (റിപ്പീറ്റർ) receives a weakened signal, regenerates it and sends it on, extending the length a cable can cover."
+    },
+    {
+     "type": "mcq",
+     "q": "ഓരോ ഉപകരണവും ഒരു കേന്ദ്ര ഹബ്ബിലേക്കോ സ്വിച്ചിലേക്കോ ബന്ധിപ്പിക്കുന്ന ടോപ്പോളജി?\n\n*In which topology is every device connected to a central hub or switch?*",
+     "options": [
+      "ബസ് (Bus)",
+      "സ്റ്റാർ (Star)",
+      "റിംഗ് (Ring)",
+      "മെഷ് (Mesh)"
+     ],
+     "answer": "B",
+     "explanation": "In a star topology (സ്റ്റാർ ടോപ്പോളജി), all devices connect to a central hub or switch. One cable failing affects only one device, but if the hub fails the whole network stops."
+    },
+    {
+     "type": "mcq",
+     "q": "വാക്കി-ടോക്കി ഏത് ഡാറ്റ ട്രാൻസ്മിഷൻ മോഡിന് ഉദാഹരണമാണ്?\n\n*A walkie-talkie is an example of which data transmission mode?*",
+     "options": [
+      "സിംപ്ലക്സ് (Simplex)",
+      "ഫുൾ ഡ്യൂപ്ലക്സ് (Full duplex)",
+      "ഹാഫ് ഡ്യൂപ്ലക്സ് (Half duplex)",
+      "മൾട്ടിപ്ലക്സ് (Multiplex)"
+     ],
+     "answer": "C",
+     "explanation": "In half duplex, data flows both ways but only one way at a time, as with a walkie-talkie. A telephone is full duplex (both at once) and a TV broadcast is simplex (one way)."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക :\n(i) ഒരു നെറ്റ്‌വർക്കിലുള്ള കമ്പ്യൂട്ടറുകൾ തമ്മിൽ വിവരങ്ങൾ കൈമാറാൻ ഹബ്ബും സ്വിച്ചും ഉപയോഗിക്കുന്നു\n(ii) ഹബ്ബിലേക്കു വരുന്ന വിവരങ്ങൾ നെറ്റ്‌വർക്കിലുള്ള എല്ലാ കമ്പ്യൂട്ടറുകളിലേക്കും കൈമാറുന്നു\n(iii) ഏതു കമ്പ്യൂട്ടറിലേക്കാണോ വിവരങ്ങൾ മാറേണ്ടത് അതിലേക്കു മാത്രമേ സ്വിച്ച് നിർദ്ദേശം അയയ്ക്കുകയുള്ളൂ\n\n*Consider the statements: (i) Hubs and switches are used to exchange data between computers in a network. (ii) Data coming to a hub is passed to all computers in the network. (iii) A switch sends the data only to the computer it is meant for.*",
+     "options": [
+      "ഒന്നും ശരിയല്ല (None is correct)",
+      "എല്ലാം ശരിയാണ് (All are correct)",
+      "(i), (ii) ശരി ((i) and (ii) are correct)",
+      "(ii), (iii) ശരി ((ii) and (iii) are correct)"
+     ],
+     "answer": "B",
+     "explanation": "All three statements are true. Both a hub (ഹബ്) and a switch (സ്വിച്ച്) connect computers in a LAN; a hub broadcasts incoming data to every computer, while a switch uses MAC addresses to send it only to the destination.",
+     "year": 2024,
+     "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
+     "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cmp-internet",
+   "title": "Internet, WWW, E-mail, Search Engines, Social Media, HTML and E-governance",
+   "summary": "This topic covers the history and basic terms of the internet, the World Wide Web and browsers, e-mail, search engines, social media, the basics of HTML, and e-governance projects of India and Kerala. PSC asks about founders and years, full forms, HTML tags, and Kerala firsts such as Akshaya, FRIENDS and Technopark.",
+   "syllabusPoints": [
+    "Internet – Services – WWW, E-mail, Search engines (Examples and purposes)",
+    "Social Media (Examples and features)",
+    "Web Designing – Browser, HTML (Basics only)",
+    "E-governance"
+   ],
+   "sections": [
+    {
+     "heading": "The internet: history and basic terms",
+     "body": "The **internet (ഇന്റർനെറ്റ്)** is a worldwide **network of networks** that uses the **TCP/IP** protocol. It began as **ARPANET** in **1969**, a project of the **US Department of Defense**. **Vint Cerf and Bob Kahn**, who designed TCP/IP, are called the **fathers of the internet**.\n\n**In India:** public internet service was started by **VSNL** on **15 August 1995**. In Kerala, **KFON (Kerala Fibre Optic Network)**, inaugurated on **5 June 2023**, aims to bring internet to every home, with free connections for poor families. Kerala has treated internet access as a **basic right**.\n\n| Term | Meaning |\n|---|---|\n| **ISP** | Internet Service Provider, such as BSNL, Jio, Airtel, KFON |\n| **IP address** | Numerical address of a device on the internet |\n| **DNS (Domain Name System)** | Converts a domain name (keralapsc.gov.in) into an IP address – the 'phone book' of the internet |\n| **Domain name** | Readable website name; endings include .com (commercial), .org, **.gov** (government), **.edu**, **.in** (India), .net |\n| **HTTP / HTTPS** | Protocol for web pages; **HTTPS** is the secure, encrypted version (padlock in the address bar) |\n| **FTP** | File Transfer Protocol, for moving files |\n| **Download / upload** | Receive from / send to the internet |\n| **Bandwidth** | Speed of a connection in bits per second |\n| **Wi-Fi hotspot** | A place offering wireless internet access |\n| **Cloud computing** | Using storage and software on remote servers through the internet |\n| **IoT (Internet of Things)** | Everyday devices connected to the internet |\n\n**Ways to connect:** dial-up (old, through telephone lines and a modem), broadband (DSL, cable, **fibre**), mobile data (**4G, 5G**), and satellite internet."
+    },
+    {
+     "heading": "World Wide Web and browsers",
+     "body": "The **World Wide Web (WWW) (വേൾഡ് വൈഡ് വെബ്)** is a collection of linked documents (**web pages**) on the internet. It is **not the same as the internet**: the internet is the network, and the web is one service that runs on it, like e-mail.\n\n- Invented by **Tim Berners-Lee** at **CERN** (Switzerland) in **1989**; the first website went online in **1991**.\n- Berners-Lee also created **HTML**, **HTTP** and **URLs**, and founded the **World Wide Web Consortium (W3C)** in **1994**, which sets web standards.\n\n| Term | Meaning |\n|---|---|\n| **Web page** | A single document on the web, written in HTML |\n| **Website** | A collection of related web pages under one domain |\n| **Home page** | The first or main page of a website |\n| **Hyperlink** | Clickable text or image that takes you to another page |\n| **URL (Uniform Resource Locator)** | The full address of a web page, e.g. https://keralapsc.gov.in/notifications |\n| **Web server** | A computer that stores websites and sends pages to users |\n| **Cookies** | Small files a website stores in your browser to remember you |\n\n**Parts of a URL:** `https://` (protocol) + `www.kerala.gov.in` (domain name) + `/notifications` (path).\n\n**Web browser (ബ്രൗസർ)** – application software used to view web pages.\n\n| Browser | Developer |\n|---|---|\n| **Mosaic** (1993) | NCSA – first popular graphical browser |\n| Netscape Navigator | Netscape |\n| **Google Chrome** | Google |\n| **Mozilla Firefox** | Mozilla Foundation (free and open source) |\n| **Microsoft Edge** (earlier **Internet Explorer**) | Microsoft |\n| **Safari** | Apple |\n| Opera | Opera Software |\n\nThe very first browser, written by Berners-Lee, was called **WorldWideWeb** (later Nexus). Browser features include tabs, bookmarks, history, and private (incognito) mode."
+    },
+    {
+     "heading": "E-mail",
+     "body": "**E-mail (ഇ-മെയിൽ)** – electronic mail – sends messages and files over the internet.\n\n- **Ray Tomlinson** sent the first e-mail on ARPANET in **1971** and chose the **@** symbol to separate the user name from the computer (domain) name.\n- **Hotmail** (1996), one of the first free web-mail services, was founded by **Sabeer Bhatia**, an Indian, with Jack Smith. **Gmail** was launched by Google in **2004**.\n\n**Parts of an e-mail address** – `username@domain`, for example `ldc2026@gmail.com`: 'ldc2026' is the user name and 'gmail.com' is the domain.\n\n**Fields of an e-mail:**\n\n| Field | Use |\n|---|---|\n| **To** | Main recipient(s) |\n| **Cc** (Carbon copy) | Others who get a copy; **all recipients can see** these addresses |\n| **Bcc** (Blind carbon copy) | Others who get a copy **without other recipients seeing** their addresses |\n| **Subject** | Short title of the message |\n| **Attachment** | A file sent with the mail (paper-clip icon) |\n\n**Folders and actions:** Inbox (received mail), Outbox (waiting to be sent), Sent, **Drafts** (saved but not sent), **Spam / Junk** (unwanted bulk mail), Trash; **Reply**, **Reply all**, **Forward**.\n\n**E-mail protocols:**\n\n| Protocol | Job |\n|---|---|\n| **SMTP** (Simple Mail Transfer Protocol) | **Sending** mail |\n| **POP3** (Post Office Protocol) | Downloading mail to one device |\n| **IMAP** (Internet Message Access Protocol) | Reading mail kept on the server, synced across devices |\n\n**Spam** is unwanted bulk e-mail. **Phishing** mails pretend to be from a bank or office to steal passwords – never share OTPs or passwords by mail.\n\n**Hook:** **S**MTP **S**ends; POP and IMAP **receive**. **Bcc = Blind**, so others are blind to those addresses."
+    },
+    {
+     "heading": "Search engines and social media",
+     "body": "A **search engine (സെർച്ച് എഞ്ചിൻ)** finds information on the web when you type **keywords**. It uses programs called **crawlers or spiders** to read web pages and builds an **index**.\n\n| Search engine | Facts |\n|---|---|\n| **Archie** (1990) | **First search engine**, made by Alan Emtage |\n| **Google** (1998) | **Larry Page and Sergey Brin**; most used; CEO **Sundar Pichai**; 'googol' means 10^100 |\n| **Yahoo!** (1994) | Jerry Yang and David Filo |\n| **Bing** (2009) | Microsoft |\n| **DuckDuckGo** | Does not track users (privacy) |\n| **Baidu** | China's main search engine |\n| **Yandex** | Russia's main search engine |\n\n**Social media (സാമൂഹിക മാധ്യമങ്ങൾ)** are websites and apps where users create and share content and connect with others. Features: user profiles, posts, likes, comments, sharing, hashtags (#), followers, live video.\n\n| Platform | Year | Founder(s) / owner | Known for |\n|---|---|---|---|\n| **Facebook** | 2004 | **Mark Zuckerberg**; parent company **Meta** (since 2021) | Social networking |\n| **YouTube** | 2005 | Chad Hurley, Steve Chen, Jawed Karim; owned by **Google** | Video sharing |\n| **Twitter**, now **X** (renamed 2023) | 2006 | **Jack Dorsey** and others; owned by **Elon Musk** | Microblogging (short posts) |\n| **WhatsApp** | 2009 | **Jan Koum and Brian Acton**; owned by **Meta** | Messaging |\n| **Instagram** | 2010 | Kevin Systrom and Mike Krieger; owned by **Meta** | Photo and short video sharing (Reels) |\n| **LinkedIn** | 2003 | Reid Hoffman; owned by **Microsoft** | Professional networking, jobs |\n| **Telegram** | 2013 | Pavel and Nikolai Durov | Messaging, channels |\n| **Threads** | 2023 | Meta | Text-based posts |\n\n**Orkut** (Google, 2004–2014) was an early social network popular in India and Brazil. **Koo** was an Indian microblogging app that shut down in 2024."
+    },
+    {
+     "heading": "HTML basics",
+     "body": "**HTML (HyperText Markup Language) (എച്ച്ടിഎംഎൽ)** is the language used to create **web pages**. It was created by **Tim Berners-Lee**. HTML is a **markup language**, not a programming language: it describes the structure of a page using **tags**. The latest version is **HTML5**. Files are saved with the extension **.html** or **.htm**. Styling (colours, layout) is done with **CSS**, and interactivity with **JavaScript**.\n\n**Tags** are written inside angle brackets `< >`.\n\n- **Container (paired) tags** have an opening and a closing tag: `<b>bold</b>`. The closing tag has a **slash (/)**.\n- **Empty (single) tags** have no closing tag: `<br>` (line break), `<hr>` (horizontal line), `<img>` (image).\n- **Attributes** give extra information inside the opening tag: `<img src=\"map.jpg\" alt=\"Kerala map\">`.\n\n**Basic structure of a web page:**\n\n```html\n<html>\n  <head>\n    <title>My Page</title>\n  </head>\n  <body>\n    <h1>Kerala</h1>\n    <p>God's own country.</p>\n  </body>\n</html>\n```\n\n| Tag | Use |\n|---|---|\n| `<html>` | Root of the page |\n| `<head>` | Information about the page (not shown in the body) |\n| `<title>` | Text shown on the **browser tab / title bar** |\n| `<body>` | Everything shown on the page |\n| `<h1>` to `<h6>` | Headings; **`<h1>` is the largest**, `<h6>` the smallest |\n| `<p>` | Paragraph |\n| `<b>`, `<i>`, `<u>` | Bold, italic, underline |\n| `<a href=\"…\">` | **Hyperlink** (anchor tag) |\n| `<img src=\"…\">` | Image |\n| `<ol>` / `<ul>` / `<li>` | **Ordered** (numbered) list / **unordered** (bulleted) list / list item |\n| `<table>`, `<tr>`, `<th>`, `<td>` | Table, table row, table heading, table data (cell) |\n| `<form>`, `<input>` | Forms for user input |\n\n**Hook:** **a** for **a**nchor (link); **ol** = **o**rdered = numbers; **ul** = **u**nordered = bullets."
+    },
+    {
+     "heading": "E-governance in India",
+     "body": "**E-governance (ഇ-ഗവേണൻസ്)** means using information technology to deliver government services, exchange information and make administration transparent, quick and citizen-friendly.\n\n**Types of e-governance:**\n\n| Type | Meaning | Example |\n|---|---|---|\n| **G2C** | Government to Citizen | Online certificates, bill payment |\n| **G2B** | Government to Business | GST filing, e-tenders |\n| **G2G** | Government to Government | Data sharing between departments |\n| **G2E** | Government to Employee | Online salary and service records (SPARK in Kerala) |\n\n**Major national milestones:**\n\n| Programme | Year | Key point |\n|---|---|---|\n| **NIC (National Informatics Centre)** | 1976 | Builds IT systems and websites for government |\n| **IT Act** | 2000 | Legal recognition of electronic records and signatures |\n| **National e-Governance Plan (NeGP)** | **2006** | Mission Mode Projects and **Common Service Centres (CSCs)** for villages |\n| **Aadhaar** (UIDAI) | 2009; first number issued 2010 | 12-digit unique identity number |\n| **Digital India** | **1 July 2015** | Digital infrastructure, services on demand, digital empowerment |\n| **DigiLocker** | 2015 | Cloud storage for official documents such as certificates and licences |\n| **UMANG** | 2017 | One mobile app for many central and state services |\n| **BHIM / UPI** | 2016 | Digital payments by NPCI |\n| **e-Daakhil**, **CPGRAMS** | – | Online consumer complaints; public grievance portal |\n\n**Benefits:** transparency, less corruption, speed, 24 × 7 service, less paperwork, reach to remote areas. **Challenges:** the digital divide, low digital literacy, cyber security and privacy."
+    },
+    {
+     "heading": "E-governance in Kerala",
+     "body": "Kerala is a pioneer in e-governance and digital literacy.\n\n| Project / fact | Key point |\n|---|---|\n| **Technopark**, Thiruvananthapuram | Started **1990**; India's **first technology (IT) park** |\n| **Kerala State IT Mission (KSITM)** | Set up in **1999**; the nodal agency for e-governance in Kerala |\n| **FRIENDS** | Launched in **2000**: **F**ast, **R**eliable, **I**nstant, **E**fficient **N**etwork for **D**isbursement of **S**ervices – single-window centres to pay utility bills and taxes |\n| **Akshaya** | Launched on **18 November 2002** in **Malappuram**, to give **e-literacy** to one member of every family; now a network of centres delivering online services; Malappuram became India's first **e-literate district** |\n| **Information Kerala Mission (IKM)** | Computerises local bodies; software such as **Sevana** (civil registration and pensions) |\n| **K-SMART** | Integrated online platform for local self-government services, launched in 2024 |\n| **SPARK** | **S**ervice and **P**ayroll **A**dministrative **R**epository for **K**erala – salary and service records of state employees |\n| **e-District** | Online certificates (income, caste, nativity) through Akshaya centres |\n| **M-Sevanam** | Kerala government's mobile app bringing many online services to citizens |\n| **KSWAN** | Kerala State Wide Area Network linking government offices |\n| **KFON** | Kerala Fibre Optic Network, inaugurated 5 June 2023 |\n| **KITE** (formerly IT@School) | ICT in schools using free software; runs the **Victers** educational TV channel |\n| **Kerala Startup Mission** | Supports technology start-ups |\n\n**Kerala firsts:**\n\n- India's **first digital state** – declared in **2016**.\n- India's **first fully digitally literate state** – declared on **21 August 2025** after the **Digi Keralam** campaign. **Pullampara** panchayat in Thiruvananthapuram was the first panchayat to become fully digitally literate.\n\n**Hook for FRIENDS:** the friendly counter where you pay your electricity and water bills."
+    }
+   ],
+   "keyPoints": [
+    "The internet began as ARPANET in 1969; Vint Cerf and Bob Kahn are the fathers of the internet; VSNL started public internet in India on 15 August 1995.",
+    "Tim Berners-Lee invented the World Wide Web at CERN in 1989 and created HTML, HTTP and URLs.",
+    "Mosaic was the first popular graphical browser; Chrome, Firefox, Edge and Safari are common browsers.",
+    "Ray Tomlinson sent the first e-mail in 1971 and introduced '@'; Sabeer Bhatia co-founded Hotmail.",
+    "SMTP sends e-mail; POP3 and IMAP receive it; Bcc hides recipients' addresses.",
+    "Archie (1990) was the first search engine; Google was founded in 1998 by Larry Page and Sergey Brin.",
+    "Facebook (2004, Mark Zuckerberg), YouTube (2005), Twitter/X (2006), WhatsApp (2009), Instagram (2010).",
+    "HTML tags: <h1> is the largest heading; <a> creates a hyperlink; <br>, <hr> and <img> are empty tags; <ol> is numbered, <ul> bulleted.",
+    "Digital India was launched on 1 July 2015; the National e-Governance Plan in 2006.",
+    "Technopark (1990) was India's first IT park; FRIENDS (2000) and Akshaya (2002, Malappuram) are Kerala e-governance projects.",
+    "M-Sevanam is Kerala's mobile app for online government services; KFON was inaugurated on 5 June 2023.",
+    "Kerala was declared India's first fully digitally literate state on 21 August 2025."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – World Wide Web",
+     "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
+    },
+    {
+     "title": "Wikipedia – HTML",
+     "url": "https://en.wikipedia.org/wiki/HTML"
+    },
+    {
+     "title": "Onmanorama – Kerala becomes first Indian state to achieve complete digital literacy (Aug 2025)",
+     "url": "https://www.onmanorama.com/news/kerala/2025/08/21/kerala-digital-literacy-chief-minister.html"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "വേൾഡ് വൈഡ് വെബിന്റെ (WWW) ഉപജ്ഞാതാവ് ആര്?\n\n*Who invented the World Wide Web?*",
+     "options": [
+      "വിന്റൺ സെർഫ് (Vint Cerf)",
+      "റേ ടോംലിൻസൺ (Ray Tomlinson)",
+      "ചാൾസ് ബാബേജ് (Charles Babbage)",
+      "ടിം ബെർണേഴ്സ് ലീ (Tim Berners-Lee)"
+     ],
+     "answer": "D",
+     "explanation": "Tim Berners-Lee invented the World Wide Web (വേൾഡ് വൈഡ് വെബ്) at CERN in 1989. Vint Cerf co-designed TCP/IP for the internet, and Ray Tomlinson sent the first e-mail."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ പൊതുജനങ്ങൾക്ക് ഇന്റർനെറ്റ് സേവനം ആരംഭിച്ചത് എന്ന്?\n\n*When was public internet service started in India?*",
+     "options": [
+      "1991 ജൂലൈ 24 (24 July 1991)",
+      "1998 ജനുവരി 26 (26 January 1998)",
+      "1995 ഓഗസ്റ്റ് 15 (15 August 1995)",
+      "2000 ഒക്ടോബർ 17 (17 October 2000)"
+     ],
+     "answer": "C",
+     "explanation": "VSNL launched public internet service in India on 15 August 1995. 17 October 2000 is when the IT Act came into force, a likely distractor."
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യത്തെ ഇ-മെയിൽ അയച്ചതും '@' ചിഹ്നം ഉപയോഗിച്ചതും ആര്?\n\n*Who sent the first e-mail and introduced the '@' symbol?*",
+     "options": [
+      "റേ ടോംലിൻസൺ (Ray Tomlinson)",
+      "സബീർ ഭാട്ടിയ (Sabeer Bhatia)",
+      "ടിം ബെർണേഴ്സ് ലീ (Tim Berners-Lee)",
+      "ലാറി പേജ് (Larry Page)"
+     ],
+     "answer": "A",
+     "explanation": "Ray Tomlinson sent the first network e-mail in 1971 and used '@' to separate the user from the host. Sabeer Bhatia co-founded Hotmail, and Larry Page co-founded Google."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇ-മെയിൽ അയയ്ക്കാൻ ഉപയോഗിക്കുന്ന പ്രോട്ടോക്കോൾ?\n\n*Which protocol is used to send e-mail?*",
+     "options": [
+      "POP3",
+      "SMTP",
+      "IMAP",
+      "FTP"
+     ],
+     "answer": "B",
+     "explanation": "SMTP (Simple Mail Transfer Protocol) sends e-mail. POP3 and IMAP are used to receive or read mail, and FTP transfers files. Hook: SMTP Sends."
+    },
+    {
+     "type": "mcq",
+     "q": "മറ്റ് സ്വീകർത്താക്കൾ അറിയാതെ ഇ-മെയിലിന്റെ പകർപ്പ് അയയ്ക്കാൻ ഉപയോഗിക്കുന്ന ഫീൽഡ്?\n\n*Which e-mail field sends a copy without other recipients seeing the address?*",
+     "options": [
+      "Cc",
+      "Bcc",
+      "To",
+      "Subject"
+     ],
+     "answer": "B",
+     "explanation": "Bcc (Blind carbon copy) hides those addresses from all other recipients. Addresses in To and Cc are visible to everyone who receives the mail."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ആദ്യത്തെ സെർച്ച് എഞ്ചിൻ ഏത്?\n\n*Which was the world's first search engine?*",
+     "options": [
+      "ഗൂഗിൾ (Google)",
+      "യാഹൂ (Yahoo)",
+      "ആർച്ചി (Archie)",
+      "ബിംഗ് (Bing)"
+     ],
+     "answer": "C",
+     "explanation": "Archie, created by Alan Emtage in 1990, is considered the first search engine (സെർച്ച് എഞ്ചിൻ). Yahoo came in 1994, Google in 1998 and Bing in 2009."
+    },
+    {
+     "type": "mcq",
+     "q": "വാട്ട്സ്ആപ്പിന്റെ സ്ഥാപകർ ആരെല്ലാം?\n\n*Who founded WhatsApp?*",
+     "options": [
+      "ജാൻ കോം, ബ്രയാൻ ആക്ടൺ (Jan Koum and Brian Acton)",
+      "ലാറി പേജ്, സെർജി ബ്രിൻ (Larry Page and Sergey Brin)",
+      "കെവിൻ സിസ്ട്രോം, മൈക്ക് ക്രീഗർ (Kevin Systrom and Mike Krieger)",
+      "ജാക്ക് ഡോർസി, ബിസ് സ്റ്റോൺ (Jack Dorsey and Biz Stone)"
+     ],
+     "answer": "A",
+     "explanation": "Jan Koum and Brian Acton founded WhatsApp in 2009; Facebook (now Meta) bought it in 2014. Systrom and Krieger founded Instagram, and Jack Dorsey co-founded Twitter."
+    },
+    {
+     "type": "mcq",
+     "q": "HTML-ൽ ഹൈപ്പർലിങ്ക് നൽകാൻ ഉപയോഗിക്കുന്ന ടാഗ്?\n\n*Which HTML tag is used to create a hyperlink?*",
+     "options": [
+      "<link>",
+      "<p>",
+      "<img>",
+      "<a>"
+     ],
+     "answer": "D",
+     "explanation": "The anchor tag <a href=\"…\"> creates a hyperlink (ഹൈപ്പർലിങ്ക്). <img> inserts an image and <p> makes a paragraph. Hook: a for anchor."
+    },
+    {
+     "type": "mcq",
+     "q": "HTML-ലെ ഏറ്റവും വലിയ ഹെഡിംഗ് ടാഗ് ഏത്?\n\n*Which is the largest heading tag in HTML?*",
+     "options": [
+      "<h6>",
+      "<head>",
+      "<h1>",
+      "<title>"
+     ],
+     "answer": "C",
+     "explanation": "Headings go from <h1> (largest) to <h6> (smallest). <head> holds information about the page, and <title> sets the text on the browser tab."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ക്ലോസിംഗ് ടാഗ് ഇല്ലാത്ത (എംപ്റ്റി) HTML ടാഗ് ഏത്?\n\n*Which of these is an empty HTML tag with no closing tag?*",
+     "options": [
+      "<b>",
+      "<p>",
+      "<table>",
+      "<br>"
+     ],
+     "answer": "D",
+     "explanation": "<br> (line break) is an empty tag, like <hr> and <img>. <b>, <p> and <table> are container tags that need a closing tag such as </b>."
+    },
+    {
+     "type": "mcq",
+     "q": "ഡിജിറ്റൽ ഇന്ത്യ പദ്ധതി ആരംഭിച്ചത് എന്ന്?\n\n*When was the Digital India programme launched?*",
+     "options": [
+      "2015 ജൂലൈ 1 (1 July 2015)",
+      "2006 മെയ് 18 (18 May 2006)",
+      "2014 ഓഗസ്റ്റ് 15 (15 August 2014)",
+      "2016 നവംബർ 8 (8 November 2016)"
+     ],
+     "answer": "A",
+     "explanation": "Digital India was launched on 1 July 2015 to build digital infrastructure and deliver services online. The National e-Governance Plan was approved in 2006."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ ടെക്നോളജി പാർക്ക് ഏത്?\n\n*Which is India's first technology park?*",
+     "options": [
+      "ഇൻഫോപാർക്ക്, കൊച്ചി (Infopark, Kochi)",
+      "ടെക്നോപാർക്ക്, തിരുവനന്തപുരം (Technopark, Thiruvananthapuram)",
+      "സൈബർപാർക്ക്, കോഴിക്കോട് (Cyberpark, Kozhikode)",
+      "ഇലക്ട്രോണിക് സിറ്റി, ബെംഗളൂരു (Electronic City, Bengaluru)"
+     ],
+     "answer": "B",
+     "explanation": "Technopark (ടെക്നോപാർക്ക്) in Thiruvananthapuram, started in 1990, is India's first technology park. Infopark Kochi and Cyberpark Kozhikode came later."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "സംസ്ഥാന ഗവൺമെന്റിന്റെ ഓൺലൈൻ സേവനങ്ങൾ പൗരന്മാരിലെത്തിക്കുന്ന മൊബൈൽ ആപ്ലിക്കേഷൻ :\n\n*The mobile application that brings the state government's online services to citizens:*",
+     "options": [
+      "M സേവനം (M-Sevanam)",
+      "C സേവനം (C-Sevanam)",
+      "E സേവനം (E-Sevanam)",
+      "P സേവനം (P-Sevanam)"
+     ],
+     "answer": "A",
+     "explanation": "M-Sevanam (എം-സേവനം) is the Kerala government's mobile app that brings many government services, such as bill payments and certificates, to citizens on their phones. The 'M' stands for mobile governance.",
+     "year": 2024,
+     "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
+     "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ അക്ഷയ പദ്ധതിയെക്കുറിച്ചുള്ള തെറ്റായ പ്രസ്താവന ഏത്?\n\n*Which of the following statement is incorrect about Akshaya Project in Kerala ?*",
+     "options": [
+      "സംസ്ഥാനത്ത് ഇ-സാക്ഷരത നൽകാനാണ് അക്ഷയ പദ്ധതി ആരംഭിച്ചത് (Akshaya Project was launched to impart e-literacy in the State.)",
+      "മെച്ചപ്പെട്ട സേവന വിതരണത്തിലൂടെ മികച്ച പൗര-ഭരണ പങ്കാളിത്തത്തിൽ അക്ഷയ ശ്രദ്ധിക്കുന്നു (Akshaya Project focuses on better citizen-administration partnership through improved service delivery.)",
+      "അക്ഷയ പദ്ധതി ആദ്യം ആരംഭിച്ചത് മലപ്പുറം ജില്ലയിലാണ് (Akshaya Project was first launched in Malappuram district.)",
+      "പൈലറ്റ് നടപ്പാക്കൽ 2003-ലായിരുന്നു (The pilot implementation was in 2003.)"
+     ],
+     "answer": "D",
+     "explanation": "The Akshaya (അക്ഷയ) pilot was launched in Malappuram on 18 November 2002, not 2003, so statement D is the incorrect one. Akshaya began as an e-literacy mission and grew into a network of centres delivering online government services.",
+     "year": 2024,
+     "paper": "Sub Inspector of Police / Armed Police SI Main Exam, Q.P. 127/2024, 26-09-2024, booklet A (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/127-24M%20%28A%29.pdf",
+     "answerKey": "https://www.keralapsc.gov.in/sites/default/files/2024-09/127-24m.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cmp-cyber",
+   "title": "Cyber Crimes and Cyber Laws: IT Act 2000 and Its Amendments",
+   "summary": "This topic covers common cyber crimes and malware, the Information Technology Act, 2000 and its 2008 amendment with the important sections, and other laws, agencies and helplines that deal with cyber crime, including Kerala's Cyberdome. PSC asks about types of attacks, IT Act sections and punishments, dates, and the Shreya Singhal case.",
+   "syllabusPoints": [
+    "Cyber Crimes and Cyber Laws – Types of crimes (Awareness level)",
+    "IT Act and Other laws (Awareness level)"
+   ],
+   "sections": [
+    {
+     "heading": "Types of cyber crimes",
+     "body": "A **cyber crime (സൈബർ കുറ്റകൃത്യം)** is a crime in which a computer, phone or network is the **target** or the **tool**.\n\n| Crime | What happens |\n|---|---|\n| **Hacking** | Unauthorised access to a computer or network; **ethical (white hat) hackers** test systems legally, **black hat** hackers attack them |\n| **Phishing** | Fake e-mails or websites that look like a bank or office, to steal passwords, card numbers or OTPs |\n| **Vishing** / **Smishing** | Phishing through **voice calls** / through **SMS** |\n| **Identity theft** | Using someone else's password, electronic signature or identity |\n| **Cyber stalking** | Repeatedly following, threatening or harassing a person online |\n| **Cyber bullying** | Insulting or humiliating someone, often children, online |\n| **Spoofing** | Faking an e-mail address, caller ID, IP address or website to look trusted |\n| **Denial of Service (DoS / DDoS)** | Flooding a server with traffic so real users cannot use it; DDoS uses many computers (a **botnet**) |\n| **Salami attack** | Stealing very small amounts from a large number of accounts |\n| **Data diddling** | Changing data before or while it is entered into a computer |\n| **Cyber squatting** | Registering a domain name similar to a famous brand to sell it or mislead users |\n| **Software piracy** | Illegal copying and selling of software |\n| **Cyber defamation** | Posting false statements that harm someone's reputation |\n| **Email bombing** | Sending huge numbers of mails to crash a mailbox |\n| **Web jacking** | Taking control of someone's website |\n| **Sextortion, morphing, deepfakes** | Threats using private or fake images and videos |\n| **Online financial frauds** | OTP fraud, fake loan apps, **SIM swap**, ATM card **skimming**, fake 'digital arrest' calls |\n\n**Hook:** **Ph**ishing = **f**ishing for passwords with a fake bait; **V**ishing = **V**oice; **Sm**ishing = **SM**S."
+    },
+    {
+     "heading": "Malware and staying safe",
+     "body": "**Malware (മാൽവെയർ)** – malicious software – damages computers or steals data.\n\n| Malware | Feature |\n|---|---|\n| **Virus** | Attaches itself to a file or program and spreads when that file is run; needs a host |\n| **Worm** | Copies itself and spreads through networks **without a host file** (Morris worm, 1988) |\n| **Trojan horse** | Looks useful or harmless but hides malicious code; does **not** replicate itself |\n| **Spyware** | Secretly watches the user and sends information |\n| **Keylogger** | Records every key pressed, to capture passwords |\n| **Adware** | Shows unwanted advertisements |\n| **Ransomware** | **Locks or encrypts files** and demands payment (ransom), often in cryptocurrency; **WannaCry** (2017) was a global attack |\n| **Rootkit** | Hides deep in the system to give attackers control |\n| **Bot / botnet** | Infected 'zombie' computers controlled remotely |\n\n**Firsts:** **Creeper** (1971) is called the first computer virus, and **Reaper** was made to remove it – the first antivirus. **Brain** (1986), made in Pakistan by the Alvi brothers, was the first virus for IBM PCs.\n\n**Protection:**\n\n- **Antivirus** software (for example Quick Heal, an Indian antivirus).\n- A **firewall** – hardware or software that blocks unauthorised network traffic.\n- **Strong passwords** and **two-factor authentication (2FA)**.\n- Check for **HTTPS** and the padlock before entering details.\n- Never share **OTP, PIN or CVV**; banks never ask for them.\n- Keep software updated and take **backups**.\n- **CAPTCHA** (Completely Automated Public Turing test to tell Computers and Humans Apart) stops bots on websites.\n- **Encryption** turns data into unreadable code; **decryption** turns it back.\n\n**Hook:** a **worm** crawls on its own; a **virus** needs a host like a germ; a **Trojan** is a gift with soldiers hidden inside."
+    },
+    {
+     "heading": "The Information Technology Act, 2000",
+     "body": "The **Information Technology Act, 2000 (വിവരസാങ്കേതികവിദ്യ നിയമം, 2000)** is India's main law on electronic commerce and cyber crime.\n\n| Fact | Detail |\n|---|---|\n| Act number | Act No. 21 of 2000 |\n| President's assent | **9 June 2000** |\n| In force | **17 October 2000** |\n| Based on | **UNCITRAL Model Law on Electronic Commerce, 1996** |\n| Original structure | **13 chapters, 94 sections, 4 schedules** |\n| Major amendment | **IT (Amendment) Act, 2008**, in force from **27 October 2009** |\n| Extends to | Whole of India; also to offences committed **outside India** that involve a computer in India (Section 75) |\n\n**Aims of the Act:**\n\n- Give **legal recognition to electronic records** and **digital (electronic) signatures**.\n- Allow electronic filing of documents with government.\n- Define cyber offences and their punishments.\n- Set up the **Controller of Certifying Authorities (CCA)**, which licenses agencies that issue digital signature certificates.\n\n**The Act does not apply** to negotiable instruments other than cheques, powers of attorney, trusts, **wills**, and contracts for the **sale of immovable property**.\n\n**The 2008 amendment** introduced the term **electronic signature**, added new offences – **66A to 66F, 67A, 67B** – including identity theft, cheating by personation, violation of privacy, **cyber terrorism** and child sexual abuse material; gave **CERT-In** a legal role (**Section 70B**); added **data protection** duties for companies (**Section 43A**); and allowed police officers of the rank of **Inspector** to investigate cyber offences (Section 78).\n\n**Section 66A** (sending offensive messages) was **struck down** by the Supreme Court on **24 March 2015** in **Shreya Singhal v. Union of India** for violating freedom of speech under Article 19(1)(a).\n\nThe **Cyber Appellate Tribunal** set up under the Act was merged with **TDSAT** (Telecom Disputes Settlement and Appellate Tribunal) in **2017**."
+    },
+    {
+     "heading": "Important sections of the IT Act",
+     "body": "| Section | Offence or provision | Punishment / note |\n|---|---|---|\n| **43** | Damage to a computer system without permission (access, download, virus, disruption) | **Compensation** to the victim (civil liability) |\n| **65** | **Tampering with computer source documents** | Up to 3 years, or fine up to Rs 2 lakh, or both |\n| **66** | **Computer-related offences** – acts in Section 43 done **dishonestly or fraudulently** (hacking) | Up to 3 years, or fine up to Rs 5 lakh, or both |\n| ~~66A~~ | Offensive messages | **Struck down in 2015** (Shreya Singhal case) |\n| 66B | Dishonestly receiving a stolen computer or phone | Up to 3 years, or fine up to Rs 1 lakh, or both |\n| **66C** | **Identity theft** (misusing another's password or electronic signature) | Up to **3 years and fine up to Rs 1 lakh** |\n| **66D** | **Cheating by personation** using a computer (online fraud) | Up to 3 years and fine up to Rs 1 lakh |\n| **66E** | **Violation of privacy** (capturing or publishing private images) | Up to 3 years, or fine up to Rs 2 lakh, or both |\n| **66F** | **Cyber terrorism** | Up to **life imprisonment** |\n| **67** | Publishing **obscene** material electronically | First conviction up to 3 years + Rs 5 lakh; later up to 5 years + Rs 10 lakh |\n| **67A** | **Sexually explicit** material | First up to 5 years + Rs 10 lakh; later up to 7 years + Rs 10 lakh |\n| **67B** | Sexually explicit material involving **children** | Same as 67A |\n| 69 | Government power to **intercept, monitor or decrypt** information | For security reasons |\n| **69A** | Government power to **block websites** and apps | Used to ban apps |\n| 70 | **Protected systems** (critical infrastructure) | Unauthorised access: up to 10 years |\n| **70B** | **CERT-In** as the national agency for cyber incidents | – |\n| **79** | **Intermediaries** (social media, ISPs) not liable if they follow due diligence ('safe harbour') | – |\n\n**Cyber terrorism (66F)** includes **denying access** to authorised persons, unauthorised access, or introducing a virus, with intent to threaten India's unity, integrity, security or sovereignty, if it causes or is likely to cause **death, injury, or destruction of property**, or harms critical infrastructure.\n\n**Hooks:** **66C = Credentials** (identity theft); **66D = Deceiving** by personation; **66E = Exposing** privacy; **66F = Fatal** – terrorism, life imprisonment."
+    },
+    {
+     "heading": "Other laws, agencies and helplines",
+     "body": "**Other laws that deal with cyber crime:**\n\n| Law | Cyber-related provision |\n|---|---|\n| **Bharatiya Nyaya Sanhita, 2023** (from 1 July 2024) | Cheating (**318**, old IPC 420), stalking including online (**78**), defamation (356), **organised crime (111)**, which expressly includes cyber crimes |\n| **Bharatiya Sakshya Adhiniyam, 2023** | **Section 63** – admissibility of **electronic records** as evidence (old Evidence Act **Section 65B**) |\n| **Digital Personal Data Protection Act, 2023** | Protects personal data; creates the **Data Protection Board of India**; penalties up to **Rs 250 crore**; rules notified in November 2025 |\n| **POCSO Act, 2012** | Online child sexual abuse material |\n| **Copyright Act, 1957** | Software piracy |\n\n**Agencies:**\n\n| Agency | Role |\n|---|---|\n| **CERT-In** (Indian Computer Emergency Response Team), 2004 | National nodal agency for responding to cyber security incidents, under MeitY |\n| **NCIIPC** | Protects critical information infrastructure (Section 70A) |\n| **I4C** (Indian Cyber Crime Coordination Centre) | Ministry of Home Affairs centre that coordinates action against cyber crime |\n| **Controller of Certifying Authorities** | Licenses issuers of digital signature certificates |\n\n**Report cyber crime:** the national **cyber crime helpline 1930** and the portal **cybercrime.gov.in**. Report financial fraud quickly so that the money can be frozen.\n\n**Kerala:**\n\n- **Cyberdome** – Kerala Police's cyber security and research centre, a public-private partnership, opened at **Technopark, Thiruvananthapuram** in **2016**.\n- Kerala's **first cyber police station** opened at **Pattom, Thiruvananthapuram** (2009); now every police district has a cyber police station.\n- India's first cyber crime police station was opened in **Bengaluru** (2001).\n\n**World Computer Security Day** is 30 November; **Safer Internet Day** is in February."
+    }
+   ],
+   "keyPoints": [
+    "Phishing uses fake e-mails or websites to steal details; vishing uses voice calls, smishing uses SMS.",
+    "A worm spreads without a host file; a Trojan horse looks harmless but hides malicious code; ransomware locks files for money.",
+    "Creeper (1971) was the first computer virus; Brain (1986) was the first PC virus.",
+    "The IT Act 2000 got assent on 9 June 2000 and came into force on 17 October 2000; it is based on the UNCITRAL Model Law.",
+    "The IT (Amendment) Act 2008 came into force on 27 October 2009 and added Sections 66A–66F, 67A and 67B.",
+    "Section 66A was struck down in Shreya Singhal v. Union of India (2015).",
+    "Section 66: computer-related offences done dishonestly or fraudulently – up to 3 years or Rs 5 lakh fine or both.",
+    "Section 66C identity theft and 66D cheating by personation: up to 3 years and fine up to Rs 1 lakh.",
+    "Section 66F cyber terrorism: up to life imprisonment.",
+    "Section 67 obscene material; 67A sexually explicit material (5 years first, 7 years later, fine up to Rs 10 lakh).",
+    "Section 69A lets the government block websites; Section 79 gives intermediaries safe harbour; Section 70B covers CERT-In.",
+    "Cyber crime helpline 1930, portal cybercrime.gov.in; Kerala Police Cyberdome is at Technopark, Thiruvananthapuram."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Information Technology Act, 2000",
+     "url": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000"
+    },
+    {
+     "title": "Wikipedia – Shreya Singhal v. Union of India",
+     "url": "https://en.wikipedia.org/wiki/Shreya_Singhal_v._Union_of_India"
+    },
+    {
+     "title": "Deccan Chronicle – Cyberdome opened at Technopark (2016)",
+     "url": "https://www.deccanchronicle.com/nation/current-affairs/180216/cyberdome-opened-at-technopark.html"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ബാങ്കിന്റേതെന്ന് തോന്നിക്കുന്ന വ്യാജ ഇ-മെയിൽ വഴി പാസ്‌വേഡും ബാങ്ക് വിവരങ്ങളും ചോർത്തുന്ന സൈബർ കുറ്റകൃത്യം?\n\n*Which cyber crime uses a fake e-mail that looks like it is from a bank to steal passwords and bank details?*",
+     "options": [
+      "ഫിഷിംഗ് (Phishing)",
+      "സ്പാമിംഗ് (Spamming)",
+      "ഹാക്കിംഗ് (Hacking)",
+      "സൈബർ സ്ക്വാട്ടിംഗ് (Cyber squatting)"
+     ],
+     "answer": "A",
+     "explanation": "Phishing (ഫിഷിംഗ്) baits victims with fake mails or websites that copy a trusted organisation. Cyber squatting is registering look-alike domain names, and spam is unwanted bulk mail."
+    },
+    {
+     "type": "mcq",
+     "q": "ഫോൺ കോളുകൾ വഴി നടത്തുന്ന ഫിഷിംഗ് അറിയപ്പെടുന്നത്?\n\n*Phishing carried out through voice calls is called:*",
+     "options": [
+      "സ്മിഷിംഗ് (Smishing)",
+      "സ്പൂഫിംഗ് (Spoofing)",
+      "സ്നിഫിംഗ് (Sniffing)",
+      "വിഷിംഗ് (Vishing)"
+     ],
+     "answer": "D",
+     "explanation": "Vishing is voice phishing over phone calls. Smishing uses SMS messages. Hook: V for Voice, SM for SMS."
+    },
+    {
+     "type": "mcq",
+     "q": "ഫയലുകൾ ലോക്ക് ചെയ്ത് തുറക്കാൻ പണം ആവശ്യപ്പെടുന്ന മാൽവെയർ?\n\n*Which malware locks files and demands money to unlock them?*",
+     "options": [
+      "സ്പൈവെയർ (Spyware)",
+      "ആഡ്‌വെയർ (Adware)",
+      "റാൻസംവെയർ (Ransomware)",
+      "വേം (Worm)"
+     ],
+     "answer": "C",
+     "explanation": "Ransomware (റാൻസംവെയർ) encrypts a victim's files and demands a ransom, often in cryptocurrency. WannaCry in 2017 was a famous worldwide ransomware attack."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹോസ്റ്റ് ഫയലിന്റെ സഹായമില്ലാതെ നെറ്റ്‌വർക്ക് വഴി സ്വയം പകർന്ന് വ്യാപിക്കുന്ന മാൽവെയർ?\n\n*Which malware copies itself and spreads through networks without needing a host file?*",
+     "options": [
+      "വൈറസ് (Virus)",
+      "ട്രോജൻ ഹോഴ്സ് (Trojan horse)",
+      "കീലോഗർ (Keylogger)",
+      "വേം (Worm)"
+     ],
+     "answer": "D",
+     "explanation": "A worm (വേം) replicates and spreads on its own across networks. A virus needs to attach to a host file, and a Trojan horse does not replicate at all."
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരസാങ്കേതികവിദ്യ നിയമം 2000 നിലവിൽ വന്നത് എന്ന്?\n\n*When did the Information Technology Act, 2000 come into force?*",
+     "options": [
+      "2000 ഒക്ടോബർ 17 (17 October 2000)",
+      "2000 ജൂൺ 9 (9 June 2000)",
+      "2009 ഒക്ടോബർ 27 (27 October 2009)",
+      "2000 ഓഗസ്റ്റ് 15 (15 August 2000)"
+     ],
+     "answer": "A",
+     "explanation": "The IT Act (വിവരസാങ്കേതികവിദ്യ നിയമം) received assent on 9 June 2000 and came into force on 17 October 2000. 27 October 2009 is when the 2008 amendment took effect."
+    },
+    {
+     "type": "mcq",
+     "q": "IT ആക്ട് 2000 ഏത് മാതൃകാ നിയമത്തെ അടിസ്ഥാനമാക്കിയുള്ളതാണ്?\n\n*The IT Act, 2000 is based on which model law?*",
+     "options": [
+      "ബുഡാപെസ്റ്റ് കൺവെൻഷൻ (Budapest Convention)",
+      "UNCITRAL ഇലക്ട്രോണിക് കൊമേഴ്സ് മാതൃകാ നിയമം (UNCITRAL Model Law on Electronic Commerce)",
+      "യൂറോപ്യൻ GDPR (European GDPR)",
+      "WIPO പകർപ്പവകാശ ഉടമ്പടി (WIPO Copyright Treaty)"
+     ],
+     "answer": "B",
+     "explanation": "The IT Act follows the UNCITRAL Model Law on Electronic Commerce, 1996, adopted by the UN General Assembly. India is not a party to the Budapest Convention on cyber crime."
+    },
+    {
+     "type": "mcq",
+     "q": "IT ആക്ടിലെ 66A വകുപ്പ് റദ്ദാക്കിയ സുപ്രീം കോടതി കേസ്?\n\n*In which Supreme Court case was Section 66A of the IT Act struck down?*",
+     "options": [
+      "കെ.എസ്. പുട്ടസ്വാമി v. യൂണിയൻ ഓഫ് ഇന്ത്യ (K.S. Puttaswamy v. Union of India)",
+      "ശ്രേയ സിംഗാൾ v. യൂണിയൻ ഓഫ് ഇന്ത്യ (Shreya Singhal v. Union of India)",
+      "വിശാഖ v. സ്റ്റേറ്റ് ഓഫ് രാജസ്ഥാൻ (Vishaka v. State of Rajasthan)",
+      "കേശവാനന്ദ ഭാരതി v. സ്റ്റേറ്റ് ഓഫ് കേരള (Kesavananda Bharati v. State of Kerala)"
+     ],
+     "answer": "B",
+     "explanation": "In Shreya Singhal v. Union of India (24 March 2015), the Supreme Court struck down Section 66A as a violation of free speech under Article 19(1)(a). The Puttaswamy case (2017) declared privacy a fundamental right."
+    },
+    {
+     "type": "mcq",
+     "q": "IT ആക്ട് പ്രകാരം ഐഡന്റിറ്റി മോഷണത്തിനുള്ള ശിക്ഷ പ്രതിപാദിക്കുന്ന വകുപ്പ്?\n\n*Which section of the IT Act deals with punishment for identity theft?*",
+     "options": [
+      "66D",
+      "66E",
+      "66F",
+      "66C"
+     ],
+     "answer": "D",
+     "explanation": "Section 66C punishes identity theft – fraudulent use of another person's password, electronic signature or other unique identity. 66D is cheating by personation, 66E violation of privacy and 66F cyber terrorism. Hook: C for Credentials."
+    },
+    {
+     "type": "mcq",
+     "q": "IT ആക്ട് പ്രകാരം സൈബർ ഭീകരവാദത്തിനുള്ള പരമാവധി ശിക്ഷ?\n\n*What is the maximum punishment for cyber terrorism under the IT Act?*",
+     "options": [
+      "ജീവപര്യന്തം തടവ് (Life imprisonment)",
+      "7 വർഷം തടവ് (7 years' imprisonment)",
+      "10 വർഷം തടവ് (10 years' imprisonment)",
+      "വധശിക്ഷ (Death penalty)"
+     ],
+     "answer": "A",
+     "explanation": "Section 66F makes cyber terrorism (സൈബർ ഭീകരവാദം) punishable with imprisonment that may extend to life. It is the most serious offence in the IT Act; there is no death penalty under the Act."
+    },
+    {
+     "type": "mcq",
+     "q": "വെബ്സൈറ്റുകളും ആപ്പുകളും ബ്ലോക്ക് ചെയ്യാൻ സർക്കാരിന് അധികാരം നൽകുന്ന IT ആക്ട് വകുപ്പ്?\n\n*Which section of the IT Act empowers the government to block websites and apps?*",
+     "options": [
+      "43",
+      "72",
+      "69A",
+      "79"
+     ],
+     "answer": "C",
+     "explanation": "Section 69A lets the Central Government block public access to online content in the interest of sovereignty, security or public order; it was used to ban many apps in 2020. Section 79 gives intermediaries safe harbour."
+    },
+    {
+     "type": "mcq",
+     "q": "സൈബർ കുറ്റകൃത്യങ്ങൾ റിപ്പോർട്ട് ചെയ്യാനുള്ള ദേശീയ ഹെൽപ്‌ലൈൻ നമ്പർ?\n\n*What is the national helpline number for reporting cyber crime?*",
+     "options": [
+      "1930",
+      "1098",
+      "1091",
+      "112"
+     ],
+     "answer": "A",
+     "explanation": "Dial 1930 or use cybercrime.gov.in to report cyber crime, especially financial fraud. 1098 is Childline and 112 is the all-in-one emergency number."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള പോലീസിന്റെ സൈബർഡോം സ്ഥിതി ചെയ്യുന്നത് എവിടെ?\n\n*Where is Kerala Police's Cyberdome located?*",
+     "options": [
+      "ഇൻഫോപാർക്ക്, കൊച്ചി (Infopark, Kochi)",
+      "സൈബർപാർക്ക്, കോഴിക്കോട് (Cyberpark, Kozhikode)",
+      "പോലീസ് ആസ്ഥാനം, കണ്ണൂർ (Police HQ, Kannur)",
+      "ടെക്നോപാർക്ക്, തിരുവനന്തപുരം (Technopark, Thiruvananthapuram)"
+     ],
+     "answer": "D",
+     "explanation": "Cyberdome (സൈബർഡോം), Kerala Police's cyber security centre run with private and academic partners, opened at Technopark in Thiruvananthapuram in 2016."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഇൻഫർമേഷൻ ടെക്നോളജി ആക്ട്, 2000-ലെ വകുപ്പ് 43-ൽ പറയുന്ന ഒരു പ്രവൃത്തി ഏത് രീതിയിൽ ചെയ്താലാണ് കമ്പ്യൂട്ടർ സംബന്ധമായ കുറ്റകൃത്യമാകുന്നത്?\n\n*An Act referred to in Section 43 of the Information Technology Act, 2000 would constitute a computer-related offence, if it is committed*",
+     "options": [
+      "സത്യസന്ധമല്ലാതെയോ വഞ്ചനാപരമായോ (dishonestly or fraudulently)",
+      "സത്യസന്ധമല്ലാതെയോ ദുരുദ്ദേശ്യത്തോടെയോ (dishonestly or maliciously)",
+      "സത്യസന്ധമല്ലാതെയോ അശ്രദ്ധമായോ (dishonestly or recklessly)",
+      "സത്യസന്ധമല്ലാതെയോ മനഃപൂർവമോ (dishonestly or intentionally)"
+     ],
+     "answer": "A",
+     "explanation": "Section 43 by itself only makes a person pay compensation. Section 66 turns the same act into a crime (കുറ്റകൃത്യം) when it is done 'dishonestly or fraudulently', punishable with up to 3 years or a fine up to Rs 5 lakh or both.",
+     "year": 2024,
+     "paper": "Sub Inspector of Police / Armed Police SI Main Exam, Q.P. 127/2024, 26-09-2024, booklet A (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/127-24M%20%28A%29.pdf",
+     "answerKey": "https://www.keralapsc.gov.in/sites/default/files/2024-09/127-24m.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇൻഫർമേഷൻ ടെക്നോളജി ആക്ട്, 2000-ലെ വ്യവസ്ഥകൾ പ്രകാരം ഐഡന്റിറ്റി മോഷണത്തിനുള്ള ശിക്ഷ\n\n*As per the provisions of the Information Technology Act, 2000 the punishment for identity theft is*",
+     "options": [
+      "2 വർഷം വരെ തടവും 1 ലക്ഷം വരെ പിഴയും (Imprisonment up to 2 years and fine up to 1 lakh)",
+      "2 വർഷം വരെ തടവും 2 ലക്ഷം വരെ പിഴയും (Imprisonment up to 2 years and fine up to 2 lakhs)",
+      "3 വർഷം വരെ തടവും 1 ലക്ഷം വരെ പിഴയും (Imprisonment up to 3 years and fine up to 1 lakh)",
+      "3 വർഷം വരെ തടവും 2 ലക്ഷം വരെ പിഴയും (Imprisonment up to 3 years and fine up to 2 lakhs)"
+     ],
+     "answer": "C",
+     "explanation": "Section 66C punishes identity theft (ഐഡന്റിറ്റി മോഷണം) with imprisonment up to 3 years and a fine up to Rs 1 lakh. Section 66D (cheating by personation) carries the same punishment.",
+     "year": 2024,
+     "paper": "Sub Inspector of Police / Armed Police SI Main Exam, Q.P. 127/2024, 26-09-2024, booklet A (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/127-24M%20%28A%29.pdf",
+     "answerKey": "https://www.keralapsc.gov.in/sites/default/files/2024-09/127-24m.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മരണമോ പരിക്കോ സ്വത്തുനാശമോ ഉണ്ടാക്കുകയോ ഉണ്ടാക്കാൻ സാധ്യതയുള്ളതോ ആണെങ്കിൽ, താഴെ പറയുന്നവയിൽ ഏത് പ്രവൃത്തിയാണ് സൈബർ ഭീകരവാദമാകുന്നത്?\n\n*Which of the following actions constitutes cyber terrorism, if it causes or is likely to cause death, injuries or destruction of property ?*",
+     "options": [
+      "അധികാരമുള്ള വ്യക്തിക്ക് പ്രവേശനം നിഷേധിക്കുകയോ നിഷേധിക്കാൻ ഇടയാക്കുകയോ ചെയ്യൽ (denying or causing the denial of access to any authorized person)",
+      "വലിയൊരു കൂട്ടം ആളുകൾക്ക് ആവശ്യപ്പെടാത്ത ഇ-മെയിലുകൾ അയയ്ക്കൽ (Sending unsolicited emails to a large group of people)",
+      "അനുമതിയില്ലാതെ പകർപ്പവകാശമുള്ള ഉള്ളടക്കം ഡൗൺലോഡ് ചെയ്യൽ (downloading copyrighted material without permission)",
+      "സാമൂഹിക മാധ്യമങ്ങളിൽ തെറ്റായ വിവരം പങ്കുവയ്ക്കൽ (Sharing false information on social media)"
+     ],
+     "answer": "A",
+     "explanation": "Section 66F lists denying access to an authorised person, unauthorised access and introducing a computer contaminant as acts of cyber terrorism (സൈബർ ഭീകരവാദം) when done to threaten India and they cause or are likely to cause death, injury or destruction of property. Spam, piracy and fake news are dealt with elsewhere.",
+     "year": 2024,
+     "paper": "Sub Inspector of Police / Armed Police SI Main Exam, Q.P. 127/2024, 26-09-2024, booklet A (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/127-24M%20%28A%29.pdf",
+     "answerKey": "https://www.keralapsc.gov.in/sites/default/files/2024-09/127-24m.pdf"
+    }
+   ]
+  }
+ ]
+}

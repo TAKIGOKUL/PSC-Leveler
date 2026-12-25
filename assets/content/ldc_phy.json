@@ -1,0 +1,1108 @@
+{
+ "id": "phy",
+ "exam": "LDC",
+ "title": "Physics (ഭൗതികശാസ്ത്രം)",
+ "topics": [
+  {
+   "id": "phy-units-motion-isro",
+   "title": "Branches, Units, Motion, Newton's Laws and ISRO Missions",
+   "summary": "The branches of physics, SI units and measurement, motion (speed, velocity, acceleration, projectiles, circular motion), Newton's three laws and momentum, and India's space programme with its major ISRO missions. PSC asks units, 'which law explains…', and dates/firsts of space missions.",
+   "syllabusPoints": [
+    "Branches of physics",
+    "Units",
+    "Motion",
+    "Newton's laws of motion",
+    "Momentum",
+    "Projectile motion",
+    "ISRO missions"
+   ],
+   "sections": [
+    {
+     "heading": "Branches of physics and units",
+     "body": "**Physics (ഭൗതികശാസ്ത്രം)** studies matter, energy and their interactions. Its main branches:\n\n| Branch | Studies |\n|---|---|\n| Mechanics | Motion and forces |\n| Optics | Light |\n| Acoustics | Sound |\n| Thermodynamics | Heat and its conversion to work |\n| Electromagnetism | Electricity and magnetism |\n| Nuclear physics | The atomic nucleus |\n| Astrophysics | Stars and the universe |\n\nA physical quantity is measured in a **unit (യൂണിറ്റ്)**. The **SI system** (International System of Units, adopted in 1960) has **seven base units**:\n\n| Quantity | SI unit |\n|---|---|\n| Length | metre (m) |\n| Mass | kilogram (kg) |\n| Time | second (s) |\n| Electric current | ampere (A) |\n| Temperature | kelvin (K) |\n| Amount of substance | mole (mol) |\n| Luminous intensity | candela (cd) |\n\nDerived units are built from these: force – **newton (N)**, work and energy – **joule (J)**, power – **watt (W)**, pressure – **pascal (Pa)**, frequency – **hertz (Hz)**, electric charge – coulomb, resistance – ohm.\n\n**Big and small distances**: the **light-year** is a unit of **distance** – the distance light travels in one year in vacuum, about 9.46 × 10¹² km. The **astronomical unit** (Earth–Sun average distance) is about 15 crore km (1.5 × 10⁸ km); a **parsec** is about 3.26 light-years. Tiny lengths use the micron (10⁻⁶ m), angstrom (10⁻¹⁰ m) and fermi (10⁻¹⁵ m). The **nautical mile** (1.852 km) is used at sea, and speed of ships is in **knots**.\n\nQuantities with only size are **scalars** (distance, speed, mass, time, energy); those with size and direction are **vectors** (displacement, velocity, acceleration, force, momentum)."
+    },
+    {
+     "heading": "Motion: speed, velocity and acceleration",
+     "body": "**Motion (ചലനം)** is a change of position with time.\n\n- **Distance** is the total path length; **displacement (സ്ഥാനാന്തരം)** is the straight-line change of position with direction.\n- **Speed (വേഗം)** = distance ÷ time; **velocity (പ്രവേഗം)** = displacement ÷ time.\n- **Acceleration (ത്വരണം)** = change in velocity ÷ time; unit m/s². A decreasing velocity is **retardation (deceleration)**.\n\nThe **equations of motion** for uniform acceleration: v = u + at; s = ut + ½at²; v² = u² + 2as.\n\n**Free fall**: without air resistance all bodies fall with the same acceleration, **g ≈ 9.8 m/s²**, whatever their mass. Galileo showed this; in a vacuum tube a feather and a coin fall together.\n\n**Projectile motion**: a ball thrown at an angle follows a curved path called a **parabola**. For a given speed, the horizontal range is **maximum when the angle is 45°**. Angles that add up to 90° (say 30° and 60°) give the same range.\n\n**Uniform circular motion**: a body moving in a circle at constant speed is still **accelerating**, because its direction keeps changing. This **centripetal acceleration** = v²/r = 4π²r/T² points to the centre. For the same radius, halving the time period makes the acceleration four times larger. The force that keeps the body on the circle is the **centripetal force**; in a satellite it is gravity, and for a stone on a string it is the tension.\n\nA speedometer shows instantaneous speed; an odometer shows distance travelled."
+    },
+    {
+     "heading": "Newton's laws and momentum",
+     "body": "Isaac Newton stated the three laws of motion in his book ***Principia*** (1687).\n\n**First law – law of inertia (ജഡത്വനിയമം)**: a body stays at rest or in uniform straight-line motion unless an external force acts on it. **Inertia** is the tendency to resist change; mass is its measure. Galileo first described inertia. Examples: passengers fall forward when a bus brakes suddenly; dust leaves a carpet when it is beaten; a coin on a card drops into the glass when the card is flicked.\n\n**Second law**: the rate of change of momentum is proportional to the applied force – **F = ma**. One **newton** is the force that gives 1 kg an acceleration of 1 m/s². A cricketer draws the hands back while catching to increase the time and reduce the force.\n\n**Third law**: for every action there is an equal and opposite reaction. The two forces act on **different bodies**, so they do not cancel each other. Examples: recoil of a gun, a rocket's thrust, swimming, walking, a balloon flying when air rushes out.\n\n**Momentum (ആക്കം)** = mass × velocity (p = mv); unit kg m/s; a vector. **Law of conservation of momentum**: in the absence of external force, the total momentum of a system stays constant. This explains the recoil of a gun and how a **rocket** works – exhaust gases go backward and the rocket moves forward, even in space where there is no air to push against.\n\n**Impulse** = force × time = change in momentum. Air bags, cushioned packing and sand pits for long jumpers all increase the time of impact and so reduce the force."
+    },
+    {
+     "heading": "India's space programme: history",
+     "body": "| Year | Milestone |\n|---|---|\n| 1962 | **INCOSPAR** (Indian National Committee for Space Research) formed under **Vikram Sarabhai**, father of the Indian space programme |\n| 21 Nov 1963 | First sounding rocket (Nike-Apache) launched from **Thumba**, Thiruvananthapuram – TERLS (Thumba Equatorial Rocket Launching Station), near the magnetic equator |\n| 15 Aug 1969 | **ISRO** formed; headquarters **Bengaluru** |\n| 1972 | Department of Space and Space Commission set up |\n| 19 Apr 1975 | **Aryabhata**, India's first satellite, launched by a Soviet rocket |\n| 18 Jul 1980 | **SLV-3** put the Rohini satellite into orbit from Sriharikota – India's first successful own launch; project director **A.P.J. Abdul Kalam** |\n| 1984 | **Rakesh Sharma** became the first Indian in space (Soviet Soyuz T-11) |\n\n**Key centres**: **Vikram Sarabhai Space Centre (VSSC)**, Thiruvananthapuram – rocket design; **Liquid Propulsion Systems Centre**, Valiamala (Thiruvananthapuram) and Bengaluru; **Satish Dhawan Space Centre (SDSC SHAR)**, Sriharikota, Andhra Pradesh – India's spaceport; U.R. Rao Satellite Centre, Bengaluru.\n\n**Launch vehicles**: **PSLV** (Polar Satellite Launch Vehicle) – ISRO's reliable 'workhorse'; **GSLV** – uses a cryogenic upper stage for heavier satellites; **LVM3** (earlier GSLV Mk III) – the heaviest, used for Chandrayaan-2, Chandrayaan-3 and Gaganyaan; **SSLV** – small satellites.\n\nThe chairman of ISRO as of 2026 is **V. Narayanan**, who took charge in January 2025. Earlier chairmen include Vikram Sarabhai, Satish Dhawan, U.R. Rao, K. Kasturirangan, G. Madhavan Nair, K. Radhakrishnan and S. Somanath."
+    },
+    {
+     "heading": "Major ISRO missions",
+     "body": "| Mission | Launch | Highlights |\n|---|---|---|\n| **Chandrayaan-1** | 22 Oct 2008, PSLV-C11 | India's first Moon mission; helped discover **water molecules** on the Moon |\n| **Mars Orbiter Mission (Mangalyaan)** | 5 Nov 2013, PSLV-C25 | Entered Mars orbit on 24 Sep 2014; India became the first Asian country to reach Mars orbit and the first in the world to do it on its first attempt |\n| **Chandrayaan-2** | 22 Jul 2019, GSLV Mk III-M1 | Orbiter works; the Vikram lander crashed |\n| **Chandrayaan-3** | 14 Jul 2023, LVM3-M4 | Vikram lander soft-landed near the Moon's **south pole** on **23 Aug 2023** with the rover **Pragyan**; India became the 4th country to soft-land on the Moon and the first near the south pole; landing site named **Shiv Shakti Point**; 23 August is **National Space Day** |\n| **Aditya-L1** | 2 Sep 2023, PSLV-C57 | India's first solar observatory; placed in a halo orbit around **Lagrange point L1**, about 15 lakh km from Earth, in January 2024 |\n| **SpaDeX** | 30 Dec 2024, PSLV-C60 | Space docking experiment; docking achieved on 16 Jan 2025, making India the 4th country to dock satellites in space |\n| **NISAR** | 30 Jul 2025, GSLV-F16 | NASA–ISRO Synthetic Aperture Radar Earth-observation satellite |\n\n**Gaganyaan** is India's human spaceflight programme. Its first uncrewed test flight, G1, will carry the humanoid robot **Vyommitra**; as of late 2026 it had been put back to 2027. The astronaut-designates include **Prasanth Balakrishnan Nair** from Palakkad, Kerala, and **Shubhanshu Shukla**, who in 2025 flew on the Axiom-4 mission and became the first Indian to visit the International Space Station."
+    }
+   ],
+   "keyPoints": [
+    "SI system has seven base units: metre, kilogram, second, ampere, kelvin, mole, candela.",
+    "Light-year is a unit of distance (about 9.46 × 10¹² km), not time.",
+    "Newton's first law is the law of inertia; the third law's action and reaction act on different bodies.",
+    "Momentum = mass × velocity; conservation of momentum explains gun recoil and rockets.",
+    "A projectile's range is maximum at 45°.",
+    "Uniform circular motion is accelerated motion (centripetal acceleration v²/r).",
+    "First rocket launch from Thumba: 21 November 1963; ISRO founded 15 August 1969.",
+    "Aryabhata (1975) was India's first satellite; SLV-3 (1980) was India's first successful own launch.",
+    "Chandrayaan-3 landed near the lunar south pole on 23 August 2023 – National Space Day.",
+    "Mangalyaan reached Mars orbit on 24 September 2014 on the first attempt.",
+    "Aditya-L1 (2023) is India's first solar mission, at Lagrange point L1.",
+    "VSSC is in Thiruvananthapuram; India's spaceport is Sriharikota."
+   ],
+   "references": [
+    {
+     "title": "ISRO – Timeline",
+     "url": "https://www.isro.gov.in/Timeline.html"
+    },
+    {
+     "title": "Wikipedia – Newton's laws of motion",
+     "url": "https://en.wikipedia.org/wiki/Newton's_laws_of_motion"
+    },
+    {
+     "title": "Wikipedia – List of ISRO missions",
+     "url": "https://en.wikipedia.org/wiki/List_of_ISRO_missions"
+    },
+    {
+     "title": "Wikipedia – Aditya-L1",
+     "url": "https://en.wikipedia.org/wiki/Aditya-L1"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ബലത്തിന്റെ SI യൂണിറ്റ് ഏത്?\n\n*What is the SI unit of force?*",
+     "options": [
+      "ന്യൂട്ടൺ (Newton)",
+      "ജൂൾ (Joule)",
+      "വാട്ട് (Watt)",
+      "പാസ്കൽ (Pascal)"
+     ],
+     "answer": "A",
+     "explanation": "Force (ബലം) is measured in newtons; 1 N gives a 1 kg mass an acceleration of 1 m/s². Joule is for work and energy, watt for power and pascal for pressure."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ SI അടിസ്ഥാന യൂണിറ്റ് അല്ലാത്തത് ഏത്?\n\n*Which of these is NOT an SI base unit?*",
+     "options": [
+      "കെൽവിൻ (Kelvin)",
+      "കാൻഡല (Candela)",
+      "ന്യൂട്ടൺ (Newton)",
+      "മോൾ (Mole)"
+     ],
+     "answer": "C",
+     "explanation": "The seven base units are metre, kilogram, second, ampere, kelvin, mole and candela. The newton is a derived unit (kg m/s²)."
+    },
+    {
+     "type": "mcq",
+     "q": "ബസ് പെട്ടെന്ന് ബ്രേക്കിടുമ്പോൾ യാത്രക്കാർ മുന്നോട്ട് ആയുന്നതിന് കാരണം?\n\n*Why do passengers lurch forward when a bus brakes suddenly?*",
+     "options": [
+      "നിശ്ചലജഡത്വം (Inertia of rest)",
+      "ചലനജഡത്വം (Inertia of motion)",
+      "ഗുരുത്വാകർഷണം (Gravity)",
+      "ഘർഷണം (Friction)"
+     ],
+     "answer": "B",
+     "explanation": "The passengers' bodies tend to keep moving forward even when the bus stops – inertia of motion, explained by Newton's first law (ജഡത്വനിയമം). Falling backward when a bus starts suddenly is inertia of rest."
+    },
+    {
+     "type": "mcq",
+     "q": "റോക്കറ്റിന്റെ പ്രവർത്തനം ഏത് തത്വത്തെ അടിസ്ഥാനമാക്കിയാണ്?\n\n*On which principle does a rocket work?*",
+     "options": [
+      "ആർക്കിമിഡീസ് തത്വം (Archimedes' principle)",
+      "പാസ്കൽ നിയമം (Pascal's law)",
+      "ബർണൂലി തത്വം (Bernoulli's principle)",
+      "ആക്കസംരക്ഷണ നിയമം / ന്യൂട്ടന്റെ മൂന്നാം ചലനനിയമം (Conservation of momentum / Newton's third law)"
+     ],
+     "answer": "D",
+     "explanation": "Hot gases are pushed backward and the rocket moves forward with equal and opposite momentum. This works even in empty space, because the rocket pushes against its own exhaust, not the air."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു പ്രൊജക്റ്റൈലിന് പരമാവധി തിരശ്ചീന ദൂരം (range) ലഭിക്കുന്ന കോൺ ഏത്?\n\n*At what angle of projection is the horizontal range of a projectile maximum?*",
+     "options": [
+      "45°",
+      "30°",
+      "60°",
+      "90°"
+     ],
+     "answer": "A",
+     "explanation": "Range = u² sin 2θ / g, which is greatest when sin 2θ = 1, that is θ = 45°. Angles like 30° and 60° that add up to 90° give equal ranges."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രകാശവർഷം (light-year) ഏതിന്റെ യൂണിറ്റാണ്?\n\n*The light-year is a unit of which quantity?*",
+     "options": [
+      "സമയം (Time)",
+      "പ്രകാശതീവ്രത (Light intensity)",
+      "ദൂരം (Distance)",
+      "വേഗം (Speed)"
+     ],
+     "answer": "C",
+     "explanation": "A light-year is the distance light travels in vacuum in one year, about 9.46 × 10¹² km. Despite the word 'year', it measures distance (ദൂരം), mainly between stars."
+    },
+    {
+     "type": "mcq",
+     "q": "ആക്കത്തിന്റെ (momentum) SI യൂണിറ്റ് ഏത്?\n\n*What is the SI unit of momentum?*",
+     "options": [
+      "kg m/s²",
+      "kg m/s",
+      "N/m",
+      "J/s"
+     ],
+     "answer": "B",
+     "explanation": "Momentum (ആക്കം) = mass × velocity, so its unit is kg × m/s. kg m/s² is the newton (force), and J/s is the watt (power)."
+    },
+    {
+     "type": "mcq",
+     "q": "തുമ്പയിൽ നിന്ന് ആദ്യ റോക്കറ്റ് വിക്ഷേപിച്ചത് എന്ന്?\n\n*When was the first rocket launched from Thumba?*",
+     "options": [
+      "1969 ഓഗസ്റ്റ് 15 (15 August 1969)",
+      "1975 ഏപ്രിൽ 19 (19 April 1975)",
+      "1980 ജൂലൈ 18 (18 July 1980)",
+      "1963 നവംബർ 21 (21 November 1963)"
+     ],
+     "answer": "D",
+     "explanation": "A Nike-Apache sounding rocket rose from Thumba (തുമ്പ), Thiruvananthapuram, on 21 November 1963, chosen for its nearness to the magnetic equator. ISRO was formed in 1969, Aryabhata launched in 1975 and SLV-3 succeeded in 1980."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ ആദ്യ കൃത്രിമ ഉപഗ്രഹം ഏത്?\n\n*What was India's first artificial satellite?*",
+     "options": [
+      "ആര്യഭട്ട (Aryabhata)",
+      "ഭാസ്കര (Bhaskara)",
+      "രോഹിണി (Rohini)",
+      "ആപ്പിൾ (APPLE)"
+     ],
+     "answer": "A",
+     "explanation": "Aryabhata, named after the ancient Indian astronomer, was launched on 19 April 1975 by a Soviet rocket. Rohini was the first satellite put in orbit by India's own rocket, SLV-3, in 1980."
+    },
+    {
+     "type": "mcq",
+     "q": "ചന്ദ്രയാൻ-3 ചന്ദ്രനിൽ ഇറങ്ങിയ ദിവസം ഇന്ത്യയിൽ ഏത് ദിനമായി ആചരിക്കുന്നു?\n\n*The day Chandrayaan-3 landed on the Moon is observed in India as which day?*",
+     "options": [
+      "ദേശീയ ശാസ്ത്ര ദിനം (National Science Day)",
+      "ദേശീയ സാങ്കേതികവിദ്യാ ദിനം (National Technology Day)",
+      "ദേശീയ ബഹിരാകാശ ദിനം (National Space Day)",
+      "ദേശീയ ഗണിത ദിനം (National Mathematics Day)"
+     ],
+     "answer": "C",
+     "explanation": "The Vikram lander touched down near the lunar south pole on 23 August 2023, now National Space Day. National Science Day is 28 February (Raman effect) and National Technology Day 11 May."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ ആദ്യ സൗരദൗത്യമായ ആദിത്യ-L1 വിക്ഷേപിച്ച റോക്കറ്റ് ഏത്?\n\n*Which rocket launched Aditya-L1, India's first solar mission?*",
+     "options": [
+      "എൽ.വി.എം3-എം4 (LVM3-M4)",
+      "പി.എസ്.എൽ.വി-സി57 (PSLV-C57)",
+      "ജി.എസ്.എൽ.വി-എഫ്16 (GSLV-F16)",
+      "പി.എസ്.എൽ.വി-സി25 (PSLV-C25)"
+     ],
+     "answer": "B",
+     "explanation": "Aditya-L1 rose on PSLV-C57 on 2 September 2023 and reached its orbit around Lagrange point L1 in January 2024. LVM3-M4 launched Chandrayaan-3 and PSLV-C25 launched Mangalyaan."
+    },
+    {
+     "type": "mcq",
+     "q": "വിക്രം സാരാഭായ് സ്പേസ് സെന്റർ (VSSC) സ്ഥിതി ചെയ്യുന്നത് എവിടെ?\n\n*Where is the Vikram Sarabhai Space Centre (VSSC) located?*",
+     "options": [
+      "ബെംഗളൂരു (Bengaluru)",
+      "ശ്രീഹരിക്കോട്ട (Sriharikota)",
+      "അഹമ്മദാബാദ് (Ahmedabad)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)"
+     ],
+     "answer": "D",
+     "explanation": "VSSC at Thiruvananthapuram designs ISRO's launch vehicles. ISRO's headquarters is in Bengaluru, rockets are launched from Sriharikota, and the Space Applications Centre is in Ahmedabad."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "പ്രകാശവർഷത്തെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയല്ലാത്തത് ഏത്?\n\n*Which of the following statements about the light-year is NOT correct?*",
+     "options": [
+      "ശൂന്യതയിൽ പ്രകാശം ഒരു വർഷം സഞ്ചരിക്കാൻ എടുക്കുന്ന സമയമാണ് (It is the time light takes to travel for one year in vacuum)",
+      "ഒരു ജൂലിയൻ വർഷം കൊണ്ട് പ്രകാശം സഞ്ചരിക്കുന്ന ദൂരമാണ് (It is the distance light travels in one Julian year)",
+      "ഏകദേശം 9.46 ട്രില്യൺ കിലോമീറ്റർ (About 9.46 trillion km)",
+      "ഏകദേശം 5.88 ട്രില്യൺ മൈൽ (About 5.88 trillion miles)"
+     ],
+     "answer": "A",
+     "explanation": "A light-year is a distance, not a time, so statement A is wrong. It equals the distance light travels in one Julian year (365.25 days), about 9.46 trillion km or 5.88 trillion miles.",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തുല്യ ആരമുള്ള വൃത്തപാതകളിൽ സഞ്ചരിക്കുന്ന രണ്ട് വസ്തുക്കളുടെ ആവർത്തനകാലങ്ങളുടെ അനുപാതം 1 : 2 ആണ്. അവയുടെ അഭികേന്ദ്രത്വരണങ്ങളുടെ അനുപാതം എത്ര?\n\n*Two bodies move in circles of equal radius with time periods in the ratio 1 : 2. What is the ratio of their centripetal accelerations?*",
+     "options": [
+      "2 : 1",
+      "1 : 2",
+      "4 : 1",
+      "1 : 4"
+     ],
+     "answer": "C",
+     "explanation": "Centripetal acceleration a = 4π²r/T², so for equal radius a ∝ 1/T². With periods 1 : 2, the accelerations are 1/1 : 1/4 = 4 : 1.",
+     "year": 2024,
+     "paper": "Marketing Organizer (KCMMF) Main Exam – Q.P. 152/2024 (test 05-11-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "phy-light-sound",
+   "title": "Light and Sound",
+   "summary": "Reflection and mirrors (r = 2f), refraction, lenses and defects of vision, total internal reflection, dispersion, the rainbow, scattering, the electromagnetic spectrum and the photoelectric effect; then the nature of sound, its speed, frequency ranges, echo and resonance. PSC asks 'which mirror/lens is used for…', 'why is the sky blue' and 'speed of sound is highest in…'.",
+   "syllabusPoints": [
+    "Light",
+    "Lenses",
+    "Mirrors (r = 2f)",
+    "Rainbow",
+    "Electromagnetic spectrum",
+    "Photoelectric effect",
+    "Sound",
+    "Resonance"
+   ],
+   "sections": [
+    {
+     "heading": "Nature of light, reflection and mirrors",
+     "body": "**Light (പ്രകാശം)** is a form of energy that travels as electromagnetic waves and does not need a medium. Its speed in vacuum is about **3 × 10⁸ m/s** (3 lakh km per second). Sunlight takes about **8 minutes 20 seconds** to reach the Earth. Light travels in straight lines, which is why shadows and eclipses form.\n\n**Reflection (പ്രതിഫലനം)**: the angle of incidence equals the angle of reflection.\n\nA **plane mirror** forms a virtual, erect image of the same size, as far behind the mirror as the object is in front, and **laterally inverted** (left and right swapped – that is why AMBULANCE is written in mirror letters on ambulances).\n\n**Spherical mirrors**: for a mirror, the **radius of curvature is twice the focal length – r = 2f** (or f = r/2).\n\n| Mirror | Image | Uses |\n|---|---|---|\n| **Concave (കോൺകേവ്)** – converging | Real and inverted, or virtual and magnified when the object is very close | Shaving and make-up mirrors, dentist's mirror, reflectors in torches and headlights, solar cookers and furnaces |\n| **Convex (കോൺവെക്സ്)** – diverging | Always virtual, erect and diminished; gives a wide view | Rear-view mirrors in vehicles, mirrors at blind road turns, security mirrors in shops |\n\nExample: a concave mirror of radius of curvature 30 cm has focal length 15 cm.\n\nThe **periscope** uses two plane mirrors; the **kaleidoscope** uses mirrors at an angle to make repeated patterns. Two plane mirrors at angle θ form (360/θ − 1) images; parallel mirrors form infinite images."
+    },
+    {
+     "heading": "Refraction, lenses and the eye",
+     "body": "**Refraction (അപവർത്തനം)** is the bending of light when it passes from one medium to another because its speed changes. **Refractive index** = speed of light in vacuum ÷ speed in the medium. Examples: a pool looks shallower than it is; a stick looks bent in water; stars twinkle; the Sun is visible for a few minutes before actual sunrise.\n\n**Total internal reflection (പൂർണ്ണ ആന്തരിക പ്രതിഫലനം)** happens when light going from a denser to a rarer medium strikes the boundary at more than the **critical angle** – it is fully reflected. It explains the sparkle of **diamond** (very high refractive index, about 2.42), **mirages** in deserts and on hot roads, and **optical fibres** used in internet cables and endoscopes.\n\n**Lenses**\n\n| Lens | Type | Uses |\n|---|---|---|\n| **Convex** | Converging; power positive | Magnifying glass, camera, microscope, projector, spectacles for hypermetropia |\n| **Concave** | Diverging; power negative | Spectacles for myopia, peepholes in doors |\n\n**Power of a lens** = 1 / focal length in metres; unit **dioptre (D)**. A convex lens of focal length 50 cm has power +2 D.\n\n**Defects of vision**\n\n| Defect | Problem | Corrected by |\n|---|---|---|\n| **Myopia** (short-sight, ഹ്രസ്വദൃഷ്ടി) | Cannot see distant objects; image forms in front of retina | Concave lens |\n| **Hypermetropia** (long-sight, ദീർഘദൃഷ്ടി) | Cannot see near objects | Convex lens |\n| **Presbyopia** | Age-related loss of focusing power | Bifocal lens |\n| **Astigmatism** | Blurred vision due to uneven cornea | Cylindrical lens |\n\nThe eye lens is convex and forms a real, inverted image on the retina. **Persistence of vision** (about 1/16 second) lets us see films as continuous motion."
+    },
+    {
+     "heading": "Dispersion, rainbow, scattering and colour",
+     "body": "**Dispersion (പ്രകീർണ്ണനം)**: a glass **prism** splits white light into seven colours – **VIBGYOR** (violet, indigo, blue, green, yellow, orange, red). Isaac Newton first showed this. **Violet bends the most and red the least**; red has the longest wavelength and violet the shortest of visible light.\n\n**Rainbow (മഴവില്ല്)** forms when sunlight enters raindrops and undergoes **refraction, dispersion and total internal reflection**. It is always seen in the direction **opposite the Sun** (the Sun is behind the observer), so rainbows appear in the morning in the west and in the evening in the east. In the main (primary) rainbow, **red is on the outer edge** and violet on the inner edge.\n\n**Scattering (വിസരണം)**: tiny particles in the air scatter short wavelengths (blue) much more than long ones (red).\n\n- The **sky looks blue** because blue light is scattered most (Rayleigh scattering). In space or on the Moon the sky looks black.\n- The Sun looks **red at sunrise and sunset**, because light travels a longer path through air and most blue is scattered away.\n- **Danger signals are red**, since red is scattered least and can be seen from far away.\n- Clouds look white because their large droplets scatter all colours equally.\n\n**C.V. Raman** discovered the **Raman effect** (scattering of light by molecules) on **28 February 1928**, now celebrated as **National Science Day**; he won the Nobel Prize in Physics in 1930, the first Asian to win a science Nobel.\n\n**Colours**: the primary colours of light are **red, green and blue**; together they make white. Complementary colour pairs (such as yellow and blue) also make white. An object looks red because it reflects red and absorbs the rest."
+    },
+    {
+     "heading": "Electromagnetic spectrum and photoelectric effect",
+     "body": "Light is only a small part of the **electromagnetic (EM) spectrum (വിദ്യുത്കാന്തിക വർണ്ണരാജി)**. All EM waves travel at the speed of light and need no medium. In order of **increasing wavelength** (decreasing frequency and energy):\n\n| Wave | Uses / facts |\n|---|---|\n| **Gamma rays** | Highest energy; from radioactive nuclei; used to treat cancer and sterilise equipment |\n| **X-rays** | Discovered by **Wilhelm Röntgen** (1895); imaging bones, airport scanners |\n| **Ultraviolet (UV)** | Causes sunburn; helps skin make vitamin D; kills germs; mostly absorbed by the **ozone layer** |\n| **Visible light** | Violet to red (about 400–700 nm) |\n| **Infrared (IR)** | Heat radiation; TV remote controls, night-vision cameras; discovered by William Herschel |\n| **Microwaves** | Microwave ovens, radar, mobile phones, satellite links |\n| **Radio waves** | Longest wavelength; radio, TV broadcasting |\n\nMemory hook (short to long): **'Good eXperts Use Very Interesting Micro Radios'** – Gamma, X, UV, Visible, IR, Microwave, Radio.\n\n**Photoelectric effect (പ്രകാശവൈദ്യുത പ്രഭാവം)**: when light of high enough frequency falls on a metal surface, electrons are emitted. Heinrich Hertz observed it (1887), and **Albert Einstein explained it in 1905** using the idea that light comes in packets called **photons**; he received the **1921 Nobel Prize in Physics** for this, not for relativity.\n\nKey points:\n\n- Emission happens only above a minimum (threshold) frequency, whatever the brightness.\n- Raising the **frequency** raises the **kinetic energy** of the emitted electrons.\n- Raising the **intensity** (brightness) increases the **number** of electrons, not their energy.\n\nUses: **solar cells (photovoltaic cells)**, photocells in automatic doors and street lights, light meters."
+    },
+    {
+     "heading": "Sound",
+     "body": "**Sound (ശബ്ദം)** is a mechanical wave produced by vibrations. It needs a medium (solid, liquid or gas) and **cannot travel through vacuum** – astronauts on the Moon talk by radio. In air, sound travels as **longitudinal waves** (compressions and rarefactions).\n\n**Speed of sound**: about **340 m/s in air** (331 m/s at 0 °C, rising about 0.6 m/s per °C), about 1500 m/s in water and about 5000 m/s in steel – fastest in solids, slowest in gases. It increases with **temperature** and **humidity**, and does not change with pressure at constant temperature. That is why we see lightning before hearing thunder.\n\n| Range | Frequency | Examples |\n|---|---|---|\n| **Infrasonic** | Below 20 Hz | Earthquakes, elephants, whales |\n| **Audible** (ശ്രവണപരിധി) | 20 Hz – 20,000 Hz | Human hearing |\n| **Ultrasonic** | Above 20,000 Hz | Bats, dolphins; ultrasound scanning, SONAR, cleaning |\n\n**Characteristics**: **pitch** depends on frequency (a woman's voice usually has higher pitch); **loudness** depends on amplitude and is measured in **decibels (dB)**; **quality (timbre)** depends on the waveform and lets us tell instruments apart.\n\n**Echo (പ്രതിധ്വനി)**: reflected sound heard separately. Because the ear holds a sound for about 0.1 s, the reflecting surface must be at least about **17 m** away. Bats use echoes (**echolocation**); ships use **SONAR** to find sea depth. Repeated reflections in a hall cause **reverberation**.\n\n**Resonance (അനുരണനം)**: when a body is made to vibrate at its own natural frequency, it vibrates with large amplitude. Soldiers break step while crossing a bridge so that resonance does not damage it; tuning a radio is also resonance.\n\nA body faster than sound is **supersonic** (Mach number above 1) and produces a **sonic boom**. The **Doppler effect** is the change in pitch heard when a source such as an ambulance siren moves towards or away from us."
+    }
+   ],
+   "keyPoints": [
+    "For a spherical mirror, radius of curvature r = 2f.",
+    "Concave mirror – shaving mirror, headlights, solar furnace; convex mirror – rear-view mirror.",
+    "Myopia is corrected by a concave lens; hypermetropia by a convex lens.",
+    "Power of a lens = 1/f (metres); unit dioptre.",
+    "Total internal reflection explains diamond's sparkle, mirages and optical fibres.",
+    "A rainbow forms by refraction, dispersion and internal reflection; seen opposite the Sun; red is outermost.",
+    "The sky is blue due to scattering; red is used for danger signals because it scatters least.",
+    "Raman effect: 28 February 1928 – National Science Day; Nobel 1930.",
+    "EM spectrum (short to long): gamma, X-ray, UV, visible, IR, microwave, radio.",
+    "Einstein explained the photoelectric effect (Nobel 1921); frequency sets electron energy.",
+    "Sound cannot travel in vacuum; it is fastest in solids; about 340 m/s in air.",
+    "Human hearing range 20 Hz – 20 kHz; ultrasound above 20 kHz; echo needs at least 17 m."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Rainbow",
+     "url": "https://en.wikipedia.org/wiki/Rainbow"
+    },
+    {
+     "title": "Wikipedia – Optical fiber",
+     "url": "https://en.wikipedia.org/wiki/Optical_fiber"
+    },
+    {
+     "title": "Wikipedia – Optics",
+     "url": "https://en.wikipedia.org/wiki/Optics"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഒരു ഗോളീയ ദർപ്പണത്തിന്റെ വക്രതാ ആരം (r) ഉം ഫോക്കസ് ദൂരം (f) ഉം തമ്മിലുള്ള ബന്ധം ഏത്?\n\n*What is the relation between the radius of curvature (r) and focal length (f) of a spherical mirror?*",
+     "options": [
+      "r = f",
+      "r = 2f",
+      "f = 2r",
+      "r = f²"
+     ],
+     "answer": "B",
+     "explanation": "For a spherical mirror the focal point lies midway between the pole and the centre of curvature, so r = 2f. A mirror with r = 40 cm has f = 20 cm."
+    },
+    {
+     "type": "mcq",
+     "q": "വാഹനങ്ങളിൽ റിയർവ്യൂ മിറർ ആയി ഉപയോഗിക്കുന്ന ദർപ്പണം ഏത്?\n\n*Which mirror is used as a rear-view mirror in vehicles?*",
+     "options": [
+      "കോൺവെക്സ് ദർപ്പണം (Convex mirror)",
+      "കോൺകേവ് ദർപ്പണം (Concave mirror)",
+      "സമതല ദർപ്പണം (Plane mirror)",
+      "പരാബോളിക് ദർപ്പണം (Parabolic mirror)"
+     ],
+     "answer": "A",
+     "explanation": "A convex mirror always forms a small, erect image and covers a wide field of view, so drivers can see more traffic behind them. Concave mirrors are used in headlights and shaving mirrors."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹ്രസ്വദൃഷ്ടി (മയോപ്പിയ) പരിഹരിക്കാൻ ഉപയോഗിക്കുന്ന ലെൻസ് ഏത്?\n\n*Which lens corrects myopia (short-sightedness)?*",
+     "options": [
+      "കോൺവെക്സ് ലെൻസ് (Convex lens)",
+      "സിലിണ്ട്രിക്കൽ ലെൻസ് (Cylindrical lens)",
+      "ബൈഫോക്കൽ ലെൻസ് (Bifocal lens)",
+      "കോൺകേവ് ലെൻസ് (Concave lens)"
+     ],
+     "answer": "D",
+     "explanation": "In myopia (ഹ്രസ്വദൃഷ്ടി) the image of distant objects forms in front of the retina; a diverging concave lens moves it back onto the retina. Hypermetropia needs a convex lens and astigmatism a cylindrical lens."
+    },
+    {
+     "type": "mcq",
+     "q": "വജ്രത്തിന്റെ തിളക്കത്തിന് കാരണമായ പ്രതിഭാസം ഏത്?\n\n*Which phenomenon causes the sparkle of a diamond?*",
+     "options": [
+      "വിസരണം (Scattering)",
+      "വിഭംഗനം (Diffraction)",
+      "പൂർണ്ണ ആന്തരിക പ്രതിഫലനം (Total internal reflection)",
+      "ധ്രുവീകരണം (Polarisation)"
+     ],
+     "answer": "C",
+     "explanation": "Diamond has a very high refractive index (about 2.42) and a small critical angle, so light entering it is reflected many times inside before leaving. Optical fibres and mirages work on the same principle."
+    },
+    {
+     "type": "mcq",
+     "q": "ആകാശം നീലനിറത്തിൽ കാണപ്പെടാൻ കാരണം?\n\n*Why does the sky appear blue?*",
+     "options": [
+      "പ്രകാശത്തിന്റെ വിസരണം (Scattering of light)",
+      "പ്രകാശത്തിന്റെ അപവർത്തനം (Refraction of light)",
+      "പ്രകാശത്തിന്റെ പ്രതിഫലനം (Reflection of light)",
+      "പ്രകാശത്തിന്റെ വ്യതികരണം (Interference of light)"
+     ],
+     "answer": "A",
+     "explanation": "Air molecules scatter short-wavelength blue light far more than red, so blue reaches our eyes from all directions. Without an atmosphere, as on the Moon, the sky looks black."
+    },
+    {
+     "type": "mcq",
+     "q": "മഴവില്ലിലെ പ്രാഥമിക വില്ലിന്റെ ഏറ്റവും പുറത്ത് കാണുന്ന നിറം ഏത്?\n\n*Which colour appears on the outer edge of a primary rainbow?*",
+     "options": [
+      "വയലറ്റ് (Violet)",
+      "ചുവപ്പ് (Red)",
+      "പച്ച (Green)",
+      "നീല (Blue)"
+     ],
+     "answer": "B",
+     "explanation": "Red light is bent least, so it appears on the outside of the primary rainbow (മഴവില്ല്) and violet on the inside. The order reverses in the fainter secondary rainbow."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ശാസ്ത്ര ദിനം (ഫെബ്രുവരി 28) ഏത് കണ്ടുപിടിത്തത്തിന്റെ സ്മരണയ്ക്കാണ്?\n\n*National Science Day (28 February) commemorates which discovery?*",
+     "options": [
+      "പ്രകാശവൈദ്യുത പ്രഭാവം (Photoelectric effect)",
+      "എക്സ്-റേ (X-rays)",
+      "രാമൻ പ്രഭാവം (Raman effect)",
+      "ബോസ്–ഐൻസ്റ്റീൻ സ്ഥിതിവിവരം (Bose–Einstein statistics)"
+     ],
+     "answer": "C",
+     "explanation": "C.V. Raman announced the Raman effect, the scattering of light by molecules, on 28 February 1928 and won the 1930 Nobel Prize in Physics."
+    },
+    {
+     "type": "mcq",
+     "q": "ഐൻസ്റ്റീന് 1921-ലെ ഭൗതികശാസ്ത്ര നൊബേൽ സമ്മാനം ലഭിച്ചത് ഏത് കണ്ടെത്തലിനാണ്?\n\n*For which work did Einstein receive the 1921 Nobel Prize in Physics?*",
+     "options": [
+      "ആപേക്ഷികതാ സിദ്ധാന്തം (Theory of relativity)",
+      "ബ്രൗണിയൻ ചലനം (Brownian motion)",
+      "E = mc²",
+      "പ്രകാശവൈദ്യുത പ്രഭാവത്തിന്റെ വിശദീകരണം (Explanation of the photoelectric effect)"
+     ],
+     "answer": "D",
+     "explanation": "Einstein was awarded the Nobel Prize for explaining the photoelectric effect (പ്രകാശവൈദ്യുത പ്രഭാവം) using photons, the basis of solar cells. Relativity, though famous, was not cited."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഏറ്റവും കൂടിയ തരംഗദൈർഘ്യമുള്ള വിദ്യുത്കാന്തിക തരംഗം ഏത്?\n\n*Which of these electromagnetic waves has the longest wavelength?*",
+     "options": [
+      "റേഡിയോ തരംഗങ്ങൾ (Radio waves)",
+      "എക്സ്-റേ (X-rays)",
+      "അൾട്രാവയലറ്റ് (Ultraviolet)",
+      "ഇൻഫ്രാറെഡ് (Infrared)"
+     ],
+     "answer": "A",
+     "explanation": "Radio waves have the longest wavelength and lowest frequency in the EM spectrum; gamma rays have the shortest. Order: gamma, X-ray, UV, visible, IR, microwave, radio."
+    },
+    {
+     "type": "mcq",
+     "q": "ശബ്ദത്തിന് ഏറ്റവും കൂടുതൽ വേഗം ഏത് മാധ്യമത്തിലാണ്?\n\n*In which medium does sound travel fastest?*",
+     "options": [
+      "വായു (Air)",
+      "സ്റ്റീൽ (Steel)",
+      "ജലം (Water)",
+      "ശൂന്യത (Vacuum)"
+     ],
+     "answer": "B",
+     "explanation": "Sound travels about 340 m/s in air, about 1500 m/s in water and about 5000 m/s in steel – fastest in solids. It cannot travel through vacuum at all."
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യന്റെ ശ്രവണപരിധി എത്ര?\n\n*What is the range of human hearing?*",
+     "options": [
+      "2 Hz – 2,000 Hz",
+      "200 Hz – 2,00,000 Hz",
+      "20 Hz – 2,000 Hz",
+      "20 Hz – 20,000 Hz"
+     ],
+     "answer": "D",
+     "explanation": "Humans hear roughly 20 Hz to 20 kHz. Sounds below 20 Hz are infrasonic (used by elephants and whales) and above 20 kHz ultrasonic (used by bats and in ultrasound scans)."
+    },
+    {
+     "type": "mcq",
+     "q": "വ്യക്തമായ പ്രതിധ്വനി കേൾക്കാൻ പ്രതിഫലിപ്പിക്കുന്ന പ്രതലം കുറഞ്ഞത് എത്ര അകലെയായിരിക്കണം?\n\n*What is the minimum distance of the reflecting surface needed to hear a distinct echo?*",
+     "options": [
+      "ഏകദേശം 1.7 മീറ്റർ (About 1.7 m)",
+      "ഏകദേശം 170 മീറ്റർ (About 170 m)",
+      "ഏകദേശം 17 മീറ്റർ (About 17 m)",
+      "ഏകദേശം 34 മീറ്റർ (About 34 m)"
+     ],
+     "answer": "C",
+     "explanation": "The ear keeps a sound for about 0.1 s. In that time sound covers about 34 m (340 × 0.1), which must be the round trip, so the wall must be at least about 17 m away for an echo (പ്രതിധ്വനി)."
+    }
+   ],
+   "pyqs": []
+  },
+  {
+   "id": "phy-force-fluids-matter",
+   "title": "Force, Friction, Fluids and Properties of Matter",
+   "summary": "Force and friction, pressure in solids, liquids and the atmosphere, Pascal's law, buoyancy and Archimedes' principle, density, and the special properties of liquids – cohesion, adhesion, capillarity, surface tension and viscosity – with Bernoulli's principle. PSC asks 'which principle is behind…' and everyday-example questions.",
+   "syllabusPoints": [
+    "Force",
+    "Friction",
+    "Fluid pressure",
+    "Buoyancy",
+    "Archimedes' principle",
+    "Pascal's law",
+    "Density",
+    "Cohesion and adhesion",
+    "Capillarity",
+    "Viscosity",
+    "Surface tension"
+   ],
+   "sections": [
+    {
+     "heading": "Force and friction",
+     "body": "**Force (ബലം)** is a push or pull that can change a body's state of rest or motion, its direction, or its shape. SI unit: **newton (N)**; 1 kilogram-weight (kgf) ≈ 9.8 N. Force is a vector.\n\nThe four **fundamental forces** of nature, from strongest to weakest: **strong nuclear force**, **electromagnetic force**, **weak nuclear force** and **gravitational force**. Gravity is the weakest but acts over huge distances and is always attractive.\n\n**Friction (ഘർഷണം)** is the force that opposes motion between surfaces in contact. It acts opposite to the direction of motion and produces heat.\n\n- **Static friction** (before motion starts) > **sliding friction** > **rolling friction**. That is why it is easier to roll a drum than to drag it, and why wheels and **ball bearings** were great inventions.\n- Friction is **useful**: it lets us walk, hold objects, light a matchstick and stop vehicles with brakes. Without it, we would slip as on ice.\n- Friction is **harmful**: it wears out machine parts and wastes energy as heat.\n\n**Reducing friction**: lubricants (oil, grease, graphite powder), ball bearings, polishing, and **streamlined shapes** for aircraft, ships, fish and birds to cut fluid friction (drag).\n**Increasing friction**: treads on tyres and shoe soles, sand on slippery roads, chalk powder on gymnasts' hands.\n\nFriction in fluids is called **drag** or **viscous force**. A body falling through a fluid reaches a steady speed, the **terminal velocity**, when the drag balances its weight; that is why raindrops fall gently and parachutes work."
+    },
+    {
+     "heading": "Pressure, atmospheric pressure and Pascal's law",
+     "body": "**Pressure (മർദം)** = force ÷ area; SI unit **pascal (Pa)** = 1 N/m². The same force on a smaller area gives more pressure.\n\n- A sharp knife cuts better; nails and needles have pointed ends.\n- Wide straps on school bags, broad tyres on tractors and the wide feet of camels spread the force and lower pressure.\n\n**Liquid pressure** increases with **depth** and with the **density** of the liquid (P = hρg), and acts in all directions. That is why a dam wall is made **thicker at the bottom**, and divers need special suits in deep water. A liquid finds its own level in connected vessels.\n\n**Atmospheric pressure (അന്തരീക്ഷമർദം)** at sea level is about **1.013 × 10⁵ Pa**, equal to **76 cm of mercury**. It is measured with a **barometer**, invented by **Evangelista Torricelli** (1643). Mercury is used because it is very dense, so the column is short (a water barometer would need about 10 m). Atmospheric pressure **falls with altitude**: cooking is slow on mountains, and fountain pens may leak in aircraft. A sudden fall in barometer reading warns of a storm. Drinking straws, syringes and suction hooks work because of atmospheric pressure.\n\n**Pascal's law (പാസ്കൽ നിയമം)**: pressure applied to an enclosed fluid is transmitted **equally in all directions**. A small force on a small piston creates a large force on a large piston. Applications: **hydraulic lift** (in service stations), **hydraulic brakes**, **hydraulic press (Bramah press)** and hydraulic jacks."
+    },
+    {
+     "heading": "Buoyancy, Archimedes' principle and density",
+     "body": "**Buoyancy (പ്ലവക്ഷമബലം)** is the upward force a fluid exerts on a body placed in it. That is why objects feel lighter in water.\n\n**Archimedes' principle (ആർക്കിമിഡീസ് തത്വം)**: when a body is wholly or partly immersed in a fluid, it experiences an upward force equal to the **weight of the fluid it displaces**. The apparent loss of weight equals this buoyant force. Archimedes is said to have discovered it in his bath and run out shouting 'Eureka!'.\n\n**Law of flotation**: a floating body displaces fluid equal to its own weight. A body floats if its density is less than the fluid's and sinks if greater.\n\n- An **iron ship floats** because its hollow shape displaces a large volume of water.\n- It is **easier to swim in sea water** than in river water, because salt water is denser and gives more buoyancy; people float easily in the very salty **Dead Sea**.\n- A **submarine** dives or rises by filling or emptying ballast tanks with water.\n- **Hydrometer** measures the density of liquids, and **lactometer** checks the purity of milk; both work on flotation.\n\n**Density (സാന്ദ്രത)** = mass ÷ volume; SI unit kg/m³. Water's density is **1000 kg/m³** (1 g/cm³), highest at **4 °C**. **Relative density** = density of substance ÷ density of water; it has **no unit**. Relative density can be found as weight in air ÷ loss of weight in water.\n\n**Ice floats** on water because it is less dense (about 917 kg/m³). Water expands when cooled from 4 °C to 0 °C (**anomalous expansion**), so lakes freeze from the top and fish survive in the water below."
+    },
+    {
+     "heading": "Cohesion, adhesion, capillarity, surface tension and viscosity",
+     "body": "**Cohesion (സംസക്തബലം)** is attraction between molecules of the **same** substance; **adhesion (അഭിലഗബലം)** is attraction between molecules of **different** substances.\n\n- Water **wets glass** because adhesion (water–glass) is greater than cohesion (water–water).\n- Mercury **does not wet glass** because its cohesion is greater than adhesion; mercury forms round drops.\n\n**Capillarity (കേശികത്വം)**: the rise or fall of a liquid in a narrow tube. **Water rises** in a glass capillary with a **concave** meniscus; **mercury falls** with a **convex** meniscus. The narrower the tube, the greater the rise. Examples: oil rising in a lamp **wick**, ink absorbed by blotting paper, a towel soaking up water, water moving up through soil, and helping water rise in plants.\n\n**Surface tension (പ്രതലബലം)**: the surface of a liquid behaves like a stretched elastic skin, because molecules at the surface are pulled inward. Unit: **N/m**.\n\n- **Raindrops and mercury drops are spherical** – a sphere has the least surface area.\n- Insects such as water striders walk on water; a greased needle can float.\n- **Soap and detergents lower** surface tension, so water spreads and cleans better; hot water also has lower surface tension, which is why hot soapy water washes well.\n- Oil spread on the sea calms waves; **camphor** pieces dance on water because they lower surface tension unevenly.\n\n**Viscosity (ശ്യാനത)** is the internal friction of a fluid that resists its flow. Honey, glycerine and engine oil are more viscous than water. For liquids viscosity **decreases** as temperature rises (warm honey flows easily); for gases it increases. Units: poise (CGS) and Pa s (SI).\n\n**Bernoulli's principle**: where a fluid flows faster, its pressure is lower. It explains the **lift on aeroplane wings**, roofs blown off in storms, a sprayer or atomiser, and why two boats moving side by side are drawn together."
+    }
+   ],
+   "keyPoints": [
+    "Friction: static > sliding > rolling; ball bearings and lubricants reduce friction.",
+    "Pressure = force/area; unit pascal; liquid pressure rises with depth, so dams are thicker at the base.",
+    "Atmospheric pressure ≈ 76 cm of mercury; barometer invented by Torricelli.",
+    "Pascal's law: hydraulic lift, hydraulic brakes, hydraulic (Bramah) press.",
+    "Archimedes' principle: buoyant force = weight of displaced fluid.",
+    "Easier to swim in sea water because it is denser.",
+    "Relative density has no unit; water is densest at 4 °C.",
+    "Lactometer tests milk purity; hydrometer measures liquid density.",
+    "Water rises in a capillary (concave meniscus); mercury falls (convex meniscus).",
+    "Raindrops are spherical due to surface tension; soap lowers surface tension.",
+    "Viscosity of liquids decreases with rise in temperature.",
+    "Bernoulli's principle explains aeroplane lift."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Archimedes' principle",
+     "url": "https://en.wikipedia.org/wiki/Archimedes'_principle"
+    },
+    {
+     "title": "Wikipedia – Surface tension",
+     "url": "https://en.wikipedia.org/wiki/Surface_tension"
+    },
+    {
+     "title": "Wikipedia – Hydrostatics",
+     "url": "https://en.wikipedia.org/wiki/Hydrostatics"
+    },
+    {
+     "title": "Wikipedia – Buoyancy",
+     "url": "https://en.wikipedia.org/wiki/Buoyancy"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഹൈഡ്രോളിക് ലിഫ്റ്റ് പ്രവർത്തിക്കുന്നത് ഏത് തത്വത്തെ അടിസ്ഥാനമാക്കിയാണ്?\n\n*The hydraulic lift works on which principle?*",
+     "options": [
+      "ആർക്കിമിഡീസ് തത്വം (Archimedes' principle)",
+      "ബർണൂലി തത്വം (Bernoulli's principle)",
+      "പാസ്കൽ നിയമം (Pascal's law)",
+      "ബോയിൽ നിയമം (Boyle's law)"
+     ],
+     "answer": "C",
+     "explanation": "Pascal's law (പാസ്കൽ നിയമം) says pressure on an enclosed fluid spreads equally in all directions, so a small force on a small piston lifts a heavy load on a large piston. Hydraulic brakes and presses use the same law."
+    },
+    {
+     "type": "mcq",
+     "q": "സാധാരണ അന്തരീക്ഷമർദം എത്ര സെന്റിമീറ്റർ മെർക്കുറിക്ക് തുല്യമാണ്?\n\n*Normal atmospheric pressure is equal to how many centimetres of mercury?*",
+     "options": [
+      "76 cm",
+      "67 cm",
+      "760 cm",
+      "100 cm"
+     ],
+     "answer": "A",
+     "explanation": "At sea level the atmosphere supports a mercury column about 76 cm (760 mm) tall, about 1.013 × 10⁵ Pa. Torricelli showed this with the first barometer in 1643."
+    },
+    {
+     "type": "mcq",
+     "q": "പാലിന്റെ ശുദ്ധത പരിശോധിക്കുന്ന ഉപകരണം ഏത്?\n\n*Which instrument checks the purity of milk?*",
+     "options": [
+      "ഹൈഗ്രോമീറ്റർ (Hygrometer)",
+      "ലാക്ടോമീറ്റർ (Lactometer)",
+      "ബാരോമീറ്റർ (Barometer)",
+      "മാനോമീറ്റർ (Manometer)"
+     ],
+     "answer": "B",
+     "explanation": "A lactometer floats in milk and shows its density; added water lowers the density. It works on the principle of flotation. A hygrometer measures humidity and a barometer atmospheric pressure."
+    },
+    {
+     "type": "mcq",
+     "q": "നദീജലത്തെ അപേക്ഷിച്ച് കടൽജലത്തിൽ നീന്താൻ എളുപ്പമാകുന്നത് എന്തുകൊണ്ട്?\n\n*Why is it easier to swim in sea water than in river water?*",
+     "options": [
+      "കടൽജലത്തിന് താപനില കൂടുതലാണ് (Sea water is warmer)",
+      "കടൽജലത്തിന് ശ്യാനത കുറവാണ് (Sea water is less viscous)",
+      "കടലിൽ തിരമാലകളുണ്ട് (The sea has waves)",
+      "കടൽജലത്തിന് സാന്ദ്രത കൂടുതലായതിനാൽ പ്ലവക്ഷമബലം കൂടുതലാണ് (Sea water is denser, so buoyancy is greater)"
+     ],
+     "answer": "D",
+     "explanation": "Dissolved salt makes sea water denser, so the same volume of displaced water weighs more and the upward buoyant force (പ്ലവക്ഷമബലം) is greater. People float even more easily in the Dead Sea."
+    },
+    {
+     "type": "mcq",
+     "q": "ഗ്ലാസ് കേശികക്കുഴലിൽ മെർക്കുറിയുടെ നിരപ്പ് താഴുന്നതിന് കാരണം?\n\n*Why does mercury fall in a glass capillary tube?*",
+     "options": [
+      "സംസക്തബലം അഭിലഗബലത്തേക്കാൾ കൂടുതലായതിനാൽ (Cohesion is greater than adhesion)",
+      "അഭിലഗബലം സംസക്തബലത്തേക്കാൾ കൂടുതലായതിനാൽ (Adhesion is greater than cohesion)",
+      "മെർക്കുറിയുടെ ശ്യാനത കുറവായതിനാൽ (Mercury has low viscosity)",
+      "മെർക്കുറി ഒരു ലോഹമായതിനാൽ (Mercury is a metal)"
+     ],
+     "answer": "A",
+     "explanation": "Mercury atoms attract each other (cohesion) more strongly than they attract glass (adhesion), so mercury does not wet glass, forms a convex meniscus and is depressed in a capillary. Water does the opposite."
+    },
+    {
+     "type": "mcq",
+     "q": "മഴത്തുള്ളികൾ ഗോളാകൃതിയിൽ കാണപ്പെടാൻ കാരണം?\n\n*Why are raindrops spherical?*",
+     "options": [
+      "ശ്യാനത (Viscosity)",
+      "പ്രതലബലം (Surface tension)",
+      "ഗുരുത്വാകർഷണം (Gravity)",
+      "കേശികത്വം (Capillarity)"
+     ],
+     "answer": "B",
+     "explanation": "Surface tension (പ്രതലബലം) pulls a liquid surface to the smallest possible area, and for a given volume that shape is a sphere. Mercury drops are round for the same reason."
+    },
+    {
+     "type": "mcq",
+     "q": "വിളക്കിലെ തിരിയിലൂടെ എണ്ണ മുകളിലേക്ക് കയറുന്നത് ഏത് പ്രതിഭാസം മൂലമാണ്?\n\n*Oil rises up a lamp wick due to which phenomenon?*",
+     "options": [
+      "പ്രതലബലം മാത്രം (Surface tension alone)",
+      "സംവഹനം (Convection)",
+      "കേശികത്വം (Capillarity)",
+      "ശ്യാനത (Viscosity)"
+     ],
+     "answer": "C",
+     "explanation": "The fine spaces between fibres act like capillary tubes, so oil climbs the wick – capillarity (കേശികത്വം). Blotting paper and towels absorb water the same way."
+    },
+    {
+     "type": "mcq",
+     "q": "വിമാനച്ചിറകുകൾക്ക് ഉയർച്ച (lift) ലഭിക്കുന്നത് ഏത് തത്വപ്രകാരം?\n\n*Aeroplane wings get lift according to which principle?*",
+     "options": [
+      "പാസ്കൽ നിയമം (Pascal's law)",
+      "ആർക്കിമിഡീസ് തത്വം (Archimedes' principle)",
+      "ഹുക്ക് നിയമം (Hooke's law)",
+      "ബർണൂലി തത്വം (Bernoulli's principle)"
+     ],
+     "answer": "D",
+     "explanation": "Air flows faster over the curved upper surface of a wing, so pressure there is lower than below, giving an upward lift. This is Bernoulli's principle."
+    },
+    {
+     "type": "mcq",
+     "q": "അണക്കെട്ടുകളുടെ ഭിത്തി അടിഭാഗത്ത് കൂടുതൽ കനത്തിൽ നിർമ്മിക്കുന്നത് എന്തുകൊണ്ട്?\n\n*Why is a dam wall made thicker at the bottom?*",
+     "options": [
+      "ആഴം കൂടുന്തോറും ദ്രാവകമർദം കൂടുന്നതിനാൽ (Liquid pressure increases with depth)",
+      "അടിഭാഗത്ത് ജലത്തിന് താപനില കുറവായതിനാൽ (Water is colder at the bottom)",
+      "അടിഭാഗത്ത് പ്ലവക്ഷമബലം കുറവായതിനാൽ (Buoyancy is less at the bottom)",
+      "ഭംഗിക്കുവേണ്ടി (For appearance)"
+     ],
+     "answer": "A",
+     "explanation": "Liquid pressure (ദ്രാവകമർദം) = hρg grows with depth, so the lowest part of the wall must withstand the greatest push from the water. That is why dams are wedge-shaped."
+    },
+    {
+     "type": "mcq",
+     "q": "ദ്രാവകങ്ങളുടെ താപനില കൂടുമ്പോൾ ശ്യാനതയ്ക്ക് എന്ത് സംഭവിക്കുന്നു?\n\n*What happens to the viscosity of a liquid when its temperature rises?*",
+     "options": [
+      "കൂടുന്നു (Increases)",
+      "കുറയുന്നു (Decreases)",
+      "മാറ്റമില്ല (No change)",
+      "ആദ്യം കൂടി പിന്നെ കുറയുന്നു (First increases, then decreases)"
+     ],
+     "answer": "B",
+     "explanation": "Heating weakens the forces between liquid molecules, so viscosity (ശ്യാനത) falls – warm honey or oil flows easily. Gases behave the opposite way: their viscosity rises with temperature."
+    },
+    {
+     "type": "mcq",
+     "q": "ബാരോമീറ്റർ കണ്ടുപിടിച്ചത് ആര്?\n\n*Who invented the barometer?*",
+     "options": [
+      "പാസ്കൽ (Pascal)",
+      "ഗലീലിയോ (Galileo)",
+      "ടോറിസെല്ലി (Torricelli)",
+      "ബോയിൽ (Boyle)"
+     ],
+     "answer": "C",
+     "explanation": "Evangelista Torricelli, a student of Galileo, made the first mercury barometer in 1643. The unit 'torr' (1 mm of mercury) is named after him."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ക്രമരഹിതമായ ആകൃതിയുള്ള ഒരു ലോഹവസ്തുവിന് വായുവിൽ 1.5 N ഭാരവും ജലത്തിൽ പൂർണ്ണമായി മുങ്ങിയിരിക്കുമ്പോൾ 1 N ഭാരവുമുണ്ട്. ലോഹത്തിന്റെ സാന്ദ്രത എത്ര?\n\n*An irregular metal object weighs 1.5 N in air and 1 N when fully immersed in water. What is the density of the metal?*",
+     "options": [
+      "3000 kg/m³",
+      "2000 kg/m³",
+      "25 kg/m³",
+      "4000 kg/m³"
+     ],
+     "answer": "A",
+     "explanation": "Loss of weight in water = 1.5 − 1 = 0.5 N, which by Archimedes' principle is the weight of water displaced. Relative density = 1.5 ÷ 0.5 = 3, so density (സാന്ദ്രത) = 3 × 1000 = 3000 kg/m³.",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "phy-gravitation-heat",
+   "title": "Gravitation, Satellites and Heat",
+   "summary": "Newton's law of gravitation, the variation of g, weight and mass, escape and orbital velocity, kinds of satellites and gravitational waves; then heat and temperature, temperature scales, thermometers, specific and latent heat, modes of heat transfer and humidity. PSC asks values (g, escape velocity, −40°), 'g is maximum at…' and 'which thermometer measures…'.",
+   "syllabusPoints": [
+    "Gravitation",
+    "Satellites",
+    "Orbital velocity",
+    "Variation of g",
+    "Heat",
+    "Thermometers",
+    "Humidity"
+   ],
+   "sections": [
+    {
+     "heading": "Gravitation and the variation of g",
+     "body": "**Newton's law of universal gravitation (ഗുരുത്വാകർഷണ നിയമം)**: every body attracts every other body with a force proportional to the product of their masses and inversely proportional to the square of the distance between them: **F = G m₁m₂ / r²**. **G** = 6.67 × 10⁻¹¹ N m²/kg² is the **universal gravitational constant**; Henry Cavendish first measured it (1798). Doubling the distance makes the force one-fourth.\n\nThe pull of the Earth gives every falling body the **acceleration due to gravity, g ≈ 9.8 m/s²** near the surface.\n\n**How g varies**\n\n| Situation | Effect on g |\n|---|---|\n| Poles vs equator | **Maximum at the poles, minimum at the equator** (Earth is flattened at the poles and spins) |\n| Going up (altitude) | Decreases |\n| Going down (depth) | Decreases; **zero at the centre** of the Earth |\n| On the Moon | About **1/6** of Earth's |\n\n**Mass (പിണ്ഡം)** is the amount of matter and stays the same everywhere (unit kg). **Weight (ഭാരം)** = mg is a force (unit N) and changes with g. A person of 60 N weight on Earth weighs about 10 N on the Moon, but their mass is unchanged. In a **freely falling lift** or an orbiting spacecraft, a body feels **weightless**.\n\n**Kepler's laws** of planetary motion: planets move in **elliptical orbits** with the Sun at one focus; a planet sweeps **equal areas in equal times** (faster when nearer the Sun); the square of the period is proportional to the cube of the orbit's size (T² ∝ r³).\n\n**Tides** are caused mainly by the Moon's gravity, with help from the Sun."
+    },
+    {
+     "heading": "Satellites, escape velocity and orbital velocity",
+     "body": "A **satellite (ഉപഗ്രഹം)** is a body that orbits a planet. The Moon is Earth's natural satellite, taking about 27.3 days per orbit. The first artificial satellite was **Sputnik-1** (USSR, 4 October 1957).\n\n**Escape velocity (പലായനപ്രവേഗം)**: the minimum speed needed to escape a planet's gravity completely. For the **Earth it is 11.2 km/s**; for the Moon about 2.4 km/s, which is why the Moon has no atmosphere – gas molecules escape easily.\n\n**Orbital velocity (പരിക്രമണപ്രവേഗം)**: the speed needed to stay in orbit. Near the Earth's surface it is about **7.9 km/s (≈ 8 km/s)**. Escape velocity = √2 × orbital velocity. Orbital velocity **does not depend on the satellite's mass**, and it decreases as the orbit gets higher.\n\n| Satellite type | Facts | Uses |\n|---|---|---|\n| **Geostationary** | About **36,000 km** (35,786 km) above the equator; period **24 hours**; moves west to east with the Earth, so it looks fixed in the sky. The idea is credited to **Arthur C. Clarke** ('Clarke orbit') | Communication, TV, weather (INSAT, GSAT) |\n| **Polar / Sun-synchronous** | Low orbits (a few hundred km) passing over the poles; see every part of Earth | Remote sensing, mapping, Earth observation – usually launched by PSLV |\n\n**Gravitational waves** are ripples in space-time predicted by **Albert Einstein** in 1916. They were first detected by the **LIGO** observatories in the USA on 14 September 2015, from the merger of two **black holes** – the first direct evidence of a black-hole pair. India is building **LIGO-India** in Hingoli district, Maharashtra."
+    },
+    {
+     "heading": "Heat, temperature and thermometers",
+     "body": "**Heat (താപം)** is a form of energy that flows from a hotter body to a colder one; SI unit **joule** (1 calorie = 4.186 J). **Temperature (താപനില)** measures how hot a body is; SI unit **kelvin (K)**.\n\n| Scale | Ice melts | Water boils |\n|---|---|---|\n| Celsius | 0 °C | 100 °C |\n| Fahrenheit | 32 °F | 212 °F |\n| Kelvin | 273 K | 373 K |\n\nConversions: **F = (9/5)C + 32**; **K = C + 273** (273.15 exactly). **−40 °C = −40 °F** – the only temperature with the same reading on both scales. Normal body temperature is 37 °C = 98.6 °F = 310 K. **Absolute zero** is 0 K = −273.15 °C, the lowest possible temperature.\n\n**Thermometers (താപമാപിനികൾ)**\n\n| Thermometer | Use / feature |\n|---|---|\n| **Clinical thermometer** | Body temperature; range 35–42 °C; a kink (constriction) stops the mercury from falling back |\n| Laboratory thermometer | About −10 to 110 °C |\n| **Alcohol thermometer** | Very low temperatures (alcohol freezes near −114 °C; mercury freezes at −39 °C) |\n| **Six's maximum–minimum thermometer** | Highest and lowest temperatures of a day (weather stations) |\n| **Pyrometer** | Very high temperatures – furnaces, the Sun |\n| Thermocouple, digital thermometer | Electrical measurement |\n\nMercury is used because it expands evenly, does not wet glass, is easy to see and conducts heat well. Galileo made an early air **thermoscope**, and **Fahrenheit** made the mercury thermometer (1714).\n\n**Thermal expansion**: most substances expand on heating. Gaps are left between rails, electric wires sag in summer, and a **bimetallic strip** bends on heating – used in **thermostats** in irons and fridges."
+    },
+    {
+     "heading": "Specific heat, latent heat, heat transfer and humidity",
+     "body": "**Specific heat capacity** is the heat needed to raise the temperature of 1 kg of a substance by 1 K. **Water has a very high specific heat** (about 4186 J/kg K), so it heats and cools slowly. That is why water is used as a **coolant** in car radiators and why coastal places have milder climates.\n\n**Latent heat (ലീനതാപം)** is the heat absorbed or released during a change of state **without change of temperature**. Latent heat of fusion of ice ≈ 336 kJ/kg; of vaporisation of water ≈ 2260 kJ/kg. So **steam at 100 °C causes worse burns than boiling water** at 100 °C – it releases extra latent heat as it condenses. **Evaporation causes cooling**: sweating cools the body and water stays cool in an earthen pot.\n\nThe **boiling point falls at high altitude** (low pressure), so food cooks slowly on mountains; a **pressure cooker** raises the pressure and the boiling point (to about 120 °C), cooking food faster.\n\n**Heat transfer**\n\n| Mode | How | Examples |\n|---|---|---|\n| **Conduction (ചാലനം)** | Particle to particle, mainly in solids | Metal spoon gets hot; **silver** is the best conductor, then copper; wood and air are insulators |\n| **Convection (സംവഹനം)** | Movement of the heated fluid itself | **Sea breeze by day, land breeze by night**; boiling water; ventilators near the ceiling |\n| **Radiation (വികിരണം)** | Electromagnetic waves (infrared); **no medium needed** | Sun's heat reaching Earth; feeling heat near a fire |\n\nDark, rough surfaces absorb and emit radiation well; white, shiny ones reflect it – so light-coloured clothes are cooler in summer. A **thermos flask (Dewar flask)** reduces all three: vacuum stops conduction and convection, and silvered walls reduce radiation.\n\n**Humidity (ആർദ്രത)** is the amount of water vapour in the air. **Relative humidity** (%) compares it with the maximum the air can hold at that temperature. It is measured by a **hygrometer** (wet-and-dry bulb). High humidity makes us feel sticky because sweat cannot evaporate. The temperature at which vapour condenses into dew is the **dew point**."
+    }
+   ],
+   "keyPoints": [
+    "F = G m₁m₂/r²; G = 6.67 × 10⁻¹¹ N m²/kg², measured by Cavendish.",
+    "g ≈ 9.8 m/s²; maximum at the poles, minimum at the equator, zero at the Earth's centre.",
+    "g on the Moon is about 1/6 of Earth's; mass stays the same, weight changes.",
+    "Escape velocity of Earth = 11.2 km/s; orbital velocity near the surface ≈ 7.9 km/s.",
+    "Geostationary satellites: about 36,000 km high, period 24 hours, used for communication.",
+    "Gravitational waves (predicted by Einstein) were first detected by LIGO in 2015 from merging black holes.",
+    "−40 °C = −40 °F; F = (9/5)C + 32; K = C + 273.",
+    "Clinical thermometer range 35–42 °C; pyrometer measures very high temperatures.",
+    "Steam burns more than boiling water because of latent heat.",
+    "Water's high specific heat makes it a good coolant.",
+    "Radiation needs no medium; sea breeze and land breeze are convection currents.",
+    "Humidity is measured with a hygrometer."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Escape velocity",
+     "url": "https://en.wikipedia.org/wiki/Escape_velocity"
+    },
+    {
+     "title": "Wikipedia – Orbital speed",
+     "url": "https://en.wikipedia.org/wiki/Orbital_speed"
+    },
+    {
+     "title": "Wikipedia – Specific heat capacity",
+     "url": "https://en.wikipedia.org/wiki/Specific_heat_capacity"
+    },
+    {
+     "title": "Wikipedia – Psychrometrics",
+     "url": "https://en.wikipedia.org/wiki/Psychrometrics"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഭൂമിയിൽ ഗുരുത്വാകർഷണ ത്വരണം (g) ഏറ്റവും കൂടുതലുള്ളത് എവിടെ?\n\n*Where on Earth is the acceleration due to gravity (g) maximum?*",
+     "options": [
+      "ഭൂമധ്യരേഖയിൽ (At the equator)",
+      "ധ്രുവങ്ങളിൽ (At the poles)",
+      "ഭൂകേന്ദ്രത്തിൽ (At the centre of the Earth)",
+      "ഉയർന്ന പർവതങ്ങളിൽ (On high mountains)"
+     ],
+     "answer": "B",
+     "explanation": "The Earth is slightly flattened at the poles, so they are nearer its centre, and there is no spin effect there; g is greatest at the poles and least at the equator. At the Earth's centre g is zero."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂമിയുടെ പലായനപ്രവേഗം എത്ര?\n\n*What is the escape velocity of the Earth?*",
+     "options": [
+      "7.9 km/s",
+      "2.4 km/s",
+      "11.2 km/s",
+      "42.1 km/s"
+     ],
+     "answer": "C",
+     "explanation": "A body must reach 11.2 km/s to escape the Earth's gravity (പലായനപ്രവേഗം). About 7.9 km/s is enough only to orbit near the surface, and about 2.4 km/s is the Moon's escape velocity."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂസ്ഥിര ഉപഗ്രഹത്തിന്റെ (geostationary satellite) പരിക്രമണകാലം എത്ര?\n\n*What is the orbital period of a geostationary satellite?*",
+     "options": [
+      "24 മണിക്കൂർ (24 hours)",
+      "12 മണിക്കൂർ (12 hours)",
+      "27.3 ദിവസം (27.3 days)",
+      "90 മിനിറ്റ് (90 minutes)"
+     ],
+     "answer": "A",
+     "explanation": "A geostationary satellite circles above the equator at about 36,000 km in exactly the time the Earth takes to rotate – 24 hours – so it appears fixed. That makes it ideal for TV and communication."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരേ സംഖ്യ സെൽഷ്യസിലും ഫാരൻഹീറ്റിലും കാണിക്കുന്ന താപനില ഏത്?\n\n*Which temperature has the same reading on the Celsius and Fahrenheit scales?*",
+     "options": [
+      "0°",
+      "−273°",
+      "100°",
+      "−40°"
+     ],
+     "answer": "D",
+     "explanation": "Putting F = C in F = (9/5)C + 32 gives C = −40. So −40 °C equals −40 °F, the only point where the two scales meet."
+    },
+    {
+     "type": "mcq",
+     "q": "ചന്ദ്രനിലെ ഗുരുത്വാകർഷണ ത്വരണം ഭൂമിയിലേതിന്റെ ഏകദേശം എത്ര ഭാഗമാണ്?\n\n*The acceleration due to gravity on the Moon is about what fraction of Earth's?*",
+     "options": [
+      "1/2",
+      "1/6",
+      "1/4",
+      "1/10"
+     ],
+     "answer": "B",
+     "explanation": "The Moon's gravity is about one-sixth of the Earth's, so a body weighs about one-sixth as much there. Its mass, the amount of matter, does not change."
+    },
+    {
+     "type": "mcq",
+     "q": "വളരെ ഉയർന്ന താപനില (ചൂളകൾ, സൂര്യൻ) അളക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം ഏത്?\n\n*Which instrument measures very high temperatures, such as those of furnaces or the Sun?*",
+     "options": [
+      "ക്ലിനിക്കൽ തെർമോമീറ്റർ (Clinical thermometer)",
+      "ഹൈഗ്രോമീറ്റർ (Hygrometer)",
+      "പൈറോമീറ്റർ (Pyrometer)",
+      "ബാരോമീറ്റർ (Barometer)"
+     ],
+     "answer": "C",
+     "explanation": "A pyrometer measures high temperatures from the radiation a hot body gives off, without touching it. A clinical thermometer covers only 35–42 °C."
+    },
+    {
+     "type": "mcq",
+     "q": "തിളയ്ക്കുന്ന വെള്ളത്തേക്കാൾ നീരാവി കൂടുതൽ പൊള്ളലുണ്ടാക്കാൻ കാരണം?\n\n*Why does steam cause more severe burns than boiling water?*",
+     "options": [
+      "നീരാവിയിലെ ലീനതാപം (Latent heat of steam)",
+      "നീരാവിയുടെ ഉയർന്ന സാന്ദ്രത (Higher density of steam)",
+      "നീരാവിയുടെ ഉയർന്ന വിശിഷ്ടതാപം (Higher specific heat of steam)",
+      "നീരാവി വേഗത്തിൽ സഞ്ചരിക്കുന്നു (Steam moves faster)"
+     ],
+     "answer": "A",
+     "explanation": "When steam at 100 °C condenses on skin it releases its latent heat (ലീനതാപം) of vaporisation, about 2260 kJ/kg, before cooling further. Boiling water at the same temperature has no such extra heat."
+    },
+    {
+     "type": "mcq",
+     "q": "ശൂന്യതയിലൂടെ താപം സഞ്ചരിക്കുന്ന രീതി ഏത്?\n\n*By which mode can heat travel through vacuum?*",
+     "options": [
+      "ചാലനം (Conduction)",
+      "സംവഹനം (Convection)",
+      "ചാലനവും സംവഹനവും (Conduction and convection)",
+      "വികിരണം (Radiation)"
+     ],
+     "answer": "D",
+     "explanation": "Radiation (വികിരണം) travels as electromagnetic waves and needs no medium; that is how the Sun's heat reaches the Earth across space. Conduction and convection need matter."
+    },
+    {
+     "type": "mcq",
+     "q": "അന്തരീക്ഷ ആർദ്രത അളക്കുന്ന ഉപകരണം ഏത്?\n\n*Which instrument measures the humidity of the air?*",
+     "options": [
+      "അനിമോമീറ്റർ (Anemometer)",
+      "ഹൈഗ്രോമീറ്റർ (Hygrometer)",
+      "ലാക്ടോമീറ്റർ (Lactometer)",
+      "ഓഡിയോമീറ്റർ (Audiometer)"
+     ],
+     "answer": "B",
+     "explanation": "A hygrometer measures humidity (ആർദ്രത); the common type uses wet and dry bulb thermometers. An anemometer measures wind speed."
+    },
+    {
+     "type": "mcq",
+     "q": "കടൽക്കാറ്റ് (sea breeze) ഉണ്ടാകുന്നതിന് കാരണമായ താപപ്രസരണരീതി ഏത്?\n\n*Which mode of heat transfer causes the sea breeze?*",
+     "options": [
+      "ചാലനം (Conduction)",
+      "വികിരണം (Radiation)",
+      "സംവഹനം (Convection)",
+      "ബാഷ്പീകരണം (Evaporation)"
+     ],
+     "answer": "C",
+     "explanation": "By day land heats faster than the sea; warm air over land rises and cooler air from the sea flows in – a convection (സംവഹനം) current. At night the flow reverses as a land breeze."
+    },
+    {
+     "type": "mcq",
+     "q": "ഗുരുത്വാകർഷണ സ്ഥിരാങ്കം (G) ആദ്യമായി പരീക്ഷണത്തിലൂടെ കണക്കാക്കിയത് ആര്?\n\n*Who first measured the gravitational constant G by experiment?*",
+     "options": [
+      "ഹെൻറി കാവൻഡിഷ് (Henry Cavendish)",
+      "ഐസക് ന്യൂട്ടൺ (Isaac Newton)",
+      "ജോഹന്നാസ് കെപ്ലർ (Johannes Kepler)",
+      "ഗലീലിയോ ഗലീലി (Galileo Galilei)"
+     ],
+     "answer": "A",
+     "explanation": "Newton stated the law of gravitation, but Henry Cavendish measured G in 1798 with a torsion balance; G = 6.67 × 10⁻¹¹ N m²/kg². Kepler gave the laws of planetary motion."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഭൂമിയിൽ 60 N ഭാരമുള്ള ഒരാളുടെ ചന്ദ്രനിലെ ഏകദേശ ഭാരം എത്ര?\n\n*A person weighs 60 N on Earth. What is the approximate weight on the Moon?*",
+     "options": [
+      "360 N",
+      "60 N",
+      "10 N",
+      "1 N"
+     ],
+     "answer": "C",
+     "explanation": "The Moon's gravity is about 1/6 of Earth's, so weight (ഭാരം) becomes 60 ÷ 6 = 10 N. Mass stays the same; only weight, which depends on g, changes.",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഗുരുത്വാകർഷണ തരംഗങ്ങളുടെ കണ്ടെത്തൽ ഏതിന്റെ അസ്തിത്വത്തിന് തെളിവ് നൽകി?\n\n*The discovery of gravitational waves provided evidence for which object?*",
+     "options": [
+      "തമോഗർത്തം (Black hole)",
+      "തമോ ഊർജം (Dark energy)",
+      "ന്യൂട്രിനോ (Neutrinos)",
+      "വെള്ളക്കുള്ളൻ (White dwarf)"
+     ],
+     "answer": "A",
+     "explanation": "The first gravitational waves, detected by LIGO in 2015, came from two black holes (തമോഗർത്തം) merging over a billion light-years away. It was the first direct observation of a black-hole pair.",
+     "year": 2024,
+     "paper": "Marketing Organizer (KCMMF) Main Exam – Q.P. 152/2024 (test 05-11-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "phy-work-energy-machines",
+   "title": "Work, Energy, Power and Machines",
+   "summary": "Work and when it is zero, kinetic and potential energy, conservation and conversion of energy, power and its units (watt, horsepower, kilowatt-hour), and simple machines – levers of three classes, pulleys, inclined planes – with mechanical advantage and efficiency. PSC asks units, energy conversions in devices and lever examples.",
+   "syllabusPoints": [
+    "Work, energy and power",
+    "Machines"
+   ],
+   "sections": [
+    {
+     "heading": "Work",
+     "body": "In physics, **work (പ്രവൃത്തി)** is done when a force moves a body in the direction of the force:\n\n**Work = force × displacement in the direction of the force (W = F s cos θ)**\n\nSI unit: **joule (J)**. One joule is the work done when a force of 1 newton moves a body 1 metre in its direction. Work is a scalar.\n\n**When is work zero?**\n\n- **No displacement**: pushing hard against a wall that does not move, or holding a heavy bag still, does no work in physics, however tiring it is.\n- **Force perpendicular to motion** (θ = 90°): a porter carrying a load on his head and walking on level ground does no work against gravity; the Earth's gravity does no work on a satellite in a circular orbit; the tension in a string whirling a stone in a circle does no work.\n\n**Positive and negative work**: work is positive when force and displacement are in the same direction (a falling body – gravity does positive work). It is **negative** when they are opposite: friction on a sliding box, or gravity on a ball thrown upward.\n\nLarger units: kilojoule (kJ) and megajoule (MJ). In CGS the unit is the **erg** (1 J = 10⁷ erg). The **electron volt (eV)** is a tiny energy unit used in atomic physics."
+    },
+    {
+     "heading": "Energy and its conservation",
+     "body": "**Energy (ഊർജം)** is the capacity to do work; its unit is also the joule. Mechanical energy has two forms:\n\n- **Kinetic energy (ഗതികോർജം)** – energy of motion: **KE = ½ mv²**. Because velocity is squared, **doubling the speed makes KE four times**. A moving hammer, flowing water and wind have kinetic energy.\n- **Potential energy (സ്ഥിതികോർജം)** – energy due to position or shape: **PE = mgh** for height h. Water stored in a dam, a stretched bow, a wound spring and a raised hammer have potential energy.\n\nA freely falling body loses potential energy and gains an equal amount of kinetic energy; at every point **KE + PE stays constant** (ignoring air resistance).\n\n**Law of conservation of energy (ഊർജസംരക്ഷണ നിയമം)**: energy can neither be created nor destroyed; it only changes from one form to another. The total energy of an isolated system stays constant. Einstein's **E = mc²** showed that mass itself is a form of energy, which is the basis of nuclear power.\n\n**Energy conversions**\n\n| Device / process | Conversion |\n|---|---|\n| Electric cell, battery | Chemical → electrical |\n| Electric motor, fan | Electrical → mechanical |\n| Generator, dynamo | Mechanical → electrical |\n| Electric bulb | Electrical → light and heat |\n| Solar cell | Light (solar) → electrical |\n| Microphone | Sound → electrical |\n| Loudspeaker | Electrical → sound |\n| Photosynthesis | Light → chemical |\n| Hydroelectric power station | Potential energy of water → kinetic → electrical |\n| Steam engine | Heat → mechanical |"
+    },
+    {
+     "heading": "Power and its units",
+     "body": "**Power (പവർ)** is the rate of doing work, or the rate at which energy is converted:\n\n**Power = work ÷ time (P = W/t)**\n\nSI unit: **watt (W)** = 1 joule per second, named after James Watt, who improved the steam engine. Larger units are kilowatt (kW = 1000 W) and megawatt (MW). A 100 W bulb converts 100 joules of electrical energy every second.\n\n**Horsepower (HP)**: an older unit still used for engines and motors – **1 HP = 746 W**.\n\n**Kilowatt-hour (kWh)** is a unit of **energy**, not power. It is the energy used when a 1 kW appliance runs for 1 hour: **1 kWh = 3.6 × 10⁶ J**. The electricity board bills us in kWh, called a **'unit'**.\n\nExample: a 1000 W iron used for 2 hours a day for 30 days uses 1 × 2 × 30 = 60 units.\n\nTwo people may do the same work (climbing the same stairs), but the one who does it faster has greater power. Power can also be written as **P = F × v** (force × velocity), which is why vehicles shift to a low gear to get more force when climbing a slope.\n\n| Quantity | SI unit | Other units |\n|---|---|---|\n| Work / energy | joule | erg, calorie, kWh, eV |\n| Power | watt | horsepower (746 W) |"
+    },
+    {
+     "heading": "Machines and levers",
+     "body": "A **machine (യന്ത്രം)** is a device that makes work easier – by multiplying force, changing the direction of force or increasing speed. The six **simple machines** are the lever, pulley, wheel and axle, inclined plane, wedge and screw.\n\n**Mechanical advantage (MA)** = load ÷ effort. **Efficiency** = (output work ÷ input work) × 100%. No real machine is 100% efficient, because some energy is always lost to friction.\n\n**Lever (ഉത്തോലകം)**: a rigid bar that turns about a fixed point called the **fulcrum (ധാരം)**. The force applied is the **effort (യത്നം)** and the weight lifted is the **load (രോധം)**. Archimedes said, *'Give me a place to stand and I will move the Earth.'*\n\n| Class | Position | Examples |\n|---|---|---|\n| **First class** | Fulcrum between effort and load | See-saw, scissors, pliers, crowbar, beam balance, hand pump |\n| **Second class** | Load between fulcrum and effort | Nutcracker, wheelbarrow, bottle opener, lemon squeezer |\n| **Third class** | Effort between fulcrum and load | Forceps, tongs, fishing rod, broom, human forearm |\n\nMemory hook **'F-L-E'** (1-2-3): the thing in the **middle** is **F**ulcrum in class 1, **L**oad in class 2 and **E**ffort in class 3. A second-class lever always has MA greater than 1; a third-class lever always has MA less than 1, but gives speed and convenience.\n\n**Other simple machines**\n\n- **Inclined plane** – a ramp; a longer, gentler slope needs less effort. Winding mountain roads are inclined planes.\n- **Pulley** – a single fixed pulley has MA 1 but changes the direction of force (drawing water from a well); combinations of pulleys multiply force.\n- **Wedge** – axe, knife, chisel, nail.\n- **Screw** – an inclined plane wound round a cylinder; screw jack.\n- **Wheel and axle** – steering wheel, screwdriver, well windlass."
+    }
+   ],
+   "keyPoints": [
+    "Work = force × displacement; unit joule; work is zero when displacement is zero or perpendicular to force.",
+    "No work is done by gravity on a satellite in circular orbit.",
+    "Kinetic energy = ½mv²; doubling speed makes KE four times.",
+    "Potential energy = mgh; water in a dam has potential energy.",
+    "Energy can neither be created nor destroyed (law of conservation of energy).",
+    "Electric motor: electrical → mechanical; generator/dynamo: mechanical → electrical.",
+    "Power = work/time; unit watt; 1 HP = 746 W.",
+    "1 kWh = 3.6 × 10⁶ J = 1 'unit' of electricity.",
+    "First-class lever: fulcrum in the middle (see-saw, scissors).",
+    "Second-class lever: load in the middle (nutcracker, wheelbarrow).",
+    "Third-class lever: effort in the middle (forceps, tongs, human forearm).",
+    "No machine is 100% efficient because of friction."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Work (physics)",
+     "url": "https://en.wikipedia.org/wiki/Work_(physics)"
+    },
+    {
+     "title": "Wikipedia – Power (physics)",
+     "url": "https://en.wikipedia.org/wiki/Mechanical_power"
+    },
+    {
+     "title": "Wikipedia – Lever",
+     "url": "https://en.wikipedia.org/wiki/Lever"
+    },
+    {
+     "title": "Wikipedia – Mechanical advantage",
+     "url": "https://en.wikipedia.org/wiki/Mechanical_advantage"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "പ്രവൃത്തിയുടെ SI യൂണിറ്റ് ഏത്?\n\n*What is the SI unit of work?*",
+     "options": [
+      "വാട്ട് (Watt)",
+      "ന്യൂട്ടൺ (Newton)",
+      "പാസ്കൽ (Pascal)",
+      "ജൂൾ (Joule)"
+     ],
+     "answer": "D",
+     "explanation": "Work (പ്രവൃത്തി) and energy are measured in joules; 1 J = 1 N × 1 m. The watt is the unit of power, the rate of doing work."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കുതിരശക്തി (1 HP) എത്ര വാട്ടിന് തുല്യമാണ്?\n\n*One horsepower (1 HP) is equal to how many watts?*",
+     "options": [
+      "746 W",
+      "1000 W",
+      "550 W",
+      "100 W"
+     ],
+     "answer": "A",
+     "explanation": "1 horsepower = 746 watts. The unit was introduced by James Watt to compare steam engines with horses; it is still used for motors and vehicle engines."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വസ്തുവിന്റെ പ്രവേഗം ഇരട്ടിയാക്കിയാൽ ഗതികോർജം എത്ര മടങ്ങാകും?\n\n*If the velocity of a body is doubled, how many times does its kinetic energy become?*",
+     "options": [
+      "രണ്ട് മടങ്ങ് (Two times)",
+      "നാല് മടങ്ങ് (Four times)",
+      "പകുതി (Half)",
+      "മാറ്റമില്ല (No change)"
+     ],
+     "answer": "B",
+     "explanation": "Kinetic energy (ഗതികോർജം) = ½mv². With v doubled, v² becomes 4 times, so KE becomes four times. Momentum, mv, would only double."
+    },
+    {
+     "type": "mcq",
+     "q": "വൈദ്യുതോർജത്തെ യാന്ത്രികോർജമാക്കി മാറ്റുന്ന ഉപകരണം ഏത്?\n\n*Which device converts electrical energy into mechanical energy?*",
+     "options": [
+      "ജനറേറ്റർ (Generator)",
+      "മൈക്രോഫോൺ (Microphone)",
+      "ഇലക്ട്രിക് മോട്ടോർ (Electric motor)",
+      "സോളാർ സെൽ (Solar cell)"
+     ],
+     "answer": "C",
+     "explanation": "An electric motor, as in fans and mixers, turns electrical energy into motion. A generator does the reverse (mechanical → electrical), a microphone turns sound into electrical signals and a solar cell turns light into electricity."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കിലോവാട്ട് മണിക്കൂർ (1 kWh) എത്ര ജൂളിന് തുല്യമാണ്?\n\n*One kilowatt-hour (1 kWh) is equal to how many joules?*",
+     "options": [
+      "3.6 × 10³ J",
+      "1000 J",
+      "746 J",
+      "3.6 × 10⁶ J"
+     ],
+     "answer": "D",
+     "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J. It is the commercial 'unit' of electrical energy on electricity bills; note that it measures energy, not power."
+    },
+    {
+     "type": "mcq",
+     "q": "ധാരം (fulcrum) യത്നത്തിനും രോധത്തിനും ഇടയിൽ വരുന്ന ഉത്തോലകം ഏത് വർഗ്ഗത്തിൽപ്പെടുന്നു?\n\n*A lever with the fulcrum between effort and load belongs to which class?*",
+     "options": [
+      "ഒന്നാം വർഗ്ഗം (First class)",
+      "രണ്ടാം വർഗ്ഗം (Second class)",
+      "മൂന്നാം വർഗ്ഗം (Third class)",
+      "നാലാം വർഗ്ഗം (Fourth class)"
+     ],
+     "answer": "A",
+     "explanation": "In a first-class lever (ഒന്നാം വർഗ്ഗ ഉത്തോലകം) the fulcrum is in the middle, as in a see-saw, scissors or crowbar. Memory hook F-L-E: Fulcrum, Load, Effort in the middle for classes 1, 2, 3."
+    },
+    {
+     "type": "mcq",
+     "q": "നട്ട്ക്രാക്കർ ഏത് വർഗ്ഗം ഉത്തോലകത്തിന് ഉദാഹരണമാണ്?\n\n*A nutcracker is an example of which class of lever?*",
+     "options": [
+      "ഒന്നാം വർഗ്ഗം (First class)",
+      "രണ്ടാം വർഗ്ഗം (Second class)",
+      "മൂന്നാം വർഗ്ഗം (Third class)",
+      "ഇവയൊന്നുമല്ല (None of these)"
+     ],
+     "answer": "B",
+     "explanation": "In a nutcracker the nut (load) sits between the hinge (fulcrum) and the hands (effort), so it is a second-class lever. Wheelbarrows and bottle openers are also second class."
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യന്റെ കൈമുട്ടിന് താഴെയുള്ള ഭാഗം (forearm) ഏത് വർഗ്ഗം ഉത്തോലകമായി പ്രവർത്തിക്കുന്നു?\n\n*The human forearm works as which class of lever?*",
+     "options": [
+      "ഒന്നാം വർഗ്ഗം (First class)",
+      "രണ്ടാം വർഗ്ഗം (Second class)",
+      "മൂന്നാം വർഗ്ഗം (Third class)",
+      "ഒന്നും രണ്ടും വർഗ്ഗം (First and second class)"
+     ],
+     "answer": "C",
+     "explanation": "The elbow is the fulcrum, the biceps muscle applies effort between the elbow and the hand, and the load is in the hand – effort in the middle makes it a third-class lever. Forceps and tongs are similar."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂമിയെ വൃത്താകാര പഥത്തിൽ ചുറ്റുന്ന ഒരു ഉപഗ്രഹത്തിൽ ഗുരുത്വാകർഷണബലം ചെയ്യുന്ന പ്രവൃത്തി എത്ര?\n\n*How much work does gravity do on a satellite moving in a circular orbit around the Earth?*",
+     "options": [
+      "പരമാവധി (Maximum)",
+      "നെഗറ്റീവ് (Negative)",
+      "ഉപഗ്രഹത്തിന്റെ ഭാരത്തിന് തുല്യം (Equal to its weight)",
+      "പൂജ്യം (Zero)"
+     ],
+     "answer": "D",
+     "explanation": "Gravity points to the Earth's centre while the satellite moves along the circle, at right angles to the force. Since cos 90° = 0, the work done (പ്രവൃത്തി) is zero and the satellite's speed stays constant."
+    },
+    {
+     "type": "mcq",
+     "q": "അണക്കെട്ടിൽ സംഭരിച്ചിരിക്കുന്ന ജലത്തിനുള്ള ഊർജം ഏത്?\n\n*What form of energy does water stored in a dam have?*",
+     "options": [
+      "സ്ഥിതികോർജം (Potential energy)",
+      "ഗതികോർജം (Kinetic energy)",
+      "രാസോർജം (Chemical energy)",
+      "ശബ്ദോർജം (Sound energy)"
+     ],
+     "answer": "A",
+     "explanation": "Stored water has potential energy (സ്ഥിതികോർജം) because of its height (PE = mgh). As it falls through the penstock it becomes kinetic energy, which turbines turn into electricity."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ദണ്ഡ് ഉപയോഗിച്ച് ഭൂമിയെ ഉയർത്താമെന്ന് അവകാശപ്പെട്ട ശാസ്ത്രജ്ഞൻ?\n\n*Which scientist claimed that he could move the Earth with a lever?*",
+     "options": [
+      "ന്യൂട്ടൺ (Newton)",
+      "ആർക്കിമിഡീസ് (Archimedes)",
+      "ഗലീലിയോ (Galileo)",
+      "ജെയിംസ് വാട്ട് (James Watt)"
+     ],
+     "answer": "B",
+     "explanation": "Archimedes, who explained the principle of the lever (ഉത്തോലകം), is said to have declared 'Give me a place to stand and I will move the Earth'. He also gave the principle of buoyancy."
+    }
+   ],
+   "pyqs": []
+  }
+ ]
+}

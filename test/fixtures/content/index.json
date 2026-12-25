@@ -1,0 +1,22 @@
+{
+ "subjects": [
+  {
+   "id": "his",
+   "exam": "LDC",
+   "title": "History (ചരിത്രം)",
+   "file": "fx_his.json"
+  },
+  {
+   "id": "geo",
+   "exam": "LDC",
+   "title": "Geography (ഭൂമിശാസ്ത്രം)",
+   "file": "fx_geo.json"
+  },
+  {
+   "id": "cur",
+   "exam": "LDC",
+   "title": "Current Affairs (ആനുകാലികം)",
+   "file": "fx_missing.json"
+  }
+ ]
+}

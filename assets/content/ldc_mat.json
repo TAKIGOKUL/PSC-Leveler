@@ -1,0 +1,1467 @@
+{
+ "id": "mat",
+ "exam": "LDC",
+ "title": "Elementary Mathematics (ലഘുഗണിതം)",
+ "topics": [
+  {
+   "id": "mat-numbers",
+   "title": "Numbers, Fractions, Decimals and Exponents",
+   "summary": "The number system, divisibility rules, LCM and HCF, fractions and decimals, laws of exponents and BODMAS simplification. PSC asks one or two quick questions here: an LCM/HCF word problem, a unit digit, a recurring decimal or an exponent simplification.",
+   "syllabusPoints": [
+    "Numbers",
+    "Fractions",
+    "Decimals",
+    "Exponents"
+   ],
+   "sections": [
+    {
+     "heading": "Kinds of numbers and divisibility rules",
+     "body": "Know the names, because PSC often asks them in Malayalam.\n\n| Type | Malayalam | Examples |\n|---|---|---|\n| Natural numbers | എണ്ണൽസംഖ്യകൾ | 1, 2, 3, ... |\n| Whole numbers | അഖണ്ഡസംഖ്യകൾ | 0, 1, 2, 3, ... |\n| Integers | പൂർണസംഖ്യകൾ | ..., −2, −1, 0, 1, 2, ... |\n| Rational numbers | ഭിന്നകസംഖ്യകൾ | 3/4, −5, 0.25 |\n| Prime numbers | അഭാജ്യസംഖ്യകൾ | 2, 3, 5, 7, 11 |\n| Composite numbers | ഭാജ്യസംഖ്യകൾ | 4, 6, 8, 9 |\n\nFacts asked again and again: 1 is neither prime nor composite; 2 is the only even prime; there are **25 primes from 1 to 100**; the smallest whole number is 0 and the smallest natural number is 1. Whole numbers start at 0, so 'the first 52 whole numbers' means 0 to 51.\n\n**Divisibility rules** save time in simplification and option elimination:\n\n| Divisor | Rule |\n|---|---|\n| 2 | last digit even |\n| 3 | sum of digits divisible by 3 |\n| 4 | last two digits divisible by 4 |\n| 5 | last digit 0 or 5 |\n| 6 | divisible by both 2 and 3 |\n| 8 | last three digits divisible by 8 |\n| 9 | sum of digits divisible by 9 |\n| 11 | (sum of odd-place digits) − (sum of even-place digits) is 0 or a multiple of 11 |\n\nWorked example: is 7,25,384 divisible by 8? The last three digits are 384, and 384 ÷ 8 = 48, so yes. Another favourite: the product of any 3 consecutive integers is always divisible by 6, because among them there is always a multiple of 2 and a multiple of 3."
+    },
+    {
+     "heading": "LCM and HCF (ലസാഗു, ഉസാഘ)",
+     "body": "The **HCF** (ഉസാഘ, highest common factor) is the biggest number that divides all the given numbers. The **LCM** (ലസാഗു, least common multiple) is the smallest number that all of them divide.\n\n**Prime factor method.** Write each number as a product of primes. HCF = common primes with the lowest powers; LCM = all primes with the highest powers.\n\nWorked example: 12 = 2² × 3, 18 = 2 × 3², 24 = 2³ × 3.\n- HCF = 2 × 3 = 6\n- LCM = 2³ × 3² = 72\n\n**Product rule (two numbers only):** first number × second number = HCF × LCM. If the product is 2160 and the HCF is 12, the LCM is 2160 ÷ 12 = 180.\n\n**Fractions:** HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.\n\n**How PSC words it:**\n- 'Bells ring at intervals of 6, 8 and 12 minutes; when will they ring together again?' → LCM = 24 minutes.\n- 'The largest number that divides 43, 91 and 183 leaving the same remainder' → HCF of the differences (48, 92, 140) = 4.\n- 'The smallest number which when divided by 6, 8, 12 leaves remainder 1 in each case' → LCM + 1 = 25.\n- 'The largest tile that fits a floor exactly' → HCF of the length and breadth.\n\nShortcut to remember: words like *together again*, *smallest*, *least* point to LCM; words like *largest*, *greatest*, *maximum size* point to HCF."
+    },
+    {
+     "heading": "Fractions and decimals (ഭിന്നസംഖ്യകൾ, ദശാംശസംഖ്യകൾ)",
+     "body": "**Comparing fractions.** Convert to decimals, or cross-multiply two at a time. For 3/5 and 5/8: 3 × 8 = 24 and 5 × 5 = 25, so 5/8 is bigger. Another trick: when numerators are equal, the fraction with the smaller denominator is larger.\n\n**Operations.** Add or subtract after making denominators equal (use the LCM). To divide by a fraction, multiply by its reciprocal: (3/4) ÷ (9/8) = (3/4) × (8/9) = 2/3.\n\n**Recurring decimals** (ആവർത്തന ദശാംശം) are a PSC favourite:\n- 0.333... = 3/9 = 1/3\n- 0.3636... = 36/99 = 4/11\n- 0.1666... = (16 − 1)/90 = 15/90 = 1/6\n\nRule: put the repeating block over as many 9s as it has digits. If some digits do not repeat, subtract the non-repeating part and add one 0 for each non-repeating digit.\n\n**Decimal arithmetic.** When multiplying, count the total decimal places: 0.3 × 0.02 = 0.006. For square roots, pair the decimal places: √0.0081 = 0.09 because 0.09 × 0.09 = 0.0081.\n\nUseful equivalents to learn by heart:\n\n| Fraction | Decimal |\n|---|---|\n| 1/8 | 0.125 |\n| 3/8 | 0.375 |\n| 1/6 | 0.1666... |\n| 1/9 | 0.111... |\n| 1/11 | 0.0909... |\n| 1/16 | 0.0625 |\n\nWorked example: arrange 0.5, 0.55, 0.505, 0.055 in ascending order. Write all with three places: 0.500, 0.550, 0.505, 0.055 → 0.055 < 0.5 < 0.505 < 0.55."
+    },
+    {
+     "heading": "Exponents and roots (കൃത്യങ്കങ്ങൾ, മൂലങ്ങൾ)",
+     "body": "In aⁿ, a is the base (ആധാരം) and n is the exponent (കൃത്യങ്കം). The laws:\n\n| Law | Example |\n|---|---|\n| aᵐ × aⁿ = aᵐ⁺ⁿ | 2⁵ × 2³ = 2⁸ |\n| aᵐ ÷ aⁿ = aᵐ⁻ⁿ | 2⁸ ÷ 2⁶ = 2² = 4 |\n| (aᵐ)ⁿ = aᵐⁿ | (3²)³ = 3⁶ |\n| a⁰ = 1 | 25⁰ = 1 |\n| a⁻ⁿ = 1/aⁿ | 2⁻³ = 1/8 |\n| a^(m/n) = (ⁿ√a)ᵐ | 64^(2/3) = 4² = 16 |\n| (ab)ⁿ = aⁿbⁿ | 6² = 2² × 3² |\n\n**Fractional powers:** take the root first, then the power, so the numbers stay small. 27^(2/3) = (∛27)² = 3² = 9.\n\n**Equal bases trick:** if 2ˣ = 32, write 32 = 2⁵, so x = 5. If 9ˣ = 27, write both as powers of 3: 3²ˣ = 3³, so x = 3/2.\n\n**Chain of powers:** if aˣ = b, bʸ = c and cᶻ = a, then a^(xyz) = a, so xyz = 1. This appeared in a 2024 PSC paper.\n\n**Squares and cubes to know:** squares up to 30² = 900 and cubes up to 15³ = 3375. A perfect square never ends in 2, 3, 7 or 8. Square roots of decimals: √1.44 = 1.2, √0.0169 = 0.13.\n\nWorked example: simplify (8^(1/3) × 16^(1/2)) ÷ 2⁻¹. 8^(1/3) = 2, 16^(1/2) = 4, 2⁻¹ = 1/2. So (2 × 4) ÷ (1/2) = 16."
+    },
+    {
+     "heading": "BODMAS, unit digits and digit counting",
+     "body": "**BODMAS** (ക്രിയാക്രമം) fixes the order: Brackets, Of, Division and Multiplication (left to right), Addition and Subtraction (left to right). Example: 18 ÷ 3 × 2 + 4 − 1 = 6 × 2 + 4 − 1 = 12 + 4 − 1 = 15. A common trap is to do 3 × 2 first and get 3 + 4 − 1 = 6, which is wrong.\n\n**Unit digit of a power** (ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം). Unit digits repeat in cycles of 4:\n\n| Last digit | Cycle |\n|---|---|\n| 2 | 2, 4, 8, 6 |\n| 3 | 3, 9, 7, 1 |\n| 7 | 7, 9, 3, 1 |\n| 8 | 8, 4, 2, 6 |\n| 4 | 4, 6 |\n| 9 | 9, 1 |\n| 0, 1, 5, 6 | always the same |\n\nMethod: divide the power by 4 and use the remainder (remainder 0 means the 4th term). Unit digit of 7⁹⁵: 95 = 4 × 23 + 3, so the 3rd term of 7, 9, 3, 1 → 3.\n\nProducts: any product of odd numbers containing a 5 ends in 5; a product containing both 2 and 5 ends in 0.\n\n**Counting digits in page numbers.** Pages 1–9 use 9 digits, 10–99 use 180, and 100–999 use 2700, so pages 1–999 use 2889 digits in all. If a book uses 3189 digits, the extra 300 digits are 4-digit pages: 300 ÷ 4 = 75, so there are 999 + 75 = 1074 pages.\n\n**Counting a digit.** From 1 to 100 the digit 2 appears 20 times (10 times in the units place and 10 times in the tens place)."
+    }
+   ],
+   "keyPoints": [
+    "1 is neither prime nor composite; 2 is the only even prime number.",
+    "There are 25 prime numbers between 1 and 100.",
+    "Whole numbers (അഖണ്ഡസംഖ്യകൾ) start from 0; natural numbers start from 1.",
+    "Product of two numbers = their HCF × LCM.",
+    "'Together again' or 'least' → LCM; 'largest' or 'greatest' → HCF.",
+    "Largest number leaving the same remainder → HCF of the differences.",
+    "0.ababab... = ab/99; 0.aaa... = a/9.",
+    "a⁰ = 1, a⁻ⁿ = 1/aⁿ, a^(m/n) = (ⁿ√a)ᵐ.",
+    "Unit digits of powers repeat in cycles of 4: use the remainder of the power ÷ 4.",
+    "The product of 3 consecutive integers is always divisible by 6.",
+    "Pages 1–999 need 2889 digits.",
+    "BODMAS: division and multiplication are done left to right, before addition and subtraction."
+   ],
+   "references": [
+    {
+     "title": "University of Utah – Fractions (online maths review)",
+     "url": "https://www.math.utah.edu/online/1010/fractions"
+    },
+    {
+     "title": "AMSI TIMES Project – Multiples, factors and powers (PDF)",
+     "url": "https://amsi.org.au/teacher_modules/pdfs/Multiples_factors_and_powers.pdf"
+    },
+    {
+     "title": "Kerala PSC – Question paper 041/2024 (LDC/Junior Assistant)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "1 മുതൽ 100 വരെയുള്ള സംഖ്യകളിൽ എത്ര അഭാജ്യസംഖ്യകളുണ്ട്?\n\n*How many prime numbers are there from 1 to 100?*",
+     "options": [
+      "24",
+      "25",
+      "26",
+      "27"
+     ],
+     "answer": "B",
+     "explanation": "1. Primes from 1 to 50: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47 → 15 primes.\n2. Primes from 51 to 100: 53, 59, 61, 67, 71, 73, 79, 83, 89, 97 → 10 primes.\n3. Total = 15 + 10 = 25 prime numbers (അഭാജ്യസംഖ്യകൾ). Remember 1 is not prime."
+    },
+    {
+     "type": "mcq",
+     "q": "12, 18, 24 എന്നിവയുടെ ലസാഗു എത്ര?\n\n*What is the LCM of 12, 18 and 24?*",
+     "options": [
+      "36",
+      "48",
+      "144",
+      "72"
+     ],
+     "answer": "D",
+     "explanation": "1. Prime factors: 12 = 2² × 3, 18 = 2 × 3², 24 = 2³ × 3.\n2. LCM (ലസാഗു) takes each prime with its highest power: 2³ × 3².\n3. 2³ × 3² = 8 × 9 = 72."
+    },
+    {
+     "type": "mcq",
+     "q": "84, 126 എന്നിവയുടെ ഉസാഘ എത്ര?\n\n*What is the HCF of 84 and 126?*",
+     "options": [
+      "42",
+      "21",
+      "14",
+      "63"
+     ],
+     "answer": "A",
+     "explanation": "1. 84 = 2² × 3 × 7 and 126 = 2 × 3² × 7.\n2. HCF (ഉസാഘ) takes the common primes with the lowest powers: 2 × 3 × 7.\n3. 2 × 3 × 7 = 42. Check: 84 ÷ 42 = 2 and 126 ÷ 42 = 3."
+    },
+    {
+     "type": "mcq",
+     "q": "രണ്ട് സംഖ്യകളുടെ ഗുണനഫലം 2160 ഉം അവയുടെ ഉസാഘ 12 ഉം ആണ്. അവയുടെ ലസാഗു എത്ര?\n\n*The product of two numbers is 2160 and their HCF is 12. What is their LCM?*",
+     "options": [
+      "120",
+      "150",
+      "180",
+      "216"
+     ],
+     "answer": "C",
+     "explanation": "1. For two numbers, product = HCF × LCM.\n2. So LCM = 2160 ÷ 12.\n3. LCM = 180."
+    },
+    {
+     "type": "mcq",
+     "q": "മൂന്ന് മണികൾ യഥാക്രമം 6, 8, 12 മിനിറ്റ് ഇടവേളകളിൽ മുഴങ്ങുന്നു. രാവിലെ 10 മണിക്ക് ഒരുമിച്ച് മുഴങ്ങിയാൽ അടുത്തതായി ഒരുമിച്ച് മുഴങ്ങുന്നത് എപ്പോൾ?\n\n*Three bells ring at intervals of 6, 8 and 12 minutes. If they ring together at 10 a.m., when will they next ring together?*",
+     "options": [
+      "10:12 a.m.",
+      "10:36 a.m.",
+      "10:24 a.m.",
+      "10:48 a.m."
+     ],
+     "answer": "C",
+     "explanation": "1. 'Ring together again' means we need the LCM (ലസാഗു) of 6, 8 and 12.\n2. 6 = 2 × 3, 8 = 2³, 12 = 2² × 3 → LCM = 2³ × 3 = 24 minutes.\n3. 10:00 a.m. + 24 minutes = 10:24 a.m."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്ന ഭിന്നസംഖ്യകളിൽ ഏറ്റവും വലുത് ഏത്?\n\n*Which of the following fractions is the largest?*",
+     "options": [
+      "2/3",
+      "5/8",
+      "7/12",
+      "3/5"
+     ],
+     "answer": "A",
+     "explanation": "1. Convert each fraction (ഭിന്നസംഖ്യ) to a decimal: 3/5 = 0.6, 5/8 = 0.625, 7/12 ≈ 0.583, 2/3 ≈ 0.667.\n2. The largest decimal is 0.667.\n3. So 2/3 is the largest."
+    },
+    {
+     "type": "mcq",
+     "q": "0.363636... എന്ന ആവർത്തന ദശാംശത്തിന്റെ ഭിന്നസംഖ്യാരൂപം ഏത്?\n\n*Which fraction is equal to the recurring decimal 0.363636...?*",
+     "options": [
+      "3/11",
+      "9/25",
+      "36/100",
+      "4/11"
+     ],
+     "answer": "D",
+     "explanation": "1. The repeating block is '36', which has 2 digits.\n2. So 0.3636... = 36/99.\n3. Divide top and bottom by 9: 36/99 = 4/11."
+    },
+    {
+     "type": "mcq",
+     "q": "2⁵ × 2³ ÷ 2⁶ ന്റെ വില എത്ര?\n\n*What is the value of 2⁵ × 2³ ÷ 2⁶?*",
+     "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+     ],
+     "answer": "B",
+     "explanation": "1. Same base, so add exponents when multiplying: 2⁵ × 2³ = 2⁸.\n2. Subtract exponents when dividing: 2⁸ ÷ 2⁶ = 2².\n3. 2² = 4. These are the laws of exponents (കൃത്യങ്കനിയമങ്ങൾ)."
+    },
+    {
+     "type": "mcq",
+     "q": "(64)^(2/3) ന്റെ വില എത്ര?\n\n*What is the value of (64)^(2/3)?*",
+     "options": [
+      "16",
+      "8",
+      "4",
+      "32"
+     ],
+     "answer": "A",
+     "explanation": "1. Take the root first: the cube root of 64 is 4, because 4 × 4 × 4 = 64.\n2. Then the power: 4² = 16.\n3. So 64^(2/3) = 16."
+    },
+    {
+     "type": "mcq",
+     "q": "7⁹⁵ ന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം ഏത്?\n\n*What is the unit digit of 7⁹⁵?*",
+     "options": [
+      "1",
+      "7",
+      "3",
+      "9"
+     ],
+     "answer": "C",
+     "explanation": "1. Unit digits of powers of 7 repeat in the cycle 7, 9, 3, 1 (length 4).\n2. 95 ÷ 4 leaves remainder 3.\n3. The 3rd term of the cycle is 3, so the unit digit of 7⁹⁵ is 3."
+    },
+    {
+     "type": "mcq",
+     "q": "43, 91, 183 എന്നീ സംഖ്യകളെ ഹരിക്കുമ്പോൾ ഒരേ ശിഷ്ടം കിട്ടുന്ന ഏറ്റവും വലിയ സംഖ്യ ഏത്?\n\n*What is the largest number that divides 43, 91 and 183 leaving the same remainder in each case?*",
+     "options": [
+      "7",
+      "4",
+      "9",
+      "13"
+     ],
+     "answer": "B",
+     "explanation": "1. If the remainders are equal, the divisor divides the differences: 91 − 43 = 48, 183 − 91 = 92, 183 − 43 = 140.\n2. HCF (ഉസാഘ) of 48, 92 and 140: 48 = 2⁴ × 3, 92 = 2² × 23, 140 = 2² × 5 × 7 → HCF = 2² = 4.\n3. Check: 43, 91 and 183 all leave remainder 3 when divided by 4."
+    },
+    {
+     "type": "mcq",
+     "q": "18 ÷ 3 × 2 + 4 − 1 ന്റെ വില എത്ര?\n\n*What is the value of 18 ÷ 3 × 2 + 4 − 1?*",
+     "options": [
+      "6",
+      "7",
+      "16",
+      "15"
+     ],
+     "answer": "D",
+     "explanation": "1. By BODMAS (ക്രിയാക്രമം), division and multiplication come first, left to right: 18 ÷ 3 = 6, then 6 × 2 = 12.\n2. Then addition and subtraction, left to right: 12 + 4 = 16, then 16 − 1 = 15.\n3. Answer 15. Doing 3 × 2 first (to get 6) is the common mistake."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "തുടർച്ചയായ 3 പൂർണസംഖ്യകളുടെ ഗുണനഫലം എപ്പോഴും ഏത് സംഖ്യകൊണ്ട് ഹരിക്കാവുന്നതാണ്?\n\n*The product of 3 consecutive integers is always divisible by*",
+     "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+     ],
+     "answer": "B",
+     "explanation": "1. Among any 3 consecutive integers (പൂർണസംഖ്യകൾ) at least one is even, so the product is divisible by 2.\n2. Exactly one of them is a multiple of 3, so the product is divisible by 3.\n3. Divisible by both 2 and 3 means divisible by 6. Test: 1 × 2 × 3 = 6 is not divisible by 4, 8 or 10.\n4. PSC answer key: B.",
+     "year": 2024,
+     "paper": "Junior Assistant / LDC / Senior Superintendent (Cat. 010/2023, 270/2023, 480/2023), question code 041/2024, 18.04.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു പുസ്തകത്തിന്റെ പേജുകൾ 1 മുതൽ നമ്പർ ചെയ്യാൻ ഒരു പ്രിന്റർ ആകെ 3189 അക്കങ്ങൾ ഉപയോഗിച്ചു. പുസ്തകത്തിൽ എത്ര പേജുകളുണ്ട്?\n\n*A printer numbers the pages of a book starting with 1 and uses 3189 digits in all. How many pages does the book have ?*",
+     "options": [
+      "1074",
+      "1064",
+      "1054",
+      "1044"
+     ],
+     "answer": "A",
+     "explanation": "1. Pages 1–9: 9 × 1 = 9 digits. Pages 10–99: 90 × 2 = 180 digits. Pages 100–999: 900 × 3 = 2700 digits.\n2. Digits used up to page 999 = 9 + 180 + 2700 = 2889.\n3. Remaining digits = 3189 − 2889 = 300, used by 4-digit pages: 300 ÷ 4 = 75 pages.\n4. Total pages = 999 + 75 = 1074 (PSC answer key: A).",
+     "year": 2024,
+     "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "aˣ = b, bʸ = c, cᶻ = a ആയാൽ xyz ന്റെ വില എത്ര?\n\n*If aˣ = b, bʸ = c, cᶻ = a, then the value of xyz is*",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "ഇവയൊന്നുമല്ല (None of these)"
+     ],
+     "answer": "B",
+     "explanation": "1. Start with a = cᶻ and replace c by bʸ: a = (bʸ)ᶻ = b^(yz).\n2. Replace b by aˣ: a = (aˣ)^(yz) = a^(xyz).\n3. a¹ = a^(xyz), so xyz = 1 (equal bases, equal exponents). PSC answer key: B.",
+     "year": 2024,
+     "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യത്തെ 50 ഒറ്റ എണ്ണൽസംഖ്യകളുടെ ഗുണനഫലത്തിലെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം ഏത്?\n\n*The unit's digit in the product of first 50 odd natural numbers is*",
+     "options": [
+      "0",
+      "1",
+      "3",
+      "5"
+     ],
+     "answer": "D",
+     "explanation": "1. The first 50 odd numbers are 1, 3, 5, 7, ..., 99, and 5 is one of them.\n2. Odd × 5 always ends in 5, and multiplying a number ending in 5 by any odd number again gives a number ending in 5.\n3. There is no even factor, so the product can never end in 0. Unit digit = 5 (PSC answer key: D).",
+     "year": 2024,
+     "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mat-percentage-profit",
+   "title": "Percentage, Profit and Loss",
+   "summary": "Percentage as a fraction of 100, percentage change and successive change, then profit, loss, marked price and discount. PSC usually sets one percentage question and one profit-loss or discount question, often answerable in seconds with the right shortcut.",
+   "syllabusPoints": [
+    "Percentage",
+    "Profit and loss"
+   ],
+   "sections": [
+    {
+     "heading": "Percentage basics (ശതമാനം)",
+     "body": "Percentage (ശതമാനം) means 'out of 100'. So x% = x/100. To find x% of a number, multiply by x/100: 20% of 450 = 450 × 20/100 = 90.\n\nLearn these fraction–percentage pairs; they turn long calculations into mental work:\n\n| Fraction | Percent | Fraction | Percent |\n|---|---|---|---|\n| 1/2 | 50% | 1/8 | 12.5% |\n| 1/3 | 33⅓% | 1/9 | 11 1/9% |\n| 1/4 | 25% | 1/10 | 10% |\n| 1/5 | 20% | 1/11 | 9 1/11% |\n| 1/6 | 16⅔% | 1/12 | 8⅓% |\n| 1/7 | 14 2/7% | 1/20 | 5% |\n\n**What percent is A of B?** (A ÷ B) × 100. 12 is what percent of 80? 12/80 × 100 = 15%.\n\n**Swap trick:** x% of y = y% of x. So 16% of 25 = 25% of 16 = 4.\n\n**Chains:** 20% of 30% of 500 = 500 × 0.3 × 0.2 = 30.\n\n**Equations with percentages.** 'x is 125% of y and x + y = 90.' Write x = 1.25y, so 2.25y = 90, y = 40 and x = 50. Questions like this came in the 2024 LDC/Junior Assistant paper.\n\n**Marks questions.** 'A student needs 35% to pass. He gets 120 marks and fails by 20 marks. What are the maximum marks?' Pass mark = 140, which is 35% of the total, so the total = 140 × 100/35 = 400."
+    },
+    {
+     "heading": "Percentage change and successive change",
+     "body": "**Change %** = (change ÷ original) × 100. A price rising from 40 to 50 is a 10/40 × 100 = 25% increase.\n\n**'More than' and 'less than' are not symmetric.** If A is r% more than B, then B is r/(100 + r) × 100 % less than A. If A earns 25% more than B, B earns 25/125 × 100 = 20% less than A. If A is r% less than B, B is r/(100 − r) × 100 % more than A.\n\n**Successive change formula.** Two changes of a% and b% give a net change of a + b + ab/100 (use minus signs for decreases).\n- +20% then −20%: 20 − 20 − 400/100 = −4 → a 4% decrease.\n- +10% then +10%: 10 + 10 + 1 = 21% increase.\n\n**Expenditure fixed:** if the price rises by r%, consumption must fall by r/(100 + r) × 100 %. Price up 25% → cut consumption by 25/125 × 100 = 20%.\n\n**Population growth** works like compound interest: P × (1 + r/100)ⁿ. 10,000 people growing 10% a year become 10,000 × 1.1 × 1.1 = 12,100 after 2 years.\n\n**Error percentage** (തെറ്റിന്റെ ശതമാനം) = error ÷ true value × 100. A 50 kg bag weighed as 50.5 kg has an error of 0.5/50 × 100 = 1%."
+    },
+    {
+     "heading": "Profit and loss (ലാഭവും നഷ്ടവും)",
+     "body": "The basic words:\n\n| Term | Malayalam | Meaning |\n|---|---|---|\n| Cost price (CP) | വാങ്ങിയ വില | price paid by the seller |\n| Selling price (SP) | വിറ്റ വില | price received |\n| Profit | ലാഭം | SP − CP, when SP > CP |\n| Loss | നഷ്ടം | CP − SP, when CP > SP |\n\nProfit % and loss % are always calculated **on the cost price** unless the question says otherwise.\n\nProfit % = profit ÷ CP × 100. Bought for ₹400, sold for ₹460: profit 60, profit % = 60/400 × 100 = 15%.\n\n**Formulas that save time:**\n- SP = CP × (100 + profit%)/100\n- SP = CP × (100 − loss%)/100\n- CP = SP × 100/(100 + profit%)\n\nWorked example: an article sold for ₹480 at a 20% loss. CP = 480 × 100/80 = ₹600.\n\n**Same SP, same % gain and loss:** if two items are sold at the same price, one at x% gain and the other at x% loss, there is always an overall **loss of x²/100 %**. With x = 10 the loss is 1%.\n\n**Buy n for ₹a, sell m for ₹b:** find CP and SP of one item. Buying 12 for ₹10 and selling 10 for ₹12: CP of one = 10/12, SP of one = 12/10, profit % = (1.2 − 0.833)/0.833 × 100 = 44%.\n\n**Doubling SP.** 'If the SP is doubled, the profit triples.' Let profit = P: SP − CP = P and 2SP − CP = 3P. Subtracting gives SP = 2P, so CP = P and the profit is 100%."
+    },
+    {
+     "heading": "Marked price, discount and false weights",
+     "body": "The **marked price** (പരസ്യവില / അടയാളവില, MP) is the price printed on the label. The **discount** (കിഴിവ്) is always calculated on the marked price.\n\nSP = MP × (100 − discount%)/100. An item marked ₹800 sold at 15% discount: SP = 800 × 0.85 = ₹680.\n\n**Successive discounts** are applied one after another, never added. 10% and 5% on ₹800: 800 × 0.90 × 0.95 = ₹684 (a single equivalent discount of 14.5%, not 15%).\n\n**Marked price and cost price together:**\n\nMP/CP = (100 + profit%)/(100 − discount%)\n\nExample from the 2024 LDC/Junior Assistant paper: a 25% profit after a 25% discount gives MP/CP = 125/75 = 5 : 3.\n\n**Mark-up then discount:** marking 20% above CP and giving a 10% discount: 1.20 × 0.90 = 1.08 → an 8% profit. Use the successive change formula: 20 − 10 − 200/100 = 8.\n\n**False weights** (കള്ളത്തൂക്കം). A dishonest seller who claims to sell at cost price but uses a lighter weight gains:\n\nGain % = error ÷ (true weight − error) × 100\n\nUsing 900 g in place of 1 kg: gain = 100/900 × 100 = 11 1/9 %.\n\nChecklist before choosing an option: Was the % on CP or on MP? Are the discounts successive? Is the answer a gain or a loss?"
+    }
+   ],
+   "keyPoints": [
+    "x% of y = y% of x.",
+    "If A is r% more than B, B is r/(100 + r) × 100 % less than A (25% more → 20% less).",
+    "Successive changes a% and b% → net a + b + ab/100.",
+    "Equal increase and decrease of x% → net decrease of x²/100 %.",
+    "Price up r% with fixed spending → consumption down r/(100 + r) × 100 %.",
+    "Profit and loss percentages are calculated on cost price (വാങ്ങിയ വില).",
+    "Discount (കിഴിവ്) is calculated on marked price.",
+    "MP/CP = (100 + profit%)/(100 − discount%).",
+    "Two items sold at the same SP, one at x% gain and one at x% loss → overall loss x²/100 %.",
+    "Successive discounts of 10% and 5% equal a single discount of 14.5%.",
+    "False weight gain % = error/(true − error) × 100; 900 g for 1 kg → 11 1/9 %."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Percent",
+     "url": "https://en.wikipedia.com/wiki/Percent"
+    },
+    {
+     "title": "Kerala PSC – Question paper 041/2024 (LDC/Junior Assistant)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "title": "Kerala PSC – Provisional answer key 041/2024",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/Provisional%20LDC%20MAL.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "500 ന്റെ 30% ന്റെ 20% എത്ര?\n\n*What is 20% of 30% of 500?*",
+     "options": [
+      "15",
+      "45",
+      "30",
+      "60"
+     ],
+     "answer": "C",
+     "explanation": "1. 30% of 500 = 500 × 30/100 = 150.\n2. 20% of 150 = 150 × 20/100 = 30.\n3. Shortcut: 500 × 0.3 × 0.2 = 30."
+    },
+    {
+     "type": "mcq",
+     "q": "80 ന്റെ എത്ര ശതമാനമാണ് 12?\n\n*12 is what percent of 80?*",
+     "options": [
+      "12%",
+      "18%",
+      "15%",
+      "20%"
+     ],
+     "answer": "C",
+     "explanation": "1. Percent = (part ÷ whole) × 100.\n2. 12 ÷ 80 = 0.15.\n3. 0.15 × 100 = 15% (ശതമാനം)."
+    },
+    {
+     "type": "mcq",
+     "q": "A യുടെ ശമ്പളം B യുടേതിനേക്കാൾ 25% കൂടുതലാണ്. എങ്കിൽ B യുടെ ശമ്പളം A യുടേതിനേക്കാൾ എത്ര ശതമാനം കുറവാണ്?\n\n*A's salary is 25% more than B's. By what percent is B's salary less than A's?*",
+     "options": [
+      "20%",
+      "15%",
+      "25%",
+      "30%"
+     ],
+     "answer": "A",
+     "explanation": "1. Let B = 100, then A = 125.\n2. B is less than A by 25.\n3. As a percent of A: 25/125 × 100 = 20%. Formula: r/(100 + r) × 100."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സാധനത്തിന്റെ വില 20% കൂട്ടുകയും പിന്നീട് 20% കുറയ്ക്കുകയും ചെയ്തു. ആകെ മാറ്റം എന്ത്?\n\n*The price of an article is increased by 20% and then decreased by 20%. What is the net change?*",
+     "options": [
+      "2% കുറവ് (2% decrease)",
+      "4% വർധന (4% increase)",
+      "മാറ്റമില്ല (No change)",
+      "4% കുറവ് (4% decrease)"
+     ],
+     "answer": "D",
+     "explanation": "1. Successive change formula: a + b + ab/100 with a = +20, b = −20.\n2. 20 − 20 + (20 × −20)/100 = −4.\n3. Net result: a 4% decrease. Check with 100 → 120 → 96."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു പട്ടണത്തിലെ ജനസംഖ്യ 10000 ആണ്. ഓരോ വർഷവും 10% വർധിച്ചാൽ 2 വർഷം കഴിയുമ്പോൾ ജനസംഖ്യ എത്ര?\n\n*The population of a town is 10000. If it increases by 10% every year, what will it be after 2 years?*",
+     "options": [
+      "12000",
+      "12100",
+      "12200",
+      "12210"
+     ],
+     "answer": "B",
+     "explanation": "1. After 1 year: 10000 × 110/100 = 11000.\n2. After 2 years: 11000 × 110/100 = 12100.\n3. Growth on the new total each year is like compound interest, so the answer is not 12000."
+    },
+    {
+     "type": "mcq",
+     "q": "പഞ്ചസാരയുടെ വില 25% വർധിച്ചു. ചെലവ് മാറാതിരിക്കാൻ ഉപയോഗം എത്ര ശതമാനം കുറയ്ക്കണം?\n\n*The price of sugar rises by 25%. By what percent must consumption be reduced so that expenditure stays the same?*",
+     "options": [
+      "20%",
+      "15%",
+      "25%",
+      "30%"
+     ],
+     "answer": "A",
+     "explanation": "1. Reduction = r/(100 + r) × 100 with r = 25.\n2. 25/125 × 100 = 20%.\n3. Check: price 1 → 1.25; quantity 100 → 80; spending 100 → 1.25 × 80 = 100."
+    },
+    {
+     "type": "mcq",
+     "q": "₹400 ന് വാങ്ങിയ ഒരു സാധനം ₹460 ന് വിറ്റാൽ ലാഭശതമാനം എത്ര?\n\n*An article bought for ₹400 is sold for ₹460. What is the profit percent?*",
+     "options": [
+      "12%",
+      "16%",
+      "15%",
+      "18%"
+     ],
+     "answer": "C",
+     "explanation": "1. Profit (ലാഭം) = 460 − 400 = ₹60.\n2. Profit % is on cost price: 60/400 × 100.\n3. = 15%."
+    },
+    {
+     "type": "mcq",
+     "q": "₹10 ന് 12 പേനകൾ വാങ്ങി ₹12 ന് 10 പേനകൾ എന്ന നിരക്കിൽ വിറ്റാൽ ലാഭശതമാനം എത്ര?\n\n*Pens are bought at 12 for ₹10 and sold at 10 for ₹12. What is the profit percent?*",
+     "options": [
+      "20%",
+      "44%",
+      "40%",
+      "36%"
+     ],
+     "answer": "B",
+     "explanation": "1. CP of one pen = 10/12 = ₹5/6. SP of one pen = 12/10 = ₹6/5.\n2. Profit on one pen = 6/5 − 5/6 = 11/30.\n3. Profit % = (11/30) ÷ (5/6) × 100 = 11/25 × 100 = 44%."
+    },
+    {
+     "type": "mcq",
+     "q": "രണ്ട് സാധനങ്ങൾ ₹990 വീതത്തിന് വിറ്റു. ഒന്നിൽ 10% ലാഭവും മറ്റേതിൽ 10% നഷ്ടവുമുണ്ടായി. ആകെ ഫലം എന്ത്?\n\n*Two articles are sold for ₹990 each, one at a 10% gain and the other at a 10% loss. What is the overall result?*",
+     "options": [
+      "2% നഷ്ടം (2% loss)",
+      "1% ലാഭം (1% gain)",
+      "ലാഭവും നഷ്ടവുമില്ല (No profit, no loss)",
+      "1% നഷ്ടം (1% loss)"
+     ],
+     "answer": "D",
+     "explanation": "1. Same SP with x% gain and x% loss always gives a loss (നഷ്ടം) of x²/100 %.\n2. x = 10, so loss = 100/100 = 1%.\n3. Check: CPs are 990/1.1 = 900 and 990/0.9 = 1100; total CP 2000, total SP 1980, loss 20 = 1%."
+    },
+    {
+     "type": "mcq",
+     "q": "₹800 പരസ്യവിലയുള്ള ഒരു സാധനത്തിന് 10% ഉം തുടർന്ന് 5% ഉം കിഴിവ് നൽകിയാൽ വിറ്റ വില എത്ര?\n\n*An article marked ₹800 is sold after successive discounts of 10% and 5%. What is the selling price?*",
+     "options": [
+      "₹680",
+      "₹684",
+      "₹690",
+      "₹700"
+     ],
+     "answer": "B",
+     "explanation": "1. After the first discount (കിഴിവ്) of 10%: 800 × 0.90 = 720.\n2. After the second discount of 5%: 720 × 0.95 = 684.\n3. SP = ₹684. Successive discounts are not added (15% would give ₹680)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കച്ചവടക്കാരൻ 1 kg ന് പകരം 900 g തൂക്കം ഉപയോഗിച്ച് വാങ്ങിയ വിലയ്ക്ക് തന്നെ വിൽക്കുന്നു. അയാളുടെ ലാഭശതമാനം എത്ര?\n\n*A shopkeeper uses a 900 g weight in place of 1 kg and sells at cost price. What is his gain percent?*",
+     "options": [
+      "10%",
+      "12.5%",
+      "9 1/11 %",
+      "11 1/9 %"
+     ],
+     "answer": "D",
+     "explanation": "1. Error = 1000 − 900 = 100 g.\n2. Gain % = error ÷ (true − error) × 100 = 100/900 × 100.\n3. = 100/9 = 11 1/9 %."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സാധനം വാങ്ങിയ വിലയേക്കാൾ 20% കൂട്ടി വില അടയാളപ്പെടുത്തി, തുടർന്ന് 10% കിഴിവ് നൽകി വിറ്റു. ലാഭശതമാനം എത്ര?\n\n*An article is marked 20% above cost price and sold at a 10% discount. What is the profit percent?*",
+     "options": [
+      "8%",
+      "2%",
+      "10%",
+      "12%"
+     ],
+     "answer": "A",
+     "explanation": "1. Let CP = 100. Marked price = 120.\n2. After 10% discount: 120 × 0.9 = 108.\n3. Profit = 8 on a CP of 100, so 8%."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "x, y യുടെ 125% ആണ്. x + y = 90 ആയാൽ 2x – y യുടെ വില എത്ര?\n\n*x is 125% of y. If x + y = 90, then the value of 2x – y is equal to*",
+     "options": [
+      "40",
+      "50",
+      "60",
+      "70"
+     ],
+     "answer": "C",
+     "explanation": "1. x = 125% of y = 1.25y.\n2. x + y = 2.25y = 90, so y = 40 and x = 50.\n3. 2x − y = 100 − 40 = 60 (PSC answer key: C).",
+     "year": 2024,
+     "paper": "Junior Assistant / LDC / Senior Superintendent (Cat. 010/2023, 270/2023, 480/2023), question code 041/2024, 18.04.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "25% കിഴിവ് നൽകിയ ശേഷവും ഒരു വിൽപനക്കാരന് 25% ലാഭം ലഭിക്കുന്നു. പരസ്യവിലയും വാങ്ങിയ വിലയും തമ്മിലുള്ള അംശബന്ധം കാണുക.\n\n*A salesman earns a profit of 25% after giving a discount of 25%. Find the ratio between the marked price and the cost price.*",
+     "options": [
+      "5:3",
+      "2:1",
+      "4:3",
+      "3:2"
+     ],
+     "answer": "A",
+     "explanation": "1. SP = CP × 125/100 and also SP = MP × 75/100.\n2. So MP × 75 = CP × 125, giving MP/CP = 125/75.\n3. 125/75 = 5/3, so MP : CP = 5 : 3 (PSC answer key: A).",
+     "year": 2024,
+     "paper": "Junior Assistant / LDC / Senior Superintendent (Cat. 010/2023, 270/2023, 480/2023), question code 041/2024, 18.04.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു അരിച്ചാക്കിന്റെ യഥാർത്ഥ ഭാരം 50 kg ആണ്. തിരക്കിനിടയിൽ അത് 50.5 kg എന്ന് തൂക്കി. തെറ്റിന്റെ ശതമാനം എത്ര?\n\n*Actual weight of a rice bag is 50 kg. In a hurry, it was weighted as 50.5 kg. The error percentage is*",
+     "options": [
+      "2%",
+      "1.5%",
+      "1%",
+      "0.5%"
+     ],
+     "answer": "C",
+     "explanation": "1. Error = 50.5 − 50 = 0.5 kg.\n2. Error % (തെറ്റിന്റെ ശതമാനം) is taken on the true value: 0.5/50 × 100.\n3. = 1% (PSC answer key: C).",
+     "year": 2024,
+     "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വിറ്റ വില ഇരട്ടിയാക്കിയാൽ ലാഭം മൂന്നിരട്ടിയാകും. എങ്കിൽ ലാഭശതമാനം എത്ര?\n\n*If the selling price is doubled, the profit triples. Then the profit percent is*",
+     "options": [
+      "300%",
+      "200%",
+      "150%",
+      "100%"
+     ],
+     "answer": "D",
+     "explanation": "1. Let the profit be P: SP − CP = P.\n2. With double SP: 2SP − CP = 3P.\n3. Subtract the first from the second: SP = 2P, so CP = SP − P = P.\n4. Profit % = P/P × 100 = 100% (PSC answer key: D).",
+     "year": 2024,
+     "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mat-interest",
+   "title": "Simple and Compound Interest",
+   "summary": "Simple interest (സാധാരണ പലിശ), compound interest (കൂട്ടുപലിശ), the CI–SI difference, half-yearly compounding, and growth or depreciation problems. PSC questions are short: find the interest, the rate, the time, or the difference between CI and SI.",
+   "syllabusPoints": [
+    "Simple interest",
+    "Compound interest"
+   ],
+   "sections": [
+    {
+     "heading": "Simple interest (സാധാരണ പലിശ)",
+     "body": "In **simple interest** the interest is calculated only on the original sum, the principal (മുതൽ), every year.\n\n**SI = P × N × R / 100**, where P = principal, N = time in years (കാലയളവ്), R = rate per year (പലിശനിരക്ക്).\n\n**Amount** (തുക / ആകെ തുക) A = P + SI.\n\nRearranged forms:\n- P = 100 × SI / (N × R)\n- R = 100 × SI / (P × N)\n- N = 100 × SI / (P × R)\n\nWorked example 1: SI on ₹5000 at 8% for 3 years = 5000 × 3 × 8/100 = ₹1200.\n\nWorked example 2: what sum becomes ₹7200 in 4 years at 5%? In 4 years the interest is 4 × 5 = 20% of P, so A = 1.2P = 7200 and P = ₹6000.\n\n**Doubling and tripling.** A sum doubles when SI = P, which needs R × N = 100. It doubles in 8 years → R = 100/8 = 12.5%. It triples when SI = 2P, so R × N = 200. A sum that doubles in 10 years triples in 20 years and becomes 4 times in 30 years.\n\n**Months and days.** Always convert time to years: 6 months = 1/2 year, 73 days = 73/365 = 1/5 year.\n\nShortcut: SI for 1 year is the same every year, so if SI for 3 years is ₹900, SI for 5 years is ₹1500."
+    },
+    {
+     "heading": "Compound interest (കൂട്ടുപലിശ)",
+     "body": "In **compound interest**, each year's interest is added to the principal, and the next year's interest is calculated on this larger sum.\n\n**A = P × (1 + R/100)ⁿ** and **CI = A − P**.\n\nWorked example: ₹10,000 at 10% for 2 years.\n1. Year 1 interest = 1000 → amount 11,000.\n2. Year 2 interest = 1100 → amount 12,100.\n3. CI = 2100 (SI would be only 2000).\n\nWorked example: ₹8000 at 5% for 3 years. A = 8000 × (21/20)³ = 8000 × 9261/8000 = ₹9261. Using fractions like 21/20 makes such numbers cancel neatly.\n\n**Effective rates for 2 years** (worth memorising):\n\n| Rate per year | 2-year CI as % of P |\n|---|---|\n| 4% | 8.16% |\n| 5% | 10.25% |\n| 10% | 21% |\n| 20% | 44% |\n\nThe 2-year figure comes from the successive change formula: R + R + R²/100.\n\n**Half-yearly and quarterly.** When interest is compounded half-yearly, use R/2 as the rate and 2n as the number of periods. Quarterly: R/4 and 4n. ₹4000 at 10% per year compounded half-yearly for 1 year = 4000 × 1.05² = 4410, so CI = ₹410.\n\n**Doubling under CI.** If a sum doubles in 5 years at CI, it becomes 4 times in 10 years and 8 times in 15 years, because each further 5 years doubles it again."
+    },
+    {
+     "heading": "Difference between CI and SI",
+     "body": "PSC loves the gap between compound and simple interest on the same principal, rate and time.\n\n**For 2 years: CI − SI = P × (R/100)²**\n\nWhy? In year 2, compound interest also earns interest on the first year's interest, which is P × R/100 × R/100. Year 1 is identical for both.\n\nWorked example: P = ₹5000, R = 4%. CI − SI = 5000 × (4/100)² = 5000 × 16/10000 = ₹8.\n\n**For 3 years: CI − SI = P × (R/100)² × (3 + R/100)**\n\nWorked example: P = ₹10,000, R = 10%. Difference = 10,000 × 0.01 × 3.1 = ₹310. Check: CI = 13,310 − 10,000 = 3310 and SI = 3000.\n\n**Finding the rate from both interests.** 'SI for 2 years is ₹400 and CI is ₹420.'\n1. SI for one year = 400/2 = ₹200.\n2. The extra ₹20 in CI is interest on one year's interest: 200 × R/100 = 20.\n3. So R = 10%, and P = 200 × 100/10 = ₹2000.\n\n**Finding the principal from the difference.** 'The CI − SI for 2 years at 5% is ₹15.' P = 15 ÷ (0.05)² = 15 ÷ 0.0025 = ₹6000.\n\nThese two formulas answer most CI–SI questions in one line, so learn them along with the 2-year effective rates."
+    },
+    {
+     "heading": "Growth, depreciation and successive rates",
+     "body": "The compound-interest formula is also used for anything that grows or shrinks by a fixed percentage every year.\n\n**Growth** (വർധന): population, bacteria, e-waste, prices.\nValue after n years = P × (1 + r/100)ⁿ.\n\nExample from a 2024 PSC paper: e-waste of 20 crore tonnes grows 15% a year. In 2024 (4 years after 2020) it is 20 × 1.15⁴ ≈ 34.98 crore tonnes.\n\n**Depreciation** (മൂല്യശോഷണം): machines, vehicles.\nValue after n years = P × (1 − r/100)ⁿ.\n\nExample: a ₹50,000 machine losing 10% a year is worth 50,000 × 0.9 × 0.9 = ₹40,500 after 2 years.\n\n**Different rates in different years.** Multiply the factors: a population of 20,000 that grows 5% and then falls 5% becomes 20,000 × 1.05 × 0.95 = 19,950. An equal rise and fall always leaves a small net fall.\n\n**Going backwards.** If the population now is 13,310 after 3 years of 10% growth, the population 3 years ago was 13,310 ÷ 1.1³ = 10,000.\n\n**Quick comparison table:**\n\n| Situation | Factor per year |\n|---|---|\n| +10% | × 1.1 |\n| +5% | × 1.05 |\n| −10% | × 0.9 |\n| −20% | × 0.8 |\n\nTip: if the options are far apart, approximate. 1.15⁴ is about 1.32 × 1.32 ≈ 1.75, so 20 × 1.75 ≈ 35, which points straight to 34.98."
+    }
+   ],
+   "keyPoints": [
+    "Simple interest (സാധാരണ പലിശ): SI = PNR/100.",
+    "Compound interest (കൂട്ടുപലിശ): A = P(1 + R/100)ⁿ, CI = A − P.",
+    "Under SI a sum doubles when R × N = 100 and triples when R × N = 200.",
+    "Under CI, if a sum doubles in t years it becomes 4 times in 2t and 8 times in 3t years.",
+    "CI − SI for 2 years = P(R/100)².",
+    "CI − SI for 3 years = P(R/100)²(3 + R/100).",
+    "2-year CI at 10% = 21% of P; at 5% = 10.25%; at 20% = 44%.",
+    "Half-yearly compounding: rate R/2, periods 2n.",
+    "Depreciation: value = P(1 − r/100)ⁿ.",
+    "CI and SI are equal for the first year (or first period)."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Compound interest",
+     "url": "https://en.wikipedia.org/wiki/Compound_interest"
+    },
+    {
+     "title": "Brilliant – Simple interest",
+     "url": "https://brilliant.org/wiki/simple-interest/"
+    },
+    {
+     "title": "Newcastle University – Simple and compound interest",
+     "url": "https://www.ncl.ac.uk/webtemplate/ask-assets/external/maths-resources/finance/simple-and-compound-interest.html"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "₹5000 ന് 8% നിരക്കിൽ 3 വർഷത്തേക്കുള്ള സാധാരണ പലിശ എത്ര?\n\n*What is the simple interest on ₹5000 at 8% per annum for 3 years?*",
+     "options": [
+      "₹1000",
+      "₹1500",
+      "₹1400",
+      "₹1200"
+     ],
+     "answer": "D",
+     "explanation": "1. SI (സാധാരണ പലിശ) = P × N × R / 100.\n2. = 5000 × 3 × 8 / 100.\n3. = ₹1200."
+    },
+    {
+     "type": "mcq",
+     "q": "5% സാധാരണ പലിശനിരക്കിൽ 4 വർഷം കൊണ്ട് ₹7200 ആകുന്ന മുതൽ എത്ര?\n\n*What principal amounts to ₹7200 in 4 years at 5% simple interest?*",
+     "options": [
+      "₹5600",
+      "₹6000",
+      "₹6200",
+      "₹6400"
+     ],
+     "answer": "B",
+     "explanation": "1. Interest for 4 years at 5% = 20% of the principal (മുതൽ).\n2. Amount = P + 0.2P = 1.2P = 7200.\n3. P = 7200 ÷ 1.2 = ₹6000."
+    },
+    {
+     "type": "mcq",
+     "q": "സാധാരണ പലിശ നിരക്കിൽ ഒരു തുക 8 വർഷം കൊണ്ട് ഇരട്ടിയാകുന്നു. പലിശനിരക്ക് എത്ര?\n\n*A sum doubles itself in 8 years at simple interest. What is the rate of interest?*",
+     "options": [
+      "12.5%",
+      "12%",
+      "10%",
+      "15%"
+     ],
+     "answer": "A",
+     "explanation": "1. Doubling means SI = P.\n2. P = P × 8 × R/100 → R × 8 = 100.\n3. R = 100/8 = 12.5%."
+    },
+    {
+     "type": "mcq",
+     "q": "സാധാരണ പലിശ നിരക്കിൽ ഒരു തുക 10 വർഷം കൊണ്ട് ഇരട്ടിയാകുന്നു. എത്ര വർഷം കൊണ്ട് ഇത് മൂന്നിരട്ടിയാകും?\n\n*At simple interest a sum doubles in 10 years. In how many years will it become three times?*",
+     "options": [
+      "15",
+      "25",
+      "20",
+      "30"
+     ],
+     "answer": "C",
+     "explanation": "1. Doubling: interest = 1 × P in 10 years, so the rate is 10% per year.\n2. Tripling needs interest = 2 × P.\n3. 2P at P/10 per year takes 20 years."
+    },
+    {
+     "type": "mcq",
+     "q": "₹10000 ന് 10% നിരക്കിൽ 2 വർഷത്തേക്കുള്ള കൂട്ടുപലിശ എത്ര?\n\n*What is the compound interest on ₹10000 at 10% per annum for 2 years?*",
+     "options": [
+      "₹2000",
+      "₹2100",
+      "₹2200",
+      "₹2310"
+     ],
+     "answer": "B",
+     "explanation": "1. Year 1: interest 1000, amount 11000.\n2. Year 2: interest on 11000 = 1100, amount 12100.\n3. CI (കൂട്ടുപലിശ) = 12100 − 10000 = ₹2100."
+    },
+    {
+     "type": "mcq",
+     "q": "₹8000 ന് 5% കൂട്ടുപലിശ നിരക്കിൽ 3 വർഷം കഴിയുമ്പോൾ ലഭിക്കുന്ന ആകെ തുക എത്ര?\n\n*What amount will ₹8000 become in 3 years at 5% compound interest?*",
+     "options": [
+      "₹9200",
+      "₹9420",
+      "₹9282",
+      "₹9261"
+     ],
+     "answer": "D",
+     "explanation": "1. A = P × (1 + R/100)ⁿ = 8000 × (21/20)³.\n2. (21/20)³ = 9261/8000.\n3. A = 8000 × 9261/8000 = ₹9261."
+    },
+    {
+     "type": "mcq",
+     "q": "₹5000 ന് 4% നിരക്കിൽ 2 വർഷത്തേക്കുള്ള കൂട്ടുപലിശയും സാധാരണ പലിശയും തമ്മിലുള്ള വ്യത്യാസം എത്ര?\n\n*What is the difference between the compound interest and simple interest on ₹5000 at 4% for 2 years?*",
+     "options": [
+      "₹4",
+      "₹8",
+      "₹10",
+      "₹16"
+     ],
+     "answer": "B",
+     "explanation": "1. For 2 years, CI − SI = P × (R/100)².\n2. = 5000 × (4/100)² = 5000 × 16/10000.\n3. = ₹8."
+    },
+    {
+     "type": "mcq",
+     "q": "₹4000 ന് 10% വാർഷിക നിരക്കിൽ അർധവാർഷികമായി കണക്കാക്കുന്ന 1 വർഷത്തെ കൂട്ടുപലിശ എത്ര?\n\n*What is the compound interest on ₹4000 for 1 year at 10% per annum, compounded half-yearly?*",
+     "options": [
+      "₹400",
+      "₹405",
+      "₹420",
+      "₹410"
+     ],
+     "answer": "D",
+     "explanation": "1. Half-yearly: rate = 10/2 = 5% per half-year, number of periods = 2.\n2. A = 4000 × 1.05² = 4000 × 1.1025 = 4410.\n3. CI = 4410 − 4000 = ₹410."
+    },
+    {
+     "type": "mcq",
+     "q": "₹50000 വിലയുള്ള ഒരു യന്ത്രത്തിന്റെ മൂല്യം ഓരോ വർഷവും 10% കുറയുന്നു. 2 വർഷം കഴിയുമ്പോൾ അതിന്റെ മൂല്യം എത്ര?\n\n*A machine worth ₹50000 depreciates by 10% every year. What is its value after 2 years?*",
+     "options": [
+      "₹40500",
+      "₹40000",
+      "₹41000",
+      "₹45000"
+     ],
+     "answer": "A",
+     "explanation": "1. Depreciation (മൂല്യശോഷണം) multiplies the value by 0.9 each year.\n2. After 1 year: 45000. After 2 years: 45000 × 0.9 = 40500.\n3. Value = ₹40500."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു പട്ടണത്തിലെ ജനസംഖ്യ 20000 ആണ്. ആദ്യ വർഷം 5% വർധിക്കുകയും രണ്ടാം വർഷം 5% കുറയുകയും ചെയ്താൽ ജനസംഖ്യ എത്ര?\n\n*The population of a town is 20000. It increases by 5% in the first year and decreases by 5% in the second year. What is the population then?*",
+     "options": [
+      "19900",
+      "20000",
+      "19950",
+      "20050"
+     ],
+     "answer": "C",
+     "explanation": "1. After year 1: 20000 × 1.05 = 21000.\n2. After year 2: 21000 × 0.95 = 19950.\n3. An equal rise and fall gives a net fall of 5²/100 = 0.25%."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു തുകയ്ക്ക് 2 വർഷത്തേക്കുള്ള സാധാരണ പലിശ ₹400 ഉം അതേ നിരക്കിലുള്ള കൂട്ടുപലിശ ₹420 ഉം ആണ്. പലിശനിരക്ക് എത്ര?\n\n*On a certain sum, the simple interest for 2 years is ₹400 and the compound interest at the same rate is ₹420. What is the rate of interest?*",
+     "options": [
+      "5%",
+      "8%",
+      "10%",
+      "12%"
+     ],
+     "answer": "C",
+     "explanation": "1. SI for 1 year = 400/2 = ₹200.\n2. CI − SI = ₹20 is the interest earned on one year's interest of ₹200.\n3. R = 20/200 × 100 = 10%."
+    },
+    {
+     "type": "mcq",
+     "q": "₹15625 ന് 4% കൂട്ടുപലിശ നിരക്കിൽ 3 വർഷത്തേക്കുള്ള കൂട്ടുപലിശ എത്ര?\n\n*What is the compound interest on ₹15625 at 4% per annum for 3 years?*",
+     "options": [
+      "₹1951",
+      "₹1875",
+      "₹1980",
+      "₹2000"
+     ],
+     "answer": "A",
+     "explanation": "1. A = 15625 × (26/25)³ = 15625 × 17576/15625.\n2. A = ₹17576.\n3. CI = 17576 − 15625 = ₹1951. (15625 = 25³ makes the fraction cancel.)"
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഓരോ വർഷവും 15% വീതം ഇ-വേസ്റ്റ് വർധിച്ചുകൊണ്ടിരിക്കുന്നു എന്നാണ് പഠന റിപ്പോർട്ട്. 2020-ൽ ഏകദേശം 20 കോടി ടൺ ഇ-വേസ്റ്റ് ഉണ്ടായിരുന്നു എന്ന് കണക്കാക്കുന്നു. 2024 ആകുമ്പോഴേക്കും എത്ര കോടി ടൺ ആകാൻ സാധ്യതയുണ്ട്?\n\n*A study report says e-waste increases by 15% every year. About 20 crore tonnes were estimated in 2020. How much e-waste (in crore tonnes) is likely by 2024?*",
+     "options": [
+      "34.98",
+      "20.82",
+      "15.64",
+      "ഇവയൊന്നുമല്ല (None of these)"
+     ],
+     "answer": "A",
+     "explanation": "1. Growth (വർധന) of 15% a year works like compound interest: value = 20 × 1.15ⁿ.\n2. From 2020 to 2024 is n = 4 years.\n3. 1.15² = 1.3225, 1.15⁴ = 1.3225² ≈ 1.749.\n4. 20 × 1.749 ≈ 34.98 crore tonnes (PSC answer key: A).",
+     "year": 2024,
+     "paper": "Woman Police Constable (Cat. 248/2023 and others), question code 078/2024, 29.06.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mat-ratio-average",
+   "title": "Ratio, Proportion and Average",
+   "summary": "Ratio (അംശബന്ധം), proportion (അനുപാതം), sharing in a given ratio, ages and partnership, and average (ശരാശരി) including changes when a person joins, leaves or a value is corrected. PSC asks direct ratio-sharing and average questions that need only one or two lines of working.",
+   "syllabusPoints": [
+    "Ratio and proportion",
+    "Average"
+   ],
+   "sections": [
+    {
+     "heading": "Ratio (അംശബന്ധം)",
+     "body": "A **ratio** (അംശബന്ധം) a : b compares two quantities of the same kind. It is a fraction a/b, so it can be simplified: 24 : 36 = 2 : 3.\n\n**Sharing in a ratio.** To divide ₹1200 in the ratio 3 : 5, add the parts: 3 + 5 = 8. One part = 1200/8 = 150, so the shares are 450 and 750.\n\n**Combining two ratios.** If a : b = 2 : 3 and b : c = 4 : 5, make the common term b the same. Multiply the first ratio by 4 and the second by 3: a : b = 8 : 12, b : c = 12 : 15, so a : b : c = 8 : 12 : 15.\n\n**Turning conditions into ratios.** 'The first number is twice the second, and the third is one-third of the first.' Take second = 3k, then first = 6k and third = 2k. The sum is 11k; if it is 572, k = 52 and the numbers are 312, 156 and 104. (A question like this came in a 2024 PSC paper.)\n\n**Special ratios.**\n\n| Name | Ratio of a : b |\n|---|---|\n| Duplicate ratio | a² : b² |\n| Triplicate ratio | a³ : b³ |\n| Sub-duplicate ratio | √a : √b |\n| Inverse ratio | b : a |\n| Compound ratio of a:b and c:d | ac : bd |\n\n**Coins and mixtures.** 'A bag has 1-rupee, 50-paise and 25-paise coins in the ratio 1 : 2 : 4, worth ₹30 in all.' Values per set: 1 + 1 + 1 = ₹3, so there are 10 sets: 10, 20 and 40 coins."
+    },
+    {
+     "heading": "Proportion and variation (അനുപാതം)",
+     "body": "Four numbers are in **proportion** (അനുപാതം) when a : b = c : d, written a : b :: c : d. The rule to remember: **product of extremes = product of means**, so a × d = b × c.\n\n| Term | Meaning | Formula |\n|---|---|---|\n| Fourth proportional of a, b, c | x with a : b = c : x | x = bc/a |\n| Third proportional of a, b | x with a : b = b : x | x = b²/a |\n| Mean proportional of a, b | x with a : x = x : b | x = √(ab) |\n\nWorked examples:\n- Fourth proportional of 4, 6, 10 = 6 × 10/4 = 15.\n- Third proportional of 4 and 6 = 36/4 = 9.\n- Mean proportional of 9 and 16 = √144 = 12.\n\n**Direct variation** (നേർഅനുപാതം): when one quantity doubles, the other doubles. Cost and number of items, distance and time at a fixed speed. 'If 5 pens cost ₹40, 8 pens cost 40 × 8/5 = ₹64.'\n\n**Inverse variation** (വിപരീത അനുപാതം): when one doubles, the other halves. Number of workers and days, speed and time for a fixed distance. 'If 12 men finish a job in 20 days, 16 men take 12 × 20/16 = 15 days.'\n\n**Mixtures.** 'A 60-litre mixture has milk and water in the ratio 2 : 1. How much water must be added to make it 1 : 1?' Milk = 40 L, water = 20 L. For 1 : 1, water must be 40 L, so add 20 L. Keep the unchanged quantity (here milk) fixed and adjust the other."
+    },
+    {
+     "heading": "Ages and partnership",
+     "body": "**Ages.** Take the present ages as multiples of one unknown, then use the condition about the past or future. Both people age by the same number of years, so the **difference of ages never changes**.\n\nWorked example: A and B's ages are in the ratio 3 : 4. After 5 years the ratio will be 4 : 5. Find B's present age.\n1. Present ages 3x and 4x.\n2. (3x + 5)/(4x + 5) = 4/5 → 15x + 25 = 16x + 20 → x = 5.\n3. B = 4 × 5 = 20 years (A = 15).\n\nQuick check method: try the options. If B = 20, then A = 15; after 5 years 20 : 25 = 4 : 5. Correct.\n\n**Partnership** (പങ്കാളിത്തം). Profit is shared in the ratio of **capital × time**.\n\nWorked example: A invests ₹6000 for 12 months and B invests ₹8000 for 6 months. Profit ₹3500.\n1. A : B = 6000 × 12 : 8000 × 6 = 72000 : 48000 = 3 : 2.\n2. A's share = 3500 × 3/5 = ₹2100; B gets ₹1400.\n\nIf both invest for the same time, simply share in the ratio of capitals. If one partner is also paid a salary for managing, subtract the salary first and share the rest.\n\n**Wages.** When A, B and C work for different numbers of days at the same daily rate, they are paid in the ratio of the days worked. When they finish one job together, wages are shared in the ratio of the work each did (their efficiencies)."
+    },
+    {
+     "heading": "Average (ശരാശരി)",
+     "body": "**Average** (ശരാശരി) = sum of the values ÷ number of values. The sum is what you usually need: **sum = average × count**.\n\n**Standard results:**\n\n| Set | Average |\n|---|---|\n| First n natural numbers | (n + 1)/2 |\n| First n even numbers | n + 1 |\n| First n odd numbers | n |\n| Consecutive numbers (or any AP) | the middle term, or (first + last)/2 |\n| Squares 1², ..., n² | (n + 1)(2n + 1)/6 |\n\nSo the average of 1 to 20 is 21/2 = 10.5, and the average of the first 10 odd numbers is 10.\n\n**Consecutive numbers.** The average of 5 consecutive odd numbers is 25, so the middle one is 25 and the numbers are 21, 23, 25, 27, 29. The largest is 29.\n\n**Part averages.** The average of 3 numbers is 20 (sum 60) and the average of the first two is 15 (sum 30), so the third number is 60 − 30 = 30.\n\n**Average speed is not the simple average** of speeds when the distances are equal; it is 2xy/(x + y). This is covered with time and distance.\n\n**Mean of a and 1/a.** If (a + 1/a)/2 = m, then a + 1/a = 2m, and a² + 1/a² = (2m)² − 2. So the mean of a² and 1/a² is (4m² − 2)/2 = 2m² − 1. This algebra-style average question came in a 2024 PSC paper."
+    },
+    {
+     "heading": "Changing averages: joining, leaving, replacing, correcting",
+     "body": "Every such question is solved by working with **totals**, not averages.\n\n**A person joins.** The average age of 30 students is 12. When the teacher is included, it becomes 13. Teacher's age = new total − old total = 13 × 31 − 12 × 30 = 403 − 360 = 43.\n\nShortcut: new person = new average + (old count × increase) = 13 + 30 × 1 = 43.\n\n**A person leaves.** The average of 10 numbers is 50. One number is removed and the average of the rest is 48. Removed number = 500 − 9 × 48 = 500 − 432 = 68.\n\n**Replacement.** The average weight of 8 people rises by 2 kg when a 60 kg person is replaced. The new person weighs 60 + 8 × 2 = 76 kg.\n\n**Wrong entry corrected.** The average of 10 numbers is 40. The number 25 was wrongly read as 52. Correct total = 400 − 52 + 25 = 373, so the correct average = 37.3.\n\n**Cricket innings.** A batsman scores 85 in his 17th innings and his average rises by 3. Let the old average be x: 16x + 85 = 17(x + 3), so x = 34 and the new average = 37. Shortcut: new average = score − (old innings × increase) = 85 − 16 × 3 = 37.\n\nSummary of the method:\n1. Find the old total.\n2. Find the new total.\n3. The difference is the person or number that changed."
+    }
+   ],
+   "keyPoints": [
+    "In a proportion a : b :: c : d, product of extremes = product of means (ad = bc).",
+    "Mean proportional of a and b = √(ab); third proportional = b²/a; fourth proportional = bc/a.",
+    "To combine a : b and b : c, make the common term b equal.",
+    "The difference between two people's ages never changes.",
+    "Partnership profit is shared in the ratio of capital × time.",
+    "Sum = average × number of items.",
+    "Average of the first n natural numbers = (n + 1)/2; of the first n odd numbers = n.",
+    "The average of consecutive numbers is the middle number.",
+    "New person's value = new average + old count × increase in average.",
+    "Corrected average = (old total − wrong value + right value) ÷ count."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Arithmetic mean",
+     "url": "https://en.wikipedia.org/wiki/Arithmetic_mean"
+    },
+    {
+     "title": "Kerala PSC – Question paper 078/2024 (Woman Police Constable)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    },
+    {
+     "title": "Kerala PSC – Question paper 152/2024 (Marketing Organizer)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "₹1200, 3 : 5 എന്ന അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ ഓഹരി എത്ര?\n\n*If ₹1200 is divided in the ratio 3 : 5, what is the larger share?*",
+     "options": [
+      "₹450",
+      "₹600",
+      "₹750",
+      "₹720"
+     ],
+     "answer": "C",
+     "explanation": "1. Total parts = 3 + 5 = 8.\n2. One part = 1200 ÷ 8 = ₹150.\n3. Larger share = 5 × 150 = ₹750 (the smaller is ₹450)."
+    },
+    {
+     "type": "mcq",
+     "q": "a : b = 2 : 3, b : c = 4 : 5 ആയാൽ a : b : c എത്ര?\n\n*If a : b = 2 : 3 and b : c = 4 : 5, find a : b : c.*",
+     "options": [
+      "2 : 3 : 5",
+      "8 : 12 : 15",
+      "8 : 12 : 10",
+      "6 : 12 : 15"
+     ],
+     "answer": "B",
+     "explanation": "1. The common term b is 3 in the first ratio and 4 in the second; make both 12.\n2. a : b = 2 : 3 = 8 : 12 (multiply by 4); b : c = 4 : 5 = 12 : 15 (multiply by 3).\n3. So a : b : c = 8 : 12 : 15."
+    },
+    {
+     "type": "mcq",
+     "q": "4, 6, 10 എന്നിവയുടെ നാലാം അനുപാതി എത്ര?\n\n*What is the fourth proportional to 4, 6 and 10?*",
+     "options": [
+      "12",
+      "20",
+      "18",
+      "15"
+     ],
+     "answer": "D",
+     "explanation": "1. Let x be the fourth proportional: 4 : 6 = 10 : x.\n2. Product of extremes = product of means: 4x = 6 × 10 = 60.\n3. x = 15."
+    },
+    {
+     "type": "mcq",
+     "q": "9, 16 എന്നിവയുടെ മധ്യാനുപാതി എത്ര?\n\n*What is the mean proportional between 9 and 16?*",
+     "options": [
+      "12.5",
+      "12",
+      "13",
+      "14"
+     ],
+     "answer": "B",
+     "explanation": "1. Mean proportional (മധ്യാനുപാതി) x satisfies 9 : x = x : 16.\n2. x² = 9 × 16 = 144.\n3. x = 12."
+    },
+    {
+     "type": "mcq",
+     "q": "A, B എന്നിവരുടെ ഇപ്പോഴത്തെ വയസ്സുകളുടെ അംശബന്ധം 3 : 4 ആണ്. 5 വർഷം കഴിയുമ്പോൾ അത് 4 : 5 ആകും. B യുടെ ഇപ്പോഴത്തെ വയസ്സ് എത്ര?\n\n*The present ages of A and B are in the ratio 3 : 4. After 5 years the ratio will be 4 : 5. What is B's present age?*",
+     "options": [
+      "15",
+      "16",
+      "25",
+      "20"
+     ],
+     "answer": "D",
+     "explanation": "1. Let the present ages be 3x and 4x.\n2. (3x + 5)/(4x + 5) = 4/5 → 15x + 25 = 16x + 20 → x = 5.\n3. B = 4x = 20 years. Check: 15 + 5 = 20 and 20 + 5 = 25, and 20 : 25 = 4 : 5."
+    },
+    {
+     "type": "mcq",
+     "q": "A ₹6000 12 മാസത്തേക്കും B ₹8000 6 മാസത്തേക്കും ഒരു ബിസിനസിൽ മുടക്കി. ആകെ ലാഭം ₹3500 ആണെങ്കിൽ A യുടെ ഓഹരി എത്ര?\n\n*A invests ₹6000 for 12 months and B invests ₹8000 for 6 months in a business. If the total profit is ₹3500, what is A's share?*",
+     "options": [
+      "₹2100",
+      "₹1500",
+      "₹2000",
+      "₹1400"
+     ],
+     "answer": "A",
+     "explanation": "1. Profit is shared in the ratio capital × time: 6000 × 12 : 8000 × 6 = 72000 : 48000.\n2. Simplify: 3 : 2.\n3. A's share = 3500 × 3/5 = ₹2100."
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യത്തെ 20 എണ്ണൽസംഖ്യകളുടെ ശരാശരി എത്ര?\n\n*What is the average of the first 20 natural numbers?*",
+     "options": [
+      "10",
+      "11",
+      "10.5",
+      "21"
+     ],
+     "answer": "C",
+     "explanation": "1. Average of the first n natural numbers = (n + 1)/2.\n2. n = 20: (20 + 1)/2 = 21/2.\n3. = 10.5 (sum 210 ÷ 20)."
+    },
+    {
+     "type": "mcq",
+     "q": "തുടർച്ചയായ 5 ഒറ്റസംഖ്യകളുടെ ശരാശരി 25 ആണ്. അവയിൽ ഏറ്റവും വലിയ സംഖ്യ ഏത്?\n\n*The average of 5 consecutive odd numbers is 25. What is the largest of them?*",
+     "options": [
+      "27",
+      "31",
+      "29",
+      "33"
+     ],
+     "answer": "C",
+     "explanation": "1. For consecutive numbers the average is the middle (3rd) number, so the middle one is 25.\n2. The numbers are 21, 23, 25, 27, 29.\n3. Largest = 29."
+    },
+    {
+     "type": "mcq",
+     "q": "30 കുട്ടികളുടെ ശരാശരി വയസ്സ് 12 ആണ്. അധ്യാപകന്റെ വയസ്സും കൂട്ടിയപ്പോൾ ശരാശരി 13 ആയി. അധ്യാപകന്റെ വയസ്സ് എത്ര?\n\n*The average age of 30 students is 12. When the teacher's age is included, the average becomes 13. What is the teacher's age?*",
+     "options": [
+      "43",
+      "42",
+      "40",
+      "45"
+     ],
+     "answer": "A",
+     "explanation": "1. Old total = 30 × 12 = 360.\n2. New total (31 people) = 31 × 13 = 403.\n3. Teacher's age = 403 − 360 = 43."
+    },
+    {
+     "type": "mcq",
+     "q": "10 സംഖ്യകളുടെ ശരാശരി 40 ആണ്. ഇതിൽ 25 എന്ന സംഖ്യ തെറ്റായി 52 എന്ന് എടുത്തിരുന്നു. ശരിയായ ശരാശരി എത്ര?\n\n*The average of 10 numbers is 40. The number 25 was wrongly taken as 52. What is the correct average?*",
+     "options": [
+      "38.3",
+      "37.7",
+      "42.7",
+      "37.3"
+     ],
+     "answer": "D",
+     "explanation": "1. Wrong total = 10 × 40 = 400.\n2. Correct total = 400 − 52 + 25 = 373.\n3. Correct average (ശരാശരി) = 373 ÷ 10 = 37.3."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ബാറ്റ്സ്മാൻ 17-ാം ഇന്നിങ്സിൽ 85 റൺസ് നേടിയപ്പോൾ അയാളുടെ ശരാശരി 3 വർധിച്ചു. 17 ഇന്നിങ്സിനു ശേഷമുള്ള ശരാശരി എത്ര?\n\n*A batsman scores 85 runs in his 17th innings and thereby increases his average by 3. What is his average after 17 innings?*",
+     "options": [
+      "34",
+      "37",
+      "40",
+      "42"
+     ],
+     "answer": "B",
+     "explanation": "1. Let the average after 16 innings be x: 16x + 85 = 17(x + 3).\n2. 16x + 85 = 17x + 51 → x = 34.\n3. New average = 34 + 3 = 37. Shortcut: 85 − 16 × 3 = 37."
+    },
+    {
+     "type": "mcq",
+     "q": "മൂന്ന് സംഖ്യകളുടെ ശരാശരി 20 ഉം ആദ്യത്തെ രണ്ടെണ്ണത്തിന്റെ ശരാശരി 15 ഉം ആണ്. മൂന്നാമത്തെ സംഖ്യ ഏത്?\n\n*The average of three numbers is 20 and the average of the first two is 15. What is the third number?*",
+     "options": [
+      "30",
+      "25",
+      "35",
+      "45"
+     ],
+     "answer": "A",
+     "explanation": "1. Sum of all three = 3 × 20 = 60.\n2. Sum of the first two = 2 × 15 = 30.\n3. Third number = 60 − 30 = 30."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "മൂന്ന് സംഖ്യകളുടെ തുക 572. ഒന്നാമത്തേത് രണ്ടാമത്തേതിന്റെ ഇരട്ടിയാണ്. മൂന്നാമത്തേത് ഒന്നാമത്തേതിന്റെ മൂന്നിൽ ഒന്നാണ്. താഴെ പറയുന്നവയിൽ ഈ സംഖ്യകളിൽ ഒന്ന് ഏത്?\n\n*The sum of three numbers is 572. The first is twice the second, and the third is one-third of the first. Which of the following is one of the numbers?*",
+     "options": [
+      "114",
+      "151",
+      "152",
+      "104"
+     ],
+     "answer": "D",
+     "explanation": "1. Let the second number be 3k. Then the first = 6k and the third = 6k/3 = 2k.\n2. Sum = 6k + 3k + 2k = 11k = 572, so k = 52.\n3. The numbers are 312, 156 and 104.\n4. Only 104 is among the options (PSC answer key: D).",
+     "year": 2024,
+     "paper": "Woman Police Constable (Cat. 248/2023 and others), question code 078/2024, 29.06.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "a യുടെയും 1/a യുടെയും ശരാശരി m ആണ്. എങ്കിൽ a² ന്റെയും 1/a² ന്റെയും ശരാശരി ഏത്?\n\n*Mean of a and 1/a is m. Then which of the following is the mean of a² and 1/a² ?*",
+     "options": [
+      "m² – 1",
+      "2m² – 1",
+      "3m² – 1",
+      "4m² – 1"
+     ],
+     "answer": "B",
+     "explanation": "1. (a + 1/a)/2 = m, so a + 1/a = 2m.\n2. Square both sides: a² + 2 + 1/a² = 4m², so a² + 1/a² = 4m² − 2.\n3. Mean of a² and 1/a² = (4m² − 2)/2 = 2m² − 1 (PSC answer key: B).",
+     "year": 2024,
+     "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mat-time-distance-work",
+   "title": "Time and Distance, Time and Work",
+   "summary": "Speed, distance and time, unit conversion, average speed, trains, relative speed and boats, then time and work, man-days and pipes and cisterns. PSC usually gives one train or speed question and one work question; both reduce to a single formula once the units are right.",
+   "syllabusPoints": [
+    "Time and distance",
+    "Time and work"
+   ],
+   "sections": [
+    {
+     "heading": "Speed, distance and time (വേഗം, ദൂരം, സമയം)",
+     "body": "The one formula: **distance = speed × time** (ദൂരം = വേഗം × സമയം). Cover the one you want: speed = distance/time, time = distance/speed.\n\n**Units.** To change km/h to m/s multiply by **5/18**; to change m/s to km/h multiply by **18/5**.\n\n| km/h | m/s |\n|---|---|\n| 18 | 5 |\n| 36 | 10 |\n| 54 | 15 |\n| 72 | 20 |\n| 90 | 25 |\n| 108 | 30 |\n\n**Average speed** = total distance ÷ total time. It is **not** the average of the speeds. When equal distances are covered at x and y km/h (going and returning), average speed = **2xy/(x + y)**.\n\nWorked example: a car goes to a town at 60 km/h and returns at 40 km/h. Average speed = 2 × 60 × 40/100 = 48 km/h (not 50).\n\n**Speed and time are inversely proportional** for a fixed distance. If a man walks at 4/5 of his usual speed, he takes 5/4 of his usual time. The extra 1/4 of the usual time equals the delay. If he is 10 minutes late, the usual time is 40 minutes.\n\n**Meeting and catching up.** Two people starting 30 km apart and walking towards each other at 4 and 6 km/h meet after 30/(4 + 6) = 3 hours. A thief 1 km ahead running at 8 km/h is caught by a policeman at 10 km/h after 1/(10 − 8) = 1/2 hour."
+    },
+    {
+     "heading": "Trains and relative speed",
+     "body": "A train must cover **its own length** to pass a point.\n\n| Train crosses | Distance to cover |\n|---|---|\n| a pole, a man or a signal post | length of the train |\n| a platform, bridge or tunnel | train length + platform length |\n| another train | sum of both lengths |\n\n**Relative speed** (ആപേക്ഷിക വേഗം):\n- Opposite directions → add the speeds.\n- Same direction → subtract the speeds.\n\nWorked example 1: a 240 m train passes a pole in 12 seconds. Speed = 240/12 = 20 m/s = 20 × 18/5 = 72 km/h.\n\nWorked example 2: a 150 m train at 54 km/h (15 m/s) crosses a 300 m platform. Time = (150 + 300)/15 = 30 s.\n\nWorked example 3: trains 120 m and 180 m long run in opposite directions at 50 and 40 km/h. Relative speed = 90 km/h = 25 m/s. Time to cross = 300/25 = 12 s.\n\nWorked example 4 (from a 2024 PSC paper): a train at 90 km/h crosses a 150 m bridge in 15 s. 90 km/h = 25 m/s, so it covers 25 × 15 = 375 m in that time. Train length = 375 − 150 = 225 m.\n\n**Always convert to one unit first.** Most wrong answers come from mixing metres with km/h. When lengths are in metres and time in seconds, change the speed to m/s."
+    },
+    {
+     "heading": "Boats and streams",
+     "body": "Let the speed of the boat in still water be u and the speed of the stream (current) be v.\n\n| Movement | Speed |\n|---|---|\n| Downstream (with the current, ഒഴുക്കിനനുകൂലമായി) | u + v |\n| Upstream (against the current, ഒഴുക്കിനെതിരെ) | u − v |\n\nGoing backwards from the two speeds:\n- Speed in still water u = (downstream + upstream)/2\n- Speed of the stream v = (downstream − upstream)/2\n\nWorked example 1: downstream speed 15 km/h, upstream speed 9 km/h. Boat in still water = (15 + 9)/2 = 12 km/h, stream = (15 − 9)/2 = 3 km/h.\n\nWorked example 2: a boat goes 24 km downstream in 2 hours and returns in 3 hours. Downstream speed = 12 km/h, upstream speed = 8 km/h. Boat = 10 km/h, stream = 2 km/h.\n\nWorked example 3: a man rows at 5 km/h in still water and the river flows at 1 km/h. It takes him 75 minutes to row to a place and back. How far is the place? Downstream 6 km/h, upstream 4 km/h. If the distance is d: d/6 + d/4 = 5/4 hours → 5d/12 = 5/4 → d = 3 km.\n\nThe same idea works for escalators (walking with or against the moving steps) and for a swimmer in a river. In every case, motion with the current adds speeds and motion against it subtracts them."
+    },
+    {
+     "heading": "Time and work (സമയവും പ്രവൃത്തിയും)",
+     "body": "If a person finishes a job in n days, he does **1/n of the job per day**. Rates add when people work together.\n\n**Together:** A in a days, B in b days → together ab/(a + b) days.\n\nWorked example: A takes 12 days and B 18 days. Together = 12 × 18/30 = 36/5 = 7 1/5 days.\n\n**The LCM method** (no fractions). Take the total work = LCM of the days. For 12 and 18, total = 36 units. A does 3 units a day, B does 2, together 5 units a day → 36/5 days.\n\n**Finding one person's time.** A and B together take 10 days and A alone takes 15. Total work = 30 units; A + B do 3 a day, A does 2, so B does 1 a day and takes 30 days.\n\n**Man-days (M × D = constant).** More workers → fewer days. M₁ × D₁ = M₂ × D₂. If 12 men take 20 days, then for 15 days you need 12 × 20/15 = 16 men. With hours too: M₁D₁H₁/W₁ = M₂D₂H₂/W₂.\n\nExample from the 2024 LDC/Junior Assistant paper: 5 people cut 20 trees in 2 days, which is 10 person-days for 20 trees, or 2 trees per person-day. 20 people for 3 days = 60 person-days → 120 trees.\n\n**Alternate-day help.** A takes 20 days, B 30, C 60. B and C help A every third day. In each 3-day block A does 3/20 and B + C add 1/30 + 1/60 = 1/20. Block total = 3/20 + 1/20 = 1/5, so 5 blocks = 15 days."
+    },
+    {
+     "heading": "Pipes and cisterns",
+     "body": "Pipes and cisterns (ടാങ്കും കുഴലുകളും) are time and work with a twist: an **inlet pipe** does positive work and an **outlet pipe or leak** does negative work.\n\nPipe A fills a tank in a hours, pipe B empties it in b hours. Both open → net rate 1/a − 1/b per hour.\n\nWorked example 1: A fills in 6 hours, B empties in 9 hours. Net = 1/6 − 1/9 = 3/18 − 2/18 = 1/18 → the tank fills in 18 hours.\n\nWorked example 2: two pipes fill a tank in 10 and 15 hours. Together they fill 1/10 + 1/15 = 1/6 per hour → 6 hours.\n\nWorked example 3 (leak): a pipe fills a tank in 4 hours, but because of a leak it takes 5 hours. Leak rate = 1/4 − 1/5 = 1/20, so the leak alone would empty a full tank in 20 hours.\n\n**The LCM method again.** Take tank capacity = LCM of the times. For 6 and 9 hours, capacity = 18 units. A fills 3 units/h, B empties 2 units/h, net 1 unit/h → 18 hours.\n\nQuick reference:\n\n| Situation | Combined time |\n|---|---|\n| Two fillers a, b | ab/(a + b) |\n| Filler a, emptier b (b > a) | ab/(b − a) |\n| Three fillers a, b, c | 1 ÷ (1/a + 1/b + 1/c) |\n\nCheck your answer: two filling pipes together must be faster than the faster one alone; a filler with a leak must be slower than the filler alone."
+    }
+   ],
+   "keyPoints": [
+    "Distance = speed × time; km/h × 5/18 = m/s.",
+    "36 km/h = 10 m/s, 54 km/h = 15 m/s, 72 km/h = 20 m/s, 90 km/h = 25 m/s.",
+    "Average speed for equal distances at x and y = 2xy/(x + y).",
+    "A train crossing a pole covers its own length; crossing a platform covers train + platform.",
+    "Relative speed: add in opposite directions, subtract in the same direction.",
+    "Boat in still water = (downstream + upstream)/2; stream = (downstream − upstream)/2.",
+    "Two people taking a and b days together take ab/(a + b) days.",
+    "M₁D₁ = M₂D₂ (more workers, fewer days).",
+    "A filling pipe (a h) and an emptying pipe (b h) together fill in ab/(b − a) hours.",
+    "At 4/5 of usual speed, time becomes 5/4 of usual; the extra quarter equals the delay."
+   ],
+   "references": [
+    {
+     "title": "Brilliant – Speed, distance, and time",
+     "url": "https://brilliant.org/wiki/speed-distance-and-time/"
+    },
+    {
+     "title": "Kerala PSC – Question paper 152/2024 (Marketing Organizer)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "title": "Kerala PSC – Question paper 041/2024 (LDC/Junior Assistant)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "72 km/h എന്ന വേഗം മീറ്റർ/സെക്കൻഡിൽ എത്ര?\n\n*What is 72 km/h in metres per second?*",
+     "options": [
+      "15",
+      "20",
+      "18",
+      "25"
+     ],
+     "answer": "B",
+     "explanation": "1. km/h to m/s: multiply by 5/18.\n2. 72 × 5/18 = 4 × 5.\n3. = 20 m/s."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കാർ ഒരു സ്ഥലത്തേക്ക് 60 km/h വേഗത്തിലും തിരികെ 40 km/h വേഗത്തിലും സഞ്ചരിച്ചു. ശരാശരി വേഗം എത്ര?\n\n*A car travels to a place at 60 km/h and returns at 40 km/h. What is its average speed?*",
+     "options": [
+      "45 km/h",
+      "52 km/h",
+      "50 km/h",
+      "48 km/h"
+     ],
+     "answer": "D",
+     "explanation": "1. Equal distances, so average speed = 2xy/(x + y).\n2. = 2 × 60 × 40/(60 + 40) = 4800/100.\n3. = 48 km/h (not 50, the simple average)."
+    },
+    {
+     "type": "mcq",
+     "q": "240 m നീളമുള്ള ഒരു തീവണ്ടി ഒരു പോസ്റ്റ് 12 സെക്കൻഡ് കൊണ്ട് കടക്കുന്നു. തീവണ്ടിയുടെ വേഗം km/h ൽ എത്ര?\n\n*A 240 m long train passes a post in 12 seconds. What is its speed in km/h?*",
+     "options": [
+      "72",
+      "66",
+      "60",
+      "80"
+     ],
+     "answer": "A",
+     "explanation": "1. To pass a post the train covers its own length, 240 m.\n2. Speed = 240/12 = 20 m/s.\n3. 20 × 18/5 = 72 km/h."
+    },
+    {
+     "type": "mcq",
+     "q": "54 km/h വേഗത്തിൽ ഓടുന്ന 150 m നീളമുള്ള ഒരു തീവണ്ടിക്ക് 300 m നീളമുള്ള ഒരു പ്ലാറ്റ്ഫോം കടക്കാൻ എത്ര സമയം വേണം?\n\n*How long does a 150 m train running at 54 km/h take to cross a 300 m long platform?*",
+     "options": [
+      "20 s",
+      "25 s",
+      "30 s",
+      "36 s"
+     ],
+     "answer": "C",
+     "explanation": "1. Distance = train + platform = 150 + 300 = 450 m.\n2. Speed = 54 × 5/18 = 15 m/s.\n3. Time = 450/15 = 30 seconds."
+    },
+    {
+     "type": "mcq",
+     "q": "120 m, 180 m നീളമുള്ള രണ്ട് തീവണ്ടികൾ എതിർദിശകളിൽ യഥാക്രമം 50 km/h, 40 km/h വേഗത്തിൽ ഓടുന്നു. പരസ്പരം കടന്നുപോകാൻ എത്ര സമയം വേണം?\n\n*Two trains 120 m and 180 m long run in opposite directions at 50 km/h and 40 km/h. How long do they take to cross each other?*",
+     "options": [
+      "10 s",
+      "15 s",
+      "12 s",
+      "18 s"
+     ],
+     "answer": "C",
+     "explanation": "1. Opposite directions: relative speed (ആപേക്ഷിക വേഗം) = 50 + 40 = 90 km/h = 25 m/s.\n2. Distance = 120 + 180 = 300 m.\n3. Time = 300/25 = 12 seconds."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വള്ളത്തിന്റെ ഒഴുക്കിനനുകൂലമായ വേഗം 15 km/h ഉം ഒഴുക്കിനെതിരായ വേഗം 9 km/h ഉം ആണ്. നിശ്ചലജലത്തിൽ വള്ളത്തിന്റെ വേഗം എത്ര?\n\n*A boat's downstream speed is 15 km/h and its upstream speed is 9 km/h. What is its speed in still water?*",
+     "options": [
+      "12 km/h",
+      "10 km/h",
+      "3 km/h",
+      "24 km/h"
+     ],
+     "answer": "A",
+     "explanation": "1. Speed in still water = (downstream + upstream)/2.\n2. = (15 + 9)/2 = 24/2.\n3. = 12 km/h. (The stream's speed is (15 − 9)/2 = 3 km/h.)"
+    },
+    {
+     "type": "mcq",
+     "q": "A ഒരു ജോലി 12 ദിവസം കൊണ്ടും B 18 ദിവസം കൊണ്ടും ചെയ്തുതീർക്കും. രണ്ടുപേരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് തീർക്കും?\n\n*A can do a work in 12 days and B in 18 days. In how many days can they finish it together?*",
+     "options": [
+      "6 ദിവസം (6 days)",
+      "15 ദിവസം (15 days)",
+      "7 1/2 ദിവസം (7 1/2 days)",
+      "7 1/5 ദിവസം (7 1/5 days)"
+     ],
+     "answer": "D",
+     "explanation": "1. Take total work = LCM(12, 18) = 36 units.\n2. A does 3 units/day, B does 2 units/day; together 5 units/day.\n3. Time = 36/5 = 7 1/5 days."
+    },
+    {
+     "type": "mcq",
+     "q": "A യും B യും ചേർന്ന് ഒരു ജോലി 10 ദിവസം കൊണ്ട് തീർക്കും. A തനിച്ച് 15 ദിവസം കൊണ്ട് തീർക്കും. B തനിച്ച് എത്ര ദിവസം കൊണ്ട് തീർക്കും?\n\n*A and B together finish a job in 10 days. A alone finishes it in 15 days. How long will B alone take?*",
+     "options": [
+      "20 days",
+      "30 days",
+      "25 days",
+      "35 days"
+     ],
+     "answer": "B",
+     "explanation": "1. Total work = LCM(10, 15) = 30 units.\n2. A + B do 3 units/day; A does 2 units/day; so B does 1 unit/day.\n3. B alone takes 30/1 = 30 days."
+    },
+    {
+     "type": "mcq",
+     "q": "12 പേർ ഒരു ജോലി 20 ദിവസം കൊണ്ട് തീർക്കും. അതേ ജോലി 15 ദിവസം കൊണ്ട് തീർക്കാൻ എത്ര പേർ വേണം?\n\n*12 men can complete a work in 20 days. How many men are needed to complete it in 15 days?*",
+     "options": [
+      "16",
+      "15",
+      "14",
+      "18"
+     ],
+     "answer": "A",
+     "explanation": "1. Men × days is constant: M₁D₁ = M₂D₂.\n2. 12 × 20 = M₂ × 15.\n3. M₂ = 240/15 = 16 men."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കുഴൽ ഒരു ടാങ്ക് 6 മണിക്കൂർ കൊണ്ട് നിറയ്ക്കും. മറ്റൊരു കുഴൽ നിറഞ്ഞ ടാങ്ക് 9 മണിക്കൂർ കൊണ്ട് കാലിയാക്കും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ഒഴിഞ്ഞ ടാങ്ക് നിറയാൻ എത്ര സമയം വേണം?\n\n*A pipe fills a tank in 6 hours and another pipe empties the full tank in 9 hours. If both are opened together, how long will the empty tank take to fill?*",
+     "options": [
+      "12 hours",
+      "15 hours",
+      "18 hours",
+      "3.6 hours"
+     ],
+     "answer": "C",
+     "explanation": "1. Net rate = 1/6 − 1/9 per hour.\n2. = 3/18 − 2/18 = 1/18 of the tank per hour.\n3. Time = 18 hours. Formula: ab/(b − a) = 54/3 = 18."
+    },
+    {
+     "type": "mcq",
+     "q": "സാധാരണ വേഗത്തിന്റെ 4/5 വേഗത്തിൽ നടന്നപ്പോൾ ഒരാൾ ഓഫീസിൽ 10 മിനിറ്റ് വൈകിയെത്തി. സാധാരണ എടുക്കുന്ന സമയം എത്ര?\n\n*Walking at 4/5 of his usual speed, a man reaches his office 10 minutes late. What is his usual time?*",
+     "options": [
+      "30 minutes",
+      "40 minutes",
+      "50 minutes",
+      "60 minutes"
+     ],
+     "answer": "B",
+     "explanation": "1. Speed and time are inversely proportional: at 4/5 speed the time is 5/4 of usual.\n2. The extra time = 5/4 − 1 = 1/4 of the usual time = 10 minutes.\n3. Usual time = 4 × 10 = 40 minutes."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "അഞ്ചുപേർക്ക് 2 ദിവസം കൊണ്ട് 20 മരങ്ങൾ മുറിക്കാൻ കഴിയും. ഇരുപതുപേർ 3 ദിവസം ജോലി ചെയ്താൽ ഈ സമയത്തിനുള്ളിൽ എത്ര മരങ്ങൾ മുറിക്കാം?\n\n*Five people can cut 20 trees in 2 days. If twenty people work for 3 days, then how many trees will be cut during this time ?*",
+     "options": [
+      "60",
+      "90",
+      "120",
+      "150"
+     ],
+     "answer": "C",
+     "explanation": "1. 5 people × 2 days = 10 person-days for 20 trees, so 1 person-day = 2 trees.\n2. 20 people × 3 days = 60 person-days.\n3. Trees = 60 × 2 = 120 (PSC answer key: C).",
+     "year": 2024,
+     "paper": "Junior Assistant / LDC / Senior Superintendent (Cat. 010/2023, 270/2023, 480/2023), question code 041/2024, 18.04.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മണിക്കൂറിൽ 90 കിലോമീറ്റർ വേഗത്തിൽ ഓടുന്ന ഒരു തീവണ്ടി 150 മീറ്റർ നീളമുള്ള ഒരു പാലം 15 സെക്കൻഡ് കൊണ്ട് കടക്കുന്നു. തീവണ്ടിയുടെ നീളം എത്ര മീറ്റർ?\n\n*A train runs at a speed of 90 kilometre per hour and crosses a bridge of length 150 meter in 15 seconds. Then the length of the train in meter is*",
+     "options": [
+      "175",
+      "200",
+      "225",
+      "250"
+     ],
+     "answer": "C",
+     "explanation": "1. 90 km/h = 90 × 5/18 = 25 m/s.\n2. Distance covered in 15 s = 25 × 15 = 375 m = train + bridge.\n3. Train length = 375 − 150 = 225 m (PSC answer key: C).",
+     "year": 2024,
+     "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "എ, ബി, സി എന്നിവർക്ക് യഥാക്രമം 20, 30, 60 ദിവസങ്ങളിൽ ഒരു ജോലി ചെയ്യാൻ കഴിയും. ഓരോ മൂന്നാം ദിവസവും ബി, സി എന്നിവർ സഹായിച്ചാൽ എ യ്ക്ക് എത്ര ദിവസത്തിനുള്ളിൽ ജോലി പൂർത്തീകരിക്കാൻ കഴിയും?\n\n*A, B and C can do a job in 20, 30 and 60 days respectively. If B and C help A every third day, in how many days can A complete the job?*",
+     "options": [
+      "12 ദിവസം (12 days)",
+      "15 ദിവസം (15 days)",
+      "16 ദിവസം (16 days)",
+      "18 ദിവസം (18 days)"
+     ],
+     "answer": "B",
+     "explanation": "1. In 3 days A alone does 3 × 1/20 = 3/20 of the job.\n2. On the third day B and C add 1/30 + 1/60 = 3/60 = 1/20.\n3. Work per 3-day block = 3/20 + 1/20 = 4/20 = 1/5.\n4. 5 blocks finish the job: 5 × 3 = 15 days (PSC answer key: B).",
+     "year": 2024,
+     "paper": "Woman Police Constable (Cat. 248/2023 and others), question code 078/2024, 29.06.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mat-mensuration-progressions",
+   "title": "Mensuration and Progressions",
+   "summary": "Areas and perimeters of plane figures, surface area and volume of solids, recasting one solid into another, and arithmetic and geometric progressions. PSC typically asks one formula-based mensuration question and one nth-term or sum question.",
+   "syllabusPoints": [
+    "Mensuration",
+    "Progressions"
+   ],
+   "sections": [
+    {
+     "heading": "Plane figures: area and perimeter",
+     "body": "Mensuration (ക്ഷേത്രമിതി) is about measuring length, area (വിസ്തീർണം) and volume (വ്യാപ്തം).\n\n| Figure | Perimeter | Area |\n|---|---|---|\n| Square, side a | 4a | a² (also d²/2 with diagonal d) |\n| Rectangle (ചതുരം) l × b | 2(l + b) | l × b |\n| Triangle (ത്രികോണം) | sum of sides | ½ × base × height |\n| Equilateral triangle, side a | 3a | (√3/4) a² |\n| Circle (വൃത്തം), radius r | 2πr | πr² |\n| Semicircle | πr + 2r | πr²/2 |\n| Parallelogram | 2(a + b) | base × height |\n| Trapezium | sum of sides | ½ × (sum of parallel sides) × height |\n| Rhombus | 4a | ½ × d₁ × d₂ |\n\n**Diagonals.** Square: a√2. Rectangle: √(l² + b²). A 12 × 5 rectangle has diagonal √169 = 13.\n\n**Pythagorean triples** to remember: 3-4-5, 5-12-13, 8-15-17, 7-24-25.\n\nWorked example 1: a circle has circumference (ചുറ്റളവ്) 44 cm. With π = 22/7, 2πr = 44 gives r = 7 cm, so area = 22/7 × 49 = 154 cm².\n\nWorked example 2 (from a 2024 PSC paper): a square of side 2 cm has diagonal 2√2 cm. If this diagonal is the diameter of a circle, the circumference = π × 2√2 = 2√2π cm.\n\n**Distance by a wheel.** In one full turn a wheel moves a distance equal to its circumference. A wheel of radius 35 cm moves 2 × 22/7 × 35 = 220 cm per turn."
+    },
+    {
+     "heading": "Solids: surface area and volume",
+     "body": "| Solid | Volume (വ്യാപ്തം) | Surface area |\n|---|---|---|\n| Cube (സമചതുരക്കട്ട), side a | a³ | 6a² |\n| Cuboid l × b × h | lbh | 2(lb + bh + hl) |\n| Cylinder (വൃത്തസ്തംഭം) | πr²h | curved 2πrh; total 2πr(r + h) |\n| Cone (വൃത്തസ്തൂപിക) | ⅓πr²h | curved πrl, where l = √(r² + h²) |\n| Sphere (ഗോളം) | (4/3)πr³ | 4πr² |\n| Hemisphere | (2/3)πr³ | curved 2πr²; total 3πr² |\n\nDiagonal of a cube = a√3; diagonal of a cuboid = √(l² + b² + h²).\n\n**Useful relations.** A cone and a cylinder with the same base and height: the cone's volume is one-third of the cylinder's. A sphere fits exactly inside a cylinder of the same radius and height 2r, and its volume is two-thirds of that cylinder's.\n\nWorked example 1: a cube has volume 512 cm³. Side = ∛512 = 8 cm, so surface area = 6 × 64 = 384 cm².\n\nWorked example 2: a cylinder with r = 7 cm, h = 10 cm has volume 22/7 × 49 × 10 = 1540 cm³.\n\n**Melting and recasting.** When one solid is melted and made into another, the **volume stays the same**. In a 2024 PSC paper, a sphere of diameter 12 cm (r = 6) was recast into a cone with the same base diameter. (4/3)π × 216 = (1/3)π × 36 × h → 288π = 12πh → h = 24 cm.\n\n**How many small pieces?** Number of small cubes from a big cube = (big side ÷ small side)³. An 8 cm cube gives (8/2)³ = 64 cubes of side 2 cm.\n\n**Units.** 1 m³ = 1000 litres; 1 litre = 1000 cm³."
+    },
+    {
+     "heading": "Effect of changing dimensions",
+     "body": "PSC often asks what happens to an area or volume when a length changes.\n\n**Scaling rule.** If every length is multiplied by k:\n- perimeter is multiplied by k,\n- area is multiplied by k²,\n- volume is multiplied by k³.\n\nSo doubling the side of a square makes its area 4 times; doubling the radius of a sphere makes its volume 8 times and its surface area 4 times.\n\n**Percentage changes.** Use the successive change formula a + b + ab/100.\n\n| Change | Effect on area |\n|---|---|\n| side of a square +10% | 10 + 10 + 1 = +21% |\n| side of a square +20% | +44% |\n| radius of a circle −10% | −10 − 10 + 1 = −19% |\n| length +20%, breadth −20% | 20 − 20 − 4 = −4% |\n\nWorked example: the length of a rectangle increases by 25% and the breadth decreases by 20%. Area change = 25 − 20 − (25 × 20)/100 = 0. The area stays the same.\n\n**For volume, apply the formula three times** (or once per dimension). If every side of a cube increases by 10%, volume factor = 1.1³ = 1.331, a 33.1% increase.\n\n**Ratios of similar figures.** If two circles have radii in the ratio 2 : 3, their areas are in the ratio 4 : 9 and their circumferences 2 : 3. If two spheres have radii 1 : 2, their volumes are 1 : 8.\n\nThis topic overlaps with percentage, so the same shortcut table helps in both."
+    },
+    {
+     "heading": "Arithmetic progression (സമാന്തരശ്രേണി)",
+     "body": "An **arithmetic progression** (AP, സമാന്തരശ്രേണി) adds the same number, the common difference d (പൊതുവ്യത്യാസം), each time: 3, 7, 11, 15, ... (d = 4).\n\n**nth term:** aₙ = a + (n − 1)d. The 15th term of 3, 7, 11, ... = 3 + 14 × 4 = 59.\n\n**Number of terms:** n = (last − first)/d + 1. In 7, 10, 13, ..., 97: n = (97 − 7)/3 + 1 = 31.\n\n**Sum of n terms:** Sₙ = n/2 × (2a + (n − 1)d) = n/2 × (first + last).\n\n**Standard sums to memorise:**\n\n| Sum | Formula | Example |\n|---|---|---|\n| 1 + 2 + ... + n | n(n + 1)/2 | 1 to 20 = 210 |\n| first n odd numbers | n² | first 15 odd = 225 |\n| first n even numbers | n(n + 1) | first 10 even = 110 |\n| 1² + 2² + ... + n² | n(n + 1)(2n + 1)/6 | up to 10² = 385 |\n| 1³ + 2³ + ... + n³ | [n(n + 1)/2]² | up to 10³ = 3025 |\n\n**Useful facts.**\n- If a, b, c are in AP, then 2b = a + c.\n- The terms equally far from the two ends add up to the same total (first + last).\n- How many two-digit numbers are divisible by 7? They run 14, 21, ..., 98, so n = (98 − 14)/7 + 1 = 13.\n\nWorked example: a person saves ₹100 in the first month and ₹20 more each month. Savings in 12 months = 12/2 × (200 + 11 × 20) = 6 × 420 = ₹2520."
+    },
+    {
+     "heading": "Geometric progression (ഗുണോത്തരശ്രേണി)",
+     "body": "A **geometric progression** (GP, ഗുണോത്തരശ്രേണി) multiplies by the same number, the common ratio r (പൊതുഅംശബന്ധം): 2, 6, 18, 54, ... (r = 3).\n\n**nth term:** aₙ = a × rⁿ⁻¹. The 6th term of 2, 6, 18, ... = 2 × 3⁵ = 486.\n\n**Sum of n terms:** Sₙ = a(rⁿ − 1)/(r − 1) for r > 1, and a(1 − rⁿ)/(1 − r) for r < 1.\n\nWorked example: 1 + 2 + 4 + ... + 2⁹ has a = 1, r = 2, n = 10 terms. Sum = (2¹⁰ − 1)/(2 − 1) = 1023.\n\n**Infinite GP** with −1 < r < 1: S = a/(1 − r). 1 + 1/2 + 1/4 + ... = 1/(1 − 1/2) = 2.\n\n**Useful facts.**\n- If a, b, c are in GP, then b² = ac (b is the geometric mean, the same as the mean proportional).\n- A quantity growing by a fixed percentage every year forms a GP: population, compound interest, depreciation.\n\n**Telling AP and GP apart in a series question:**\n\n| Check | AP | GP |\n|---|---|---|\n| Difference between terms | constant | grows or shrinks |\n| Ratio between terms | changes | constant |\n| Example | 5, 9, 13, 17 | 5, 10, 20, 40 |\n\nWorked example: in a GP the 3rd term is 12 and the 6th term is 96. Then r³ = 96/12 = 8, so r = 2 and the first term a = 12/2² = 3."
+    }
+   ],
+   "keyPoints": [
+    "Area of a circle = πr², circumference = 2πr; with π = 22/7, r = 7 gives 154 cm² and 44 cm.",
+    "Area of an equilateral triangle = (√3/4)a².",
+    "Volume of a cone = ⅓ of a cylinder with the same base and height.",
+    "Volume of a sphere = (4/3)πr³; surface area = 4πr².",
+    "When a solid is melted and recast, the volume stays the same.",
+    "If lengths are multiplied by k, area becomes k² times and volume k³ times.",
+    "Side of a square +10% → area +21%.",
+    "AP nth term = a + (n − 1)d; number of terms = (last − first)/d + 1.",
+    "Sum of 1 to n = n(n + 1)/2; sum of the first n odd numbers = n².",
+    "GP nth term = arⁿ⁻¹; sum = a(rⁿ − 1)/(r − 1).",
+    "1 m³ = 1000 litres."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Arithmetic progression",
+     "url": "https://en.wikipedia.org/wiki/Arithmetic_progression"
+    },
+    {
+     "title": "Wikipedia – Geometric progression",
+     "url": "https://en.wikipedia.org/wiki/Geometric_progression"
+    },
+    {
+     "title": "Mathigon – Spheres, cones and cylinders",
+     "url": "https://mathigon.org/course/circles/spheres-cones-cylinders"
+    },
+    {
+     "title": "Wikipedia – List of formulas in elementary geometry",
+     "url": "https://en.wikipedia.com/wiki/List_of_formulas_in_elementary_geometry"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ചുറ്റളവ് 44 cm ആയ ഒരു വൃത്തത്തിന്റെ വിസ്തീർണം എത്ര? (π = 22/7)\n\n*What is the area of a circle whose circumference is 44 cm? (π = 22/7)*",
+     "options": [
+      "77 cm²",
+      "308 cm²",
+      "154 cm²",
+      "616 cm²"
+     ],
+     "answer": "C",
+     "explanation": "1. Circumference 2πr = 44 → r = 44 × 7/44 = 7 cm.\n2. Area (വിസ്തീർണം) = πr² = 22/7 × 7 × 7.\n3. = 154 cm²."
+    },
+    {
+     "type": "mcq",
+     "q": "നീളം 12 cm ഉം വീതി 5 cm ഉം ആയ ഒരു ചതുരത്തിന്റെ വികർണത്തിന്റെ നീളം എത്ര?\n\n*What is the length of the diagonal of a rectangle 12 cm long and 5 cm wide?*",
+     "options": [
+      "11 cm",
+      "15 cm",
+      "13 cm",
+      "17 cm"
+     ],
+     "answer": "C",
+     "explanation": "1. Diagonal (വികർണം) = √(l² + b²).\n2. = √(144 + 25) = √169.\n3. = 13 cm (the 5-12-13 triple)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വശം 6 cm ആയ സമഭുജത്രികോണത്തിന്റെ വിസ്തീർണം എത്ര?\n\n*What is the area of an equilateral triangle of side 6 cm?*",
+     "options": [
+      "9√3 cm²",
+      "12√3 cm²",
+      "18√3 cm²",
+      "36√3 cm²"
+     ],
+     "answer": "A",
+     "explanation": "1. Area of an equilateral triangle (സമഭുജത്രികോണം) = (√3/4) a².\n2. = (√3/4) × 36.\n3. = 9√3 cm²."
+    },
+    {
+     "type": "mcq",
+     "q": "വ്യാപ്തം 512 cm³ ആയ ഒരു സമചതുരക്കട്ടയുടെ ഉപരിതല വിസ്തീർണം എത്ര?\n\n*A cube has volume 512 cm³. What is its total surface area?*",
+     "options": [
+      "256 cm²",
+      "320 cm²",
+      "512 cm²",
+      "384 cm²"
+     ],
+     "answer": "D",
+     "explanation": "1. Side = ∛512 = 8 cm.\n2. Surface area of a cube = 6a² = 6 × 64.\n3. = 384 cm²."
+    },
+    {
+     "type": "mcq",
+     "q": "ആരം 7 cm ഉം ഉയരം 10 cm ഉം ആയ ഒരു വൃത്തസ്തംഭത്തിന്റെ വ്യാപ്തം എത്ര? (π = 22/7)\n\n*What is the volume of a cylinder of radius 7 cm and height 10 cm? (π = 22/7)*",
+     "options": [
+      "440 cm³",
+      "1540 cm³",
+      "770 cm³",
+      "3080 cm³"
+     ],
+     "answer": "B",
+     "explanation": "1. Volume of a cylinder (വൃത്തസ്തംഭം) = πr²h.\n2. = 22/7 × 7 × 7 × 10 = 22 × 7 × 10.\n3. = 1540 cm³."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സമചതുരത്തിന്റെ വശം 10% വർധിപ്പിച്ചാൽ വിസ്തീർണം എത്ര ശതമാനം വർധിക്കും?\n\n*If the side of a square is increased by 10%, by what percent does its area increase?*",
+     "options": [
+      "21%",
+      "20%",
+      "10%",
+      "100%"
+     ],
+     "answer": "A",
+     "explanation": "1. Area = side × side, so apply two successive 10% increases.\n2. a + b + ab/100 = 10 + 10 + 100/100 = 21.\n3. Area increases by 21%. Check: 1.1 × 1.1 = 1.21."
+    },
+    {
+     "type": "mcq",
+     "q": "വശം 8 cm ആയ ഒരു സമചതുരക്കട്ട മുറിച്ച് വശം 2 cm ആയ എത്ര ചെറിയ സമചതുരക്കട്ടകൾ ഉണ്ടാക്കാം?\n\n*How many cubes of side 2 cm can be cut from a cube of side 8 cm?*",
+     "options": [
+      "16",
+      "32",
+      "64",
+      "48"
+     ],
+     "answer": "C",
+     "explanation": "1. Number of small cubes = (big side ÷ small side)³.\n2. 8 ÷ 2 = 4.\n3. 4³ = 64 cubes (volume check: 512 ÷ 8 = 64)."
+    },
+    {
+     "type": "mcq",
+     "q": "3, 7, 11, ... എന്ന സമാന്തരശ്രേണിയുടെ 15-ാം പദം ഏത്?\n\n*What is the 15th term of the arithmetic progression 3, 7, 11, ...?*",
+     "options": [
+      "55",
+      "59",
+      "63",
+      "60"
+     ],
+     "answer": "B",
+     "explanation": "1. a = 3, common difference d = 4.\n2. aₙ = a + (n − 1)d = 3 + 14 × 4.\n3. = 3 + 56 = 59."
+    },
+    {
+     "type": "mcq",
+     "q": "7, 10, 13, ..., 97 എന്ന സമാന്തരശ്രേണിയിൽ എത്ര പദങ്ങളുണ്ട്?\n\n*How many terms are there in the AP 7, 10, 13, ..., 97?*",
+     "options": [
+      "29",
+      "30",
+      "32",
+      "31"
+     ],
+     "answer": "D",
+     "explanation": "1. n = (last − first)/d + 1.\n2. = (97 − 7)/3 + 1 = 30 + 1.\n3. = 31 terms."
+    },
+    {
+     "type": "mcq",
+     "q": "2, 6, 18, ... എന്ന ഗുണോത്തരശ്രേണിയുടെ 6-ാം പദം ഏത്?\n\n*What is the 6th term of the geometric progression 2, 6, 18, ...?*",
+     "options": [
+      "162",
+      "486",
+      "324",
+      "1458"
+     ],
+     "answer": "B",
+     "explanation": "1. a = 2, common ratio r = 3.\n2. aₙ = a × rⁿ⁻¹ = 2 × 3⁵.\n3. = 2 × 243 = 486."
+    },
+    {
+     "type": "mcq",
+     "q": "1 + 2 + 4 + 8 + ... + 512 ന്റെ തുക എത്ര?\n\n*What is the sum 1 + 2 + 4 + 8 + ... + 512?*",
+     "options": [
+      "1022",
+      "1025",
+      "1024",
+      "1023"
+     ],
+     "answer": "D",
+     "explanation": "1. This is a GP (ഗുണോത്തരശ്രേണി) with a = 1 and r = 2; 512 = 2⁹, so there are 10 terms.\n2. Sum = a(rⁿ − 1)/(r − 1) = (2¹⁰ − 1)/1.\n3. = 1024 − 1 = 1023."
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യത്തെ 15 ഒറ്റസംഖ്യകളുടെ തുക എത്ര?\n\n*What is the sum of the first 15 odd numbers?*",
+     "options": [
+      "225",
+      "210",
+      "196",
+      "240"
+     ],
+     "answer": "A",
+     "explanation": "1. The sum of the first n odd numbers is n².\n2. n = 15.\n3. 15² = 225 (1 + 3 + 5 + ... + 29)."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "12 cm വ്യാസമുള്ള ഒരു ലോഹഗോളം ഉരുക്കി, അതേ വ്യാസമുള്ള പാദത്തോടുകൂടിയ ഒരു വൃത്തസ്തൂപിക ഉണ്ടാക്കുന്നു. എങ്കിൽ സ്തൂപികയുടെ ഉയരം എത്ര?\n\n*A metal sphere of diameter 12 cm is melted to make a cone with base same as diameter. Then the height of the cone is*",
+     "options": [
+      "12 cm",
+      "18 cm",
+      "24 cm",
+      "30 cm"
+     ],
+     "answer": "C",
+     "explanation": "1. Radius of the sphere (ഗോളം) = 6 cm; the cone (വൃത്തസ്തൂപിക) also has base radius 6 cm.\n2. Volume is unchanged on melting: (4/3)π × 6³ = (1/3)π × 6² × h.\n3. 288π = 12πh → h = 24 cm (PSC answer key: C).",
+     "year": 2024,
+     "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വശം 2 സെന്റീമീറ്റർ ആയ സമചതുരത്തിന്റെ വികർണം ഒരു വൃത്തത്തിന്റെ വ്യാസമാണ്. എങ്കിൽ വൃത്തത്തിന്റെ ചുറ്റളവ് എത്ര?\n\n*In a square of side 2 cm, the diagonal is the diameter of a circle. What is the circumference of the circle?*",
+     "options": [
+      "4π cm",
+      "2π cm",
+      "2√2 π cm",
+      "4√2 π cm"
+     ],
+     "answer": "C",
+     "explanation": "1. Diagonal of a square = side × √2 = 2√2 cm, which is the diameter.\n2. Circumference (ചുറ്റളവ്) = π × diameter = π × 2√2.\n3. = 2√2 π cm (PSC answer key: C).",
+     "year": 2024,
+     "paper": "Woman Police Constable (Cat. 248/2023 and others), question code 078/2024, 29.06.2024",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    }
+   ]
+  }
+ ]
+}

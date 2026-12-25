@@ -1,0 +1,921 @@
+{
+ "id": "che",
+ "exam": "LDC",
+ "title": "Chemistry (രസതന്ത്രം)",
+ "topics": [
+  {
+   "id": "che-atoms-matter",
+   "title": "Atoms, Molecules, States of Matter, Gas Laws and Allotropy",
+   "summary": "The structure of the atom and who discovered each particle, isotopes and isobars, molecules and the mole, the states of matter and changes of state, the gas laws, and allotropy with the forms of carbon, phosphorus and sulphur. PSC asks discoverers, 'which law relates…', sublimation examples and diamond–graphite facts.",
+   "syllabusPoints": [
+    "Atoms",
+    "Molecules",
+    "States of matter",
+    "Gas laws",
+    "Allotropy"
+   ],
+   "sections": [
+    {
+     "heading": "Structure of the atom",
+     "body": "The **atom (ആറ്റം)** is the smallest particle of an element that takes part in a chemical reaction. The Indian sage **Kanada** spoke of indivisible particles ('paramanu'); **John Dalton** gave the modern **atomic theory** in 1808, picturing atoms as indivisible balls.\n\n| Particle | Charge | Discovered by |\n|---|---|---|\n| **Electron (ഇലക്ട്രോൺ)** | Negative | **J.J. Thomson** (1897), using cathode rays |\n| **Proton (പ്രോട്ടോൺ)** | Positive | **Ernest Rutherford** (Goldstein had seen positive 'canal rays' in 1886) |\n| **Neutron (ന്യൂട്രോൺ)** | No charge | **James Chadwick** (1932) |\n\n**Atomic models**: Thomson's 'plum pudding' model; **Rutherford's** gold-foil experiment (1911) discovered the small, dense, positive **nucleus**; **Niels Bohr** (1913) placed electrons in fixed orbits or shells (K, L, M, N). R.A. Millikan measured the electron's charge with his oil-drop experiment. An electron's mass is about 1/1840 of a proton's.\n\n- **Atomic number (അറ്റോമിക നമ്പർ, Z)** = number of protons (= electrons in a neutral atom). It decides the element.\n- **Mass number (A)** = protons + neutrons.\n- A shell can hold at most **2n²** electrons: K = 2, L = 8, M = 18, N = 32.\n\n| Term | Same | Different | Example |\n|---|---|---|---|\n| **Isotopes** | Atomic number | Mass number | Protium, deuterium, tritium (hydrogen); C-12 and C-14 |\n| **Isobars** | Mass number | Atomic number | Argon-40 and calcium-40 |\n| **Isotones** | Number of neutrons | Atomic number | C-14 and N-15 |\n\n**Hydrogen's protium** is the only atom with no neutron. **Deuterium** forms **heavy water (D₂O)**, used as a moderator in nuclear reactors; **tritium** is radioactive. **Carbon-14** is used to find the age of fossils (carbon dating)."
+    },
+    {
+     "heading": "Molecules and the mole",
+     "body": "A **molecule (തന്മാത്ര)** is the smallest particle of a substance that can exist independently and keep its properties. Molecules of elements contain one kind of atom (O₂, N₂); molecules of compounds contain different atoms (H₂O, CO₂).\n\n**Atomicity** – the number of atoms in a molecule:\n\n| Atomicity | Examples |\n|---|---|\n| Monoatomic | Noble gases – He, Ne, Ar |\n| Diatomic | H₂, O₂, N₂, Cl₂ |\n| Triatomic | Ozone (O₃), H₂O, CO₂ |\n| Polyatomic | Phosphorus (P₄), sulphur (S₈) |\n\n**Molecular mass** is the sum of atomic masses: H₂O = 2 + 16 = **18**; CO₂ = 12 + 32 = **44**; NaCl = 23 + 35.5 = 58.5. Atomic masses are measured in **atomic mass units (u)**, based on 1/12 of the mass of a carbon-12 atom.\n\n**The mole (മോൾ)** is the SI unit of the amount of substance. One mole contains **6.022 × 10²³** particles – the **Avogadro number**. One mole of a substance weighs its molecular mass in grams (one mole of water = 18 g). One mole of any gas at **STP** (0 °C, 1 atm) occupies **22.4 litres** (molar volume).\n\n**Avogadro's law** (1811): equal volumes of all gases at the same temperature and pressure contain an equal number of molecules.\n\nChemical **symbols** were introduced by **J.J. Berzelius**. Some come from Latin names: Na (natrium – sodium), K (kalium – potassium), Fe (ferrum – iron), Cu (cuprum – copper), Ag (argentum – silver), Au (aurum – gold), Pb (plumbum – lead), Sn (stannum – tin), Hg (hydrargyrum – mercury) and W (wolfram – tungsten).\n\n**Valency (സംയോജകത)** is the combining capacity of an element: H = 1, O = 2, N = 3, C = 4."
+    },
+    {
+     "heading": "States of matter and changes of state",
+     "body": "**Matter (ദ്രവ്യം)** is anything that has mass and occupies space. Its classic states:\n\n| State | Shape and volume | Particles |\n|---|---|---|\n| **Solid (ഖരം)** | Fixed shape and volume | Closely packed; strong forces |\n| **Liquid (ദ്രാവകം)** | Fixed volume, takes the shape of the container | Less tightly packed; can flow |\n| **Gas (വാതകം)** | No fixed shape or volume; fills the container | Far apart; move freely; easily compressed |\n| **Plasma** – 4th state | Ionised gas | Found in the Sun and stars, lightning, neon signs |\n| **Bose–Einstein condensate** – 5th state | Atoms cooled near absolute zero behave as one | Predicted by **Satyendra Nath Bose** and Einstein (1924–25); first made in 1995 |\n\n**Changes of state**\n\n| Change | Name |\n|---|---|\n| Solid → liquid | Melting (fusion) |\n| Liquid → solid | Freezing |\n| Liquid → gas | Evaporation / boiling (vaporisation) |\n| Gas → liquid | Condensation |\n| **Solid → gas directly** | **Sublimation (ഊർധ്വപാതനം)** |\n| Gas → solid directly | Deposition |\n\nSubstances that **sublime**: **camphor, naphthalene (moth balls), iodine, ammonium chloride and dry ice (solid CO₂)**. Dry ice is used to keep things very cold without wetting them.\n\n**Evaporation** happens at the surface at any temperature and causes cooling; **boiling** happens throughout the liquid at a fixed temperature (100 °C for water at sea level). Ice melts at 0 °C. The physical states can change with temperature and pressure; for example, LPG is a gas compressed into a liquid in cylinders."
+    },
+    {
+     "heading": "Gas laws",
+     "body": "The behaviour of gases is described by a few simple laws, linking **pressure (P)**, **volume (V)**, **temperature (T, in kelvin)** and amount (n).\n\n| Law | Statement | Everyday example |\n|---|---|---|\n| **Boyle's law** (Robert Boyle, 1662) | At constant temperature, **P ∝ 1/V** (PV = constant) | A bubble grows as it rises in water; air in a syringe compresses |\n| **Charles's law** | At constant pressure, **V ∝ T** | A balloon shrinks in the cold and swells in the sun; hot-air balloons |\n| **Gay-Lussac's law** | At constant volume, **P ∝ T** | Tyres may burst on hot days; aerosol cans should not be heated |\n| **Avogadro's law** | At constant T and P, **V ∝ n** (number of molecules) | Blowing more air into a balloon enlarges it |\n\nThese combine into the **ideal gas equation: PV = nRT**. **R** is the **universal gas constant**, **8.314 J mol⁻¹ K⁻¹** in SI units (also 0.0821 L atm mol⁻¹ K⁻¹).\n\n**Graham's law of diffusion**: the rate of diffusion of a gas is inversely proportional to the square root of its density – lighter gases spread faster. That is why the smell of perfume spreads across a room, and hydrogen diffuses faster than oxygen.\n\n**Dalton's law of partial pressures**: the total pressure of a mixture of gases equals the sum of the pressures each gas would exert alone.\n\nTemperature in gas laws must always be in **kelvin** (K = °C + 273). At absolute zero (0 K), the volume of an ideal gas would in theory become zero.\n\nMemory hook: **B**oyle – **P** and **V** (**B**oth change inversely); **C**harles – **V** and **T**; **G**ay-Lussac – **P** and **T**."
+    },
+    {
+     "heading": "Allotropy",
+     "body": "**Allotropy (രൂപാന്തരത്വം)** is the existence of an element in two or more physical forms with the same chemical nature. The forms are **allotropes**. (Do not confuse with isotopes, which are atoms of the same element with different mass numbers.)\n\n**Carbon (കാർബൺ)**\n\n| Allotrope | Structure | Properties and uses |\n|---|---|---|\n| **Diamond (വജ്രം)** | Each carbon bonded to 4 others in a rigid 3-D network | **Hardest natural substance**; does not conduct electricity; very high refractive index; used in jewellery and glass-cutting tools |\n| **Graphite** | Layers of hexagonal rings; each carbon bonded to 3 others | Soft and slippery; **conducts electricity**; used in pencil 'lead', electrodes and as a dry lubricant |\n| **Fullerene** | Cage-like **C₆₀ (buckminsterfullerene)**, shaped like a football | Discovered in 1985 (Nobel Prize in Chemistry 1996 to Kroto, Curl and Smalley) |\n| **Graphene** | A single layer of graphite, one atom thick | Extremely strong and a superb conductor; isolated in 2004 by Andre Geim and Konstantin Novoselov (Nobel Prize in Physics 2010) |\n\nCoal, charcoal, coke and lamp black are **amorphous** (non-crystalline) carbon. Diamond and graphite are both pure carbon – both burn to give only carbon dioxide.\n\n**Other elements**\n\n| Element | Allotropes |\n|---|---|\n| Phosphorus | **White** (very reactive, glows in the dark, catches fire in air, so stored **under water**), **red** (safer; used on the side of safety matchboxes), black |\n| Sulphur | **Rhombic** (most stable), monoclinic, plastic sulphur |\n| Oxygen | Oxygen (O₂) and **ozone (O₃)** |\n| Tin | White tin and grey tin |"
+    }
+   ],
+   "keyPoints": [
+    "Electron – J.J. Thomson (1897); proton – Rutherford; neutron – James Chadwick (1932).",
+    "Rutherford's gold-foil experiment discovered the nucleus; Bohr proposed electron shells.",
+    "Atomic number = protons; mass number = protons + neutrons.",
+    "Isotopes: same atomic number, different mass number; protium has no neutron.",
+    "Avogadro number = 6.022 × 10²³; molar volume at STP = 22.4 L.",
+    "Plasma is the fourth state of matter; Bose–Einstein condensate is the fifth.",
+    "Sublimation: camphor, naphthalene, iodine, ammonium chloride, dry ice.",
+    "Boyle's law: PV = constant at constant temperature.",
+    "Charles's law: V ∝ T at constant pressure.",
+    "Ideal gas equation PV = nRT; R = 8.314 J mol⁻¹ K⁻¹.",
+    "Diamond is the hardest natural substance; graphite conducts electricity.",
+    "White phosphorus is stored under water."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – History of atomic theory",
+     "url": "https://en.wikipedia.org/wiki/History_of_atomic_theory"
+    },
+    {
+     "title": "Wikipedia – Ideal gas law",
+     "url": "https://en.wikipedia.org/wiki/Ideal_gas_law"
+    },
+    {
+     "title": "Wikipedia – Allotropes of carbon",
+     "url": "https://en.wikipedia.org/wiki/Allotropes_of_carbon"
+    },
+    {
+     "title": "Wikipedia – Allotropy",
+     "url": "https://en.wikipedia.org/wiki/Allotropy"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഇലക്ട്രോൺ കണ്ടുപിടിച്ചത് ആര്?\n\n*Who discovered the electron?*",
+     "options": [
+      "ഏണസ്റ്റ് റഥർഫോർഡ് (Ernest Rutherford)",
+      "ജെയിംസ് ചാഡ്‌വിക്ക് (James Chadwick)",
+      "ജെ.ജെ. തോംസൺ (J.J. Thomson)",
+      "നീൽസ് ബോർ (Niels Bohr)"
+     ],
+     "answer": "C",
+     "explanation": "J.J. Thomson discovered the electron (ഇലക്ട്രോൺ) in 1897 while studying cathode rays. Rutherford discovered the nucleus and the proton, Chadwick the neutron, and Bohr proposed electron shells."
+    },
+    {
+     "type": "mcq",
+     "q": "ന്യൂട്രോൺ കണ്ടുപിടിച്ചത് ആര്?\n\n*Who discovered the neutron?*",
+     "options": [
+      "ജെയിംസ് ചാഡ്‌വിക്ക് (James Chadwick)",
+      "ജെ.ജെ. തോംസൺ (J.J. Thomson)",
+      "ജോൺ ഡാൾട്ടൺ (John Dalton)",
+      "ആർ.എ. മില്ലിക്കൻ (R.A. Millikan)"
+     ],
+     "answer": "A",
+     "explanation": "James Chadwick discovered the uncharged neutron (ന്യൂട്രോൺ) in 1932 and won the 1935 Nobel Prize. Being neutral, neutrons are used to split heavy nuclei in reactors."
+    },
+    {
+     "type": "mcq",
+     "q": "ന്യൂട്രോൺ ഇല്ലാത്ത ആറ്റം ഏത്?\n\n*Which atom has no neutron?*",
+     "options": [
+      "ഡ്യൂട്ടീരിയം (Deuterium)",
+      "പ്രോട്ടിയം (Protium)",
+      "ട്രിഷിയം (Tritium)",
+      "ഹീലിയം (Helium)"
+     ],
+     "answer": "B",
+     "explanation": "Protium, the common isotope of hydrogen, has one proton, one electron and no neutron. Deuterium has one neutron and tritium two."
+    },
+    {
+     "type": "mcq",
+     "q": "അവോഗാഡ്രോ സംഖ്യ എത്ര?\n\n*What is the value of the Avogadro number?*",
+     "options": [
+      "6.022 × 10²²",
+      "3.0 × 10⁸",
+      "1.6 × 10⁻¹⁹",
+      "6.022 × 10²³"
+     ],
+     "answer": "D",
+     "explanation": "One mole (മോൾ) of any substance contains 6.022 × 10²³ particles. 3 × 10⁸ m/s is the speed of light and 1.6 × 10⁻¹⁹ C is the charge of an electron."
+    },
+    {
+     "type": "mcq",
+     "q": "ദ്രവ്യത്തിന്റെ നാലാമത്തെ അവസ്ഥ എന്നറിയപ്പെടുന്നത്?\n\n*Which is known as the fourth state of matter?*",
+     "options": [
+      "പ്ലാസ്മ (Plasma)",
+      "ബോസ്–ഐൻസ്റ്റീൻ കണ്ടൻസേറ്റ് (Bose–Einstein condensate)",
+      "ദ്രാവകം (Liquid)",
+      "കൊളോയ്ഡ് (Colloid)"
+     ],
+     "answer": "A",
+     "explanation": "Plasma is an ionised gas found in the Sun, stars and lightning – the fourth state of matter. The Bose–Einstein condensate, linked to Indian physicist S.N. Bose, is called the fifth state."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഊർധ്വപാതനം (sublimation) കാണിക്കാത്ത പദാർത്ഥം ഏത്?\n\n*Which of the following does NOT sublime?*",
+     "options": [
+      "കർപ്പൂരം (Camphor)",
+      "നാഫ്തലിൻ (Naphthalene)",
+      "സാധാരണ ഉപ്പ് (Common salt)",
+      "അയഡിൻ (Iodine)"
+     ],
+     "answer": "C",
+     "explanation": "Camphor, naphthalene and iodine change straight from solid to vapour on heating (ഊർധ്വപാതനം). Common salt melts only at about 801 °C and does not sublime, so sublimation can separate it from ammonium chloride or camphor."
+    },
+    {
+     "type": "mcq",
+     "q": "സ്ഥിര താപനിലയിൽ ഒരു നിശ്ചിത മാസ് വാതകത്തിന്റെ മർദവും വ്യാപ്തവും വിപരീതാനുപാതത്തിലാണ് എന്ന നിയമം?\n\n*Which law states that, at constant temperature, the pressure and volume of a fixed mass of gas are inversely proportional?*",
+     "options": [
+      "ചാൾസ് നിയമം (Charles's law)",
+      "ബോയിൽ നിയമം (Boyle's law)",
+      "അവോഗാഡ്രോ നിയമം (Avogadro's law)",
+      "ഗ്രഹാം നിയമം (Graham's law)"
+     ],
+     "answer": "B",
+     "explanation": "Boyle's law (1662) says PV is constant at constant temperature: squeeze a gas to half its volume and its pressure doubles. Charles's law links volume and temperature."
+    },
+    {
+     "type": "mcq",
+     "q": "വേനൽക്കാലത്ത് വാഹനങ്ങളുടെ ടയർ പൊട്ടാൻ സാധ്യത കൂടുതലാണ്. ഇത് ഏത് വാതകനിയമവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?\n\n*Tyres are more likely to burst in summer. Which gas law explains this?*",
+     "options": [
+      "ബോയിൽ നിയമം (Boyle's law)",
+      "ഡാൾട്ടന്റെ ആംശികമർദ നിയമം (Dalton's law of partial pressures)",
+      "ഗ്രഹാം നിയമം (Graham's law)",
+      "ഗേ-ലുസാക് നിയമം (Gay-Lussac's law)"
+     ],
+     "answer": "D",
+     "explanation": "Gay-Lussac's law says that at constant volume, pressure is proportional to absolute temperature. A tyre's volume barely changes, so heat raises the air pressure inside."
+    },
+    {
+     "type": "mcq",
+     "q": "വൈദ്യുതി കടത്തിവിടുന്ന കാർബണിന്റെ രൂപാന്തരം ഏത്?\n\n*Which allotrope of carbon conducts electricity?*",
+     "options": [
+      "ഗ്രാഫൈറ്റ് (Graphite)",
+      "വജ്രം (Diamond)",
+      "കരി (Charcoal)",
+      "കൽക്കരി (Coal)"
+     ],
+     "answer": "A",
+     "explanation": "In graphite each carbon uses only three of its four electrons in bonding, leaving free electrons that carry current. Diamond uses all four and is an insulator."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രകൃതിയിലെ ഏറ്റവും കാഠിന്യമേറിയ പദാർത്ഥം ഏത്?\n\n*What is the hardest naturally occurring substance?*",
+     "options": [
+      "ഗ്രാഫൈറ്റ് (Graphite)",
+      "ക്വാർട്സ് (Quartz)",
+      "വജ്രം (Diamond)",
+      "ടങ്സ്റ്റൺ (Tungsten)"
+     ],
+     "answer": "C",
+     "explanation": "Diamond (വജ്രം) is the hardest natural substance because each carbon atom is locked to four others in a strong three-dimensional network. It is used to cut glass and drill rock."
+    },
+    {
+     "type": "mcq",
+     "q": "വെള്ളത്തിനടിയിൽ സൂക്ഷിക്കുന്ന മൂലകം ഏത്?\n\n*Which element is stored under water?*",
+     "options": [
+      "സോഡിയം (Sodium)",
+      "വെള്ള ഫോസ്ഫറസ് (White phosphorus)",
+      "പൊട്ടാസ്യം (Potassium)",
+      "ചുവന്ന ഫോസ്ഫറസ് (Red phosphorus)"
+     ],
+     "answer": "B",
+     "explanation": "White phosphorus catches fire on its own in air, so it is kept under water. Sodium and potassium react violently with water and are kept in kerosene instead."
+    },
+    {
+     "type": "mcq",
+     "q": "ബക്ക്മിൻസ്റ്റർഫുള്ളറീനിന്റെ തന്മാത്രാസൂത്രം എന്ത്?\n\n*What is the molecular formula of buckminsterfullerene?*",
+     "options": [
+      "C₁₂",
+      "C₂₀",
+      "C₈",
+      "C₆₀"
+     ],
+     "answer": "D",
+     "explanation": "Buckminsterfullerene is a football-shaped cage of 60 carbon atoms, C₆₀, discovered in 1985. It is named after the architect Buckminster Fuller, who designed geodesic domes."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ബോയിൽ നിയമത്തെ ശരിയായി സൂചിപ്പിക്കുന്നത് ഏത്?\n\n*Which of the following correctly represents Boyle's law?*",
+     "options": [
+      "സ്ഥിര മർദത്തിൽ V ∝ T (V ∝ T at constant pressure)",
+      "സ്ഥിര മർദത്തിൽ V ∝ 1/T (V ∝ 1/T at constant pressure)",
+      "സ്ഥിര താപനിലയിൽ P ∝ V (P ∝ V at constant temperature)",
+      "സ്ഥിര താപനിലയിൽ P ∝ 1/V (P ∝ 1/V at constant temperature)"
+     ],
+     "answer": "D",
+     "explanation": "Boyle's law states that at constant temperature the pressure of a fixed mass of gas is inversely proportional to its volume (P ∝ 1/V, or PV = constant). Option A is Charles's law.",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "che-elements-periodic-table",
+   "title": "Elements and the Periodic Table",
+   "summary": "How the periodic table developed from Döbereiner to Mendeleev and Moseley, the structure of the modern long-form table (groups, periods, blocks), periodic trends, the main families of elements and record-holding elements. PSC asks 'father of the periodic table', group names, 'most abundant / lightest / liquid element' and newly named elements.",
+   "syllabusPoints": [
+    "Elements",
+    "Periodic table"
+   ],
+   "sections": [
+    {
+     "heading": "History of the periodic table",
+     "body": "An **element (മൂലകം)** is a pure substance made of only one kind of atom; it cannot be broken into simpler substances by chemical means. **Robert Boyle** first gave a scientific definition of an element, and **Antoine Lavoisier**, the 'father of modern chemistry', drew up an early list of elements.\n\n| Scientist | Contribution |\n|---|---|\n| **Johann Döbereiner** (1829) | **Triads** – groups of three similar elements where the middle atomic mass is about the average of the other two (Li, Na, K; Cl, Br, I) |\n| **John Newlands** (1864–65) | **Law of octaves** – every eighth element resembled the first, like notes in music; worked only for lighter elements |\n| **Dmitri Mendeleev** (1869) | **Periodic law**: properties of elements are a periodic function of their **atomic masses**; left gaps and predicted undiscovered elements – **'father of the periodic table'** |\n| Lothar Meyer | Independently showed periodicity of physical properties |\n| **Henry Moseley** (1913) | Showed that **atomic number** is the fundamental property |\n\n**Mendeleev's predictions**: he named the missing elements eka-aluminium, eka-silicon and eka-boron. They were later found as **gallium** (1875), **germanium** (1886) and **scandium** (1879), with properties very close to his predictions. Element 101 is named **mendelevium** in his honour.\n\n**Modern periodic law**: the properties of elements are a periodic function of their **atomic numbers**. This removed the anomalies of Mendeleev's table (such as argon before potassium, cobalt before nickel) and gave isotopes a single place."
+    },
+    {
+     "heading": "The modern periodic table",
+     "body": "The modern **long-form periodic table (ആവർത്തനപ്പട്ടിക)** has:\n\n- **18 groups** (vertical columns) – elements in a group have the **same number of outer (valence) electrons** and similar chemical properties.\n- **7 periods** (horizontal rows) – elements in a period have the **same number of shells**. The period number equals the number of shells.\n- **118 elements** as of 2026, from hydrogen (1) to **oganesson (118)**.\n\n**Blocks**, by the sub-shell being filled:\n\n| Block | Groups | Elements |\n|---|---|---|\n| **s-block** | 1 and 2 | Alkali and alkaline earth metals (plus H, He) |\n| **p-block** | 13 to 18 | Metals, non-metals and metalloids; includes halogens and noble gases |\n| **d-block** | 3 to 12 | **Transition metals** – iron, copper, silver, gold, zinc |\n| **f-block** | Two rows at the bottom | **Lanthanides** (57–71) and **actinides** (89–103) – 'inner transition elements' |\n\n**Periodic trends**\n\n| Property | Across a period (left → right) | Down a group |\n|---|---|---|\n| Atomic size (radius) | **Decreases** | Increases |\n| Metallic character | Decreases | Increases |\n| Electronegativity | Increases | Decreases |\n| Ionisation energy | Generally increases | Decreases |\n\nAtomic size falls across a period because the growing nuclear charge pulls the electrons closer, though the number of shells stays the same.\n\n**Fluorine** has the **highest electronegativity** (4.0 on the Pauling scale). **Helium** has the highest ionisation energy. Metals lie on the left, non-metals on the right, and **metalloids** (boron, silicon, germanium, arsenic, antimony, tellurium) along the zig-zag line between them.\n\nThe four elements added most recently (named in 2016) are **nihonium (Nh, 113)**, **moscovium (Mc, 115)**, **tennessine (Ts, 117)** and **oganesson (Og, 118)**. **Technetium (43)** was the first element made artificially (1937)."
+    },
+    {
+     "heading": "Important groups (families)",
+     "body": "| Group | Family | Members | Key facts |\n|---|---|---|---|\n| **1** | **Alkali metals (ക്ഷാരലോഹങ്ങൾ)** | Li, Na, K, Rb, Cs, Fr | One valence electron; soft (cut with a knife), very reactive; react with water to form alkalis and hydrogen; **sodium and potassium are stored in kerosene** |\n| **2** | **Alkaline earth metals** | Be, Mg, Ca, Sr, Ba, Ra | Two valence electrons; less reactive than group 1; reactivity increases down the group, so **beryllium is the least reactive**; radium is radioactive |\n| **17** | **Halogens** ('salt formers') | F, Cl, Br, I, At, Ts | Seven valence electrons; very reactive non-metals; **fluorine is the most reactive non-metal**; bromine is a liquid, iodine a solid that sublimes |\n| **18** | **Noble (inert) gases (ഉൽകൃഷ്ട വാതകങ്ങൾ)** | He, Ne, Ar, Kr, Xe, Rn, Og | Full outer shell (helium has 2, others 8); **zero valency**, very unreactive; all monoatomic gases |\n\n**Uses of noble gases**\n\n| Gas | Use |\n|---|---|\n| Helium | Weather balloons and airships (light, non-flammable); mixed with oxygen for deep-sea divers |\n| Neon | Glowing red-orange advertisement signs |\n| Argon | Filling electric bulbs (prevents the filament from burning); welding; most abundant noble gas in air (about 0.93%) |\n| Krypton, xenon | Special lamps, camera flashes, headlights |\n| Radon | Radioactive; once used in cancer treatment |\n\n**Hydrogen** is placed in group 1 but is a non-metal gas – it can also lose an electron like alkali metals or gain one like halogens, so its position is called anomalous. Henry Cavendish discovered hydrogen and Lavoisier named it."
+    },
+    {
+     "heading": "Record-holders and facts about elements",
+     "body": "| Record | Element |\n|---|---|\n| Lightest element; most abundant in the universe | **Hydrogen** |\n| Second most abundant in the universe | Helium |\n| Most abundant element in the Earth's crust | **Oxygen** (about 46%), then silicon |\n| Most abundant metal in the Earth's crust | **Aluminium** |\n| Most abundant gas in the atmosphere | **Nitrogen** (about 78%) |\n| Liquid metal at room temperature | **Mercury** |\n| Liquid non-metal at room temperature | **Bromine** |\n| Metals that melt in the hand | Gallium (also caesium near body heat) |\n| Most electronegative / most reactive non-metal | **Fluorine** |\n| Metal with the highest melting point | **Tungsten** (about 3422 °C) |\n| Lightest metal | **Lithium** |\n| Densest element | Osmium |\n| Best conductor of electricity | **Silver** |\n| Hardest natural substance | Diamond (carbon) |\n| Element present in all organic compounds | Carbon |\n| Heaviest naturally occurring element (common answer) | Uranium (92) |\n\n**Uses to remember**: chlorine – disinfecting drinking water and bleaching; iodine – antiseptic tincture; silicon – computer chips and solar cells; uranium and plutonium – nuclear fuel; carbon – the basis of life, because it forms long chains (**catenation**).\n\n**Discoveries**: oxygen – Joseph Priestley and Carl Scheele (Lavoisier named it); hydrogen – Henry Cavendish; **radium and polonium – Marie and Pierre Curie** (1898). Marie Curie is the only person to win Nobel Prizes in two different sciences (Physics 1903, Chemistry 1911).\n\nElements named after people include **einsteinium** (Einstein), **curium** (the Curies), **mendelevium** (Mendeleev) and **nobelium** (Alfred Nobel); after places, **moscovium** (Moscow region), **nihonium** (Japan), **tennessine** (Tennessee) and **polonium** (Poland)."
+    }
+   ],
+   "keyPoints": [
+    "Mendeleev (1869) is the father of the periodic table; he arranged elements by atomic mass.",
+    "Modern periodic law (Moseley): properties depend on atomic number.",
+    "Modern table: 18 groups and 7 periods; 118 elements as of 2026.",
+    "Döbereiner – triads; Newlands – law of octaves.",
+    "Across a period atomic radius decreases; down a group it increases.",
+    "Fluorine has the highest electronegativity and is the most reactive non-metal.",
+    "Group 1 – alkali metals (Na, K stored in kerosene); group 17 – halogens; group 18 – noble gases.",
+    "Beryllium is the least reactive alkaline earth metal.",
+    "Most abundant element in Earth's crust – oxygen; most abundant metal – aluminium.",
+    "Mercury is the liquid metal; bromine the liquid non-metal.",
+    "Element 115 is moscovium (Mc); element 118 is oganesson (Og).",
+    "Argon fills electric bulbs; neon is used in advertisement signs; helium in balloons."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – History of the periodic table",
+     "url": "https://en.wikipedia.org/wiki/History_of_the_periodic_table"
+    },
+    {
+     "title": "Wikipedia – Periodic table",
+     "url": "https://en.wikipedia.org/wiki/Periodic_table"
+    },
+    {
+     "title": "Wikipedia – Mendeleev's predicted elements",
+     "url": "https://en.wikipedia.org/wiki/Mendeleev's_predicted_elements"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'ആവർത്തനപ്പട്ടികയുടെ പിതാവ്' എന്നറിയപ്പെടുന്നത് ആര്?\n\n*Who is known as the 'father of the periodic table'?*",
+     "options": [
+      "ഹെൻറി മോസ്ലി (Henry Moseley)",
+      "ദിമിത്രി മെൻഡലീവ് (Dmitri Mendeleev)",
+      "ജോൺ ന്യൂലാൻഡ്സ് (John Newlands)",
+      "അന്റോയിൻ ലാവോസിയെ (Antoine Lavoisier)"
+     ],
+     "answer": "B",
+     "explanation": "Mendeleev published his periodic table in 1869, arranging elements by atomic mass and leaving gaps for undiscovered elements. Moseley later based the table on atomic number."
+    },
+    {
+     "type": "mcq",
+     "q": "ആധുനിക ആവർത്തനപ്പട്ടികയിൽ എത്ര ഗ്രൂപ്പുകളും പീരിയഡുകളുമുണ്ട്?\n\n*How many groups and periods does the modern periodic table have?*",
+     "options": [
+      "18 ഗ്രൂപ്പുകൾ, 7 പീരിയഡുകൾ (18 groups, 7 periods)",
+      "7 ഗ്രൂപ്പുകൾ, 18 പീരിയഡുകൾ (7 groups, 18 periods)",
+      "8 ഗ്രൂപ്പുകൾ, 7 പീരിയഡുകൾ (8 groups, 7 periods)",
+      "18 ഗ്രൂപ്പുകൾ, 9 പീരിയഡുകൾ (18 groups, 9 periods)"
+     ],
+     "answer": "A",
+     "explanation": "The long-form table (ആവർത്തനപ്പട്ടിക) has 18 vertical groups and 7 horizontal periods. The lanthanide and actinide rows at the bottom belong to periods 6 and 7."
+    },
+    {
+     "type": "mcq",
+     "q": "ആധുനിക ആവർത്തനനിയമം അനുസരിച്ച് മൂലകങ്ങളുടെ ഗുണങ്ങൾ എന്തിന്റെ ആവർത്തനഫലനമാണ്?\n\n*According to the modern periodic law, the properties of elements are a periodic function of their…*",
+     "options": [
+      "അറ്റോമിക മാസ് (Atomic mass)",
+      "ന്യൂട്രോണുകളുടെ എണ്ണം (Number of neutrons)",
+      "അറ്റോമിക നമ്പർ (Atomic number)",
+      "സാന്ദ്രത (Density)"
+     ],
+     "answer": "C",
+     "explanation": "Henry Moseley showed in 1913 that atomic number (അറ്റോമിക നമ്പർ), not atomic mass, is the basis of periodicity. Mendeleev's older law used atomic mass."
+    },
+    {
+     "type": "mcq",
+     "q": "ഏറ്റവും കൂടുതൽ ഇലക്ട്രോനെഗറ്റിവിറ്റിയുള്ള മൂലകം ഏത്?\n\n*Which element has the highest electronegativity?*",
+     "options": [
+      "ക്ലോറിൻ (Chlorine)",
+      "ഓക്സിജൻ (Oxygen)",
+      "നൈട്രജൻ (Nitrogen)",
+      "ഫ്ലൂറിൻ (Fluorine)"
+     ],
+     "answer": "D",
+     "explanation": "Fluorine is the most electronegative element (4.0 on the Pauling scale) and the most reactive non-metal. Oxygen comes second."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹാലൊജനുകൾ ആവർത്തനപ്പട്ടികയിലെ ഏത് ഗ്രൂപ്പിൽ ഉൾപ്പെടുന്നു?\n\n*To which group of the periodic table do the halogens belong?*",
+     "options": [
+      "ഗ്രൂപ്പ് 17 (Group 17)",
+      "ഗ്രൂപ്പ് 1 (Group 1)",
+      "ഗ്രൂപ്പ് 2 (Group 2)",
+      "ഗ്രൂപ്പ് 18 (Group 18)"
+     ],
+     "answer": "A",
+     "explanation": "The halogens – fluorine, chlorine, bromine, iodine and astatine – are in group 17 and have seven valence electrons. 'Halogen' means 'salt former'. Group 18 holds the noble gases."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂവൽക്കത്തിൽ ഏറ്റവും കൂടുതലുള്ള ലോഹം ഏത്?\n\n*Which is the most abundant metal in the Earth's crust?*",
+     "options": [
+      "ഇരുമ്പ് (Iron)",
+      "അലൂമിനിയം (Aluminium)",
+      "കാൽസ്യം (Calcium)",
+      "സോഡിയം (Sodium)"
+     ],
+     "answer": "B",
+     "explanation": "Aluminium is the most abundant metal in the Earth's crust (about 8%), after the non-metals oxygen and silicon. Iron comes next among metals."
+    },
+    {
+     "type": "mcq",
+     "q": "സാധാരണ താപനിലയിൽ ദ്രാവകാവസ്ഥയിലുള്ള അലോഹം ഏത്?\n\n*Which non-metal is a liquid at room temperature?*",
+     "options": [
+      "മെർക്കുറി (Mercury)",
+      "അയഡിൻ (Iodine)",
+      "ബ്രോമിൻ (Bromine)",
+      "ക്ലോറിൻ (Chlorine)"
+     ],
+     "answer": "C",
+     "explanation": "Bromine is the only non-metal that is liquid at room temperature; mercury is the liquid metal. Chlorine is a gas and iodine is a solid."
+    },
+    {
+     "type": "mcq",
+     "q": "മണ്ണെണ്ണയിൽ സൂക്ഷിക്കുന്ന ലോഹം ഏത്?\n\n*Which metal is stored in kerosene?*",
+     "options": [
+      "മഗ്നീഷ്യം (Magnesium)",
+      "അലൂമിനിയം (Aluminium)",
+      "ചെമ്പ് (Copper)",
+      "സോഡിയം (Sodium)"
+     ],
+     "answer": "D",
+     "explanation": "Sodium and potassium react violently with the oxygen and moisture of air and with water, so they are kept under kerosene. They are alkali metals (ക്ഷാരലോഹങ്ങൾ) of group 1."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇലക്ട്രിക് ബൾബുകളിൽ നിറയ്ക്കുന്ന ഉൽകൃഷ്ട വാതകം ഏത്?\n\n*Which noble gas is filled in electric bulbs?*",
+     "options": [
+      "ആർഗോൺ (Argon)",
+      "നിയോൺ (Neon)",
+      "ഹീലിയം (Helium)",
+      "റഡോൺ (Radon)"
+     ],
+     "answer": "A",
+     "explanation": "Argon is unreactive, so it stops the hot tungsten filament from oxidising and burning out. Neon is used in glowing signs and helium in balloons."
+    },
+    {
+     "type": "mcq",
+     "q": "ആവർത്തനപ്പട്ടികയിൽ ഒരു പീരിയഡിൽ ഇടത്തുനിന്ന് വലത്തോട്ട് പോകുമ്പോൾ അറ്റോമിക ആരത്തിന് എന്ത് സംഭവിക്കുന്നു?\n\n*What happens to atomic radius from left to right across a period?*",
+     "options": [
+      "കൂടുന്നു (Increases)",
+      "കുറയുന്നു (Decreases)",
+      "മാറ്റമില്ല (Remains the same)",
+      "ആദ്യം കുറഞ്ഞ് പിന്നെ കൂടുന്നു (First decreases, then increases)"
+     ],
+     "answer": "B",
+     "explanation": "Across a period the number of shells stays the same but nuclear charge increases, pulling electrons closer, so atomic radius decreases. Down a group it increases as shells are added."
+    },
+    {
+     "type": "mcq",
+     "q": "മെൻഡലീവ് 'ഏക-അലൂമിനിയം' എന്ന് വിളിച്ച മൂലകം പിന്നീട് ഏത് പേരിൽ കണ്ടെത്തി?\n\n*The element Mendeleev called 'eka-aluminium' was later discovered as…*",
+     "options": [
+      "ജർമേനിയം (Germanium)",
+      "സ്കാൻഡിയം (Scandium)",
+      "ഗാലിയം (Gallium)",
+      "സിലിക്കൺ (Silicon)"
+     ],
+     "answer": "C",
+     "explanation": "Eka-aluminium was found as gallium in 1875 with properties close to Mendeleev's forecast. Eka-silicon became germanium and eka-boron became scandium."
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യമായി കൃത്രിമമായി നിർമ്മിച്ച മൂലകം ഏത്?\n\n*Which was the first artificially produced element?*",
+     "options": [
+      "പ്ലൂട്ടോണിയം (Plutonium)",
+      "യുറേനിയം (Uranium)",
+      "നെപ്ട്യൂണിയം (Neptunium)",
+      "ടെക്നീഷ്യം (Technetium)"
+     ],
+     "answer": "D",
+     "explanation": "Technetium (atomic number 43) was made in 1937, and its name comes from the Greek word for 'artificial'. Uranium occurs naturally; neptunium and plutonium were made later."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ആധുനിക ആവർത്തനപ്പട്ടികയെക്കുറിച്ചുള്ള ശരിയായ പ്രസ്താവന ഏത്?\n\n*Which statement about the modern periodic table is true?*",
+     "options": [
+      "സംക്രമണലോഹങ്ങൾ s-ബ്ലോക്കിലാണ് (Transition metals are in the s-block)",
+      "ഒരു പീരിയഡിൽ ഇടത്തുനിന്ന് വലത്തോട്ട് പ്രാതിനിധ്യ മൂലകങ്ങളുടെ അറ്റോമിക ആരം കുറയുന്നു (Atomic radius of representative elements decreases from left to right across a period)",
+      "മൂലകങ്ങളെ മാസ് നമ്പറിന്റെ ആരോഹണക്രമത്തിൽ ക്രമീകരിച്ചിരിക്കുന്നു (Elements are arranged in increasing order of mass number)",
+      "ഉൽകൃഷ്ട വാതകങ്ങൾ ഉയർന്ന ക്രിയാശീലമുള്ളവയാണ് (Noble gases are highly reactive)"
+     ],
+     "answer": "B",
+     "explanation": "Across a period, increasing nuclear charge pulls electrons closer, so atomic radius decreases. Transition metals are in the d-block, the table is ordered by atomic number, and noble gases are very unreactive.",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ക്ഷാരീയ മൃത്തികാലോഹങ്ങളിൽ (alkaline earth metals) ഏറ്റവും ക്രിയാശീലം കുറഞ്ഞ ലോഹം ഏത്?\n\n*Which is the least reactive metal among the alkaline earth metals?*",
+     "options": [
+      "പൊട്ടാസ്യം (Potassium)",
+      "ബെറിലിയം (Beryllium)",
+      "കാൽസ്യം (Calcium)",
+      "സോഡിയം (Sodium)"
+     ],
+     "answer": "B",
+     "explanation": "Alkaline earth metals form group 2, and their reactivity increases down the group, so beryllium at the top is the least reactive. Potassium and sodium are alkali metals of group 1, not alkaline earth metals.",
+     "year": 2024,
+     "paper": "Marketing Organizer (KCMMF) Main Exam – Q.P. 152/2024 (test 05-11-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അറ്റോമിക നമ്പർ 115 ആയ, കണ്ടെത്തിയ സ്ഥലത്തിന്റെ പേര് നൽകിയിട്ടുള്ള കൃത്രിമ മൂലകത്തിന്റെ പ്രതീകം എന്ത്?\n\n*What is the symbol of the synthetic element with atomic number 115, named after the place where it was discovered?*",
+     "options": [
+      "Fl",
+      "Lv",
+      "Nh",
+      "Mc"
+     ],
+     "answer": "D",
+     "explanation": "Element 115 is moscovium (Mc), named after the Moscow region, home of the Dubna laboratory where it was made. Fl is flerovium (114), Lv livermorium (116) and Nh nihonium (113).",
+     "year": 2024,
+     "paper": "Marketing Organizer (KCMMF) Main Exam – Q.P. 152/2024 (test 05-11-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "che-changes-reactions-mixtures",
+   "title": "Chemical and Physical Changes, Reactions, Ions, Mixtures and Compounds",
+   "summary": "How to tell physical from chemical changes, the main types of chemical reactions (combination, decomposition, displacement, double displacement, redox), heat in reactions, catalysts, rusting, ions and chemical bonds, and the difference between elements, compounds and mixtures with methods of separating mixtures. PSC asks 'which is a chemical change', 'separation method for…' and catalyst/rusting facts.",
+   "syllabusPoints": [
+    "Chemical change and physical change",
+    "Chemical reactions",
+    "Ions",
+    "Mixtures",
+    "Compounds"
+   ],
+   "sections": [
+    {
+     "heading": "Physical and chemical changes",
+     "body": "| | **Physical change (ഭൗതികമാറ്റം)** | **Chemical change (രാസമാറ്റം)** |\n|---|---|---|\n| New substance? | **No** – only shape, size or state changes | **Yes** – a new substance with new properties forms |\n| Reversible? | Usually easily reversible | Usually irreversible |\n| Energy | Small energy change | Heat, light or sound often given out or taken in |\n| Examples | Melting of ice, boiling and freezing of water, dissolving salt or sugar in water, breaking glass, magnetising iron, glowing of a bulb filament, cutting paper, sublimation of camphor | **Rusting of iron**, burning of paper or wood, cooking food, **curdling of milk**, ripening of fruit, digestion, photosynthesis, respiration, souring of food, burning of a candle wick |\n\n**Signs of a chemical change**: change in colour, release of gas (bubbles), change in temperature, formation of a precipitate, change in smell.\n\nA **burning candle** shows both: the wax melting is a physical change, while the wax vapour burning is a chemical change. **Dissolving** sugar is physical, because evaporating the water gets the sugar back.\n\n**Rusting (തുരുമ്പിക്കൽ)**: iron reacts with **oxygen and water (moisture)** to form **hydrated iron(III) oxide, Fe₂O₃·xH₂O** – a reddish-brown flaky solid. Both air and water are needed; iron does not rust in dry air or in boiled, oil-covered water. Salt water speeds rusting, so ships and coastal structures rust fast.\n\n**Preventing rust**: painting, oiling or greasing; **galvanisation** (coating with **zinc**); electroplating (with chromium or tin); and **alloying** – stainless steel resists rusting.\n\nOther corrosion: copper slowly gets a **green** coating (basic copper carbonate); silver turns **black** (silver sulphide). **Rancidity** is the oxidation of fats and oils in food, causing bad smell; it is slowed by antioxidants, airtight containers and by filling chips packets with **nitrogen**."
+    },
+    {
+     "heading": "Types of chemical reactions",
+     "body": "A chemical reaction is written as a balanced **chemical equation**, with the same number of each kind of atom on both sides – this follows Lavoisier's **law of conservation of mass**.\n\n| Type | Pattern | Example |\n|---|---|---|\n| **Combination** | A + B → AB | 2Mg + O₂ → 2MgO (magnesium burns with dazzling white light); CaO + H₂O → Ca(OH)₂ (slaking of quicklime, gives out much heat) |\n| **Decomposition** | AB → A + B | **Thermal**: CaCO₃ → CaO + CO₂ (making quicklime). **Electrolytic**: 2H₂O → 2H₂ + O₂. **Photolytic** (by light): 2AgBr → 2Ag + Br₂ – used in black-and-white photography |\n| **Displacement** | A + BC → AC + B | Fe + CuSO₄ → FeSO₄ + Cu – an iron nail turns brownish and the **blue** copper sulphate solution turns **green**; a more reactive metal displaces a less reactive one |\n| **Double displacement** | AB + CD → AD + CB | AgNO₃ + NaCl → AgCl↓ + NaNO₃ (white precipitate); acid–base neutralisation |\n| **Redox** | Oxidation and reduction together | CuO + H₂ → Cu + H₂O |\n\n**Oxidation (ഓക്സീകരണം)**: gain of oxygen, loss of hydrogen, or **loss of electrons**. **Reduction (നിരോക്സീകരണം)**: loss of oxygen, gain of hydrogen, or **gain of electrons**. Memory hook: **'OIL RIG'** – Oxidation Is Loss, Reduction Is Gain (of electrons).\n\n**Heat in reactions**\n\n- **Exothermic** reactions release heat: burning fuels, respiration, neutralisation, slaking of lime, decomposition of vegetable matter into compost.\n- **Endothermic** reactions absorb heat: **photosynthesis**, thermal decomposition of limestone, dissolving ammonium chloride in water (the solution feels cold).\n\n**Combustion** is burning in oxygen, giving heat and light. It needs fuel, oxygen and ignition temperature (the 'fire triangle'). Carbon dioxide fire extinguishers cut off oxygen."
+    },
+    {
+     "heading": "Rate of reaction and catalysts",
+     "body": "The **rate of a reaction** is how fast reactants turn into products. It increases with:\n\n- **Higher temperature** – food spoils faster in summer; refrigeration slows decay.\n- **Higher concentration** of reactants.\n- **Larger surface area** – powdered substances react faster than lumps; fine coal dust can explode.\n- **Presence of a catalyst**.\n\nA **catalyst (ഉൽപ്രേരകം)** changes the rate of a reaction without itself being used up. Catalysts that slow a reaction are **negative catalysts** or inhibitors. **Enzymes** are biological catalysts – for example, salivary amylase digests starch and pepsin digests protein.\n\n| Industrial process | Product | Catalyst |\n|---|---|---|\n| **Haber process** | **Ammonia** (NH₃) from nitrogen and hydrogen | **Iron** |\n| **Contact process** | **Sulphuric acid** | **Vanadium pentoxide** (V₂O₅); earlier platinum |\n| **Ostwald process** | Nitric acid | Platinum |\n| **Hydrogenation of oils** | **Vanaspati** (solid fat) from vegetable oil | **Nickel** |\n\nAmmonia from the Haber process is used to make fertilisers such as urea. **FACT – Fertilisers and Chemicals Travancore**, at Udyogamandal near Aluva (Eloor), Kerala, founded in 1943, is one of India's oldest large fertiliser companies.\n\n**Fermentation** is the breakdown of sugars by microbes such as **yeast**, producing alcohol and carbon dioxide; it makes dough rise and is used in making idli and appam batter, vinegar and curd (by lactic acid bacteria). Louis Pasteur showed that fermentation is caused by living microbes.\n\nA **chemical equilibrium** is reached in a reversible reaction when the forward and backward rates become equal."
+    },
+    {
+     "heading": "Ions and chemical bonds",
+     "body": "An **ion (അയോൺ)** is an atom or group of atoms that has gained or lost electrons and so carries a charge.\n\n- **Cation (കാറ്റയോൺ)** – positive ion, formed by **losing** electrons; usually metals: Na⁺, K⁺, Ca²⁺, Mg²⁺, Al³⁺, and the ammonium ion NH₄⁺.\n- **Anion (ആനയോൺ)** – negative ion, formed by **gaining** electrons; usually non-metals: Cl⁻, O²⁻, S²⁻, and polyatomic ions OH⁻ (hydroxide), NO₃⁻ (nitrate), SO₄²⁻ (sulphate), CO₃²⁻ (carbonate), HCO₃⁻ (hydrogen carbonate), PO₄³⁻ (phosphate).\n\nAtoms combine to reach a stable outer shell of **8 electrons (octet rule)**, or 2 for hydrogen and helium (duplet), like the noble gases.\n\n| Bond | How | Examples | Properties |\n|---|---|---|---|\n| **Ionic (electrovalent) bond** | **Transfer** of electrons from metal to non-metal | NaCl, MgO, CaCl₂ | Hard crystals, high melting points, dissolve in water, **conduct electricity when molten or dissolved** |\n| **Covalent bond** | **Sharing** of electron pairs between non-metals | H₂, Cl₂, O₂ (double bond), N₂ (triple bond), H₂O, CH₄, CO₂ | Usually low melting points, do not conduct electricity |\n| Coordinate bond | Both shared electrons come from one atom | NH₄⁺ | |\n\nIn common salt, sodium gives its one outer electron to chlorine, forming Na⁺ and Cl⁻, held together by electrostatic attraction.\n\n**Electrolysis** is the decomposition of a compound by passing electric current through its molten form or solution. Cations move to the **cathode** (negative electrode) and anions to the **anode** (positive electrode). Michael Faraday gave the laws of electrolysis. Uses: **electroplating**, extracting reactive metals such as sodium and aluminium, refining copper, and making sodium hydroxide from brine."
+    },
+    {
+     "heading": "Elements, compounds and mixtures; separation methods",
+     "body": "| | **Compound (സംയുക്തം)** | **Mixture (മിശ്രിതം)** |\n|---|---|---|\n| Composition | **Fixed ratio** by mass | Variable proportion |\n| Properties | Completely different from its elements | Components keep their own properties |\n| Separation | Only by chemical methods | By physical methods |\n| Energy | Heat or light usually involved in formation | Usually none |\n| Example | Water – hydrogen and oxygen in a fixed mass ratio of 1 : 8 (volume 2 : 1); salt NaCl | Air, sea water, soil, salt solution |\n\n**Mixtures** are **homogeneous** (uniform throughout – salt solution, sugar solution, air, vinegar, **alloys** like brass) or **heterogeneous** (not uniform – sand and water, oil and water, soil). A **solution** is a homogeneous mixture of solute in solvent; water is called the **universal solvent**. **Colloids** (milk, fog, smoke, blood, ink) scatter a beam of light – the **Tyndall effect**.\n\n**Separation methods**\n\n| Method | Used to separate | Example |\n|---|---|---|\n| Filtration | Insoluble solid from liquid | Sand from water; tea leaves |\n| Evaporation | Dissolved solid from liquid | **Salt from sea water** in salt pans |\n| Crystallisation | Pure solid crystals from solution | Pure salt, alum, copper sulphate |\n| **Distillation** | Liquid from dissolved solid, or liquids with different boiling points | Pure (distilled) water |\n| **Fractional distillation** | Liquids with close boiling points | **Petroleum refining**; separating gases of liquefied air |\n| **Sublimation** | A subliming solid from others | Camphor, naphthalene, iodine or ammonium chloride from salt |\n| **Chromatography** | Coloured components | Dyes in ink, pigments in leaves (invented by Mikhail Tsvet) |\n| **Centrifugation** | Fine particles by fast spinning | **Cream from milk**; blood tests; washing machine dryers |\n| Separating funnel | Immiscible liquids | Oil and water; kerosene and water |\n| Magnetic separation | Magnetic from non-magnetic | Iron filings from sand |\n| Sedimentation and decantation | Heavy solid settles; liquid poured off | Muddy water |\n\nAlum is used to settle mud in drinking water (**loading**), and chlorine or bleaching powder to kill germs."
+    }
+   ],
+   "keyPoints": [
+    "Rusting, burning, cooking, curdling of milk and ripening are chemical changes; melting and dissolving are physical.",
+    "Rust is hydrated iron(III) oxide (Fe₂O₃·xH₂O); rusting needs oxygen and water.",
+    "Galvanisation is coating iron with zinc.",
+    "Iron in copper sulphate solution: blue solution turns green (displacement).",
+    "Photosynthesis is endothermic; respiration and burning are exothermic.",
+    "Oxidation is loss of electrons; reduction is gain ('OIL RIG').",
+    "Haber process (ammonia) – iron catalyst; contact process (sulphuric acid) – V₂O₅; hydrogenation of oils – nickel.",
+    "Enzymes are biological catalysts.",
+    "Cation is a positive ion; anion is a negative ion.",
+    "Ionic bond – transfer of electrons (NaCl); covalent bond – sharing of electrons (H₂O, CH₄).",
+    "Compounds have a fixed composition; mixtures do not.",
+    "Cream is separated from milk by centrifugation; petroleum is refined by fractional distillation."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Physical change",
+     "url": "https://en.wikipedia.org/wiki/Physical_change"
+    },
+    {
+     "title": "Wikipedia – Acid–base reaction",
+     "url": "https://en.wikipedia.org/wiki/Acid%E2%80%93base_reaction"
+    },
+    {
+     "title": "Wikipedia – Glossary of chemistry terms",
+     "url": "https://en.wikipedia.org/wiki/Glossary_of_chemistry_terms"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ രാസമാറ്റം ഏത്?\n\n*Which of the following is a chemical change?*",
+     "options": [
+      "ഐസ് ഉരുകുന്നത് (Melting of ice)",
+      "ഉപ്പ് ജലത്തിൽ ലയിക്കുന്നത് (Dissolving salt in water)",
+      "ഗ്ലാസ് പൊട്ടുന്നത് (Breaking of glass)",
+      "ഇരുമ്പ് തുരുമ്പിക്കുന്നത് (Rusting of iron)"
+     ],
+     "answer": "D",
+     "explanation": "Rusting forms a new substance, hydrated iron oxide, and cannot be easily reversed, so it is a chemical change (രാസമാറ്റം). Melting, dissolving and breaking change only the form or state."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇരുമ്പ് തുരുമ്പിക്കാൻ ആവശ്യമായ ഘടകങ്ങൾ ഏവ?\n\n*What is needed for iron to rust?*",
+     "options": [
+      "ഓക്സിജനും ജലവും (Oxygen and water)",
+      "ഓക്സിജൻ മാത്രം (Oxygen only)",
+      "ജലം മാത്രം (Water only)",
+      "കാർബൺ ഡൈഓക്സൈഡും നൈട്രജനും (Carbon dioxide and nitrogen)"
+     ],
+     "answer": "A",
+     "explanation": "Rusting (തുരുമ്പിക്കൽ) needs both oxygen and moisture; iron in dry air or in oxygen-free water does not rust. Salt dissolved in water speeds it up."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇരുമ്പിൽ സിങ്ക് ആവരണം ചെയ്യുന്ന പ്രക്രിയ ഏത്?\n\n*What is the process of coating iron with zinc called?*",
+     "options": [
+      "വൾക്കനൈസേഷൻ (Vulcanisation)",
+      "ഗാൽവനൈസേഷൻ (Galvanisation)",
+      "അനീലിങ് (Annealing)",
+      "ഇലക്ട്രോളിസിസ് (Electrolysis)"
+     ],
+     "answer": "B",
+     "explanation": "Galvanisation coats iron or steel with zinc, which protects it from rust even if scratched, because zinc corrodes first. Vulcanisation hardens rubber with sulphur."
+    },
+    {
+     "type": "mcq",
+     "q": "കോപ്പർ സൾഫേറ്റ് ലായനിയിൽ ഇരുമ്പാണി ഇട്ടാൽ ലായനിയുടെ നിറം എന്താകും?\n\n*If an iron nail is placed in copper sulphate solution, what colour does the solution become?*",
+     "options": [
+      "നീല (Blue)",
+      "ചുവപ്പ് (Red)",
+      "പച്ച (Green)",
+      "നിറമില്ലാത്തത് (Colourless)"
+     ],
+     "answer": "C",
+     "explanation": "Iron is more reactive than copper and displaces it: Fe + CuSO₄ → FeSO₄ + Cu. The blue copper sulphate becomes light green iron sulphate, and brown copper coats the nail – a displacement reaction."
+    },
+    {
+     "type": "mcq",
+     "q": "താപം ആഗിരണം ചെയ്യുന്ന (endothermic) പ്രവർത്തനം ഏത്?\n\n*Which of these is an endothermic process?*",
+     "options": [
+      "ശ്വസനം (Respiration)",
+      "വിറക് കത്തുന്നത് (Burning of wood)",
+      "നീറ്റുകക്ക ജലവുമായി പ്രവർത്തിക്കുന്നത് (Slaking of quicklime)",
+      "പ്രകാശസംശ്ലേഷണം (Photosynthesis)"
+     ],
+     "answer": "D",
+     "explanation": "Photosynthesis absorbs light energy to make glucose, so it is endothermic. Respiration, burning and slaking of lime all release heat (exothermic)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹേബർ പ്രക്രിയയിലൂടെ അമോണിയ നിർമ്മിക്കുമ്പോൾ ഉപയോഗിക്കുന്ന ഉൽപ്രേരകം ഏത്?\n\n*Which catalyst is used to make ammonia by the Haber process?*",
+     "options": [
+      "ഇരുമ്പ് (Iron)",
+      "നിക്കൽ (Nickel)",
+      "പ്ലാറ്റിനം (Platinum)",
+      "വനേഡിയം പെന്റോക്സൈഡ് (Vanadium pentoxide)"
+     ],
+     "answer": "A",
+     "explanation": "The Haber process combines nitrogen and hydrogen over an iron catalyst (ഉൽപ്രേരകം) to make ammonia, used for fertilisers. Nickel is used to hydrogenate oils and V₂O₅ in the contact process."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭക്ഷ്യ എണ്ണയെ വനസ്പതിയാക്കുന്ന ഹൈഡ്രജനേഷനിൽ ഉപയോഗിക്കുന്ന ഉൽപ്രേരകം?\n\n*Which catalyst is used in the hydrogenation of edible oil into vanaspati?*",
+     "options": [
+      "ഇരുമ്പ് (Iron)",
+      "നിക്കൽ (Nickel)",
+      "ചെമ്പ് (Copper)",
+      "സിങ്ക് (Zinc)"
+     ],
+     "answer": "B",
+     "explanation": "Hydrogen is added to liquid vegetable oils in the presence of finely divided nickel, turning them into solid fat such as vanaspati."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇലക്ട്രോണുകൾ നഷ്ടപ്പെടുന്ന പ്രവർത്തനം അറിയപ്പെടുന്നത്?\n\n*Loss of electrons is known as…*",
+     "options": [
+      "നിരോക്സീകരണം (Reduction)",
+      "നിർവീരീകരണം (Neutralisation)",
+      "ഓക്സീകരണം (Oxidation)",
+      "വിഘടനം (Decomposition)"
+     ],
+     "answer": "C",
+     "explanation": "Oxidation (ഓക്സീകരണം) is loss of electrons and reduction is gain – memory hook 'OIL RIG'. The two always happen together in redox reactions."
+    },
+    {
+     "type": "mcq",
+     "q": "പോസിറ്റീവ് ചാർജുള്ള അയോൺ അറിയപ്പെടുന്നത്?\n\n*A positively charged ion is called a…*",
+     "options": [
+      "കാറ്റയോൺ (Cation)",
+      "ആനയോൺ (Anion)",
+      "ഐസോടോപ്പ് (Isotope)",
+      "ന്യൂട്രോൺ (Neutron)"
+     ],
+     "answer": "A",
+     "explanation": "A cation (കാറ്റയോൺ) forms when an atom loses electrons, like Na⁺ or Ca²⁺; in electrolysis it moves to the cathode. An anion carries negative charge, like Cl⁻."
+    },
+    {
+     "type": "mcq",
+     "q": "സോഡിയം ക്ലോറൈഡിലെ രാസബന്ധനം ഏത് തരം?\n\n*What type of chemical bond is present in sodium chloride?*",
+     "options": [
+      "സഹസംയോജക ബന്ധനം (Covalent bond)",
+      "ഹൈഡ്രജൻ ബന്ധനം (Hydrogen bond)",
+      "ലോഹബന്ധനം (Metallic bond)",
+      "അയോണിക ബന്ധനം (Ionic bond)"
+     ],
+     "answer": "D",
+     "explanation": "Sodium transfers its outer electron to chlorine, forming Na⁺ and Cl⁻ ions held by electrostatic attraction – an ionic bond. Such compounds conduct electricity when molten or dissolved."
+    },
+    {
+     "type": "mcq",
+     "q": "പാലിൽ നിന്ന് ക്രീം വേർതിരിക്കാൻ ഉപയോഗിക്കുന്ന രീതി ഏത്?\n\n*Which method is used to separate cream from milk?*",
+     "options": [
+      "സ്വേദനം (Distillation)",
+      "സെൻട്രിഫ്യൂഗേഷൻ (Centrifugation)",
+      "ഊർധ്വപാതനം (Sublimation)",
+      "ക്രൊമാറ്റോഗ്രഫി (Chromatography)"
+     ],
+     "answer": "B",
+     "explanation": "Spinning milk very fast throws the denser liquid outward and leaves the lighter cream near the centre – centrifugation. Dairies use cream separators on this principle."
+    },
+    {
+     "type": "mcq",
+     "q": "പെട്രോളിയം ശുദ്ധീകരണത്തിൽ ഘടകങ്ങളെ വേർതിരിക്കുന്ന രീതി ഏത്?\n\n*Which method separates the components of petroleum in refining?*",
+     "options": [
+      "അരിക്കൽ (Filtration)",
+      "ബാഷ്പീകരണം (Evaporation)",
+      "അംശിക സ്വേദനം (Fractional distillation)",
+      "കാന്തിക വേർതിരിക്കൽ (Magnetic separation)"
+     ],
+     "answer": "C",
+     "explanation": "Crude oil is heated and its fractions – gas, petrol, kerosene, diesel and others – condense at different heights of a tall column according to their boiling points. This is fractional distillation (അംശിക സ്വേദനം)."
+    }
+   ],
+   "pyqs": []
+  },
+  {
+   "id": "che-metals-alloys-acids",
+   "title": "Metals, Non-metals, Alloys, Acids, Bases and pH",
+   "summary": "Properties of metals and non-metals, the reactivity series, ores and extraction (with Kerala's mineral sands), alloys and their uses, acids and bases with their natural sources, indicators, the pH scale and common chemical compounds. PSC asks 'which acid is in…', 'components of brass/bronze', ores, pH values and chemical names of everyday compounds.",
+   "syllabusPoints": [
+    "Metals and non-metals",
+    "Alloys",
+    "Acids and bases",
+    "pH value"
+   ],
+   "sections": [
+    {
+     "heading": "Metals and non-metals",
+     "body": "| Property | **Metals (ലോഹങ്ങൾ)** | **Non-metals (അലോഹങ്ങൾ)** |\n|---|---|---|\n| Lustre | Shiny | Dull (exceptions: iodine, diamond) |\n| Malleability, ductility | Can be beaten into sheets and drawn into wires | Brittle when solid |\n| Conductivity | Good conductors of heat and electricity | Poor conductors (exception: **graphite**) |\n| Sound | Sonorous (ring when struck) | Not sonorous |\n| State | Solids (exception: **mercury** is liquid) | Solids, liquid (**bromine**) or gases |\n| Oxides | Basic | Usually acidic |\n\n**Metal facts**\n\n| Fact | Metal |\n|---|---|\n| Best conductor of electricity and heat | **Silver**, then copper |\n| Most malleable and ductile | **Gold** |\n| Used for electric wires | Copper, aluminium |\n| Filament of electric bulbs (highest melting point) | **Tungsten** |\n| Lightest metal; used in batteries | Lithium |\n| Soft – can be cut with a knife | Sodium, potassium |\n| Burns with dazzling white light | Magnesium |\n| Used in thermometers | Mercury |\n| Used for galvanising | Zinc |\n| Light, strong; aircraft and implants | Titanium, aluminium |\n| Most widely used metal | Iron |\n\n**Gold purity** is measured in **carats**: 24 carat is pure gold. **22 carat gold** has 22 parts gold and 2 parts other metals (copper or silver) – about **91.6%**, sold as '916' gold. Pure gold is too soft for jewellery.\n\n**Reactivity series** (most to least reactive): **K > Na > Ca > Mg > Al > Zn > Fe > Pb > (H) > Cu > Hg > Ag > Au > Pt**. Metals above hydrogen displace hydrogen from dilute acids. Gold and platinum are the least reactive **noble metals** and are found free (native) in nature. **Aqua regia** – concentrated nitric acid and hydrochloric acid in the ratio **1 : 3** – can dissolve gold and platinum.\n\n**Metalloids** (boron, silicon, germanium, arsenic) show properties of both; silicon and germanium are semiconductors."
+    },
+    {
+     "heading": "Ores, extraction and Kerala's minerals",
+     "body": "A **mineral** is a naturally occurring substance; an **ore (അയിര്)** is a mineral from which a metal can be extracted profitably.\n\n| Metal | Main ores |\n|---|---|\n| **Aluminium** | **Bauxite** |\n| **Iron** | **Haematite** (Fe₂O₃), magnetite (Fe₃O₄ – strongest natural magnet), siderite |\n| Copper | Copper pyrites (chalcopyrite), cuprite |\n| Zinc | Zinc blende, calamine |\n| Lead | Galena |\n| Mercury | Cinnabar |\n| Sodium | Rock salt |\n| Calcium | Limestone |\n| Magnesium | Magnesite, dolomite |\n| **Titanium** | **Ilmenite**, rutile |\n| **Thorium** | **Monazite** |\n\n**Metallurgy** – getting metals from ores: **concentration** (removing earthy impurities, the **gangue**), **roasting** (heating sulphide ores in air), **calcination** (heating carbonate ores without air), **reduction** to the metal, and **refining** (often by electrolysis).\n\n- **Iron** is extracted in a **blast furnace**, using **coke** as the reducing agent and **limestone** as flux. Pig iron is impure; **wrought iron** is the purest form of commercial iron; **steel** is iron with a small amount of carbon.\n- **Aluminium** is extracted by **electrolysis** of alumina (Hall–Héroult process).\n\n**Kerala's mineral sands**: the beaches of **Chavara and Neendakara** in Kollam are rich in **ilmenite, rutile, monazite, zircon and sillimanite**. **Kerala Minerals and Metals Ltd (KMML)**, Chavara, makes titanium dioxide pigment; **Indian Rare Earths Ltd (IREL)** has a unit there; and **Travancore Titanium Products** is in Thiruvananthapuram. Monazite is a source of thorium, a future nuclear fuel for India."
+    },
+    {
+     "heading": "Alloys",
+     "body": "An **alloy (ലോഹസങ്കരം)** is a homogeneous mixture of a metal with other metals or non-metals, made to improve properties – hardness, resistance to rusting, colour or a lower melting point. An alloy of **mercury** with another metal is called an **amalgam** (silver–tin amalgam was used for dental fillings).\n\n| Alloy | Components | Uses |\n|---|---|---|\n| **Brass (പിച്ചള)** | **Copper + zinc** | Utensils, musical instruments, fittings |\n| **Bronze (വെങ്കലം)** | **Copper + tin** | Statues, medals, bells, utensils |\n| Bell metal | Copper + tin (more tin) | Bells, traditional lamps and vessels |\n| **German silver** | Copper + zinc + nickel (no silver) | Ornaments, utensils |\n| **Stainless steel** | Iron + chromium + nickel + carbon | Utensils, surgical instruments – resists rust |\n| **Solder** | **Tin + lead** | Joining electric wires (low melting point) |\n| **Nichrome** | Nickel + chromium | Heating coils of irons, heaters, toasters (high resistance) |\n| **Duralumin** | Aluminium + copper + magnesium + manganese | Aircraft bodies (light and strong) |\n| Magnalium | Aluminium + magnesium | Light instruments, balance beams |\n| Gunmetal | Copper + tin + zinc | Gears, bearings |\n| Alnico | Aluminium + nickel + cobalt + iron | Permanent magnets |\n| Invar | Iron + nickel | Clock pendulums, measuring tapes (hardly expands with heat) |\n\n**Aranmula Kannadi**, the famous metal mirror of Aranmula in Pathanamthitta, is polished from a special **copper–tin alloy** rather than glass. It was one of the first Kerala products to get a **Geographical Indication (GI) tag**.\n\n**Bronze Age** civilisations, including the Harappan people, used bronze tools. Steel is the most widely used alloy in the world. 'Panchaloha' idols are made of an alloy of five metals."
+    },
+    {
+     "heading": "Acids, bases and indicators",
+     "body": "**Acids (ആസിഡുകൾ)** taste sour, turn **blue litmus red**, and release **H⁺ ions** in water (Arrhenius definition). They react with active metals to give **hydrogen gas** and with carbonates to give **carbon dioxide**.\n\n**Bases** taste bitter and feel soapy; they turn **red litmus blue**. Bases that dissolve in water are **alkalis (ക്ഷാരങ്ങൾ)** and give **OH⁻ ions**.\n\n**Natural acids**\n\n| Source | Acid |\n|---|---|\n| Lemon, orange (citrus) | **Citric acid** |\n| Vinegar | **Acetic acid** |\n| Curd, sour milk; also builds up in tired muscles | **Lactic acid** |\n| Tamarind, grapes | **Tartaric acid** |\n| Ant sting, nettle | **Formic acid** |\n| Tomato, spinach | **Oxalic acid** |\n| Apple | **Malic acid** |\n| Amla, citrus | Ascorbic acid (vitamin C) |\n| Tea | Tannic acid |\n| Rancid butter | Butyric acid |\n| Stomach (gastric juice) | **Hydrochloric acid** |\n\n**Mineral acids**: **sulphuric acid (H₂SO₄)** – the **'king of chemicals'**, oil of vitriol, used in car batteries and fertilisers; **nitric acid (HNO₃)** – aqua fortis, used for fertilisers and explosives; **hydrochloric acid (HCl)** – muriatic acid.\n\n**Common bases**: sodium hydroxide (caustic soda – soap making), potassium hydroxide (caustic potash – soft soaps), calcium hydroxide (slaked lime – whitewash, lime water), **magnesium hydroxide (milk of magnesia – antacid)**, ammonium hydroxide (window cleaners).\n\n**Indicators (സൂചകങ്ങൾ)**\n\n| Indicator | In acid | In base |\n|---|---|---|\n| Litmus (from lichens) | Red | Blue |\n| **Phenolphthalein** | Colourless | **Pink** |\n| Methyl orange | Red | Yellow |\n| Turmeric | Yellow | Reddish-brown |\n\n**Neutralisation (നിർവീരീകരണം)**: acid + base → salt + water, e.g. HCl + NaOH → NaCl + H₂O; it gives out heat. Antacids neutralise excess stomach acid; baking soda soothes an ant sting (formic acid)."
+    },
+    {
+     "heading": "The pH scale and common compounds",
+     "body": "The **pH scale** was introduced by Danish chemist **S.P.L. Sørensen** in 1909; 'p' comes from the German *potenz* (power). pH = −log[H⁺]. The scale runs from **0 to 14**:\n\n- **pH 7** – neutral (pure water at 25 °C).\n- **Below 7** – acidic; the lower the value, the stronger the acid.\n- **Above 7** – basic (alkaline).\n\nEach unit of pH means a **tenfold** change in H⁺ concentration. For example, 0.01 M HCl has pH 2; and a 0.0001 M NaOH solution has [OH⁻] = 10⁻⁴, so pOH = 4 and **pH = 14 − 4 = 10**.\n\n| Substance | Approximate pH |\n|---|---|\n| Gastric juice | 1.5 – 2 |\n| Lemon juice | About 2 |\n| Vinegar | About 3 |\n| Milk | About 6.5 |\n| Pure water | 7 |\n| **Human blood** | **7.35 – 7.45** (slightly basic) |\n| Sea water | About 8 |\n| Baking soda solution | About 8.5 |\n| Milk of magnesia | About 10 |\n\n**Tooth decay** starts when the pH in the mouth falls below about **5.5**; toothpastes are basic. **Acid rain** has pH below 5.6. Much of Kerala's laterite soil is **acidic**, so farmers add **lime** (agricultural lime, dolomite) to correct it.\n\n**Common compounds**\n\n| Common name | Chemical name / formula | Use |\n|---|---|---|\n| Common salt | Sodium chloride, NaCl | Food, making NaOH |\n| **Baking soda** | Sodium hydrogen carbonate, NaHCO₃ | Baking, antacid, fire extinguishers |\n| **Washing soda** | Sodium carbonate, Na₂CO₃·10H₂O | Removing hardness of water, glass |\n| **Bleaching powder** | Calcium oxychloride, CaOCl₂ | Disinfecting drinking water, bleaching |\n| **Plaster of Paris** | CaSO₄·½H₂O | Plaster for fractures, statues |\n| Gypsum | CaSO₄·2H₂O | Cement |\n| **Blue vitriol** | Copper sulphate, CuSO₄·5H₂O | With lime makes **Bordeaux mixture**, a fungicide sprayed against **mahali (koleroga)** of arecanut |\n| Quicklime / slaked lime | CaO / Ca(OH)₂ | Cement, whitewash |\n| Dry ice | Solid CO₂ | Refrigeration |\n| Laughing gas | Nitrous oxide, N₂O | Anaesthetic |"
+    }
+   ],
+   "keyPoints": [
+    "Silver is the best conductor of electricity; gold is the most malleable and ductile metal.",
+    "Tungsten (highest melting point metal) is used for bulb filaments.",
+    "Aqua regia = concentrated HNO₃ : HCl in ratio 1 : 3; dissolves gold.",
+    "Bauxite – aluminium; haematite – iron; ilmenite – titanium; monazite – thorium.",
+    "Chavara (Kollam) mineral sands: ilmenite, rutile, monazite, zircon; KMML Chavara.",
+    "Brass = copper + zinc; bronze = copper + tin; solder = tin + lead; nichrome = nickel + chromium.",
+    "Amalgam is an alloy containing mercury; Aranmula Kannadi is a copper–tin alloy mirror with a GI tag.",
+    "Citric acid – lemon; acetic – vinegar; lactic – curd; tartaric – tamarind; formic – ant sting; oxalic – tomato.",
+    "Sulphuric acid is the 'king of chemicals'; stomach contains hydrochloric acid.",
+    "Acids turn blue litmus red; phenolphthalein turns pink in bases.",
+    "pH 7 neutral; blood pH about 7.4; 0.0001 M NaOH has pH 10.",
+    "Baking soda NaHCO₃; washing soda Na₂CO₃·10H₂O; bleaching powder CaOCl₂; plaster of Paris CaSO₄·½H₂O."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Alloy",
+     "url": "https://en.wikipedia.org/wiki/Alloy"
+    },
+    {
+     "title": "Wikipedia – List of copper alloys",
+     "url": "https://en.wikipedia.org/wiki/List_of_copper_alloys"
+    },
+    {
+     "title": "Wikipedia – Base (chemistry)",
+     "url": "https://en.wikipedia.org/wiki/Base_(chemistry)"
+    },
+    {
+     "title": "Wikipedia – Acid–base reaction",
+     "url": "https://en.wikipedia.org/wiki/Arrhenius_acid"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "വൈദ്യുതിയുടെ ഏറ്റവും നല്ല ചാലകമായ ലോഹം ഏത്?\n\n*Which metal is the best conductor of electricity?*",
+     "options": [
+      "ചെമ്പ് (Copper)",
+      "സ്വർണം (Gold)",
+      "വെള്ളി (Silver)",
+      "അലൂമിനിയം (Aluminium)"
+     ],
+     "answer": "C",
+     "explanation": "Silver is the best conductor of electricity and heat, but it is costly, so copper, the second best, is used for wiring. Aluminium is used in overhead power lines because it is light."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇലക്ട്രിക് ബൾബിന്റെ ഫിലമെന്റ് നിർമ്മിക്കാൻ ഉപയോഗിക്കുന്ന ലോഹം ഏത്?\n\n*Which metal is used to make the filament of an electric bulb?*",
+     "options": [
+      "ടങ്സ്റ്റൺ (Tungsten)",
+      "നിക്രോം (Nichrome)",
+      "ചെമ്പ് (Copper)",
+      "ഇരുമ്പ് (Iron)"
+     ],
+     "answer": "A",
+     "explanation": "Tungsten has the highest melting point of all metals (about 3422 °C), so it glows white-hot without melting. Nichrome is an alloy used in heating coils."
+    },
+    {
+     "type": "mcq",
+     "q": "പിച്ചളയിലെ (brass) ഘടകലോഹങ്ങൾ ഏവ?\n\n*What metals make up brass?*",
+     "options": [
+      "ചെമ്പും ടിന്നും (Copper and tin)",
+      "ഇരുമ്പും നിക്കലും (Iron and nickel)",
+      "ടിന്നും ലെഡും (Tin and lead)",
+      "ചെമ്പും സിങ്കും (Copper and zinc)"
+     ],
+     "answer": "D",
+     "explanation": "Brass (പിച്ചള) is copper with zinc. Copper with tin gives bronze (വെങ്കലം), and tin with lead gives solder. Memory hook: braSS – zinc; bronze – tin (both 'n')."
+    },
+    {
+     "type": "mcq",
+     "q": "മെർക്കുറി അടങ്ങിയ ലോഹസങ്കരം അറിയപ്പെടുന്നത്?\n\n*An alloy containing mercury is called…*",
+     "options": [
+      "സോൾഡർ (Solder)",
+      "അമാൽഗം (Amalgam)",
+      "ഡ്യൂറാലുമിൻ (Duralumin)",
+      "ജർമൻ സിൽവർ (German silver)"
+     ],
+     "answer": "B",
+     "explanation": "Any alloy of mercury with another metal is an amalgam; silver–tin amalgam was long used for dental fillings. Gold dissolves in mercury to form an amalgam too."
+    },
+    {
+     "type": "mcq",
+     "q": "അലൂമിനിയത്തിന്റെ പ്രധാന അയിര് ഏത്?\n\n*What is the main ore of aluminium?*",
+     "options": [
+      "ബോക്സൈറ്റ് (Bauxite)",
+      "ഹേമറ്റൈറ്റ് (Haematite)",
+      "ഗലീന (Galena)",
+      "സിന്നബാർ (Cinnabar)"
+     ],
+     "answer": "A",
+     "explanation": "Bauxite is the chief ore of aluminium, which is extracted from it by electrolysis. Haematite is an iron ore, galena a lead ore and cinnabar a mercury ore."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ചവറ തീരത്തെ കരിമണലിൽ ധാരാളമായി കാണുന്ന ടൈറ്റാനിയം അയിര് ഏത്?\n\n*Which titanium ore is abundant in the black sands of the Chavara coast in Kerala?*",
+     "options": [
+      "മോണസൈറ്റ് (Monazite)",
+      "ബോക്സൈറ്റ് (Bauxite)",
+      "ഇൽമനൈറ്റ് (Ilmenite)",
+      "മാഗ്നറ്റൈറ്റ് (Magnetite)"
+     ],
+     "answer": "C",
+     "explanation": "Chavara's black sands contain ilmenite and rutile (titanium ores), monazite (thorium ore), zircon and sillimanite. KMML at Chavara uses ilmenite to make titanium dioxide."
+    },
+    {
+     "type": "mcq",
+     "q": "ഉറുമ്പ് കടിക്കുമ്പോൾ ശരീരത്തിൽ കടക്കുന്ന ആസിഡ് ഏത്?\n\n*Which acid enters the body when an ant stings?*",
+     "options": [
+      "അസറ്റിക് ആസിഡ് (Acetic acid)",
+      "ഫോർമിക് ആസിഡ് (Formic acid)",
+      "സിട്രിക് ആസിഡ് (Citric acid)",
+      "ലാക്ടിക് ആസിഡ് (Lactic acid)"
+     ],
+     "answer": "B",
+     "explanation": "Ant and nettle stings inject formic acid (the name comes from Latin *formica*, ant). Rubbing a mild base such as baking soda neutralises it."
+    },
+    {
+     "type": "mcq",
+     "q": "പുളിയിൽ (tamarind) അടങ്ങിയിരിക്കുന്ന ആസിഡ് ഏത്?\n\n*Which acid is found in tamarind?*",
+     "options": [
+      "ഓക്സാലിക് ആസിഡ് (Oxalic acid)",
+      "മാലിക് ആസിഡ് (Malic acid)",
+      "സിട്രിക് ആസിഡ് (Citric acid)",
+      "ടാർടാറിക് ആസിഡ് (Tartaric acid)"
+     ],
+     "answer": "D",
+     "explanation": "Tamarind and grapes contain tartaric acid. Tomato has oxalic acid, apple has malic acid and lemon has citric acid."
+    },
+    {
+     "type": "mcq",
+     "q": "'രാസവസ്തുക്കളുടെ രാജാവ്' എന്നറിയപ്പെടുന്നത്?\n\n*Which is known as the 'king of chemicals'?*",
+     "options": [
+      "സൾഫ്യൂറിക് ആസിഡ് (Sulphuric acid)",
+      "നൈട്രിക് ആസിഡ് (Nitric acid)",
+      "ഹൈഡ്രോക്ലോറിക് ആസിഡ് (Hydrochloric acid)",
+      "സോഡിയം ഹൈഡ്രോക്സൈഡ് (Sodium hydroxide)"
+     ],
+     "answer": "A",
+     "explanation": "Sulphuric acid is used in so many industries – fertilisers, batteries, detergents, dyes – that it is called the king of chemicals. It is made by the contact process."
+    },
+    {
+     "type": "mcq",
+     "q": "ഫിനോൾഫ്തലീൻ ആൽക്കലിയിൽ കാണിക്കുന്ന നിറം ഏത്?\n\n*What colour does phenolphthalein show in an alkali?*",
+     "options": [
+      "നിറമില്ല (Colourless)",
+      "പിങ്ക് (Pink)",
+      "മഞ്ഞ (Yellow)",
+      "നീല (Blue)"
+     ],
+     "answer": "B",
+     "explanation": "Phenolphthalein is colourless in acids and neutral solutions but turns pink in bases (ആൽക്കലി). Litmus turns blue and methyl orange yellow in bases."
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യരക്തത്തിന്റെ സാധാരണ pH മൂല്യം ഏകദേശം എത്ര?\n\n*What is the normal pH of human blood?*",
+     "options": [
+      "6.4",
+      "7.0",
+      "7.4",
+      "8.4"
+     ],
+     "answer": "C",
+     "explanation": "Blood is slightly basic, with pH 7.35–7.45. Even small changes outside this range are dangerous, so buffers in the blood keep the pH steady."
+    },
+    {
+     "type": "mcq",
+     "q": "ബേക്കിങ് സോഡയുടെ രാസനാമം എന്ത്?\n\n*What is the chemical name of baking soda?*",
+     "options": [
+      "സോഡിയം കാർബണേറ്റ് (Sodium carbonate)",
+      "കാൽസ്യം കാർബണേറ്റ് (Calcium carbonate)",
+      "സോഡിയം ക്ലോറൈഡ് (Sodium chloride)",
+      "സോഡിയം ഹൈഡ്രജൻ കാർബണേറ്റ് (Sodium hydrogen carbonate)"
+     ],
+     "answer": "D",
+     "explanation": "Baking soda is sodium hydrogen carbonate (sodium bicarbonate), NaHCO₃; on heating it gives CO₂, which makes cakes rise. Sodium carbonate (Na₂CO₃·10H₂O) is washing soda."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "0.0001 M NaOH ലായനിയുടെ pH എത്ര?\n\n*What is the pH of a 0.0001 M NaOH solution?*",
+     "options": [
+      "4",
+      "9",
+      "10",
+      "12"
+     ],
+     "answer": "C",
+     "explanation": "NaOH is a strong base, so [OH⁻] = 10⁻⁴ M and pOH = 4. Since pH + pOH = 14, pH = 10 – a basic solution, as expected for an alkali.",
+     "year": 2026,
+     "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    }
+   ]
+  }
+ ]
+}

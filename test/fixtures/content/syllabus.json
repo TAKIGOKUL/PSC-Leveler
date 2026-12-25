@@ -1,0 +1,33 @@
+{
+ "exams": [
+  {
+   "id": "LDC",
+   "title": "Kerala PSC LDC (Lower Division Clerk)",
+   "source": "https://www.keralapsc.gov.in/",
+   "sections": [
+    {
+     "title": "Part I · History (5 marks)",
+     "subjectId": "his",
+     "points": [
+      "Arrival of the Europeans",
+      "Travancore"
+     ]
+    },
+    {
+     "title": "Part I · Geography (5 marks)",
+     "subjectId": "geo",
+     "points": [
+      "Rivers of Kerala"
+     ]
+    },
+    {
+     "title": "Part II · Current Affairs (20 marks)",
+     "subjectId": "cur",
+     "points": [
+      "Current affairs"
+     ]
+    }
+   ]
+  }
+ ]
+}

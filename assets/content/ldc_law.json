@@ -1,0 +1,1105 @@
+{
+ "id": "law",
+ "exam": "LDC",
+ "title": "Important Laws (പ്രധാന നിയമങ്ങൾ)",
+ "topics": [
+  {
+   "id": "law-rti",
+   "title": "Right to Information Act, 2005",
+   "summary": "The RTI Act lets any citizen ask a public authority for information and get it within fixed time limits. PSC asks about the year and sections, time limits, fees, the exemptions in Sections 8, 9 and 24, and how the Central and State Information Commissions are formed and what powers they have.",
+   "syllabusPoints": [
+    "Right to Information Act – Information Exempted",
+    "Constitution of Information Commissions – Powers and Functions"
+   ],
+   "sections": [
+    {
+     "heading": "Background and key definitions",
+     "body": "The **Right to Information Act, 2005 (വിവരാവകാശ നിയമം, 2005)** gives every citizen of India the right to ask for information held by a public authority. Parliament passed it in June 2005 (President's assent on **15 June 2005**) and it came fully into force on **12 October 2005**. It replaced the weak **Freedom of Information Act, 2002**, which is repealed by Section 31.\n\nThe Act grew out of the grassroots campaign of the **Mazdoor Kisan Shakti Sangathan (MKSS)** in Rajasthan, led by **Aruna Roy**. The Supreme Court had already held that the right to know is part of the freedom of speech and expression in **Article 19(1)(a)**. Tamil Nadu and Goa passed state RTI laws in 1997, before the central law.\n\n**Structure:** 6 chapters, 31 sections and 2 schedules.\n\n| Section | What it says |\n|---|---|\n| 2(f) | Meaning of *information* – records, documents, e-mails, opinions, advice, press releases, circulars, orders, logbooks, contracts, samples, models and electronic data |\n| 2(h) | Meaning of *public authority* – bodies set up by the Constitution or by law, and bodies or NGOs substantially financed by government |\n| 2(j) | *Right to information* – inspect works and records, take notes and certified copies, take certified samples of material |\n| 4 | Duty of every authority to publish information on its own (**suo motu disclosure**) |\n| 5 | Appointment of Public Information Officers |\n| 6 | How to make a request |\n| 7 | Time limits for disposal |\n\nOnly a **citizen** can use the Act. The applicant need not give any reason for asking (Section 6(2)), and only contact details are required."
+    },
+    {
+     "heading": "How to ask: officers, time limits, fees and appeals",
+     "body": "Every public authority appoints a **Public Information Officer (PIO) (പൊതു വിവരാവകാശ ഓഫീസർ)** – called CPIO in central offices and SPIO in state offices – and **Assistant PIOs** at sub-divisional level to receive applications. The request may be written in English, Hindi or the official language of the area (Malayalam in Kerala), on paper or electronically. If the applicant cannot write, the PIO must help reduce the request to writing.\n\n| Situation | Time limit |\n|---|---|\n| Normal request | **30 days** |\n| Life or liberty of a person involved | **48 hours** |\n| Application given through an Assistant PIO | 30 + **5 days** = 35 days |\n| Third-party information involved | **40 days** |\n| Notice to third party (Section 11) | within **5 days** of the request |\n| First appeal | within **30 days**, to an officer senior to the PIO in the same office |\n| Disposal of first appeal | 30 days (up to 45 days with reasons) |\n| Second appeal | within **90 days**, to the Central or State Information Commission |\n\nIf the PIO does not reply in time, it is treated as a **deemed refusal**. If the information is not supplied within the time limit, it must later be given free of charge.\n\n**Fees:** the application fee is **Rs 10** for central offices and in Kerala. Persons **below the poverty line (BPL)** pay no fee. Extra charges are collected for copies.\n\n**Section 10 (severability):** if only part of a record is exempt, the rest must be given after removing the exempt part."
+    },
+    {
+     "heading": "Information exempted: Sections 8, 9 and 24",
+     "body": "**Section 8(1)** lists ten kinds of information that need not be disclosed:\n\n| Clause | Exempted information |\n|---|---|\n| (a) | Would harm the sovereignty, integrity, security, strategic, scientific or economic interests of India, relations with foreign states, or incite an offence |\n| (b) | Expressly forbidden by a court or tribunal, or would be contempt of court |\n| (c) | Would breach the privilege of Parliament or a State Legislature |\n| (d) | Commercial confidence, trade secrets, intellectual property |\n| (e) | Held in a **fiduciary relationship** |\n| (f) | Received in confidence from a foreign government |\n| (g) | Would endanger anyone's life or safety, or reveal a confidential source |\n| (h) | Would impede investigation, arrest or prosecution |\n| (i) | **Cabinet papers**, including deliberations of the Council of Ministers (the decision and reasons are made public after the matter is over) |\n| (j) | **Personal information** with no link to public activity or public interest |\n\n**Proviso:** information that cannot be denied to Parliament or a State Legislature cannot be denied to any person.\n\n**Section 8(2):** even exempt information may be given if the **public interest** outweighs the harm.\n\n**Section 8(3):** information about an event that happened **20 years** before the request must be given, except under clauses **(a), (c) and (i)**.\n\n**Section 9:** a PIO may reject a request if giving it would **infringe the copyright** of a person other than the State.\n\n**Section 24 and the Second Schedule:** the Act does not apply to listed **intelligence and security organisations** (for example IB, R&AW, NSG, BSF, CRPF, NIA). States can notify their own such bodies. Even these must give information about **allegations of corruption and human rights violations**; human rights information is given only with the approval of the Information Commission, within 45 days.\n\nNote: the **Digital Personal Data Protection Act, 2023** amended Section 8(1)(j), widening the personal-information exemption."
+    },
+    {
+     "heading": "Constitution of the Information Commissions",
+     "body": "The Act creates two kinds of independent bodies: the **Central Information Commission (CIC) (കേന്ദ്ര വിവരാവകാശ കമ്മീഷൻ)** under Section 12 and a **State Information Commission (SIC) (സംസ്ഥാന വിവരാവകാശ കമ്മീഷൻ)** in each state under Section 15. They are **statutory** bodies, not constitutional ones.\n\n| Point | Central Information Commission | State Information Commission |\n|---|---|---|\n| Section | 12 | 15 |\n| Members | Chief Information Commissioner + up to **10** Information Commissioners | State Chief Information Commissioner + up to **10** State Information Commissioners |\n| Appointed by | **President** | **Governor** |\n| Selection committee | **Prime Minister** (chair), **Leader of Opposition in Lok Sabha**, a **Union Cabinet Minister** nominated by the PM | **Chief Minister** (chair), **Leader of Opposition in the Assembly**, a **Cabinet Minister** nominated by the CM |\n| Removal (Sec 14 / 17) | By the President after a **Supreme Court** inquiry finds proved misbehaviour or incapacity | By the Governor after a **Supreme Court** inquiry |\n| Oath | Before the President | Before the Governor |\n\nIf there is no recognised Leader of Opposition, the leader of the single largest opposition group sits on the committee.\n\n**Term:** originally 5 years or up to age 65. The **RTI (Amendment) Act, 2019** let the Central Government fix the term, salary and conditions; the 2019 rules set the term at **3 years**.\n\nMembers must be persons of eminence in public life with wide knowledge in law, science and technology, social service, management, journalism, mass media or administration. They cannot be MPs or MLAs or hold another office of profit.\n\n**Firsts:** the CIC began work on 12 October 2005; the first Chief Information Commissioner of India was **Wajahat Habibullah**. As of 2026 the Chief Information Commissioner is **Raj Kumar Goyal** (sworn in December 2025). The **Kerala State Information Commission** was set up on **19 December 2005**, with headquarters in Thiruvananthapuram."
+    },
+    {
+     "heading": "Powers and functions of the Commissions",
+     "body": "**Section 18 – complaints and inquiry.** A Commission must receive and inquire into a complaint from any person who:\n\n- could not submit a request because no PIO was appointed,\n- was refused information,\n- got no reply within the time limit,\n- was asked to pay an unreasonable fee,\n- was given incomplete, misleading or false information.\n\nWhile inquiring, the Commission has the **powers of a civil court** under the Code of Civil Procedure: summoning and enforcing attendance of persons, examining them on oath, ordering discovery and inspection of documents, receiving evidence on affidavit, requisitioning public records from any court or office, and issuing summons to witnesses. It may examine any record held by a public authority; no record can be withheld from it.\n\n**Section 19 – appeals.** The Commission hears **second appeals**. In an appeal, the burden of proving that a refusal was justified lies on the **PIO**. The Commission's decision is **binding**. It can order the authority to give the information, appoint a PIO, publish categories of information, train officials, and **compensate** the applicant for loss suffered.\n\n**Section 20 – penalty.** If a PIO refused a request without reasonable cause, did not reply in time, gave false information or destroyed it, the Commission imposes a penalty of **Rs 250 per day**, up to a maximum of **Rs 25,000**. The PIO must be heard first. For persistent default, it can recommend **disciplinary action**.\n\n**Section 25 – monitoring.** Each Commission prepares an **annual report** on the working of the Act. The CIC's report goes to the Central Government and is laid before each House of Parliament; the State Commission's report is laid before the State Legislature.\n\n**Section 23:** no civil court can entertain a suit against an order made under the Act. **Section 22:** the Act has overriding effect over the Official Secrets Act, 1923 and other laws where they conflict."
+    },
+    {
+     "heading": "Quick facts for revision",
+     "body": "| Fact | Answer |\n|---|---|\n| Act number | Act No. 22 of 2005 |\n| Assent | 15 June 2005 |\n| In force fully | 12 October 2005 |\n| Inspiration | MKSS movement, Rajasthan (Aruna Roy) |\n| Who can apply | Only citizens of India |\n| Normal time limit | 30 days |\n| Life and liberty | 48 hours |\n| Second appeal | 90 days, to the Information Commission |\n| Penalty on PIO | Rs 250 per day, maximum Rs 25,000 |\n| CIC appointed by | President, on a committee headed by the PM |\n| State CIC appointed by | Governor, on a committee headed by the CM |\n| Removal of members | After a Supreme Court inquiry |\n| Copyright ground | Section 9 |\n| Intelligence and security bodies | Section 24, Second Schedule |\n| 20-year rule | Section 8(3) |\n| Commission's civil court powers | Section 18 |\n| Repealed law | Freedom of Information Act, 2002 |\n\n**Memory hooks**\n\n- **30 – 48 – 5 – 40:** normal days, life-and-liberty hours, extra days through an APIO, days when a third party is involved.\n- **250 / 25,000:** the PIO penalty – the maximum is one hundred days of the daily fine.\n- **P-L-M for Centre, C-L-M for State:** Prime Minister or Chief Minister, Leader of Opposition, Minister.\n- **a-c-i survive 20 years:** only security, legislative privilege and Cabinet papers stay secret after 20 years.\n\nPSC often mixes up the RTI Act with constitutional bodies. Remember that the Information Commissions are created by an ordinary law of Parliament, so they are **statutory bodies**. The right itself flows from Article 19(1)(a)."
+    }
+   ],
+   "keyPoints": [
+    "RTI Act 2005 came fully into force on 12 October 2005; it replaced the Freedom of Information Act 2002.",
+    "Only citizens can seek information and they need not give reasons.",
+    "Time limit: 30 days normally, 48 hours if life or liberty is involved, 35 days through an APIO, 40 days with a third party.",
+    "Application fee is Rs 10; BPL applicants pay nothing.",
+    "Section 8 lists exemptions; Section 9 covers copyright; Section 24 excludes intelligence and security organisations.",
+    "Information over 20 years old must be given except under clauses (a), (c) and (i) of Section 8(1).",
+    "Chief Information Commissioner: appointed by the President on the advice of a PM-led committee (PM, LoP in Lok Sabha, a Cabinet Minister).",
+    "State Chief Information Commissioner: appointed by the Governor on the advice of a CM-led committee.",
+    "Each Commission has a Chief plus up to 10 Information Commissioners.",
+    "Commissions have civil court powers (Section 18) and can fine a PIO Rs 250 a day, up to Rs 25,000 (Section 20).",
+    "First Chief Information Commissioner of India: Wajahat Habibullah; Kerala State Information Commission formed on 19 December 2005.",
+    "The RTI Amendment Act 2019 let the Centre fix terms; the term is now 3 years."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Right to Information Act, 2005",
+     "url": "https://en.wikipedia.org/wiki/Right_to_Information_Act,_2005"
+    },
+    {
+     "title": "Wikipedia – Kerala State Information Commission",
+     "url": "https://en.wikipedia.org/wiki/Kerala_State_Information_Commission"
+    },
+    {
+     "title": "Central Information Commission – Shri Raj Kumar Goyal",
+     "url": "https://cic.gov.in/cicrg"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "വിവരാവകാശ നിയമം പൂർണ്ണമായി നിലവിൽ വന്നത് എന്ന്?\n\n*When did the Right to Information Act come fully into force?*",
+     "options": [
+      "2005 ജൂൺ 15 (15 June 2005)",
+      "2005 ഒക്ടോബർ 12 (12 October 2005)",
+      "2005 ഓഗസ്റ്റ് 15 (15 August 2005)",
+      "2006 ജനുവരി 26 (26 January 2006)"
+     ],
+     "answer": "B",
+     "explanation": "The RTI Act got the President's assent on 15 June 2005 but came fully into force on 12 October 2005. PSC often gives the assent date as a trap option. The Central Information Commission also started work on 12 October 2005."
+    },
+    {
+     "type": "mcq",
+     "q": "സാധാരണ ഗതിയിൽ വിവരാവകാശ അപേക്ഷയ്ക്ക് മറുപടി നൽകേണ്ട സമയപരിധി എത്ര?\n\n*What is the normal time limit to reply to an RTI application?*",
+     "options": [
+      "15 ദിവസം (15 days)",
+      "45 ദിവസം (45 days)",
+      "60 ദിവസം (60 days)",
+      "30 ദിവസം (30 days)"
+     ],
+     "answer": "D",
+     "explanation": "Under Section 7, the Public Information Officer (പൊതു വിവരാവകാശ ഓഫീസർ) must decide a request within 30 days. If the life or liberty of a person is involved, the limit is 48 hours."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വ്യക്തിയുടെ ജീവനെയോ സ്വാതന്ത്ര്യത്തെയോ സംബന്ധിക്കുന്ന വിവരം എത്ര സമയത്തിനുള്ളിൽ നൽകണം?\n\n*Information concerning the life or liberty of a person must be given within:*",
+     "options": [
+      "48 മണിക്കൂർ (48 hours)",
+      "24 മണിക്കൂർ (24 hours)",
+      "72 മണിക്കൂർ (72 hours)",
+      "7 ദിവസം (7 days)"
+     ],
+     "answer": "A",
+     "explanation": "The proviso to Section 7(1) requires information about life or liberty to be supplied within 48 hours. Hook: life cannot wait a month, so 30 days shrinks to 48 hours."
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരാവകാശ നിയമത്തിലെ ഏത് വകുപ്പാണ് വിവരം വെളിപ്പെടുത്തുന്നതിൽ നിന്നുള്ള ഒഴിവുകൾ പ്രതിപാദിക്കുന്നത്?\n\n*Which section of the RTI Act lists the exemptions from disclosure?*",
+     "options": [
+      "വകുപ്പ് 4 (Section 4)",
+      "വകുപ്പ് 6 (Section 6)",
+      "വകുപ്പ് 8 (Section 8)",
+      "വകുപ്പ് 19 (Section 19)"
+     ],
+     "answer": "C",
+     "explanation": "Section 8 lists the information that is exempt from disclosure, such as national security, Cabinet papers and personal information. Section 4 is about suo motu disclosure, Section 6 about making a request and Section 19 about appeals."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര മുഖ്യ വിവരാവകാശ കമ്മീഷണറെ നിയമിക്കുന്നത് ആര്?\n\n*Who appoints the Chief Information Commissioner of India?*",
+     "options": [
+      "രാഷ്ട്രപതി (President)",
+      "പ്രധാനമന്ത്രി (Prime Minister)",
+      "ചീഫ് ജസ്റ്റിസ് (Chief Justice of India)",
+      "ലോക്സഭാ സ്പീക്കർ (Speaker of Lok Sabha)"
+     ],
+     "answer": "A",
+     "explanation": "The President appoints the Chief Information Commissioner (മുഖ്യ വിവരാവകാശ കമ്മീഷണർ) on the recommendation of a committee of the Prime Minister, the Leader of Opposition in the Lok Sabha and a Union Cabinet Minister nominated by the PM. The Chief Justice is not part of this committee."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ മുഖ്യ വിവരാവകാശ കമ്മീഷണർ ആര്?\n\n*Who was the first Chief Information Commissioner of India?*",
+     "options": [
+      "എ.എൻ. തിവാരി (A.N. Tiwari)",
+      "സത്യാനന്ദ മിശ്ര (Satyananda Mishra)",
+      "അരുണ റോയ് (Aruna Roy)",
+      "വജാഹത്ത് ഹബീബുള്ള (Wajahat Habibullah)"
+     ],
+     "answer": "D",
+     "explanation": "Wajahat Habibullah became the first Chief Information Commissioner in October 2005. Aruna Roy led the MKSS campaign in Rajasthan that inspired the Act but never held this post."
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരാവകാശ നിയമപ്രകാരം പൊതു വിവരാവകാശ ഓഫീസർക്ക് ചുമത്താവുന്ന പരമാവധി പിഴ എത്ര?\n\n*What is the maximum penalty that can be imposed on a PIO under the RTI Act?*",
+     "options": [
+      "10,000 രൂപ (Rs 10,000)",
+      "25,000 രൂപ (Rs 25,000)",
+      "50,000 രൂപ (Rs 50,000)",
+      "1,00,000 രൂപ (Rs 1,00,000)"
+     ],
+     "answer": "B",
+     "explanation": "Section 20 lets the Information Commission fine a defaulting PIO Rs 250 for each day of delay, up to a total of Rs 25,000. The commission must hear the officer before imposing the penalty."
+    },
+    {
+     "type": "mcq",
+     "q": "രണ്ടാം അപ്പീൽ വിവരാവകാശ കമ്മീഷന് സമർപ്പിക്കേണ്ട സമയപരിധി എത്ര?\n\n*Within how many days must a second appeal be filed before the Information Commission?*",
+     "options": [
+      "30 ദിവസം (30 days)",
+      "45 ദിവസം (45 days)",
+      "90 ദിവസം (90 days)",
+      "60 ദിവസം (60 days)"
+     ],
+     "answer": "C",
+     "explanation": "The first appeal goes to a senior officer in the same office within 30 days. The second appeal (രണ്ടാം അപ്പീൽ) goes to the Central or State Information Commission within 90 days of the first appeal decision or the date it should have been decided."
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരാവകാശ നിയമത്തിന്റെ പരിധിയിൽ നിന്ന് രഹസ്യാന്വേഷണ, സുരക്ഷാ സംഘടനകളെ ഒഴിവാക്കിയിരിക്കുന്ന വകുപ്പ് ഏത്?\n\n*Which section excludes intelligence and security organisations from the RTI Act?*",
+     "options": [
+      "വകുപ്പ് 8 (Section 8)",
+      "വകുപ്പ് 11 (Section 11)",
+      "വകുപ്പ് 24 (Section 24)",
+      "വകുപ്പ് 22 (Section 22)"
+     ],
+     "answer": "C",
+     "explanation": "Section 24 read with the Second Schedule keeps listed intelligence and security bodies out of the Act. Even they must give information on allegations of corruption and human rights violations."
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരാവകാശ കമ്മീഷന് പരാതി അന്വേഷിക്കുമ്പോൾ സിവിൽ കോടതിയുടെ അധികാരങ്ങൾ നൽകുന്ന വകുപ്പ് ഏത്?\n\n*Which section gives the Information Commission the powers of a civil court while inquiring into a complaint?*",
+     "options": [
+      "വകുപ്പ് 18 (Section 18)",
+      "വകുപ്പ് 12 (Section 12)",
+      "വകുപ്പ് 15 (Section 15)",
+      "വകുപ്പ് 25 (Section 25)"
+     ],
+     "answer": "A",
+     "explanation": "Section 18 lets the Commission summon persons, examine them on oath, call for documents and receive evidence on affidavit, as a civil court can. Sections 12 and 15 only constitute the Central and State Commissions, and Section 25 deals with annual reports."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാന വിവരാവകാശ കമ്മീഷൻ രൂപീകരിച്ചത് എന്ന്?\n\n*When was the Kerala State Information Commission constituted?*",
+     "options": [
+      "2005 ഒക്ടോബർ 12 (12 October 2005)",
+      "2005 ഡിസംബർ 19 (19 December 2005)",
+      "2006 ജനുവരി 1 (1 January 2006)",
+      "2006 നവംബർ 1 (1 November 2006)"
+     ],
+     "answer": "B",
+     "explanation": "The Kerala State Information Commission (കേരള സംസ്ഥാന വിവരാവകാശ കമ്മീഷൻ) was set up on 19 December 2005 under Section 15 of the Act. Its headquarters is in Thiruvananthapuram."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "2000 - ലെ വിവരാവകാശ നിയമപ്രകാരം സംസ്ഥാന മുഖ്യ വിവരാവകാശ കമ്മീഷണറെ നിയമിക്കുന്നത് :\n\n*Under the Right to Information Act, the State Chief Information Commissioner is appointed by:*",
+     "options": [
+      "ഇന്ത്യയുടെ രാഷ്ട്രപതി (President of India)",
+      "മുഖ്യമന്ത്രിയുടെ ശുപാർശയിൽ സംസ്ഥാന ഗവർണർ (Governor on the CM's recommendation)",
+      "ഗവർണറുടെ ശുപാർശയിൽ സംസ്ഥാന മുഖ്യമന്ത്രി (Chief Minister on the Governor's recommendation)",
+      "മുഖ്യമന്ത്രി, നിയമസഭയിലെ പ്രതിപക്ഷ നേതാവ്, ക്യാബിനറ്റ് മന്ത്രി എന്നിവരടങ്ങുന്ന സമിതിയുടെ ശുപാർശയിൽ സംസ്ഥാന ഗവർണർ (Governor on the recommendation of a committee of the CM, the Leader of Opposition and a Cabinet Minister)"
+     ],
+     "answer": "D",
+     "explanation": "The question paper printed the year as 2000, but the RTI Act is of 2005. Under Section 15(3), the Governor appoints the State Chief Information Commissioner on the recommendation of a committee of the Chief Minister, the Leader of Opposition in the Assembly and a Cabinet Minister nominated by the CM. Option B is a trap because the CM alone cannot recommend.",
+     "year": 2024,
+     "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
+     "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പകർപ്പവകാശ ലംഘനം ഉൾപ്പെടുന്നുവെങ്കിൽ വിവരത്തിനുള്ള അപേക്ഷ നിരസിക്കാൻ അധികാരം ആർക്കാണ്?\n\n*Who has the authority to reject a request for information, if it involves copyright infringement ?*",
+     "options": [
+      "കേന്ദ്ര പൊതു വിവരാവകാശ ഓഫീസർക്ക് മാത്രം (Only the Central Public Information Officer)",
+      "സംസ്ഥാന പൊതു വിവരാവകാശ ഓഫീസർക്ക് മാത്രം (Only the State Public Information Officer)",
+      "ചീഫ് പബ്ലിക് ഇൻഫർമേഷൻ ഓഫീസർ (Chief Public Information Officer)",
+      "കേന്ദ്ര, സംസ്ഥാന പൊതു വിവരാവകാശ ഓഫീസർമാർക്ക് (Both the Central and State Public Information Officers)"
+     ],
+     "answer": "D",
+     "explanation": "Section 9 says a Central Public Information Officer or a State Public Information Officer may reject a request if giving access would infringe a copyright held by a person other than the State. So both kinds of PIO (പൊതു വിവരാവകാശ ഓഫീസർ) have this power. There is no post called Chief Public Information Officer in the Act.",
+     "year": 2024,
+     "paper": "Sub Inspector of Police / Armed Police SI Main Exam, Q.P. 127/2024, 26-09-2024, booklet A (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/127-24M%20%28A%29.pdf",
+     "answerKey": "https://www.keralapsc.gov.in/sites/default/files/2024-09/127-24m.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരാവകാശ നിയമം, 2005-ലെ വകുപ്പ് 11 പ്രകാരം ഉദ്ദേശിക്കുന്ന വെളിപ്പെടുത്തലിനെക്കുറിച്ച് കേന്ദ്ര / സംസ്ഥാന പൊതു വിവരാവകാശ ഓഫീസർ മൂന്നാം കക്ഷിയെ എപ്പോൾ അറിയിക്കണം?\n\n*As per Section 11 of the Right to Information Act, 2005 when must the Central or State Public Information Officer notify a third party about the intended disclosure of information ?*",
+     "options": [
+      "അപേക്ഷ ലഭിച്ച ഉടൻ (Immediately upon receiving the request)",
+      "അപേക്ഷ ലഭിച്ച് അഞ്ച് ദിവസത്തിനുള്ളിൽ (Within five days of receiving the request)",
+      "അപേക്ഷ ലഭിച്ച് ഏഴ് ദിവസത്തിനുള്ളിൽ (Within seven days of receiving the request)",
+      "അപേക്ഷ ലഭിച്ച് പത്ത് ദിവസത്തിനുള്ളിൽ (Within ten days of receiving the request)"
+     ],
+     "answer": "B",
+     "explanation": "Section 11 requires the PIO to give written notice to the third party (മൂന്നാം കക്ഷി) within five days of receiving the request. The third party then gets ten days to object, and the whole request must be decided within 40 days.",
+     "year": 2024,
+     "paper": "Sub Inspector of Police / Armed Police SI Main Exam, Q.P. 127/2024, 26-09-2024, booklet A (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/127-24M%20%28A%29.pdf",
+     "answerKey": "https://www.keralapsc.gov.in/sites/default/files/2024-09/127-24m.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇരുപത് വർഷം പഴക്കമുള്ള വിവരത്തിന്റെ വെളിപ്പെടുത്തൽ പരിമിതപ്പെടുത്താൻ കഴിയുന്നത് വകുപ്പ് 8-ന്റെ ഉപവകുപ്പ് (1)-ലെ ഏതെല്ലാം ക്ലോസുകൾക്കാണ്?\n\n*Which clauses of Sub-Section (1) of Section 8 can limit the disclosure of information that is twenty years old ?*",
+     "options": [
+      "ക്ലോസുകൾ (b), (d), (f) (Clauses (b), (d) and (f))",
+      "ക്ലോസുകൾ (a), (c), (i) (Clauses (a), (c) and (i))",
+      "ക്ലോസുകൾ (e), (g), (h) (Clauses (e), (g) and (h))",
+      "ക്ലോസുകൾ (a), (b), (j) (Clauses (a), (b) and (j))"
+     ],
+     "answer": "B",
+     "explanation": "Section 8(3) says information about an event that took place 20 years before the request must be given, subject only to clauses (a), (c) and (i) of Section 8(1). These are national security and sovereignty, breach of legislative privilege, and Cabinet papers. Hook: 'a-c-i survive 20 years'.",
+     "year": 2024,
+     "paper": "Sub Inspector of Police / Armed Police SI Main Exam, Q.P. 127/2024, 26-09-2024, booklet A (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/127-24M%20%28A%29.pdf",
+     "answerKey": "https://www.keralapsc.gov.in/sites/default/files/2024-09/127-24m.pdf"
+    }
+   ]
+  },
+  {
+   "id": "law-consumer",
+   "title": "Consumer Protection Act, 2019 and Consumer Rights",
+   "summary": "This topic covers who a consumer is, the six consumer rights, the three-tier consumer commissions and the new Central Consumer Protection Authority under the Consumer Protection Act, 2019. PSC asks about years, important days, pecuniary limits, appeal periods and who can file a complaint.",
+   "syllabusPoints": [
+    "Protection of Consumers – Rights of Consumers"
+   ],
+   "sections": [
+    {
+     "heading": "From the 1986 Act to the 2019 Act",
+     "body": "India's first full consumer law was the **Consumer Protection Act, 1986**, which got the President's assent on **24 December 1986**. That is why **24 December is National Consumer Day (ദേശീയ ഉപഭോക്തൃ ദിനം)** in India. **15 March is World Consumer Rights Day**, recalling US President **John F. Kennedy's** speech of 15 March 1962 that first listed consumer rights. **Ralph Nader** is called the father of the consumer movement.\n\nThe 1986 Act was replaced by the **Consumer Protection Act, 2019 (ഉപഭോക്തൃ സംരക്ഷണ നിയമം, 2019)**. It received assent on **9 August 2019** and most provisions came into force on **20 July 2020**. The Central Consumer Protection Authority was set up on **24 July 2020**.\n\n**What is new in the 2019 Act?**\n\n- A regulator, the **Central Consumer Protection Authority (CCPA)**.\n- **E-commerce**, teleshopping, direct selling and multi-level marketing are covered.\n- **Product liability**: a manufacturer, seller or service provider must compensate for harm caused by a defective product or deficient service.\n- **Mediation** as an alternative way to settle disputes.\n- Complaints can be filed **where the complainant lives or works**, not only where the seller is, and **online** through the **e-Daakhil** portal.\n- Heavy penalties for **misleading advertisements**, including on celebrity endorsers.\n- **Unfair contract terms** can be declared void by the State and National Commissions.\n\n**Who is a consumer?** A person who **buys goods or hires services for a price** (paid, promised or partly paid), including online. A person who buys goods **for resale or for a commercial purpose** is **not** a consumer, but a person who buys goods to earn a livelihood by self-employment is."
+    },
+    {
+     "heading": "The six consumer rights",
+     "body": "Section 2(9) of the 2019 Act lists the **consumer rights (ഉപഭോക്തൃ അവകാശങ്ങൾ)**. PSC asks them by name.\n\n| Right | Meaning | Example |\n|---|---|---|\n| **Right to safety** | Protection against goods and services that are hazardous to life and property | Buying an ISI-marked helmet or electric iron |\n| **Right to information** | To know the quality, quantity, potency, purity, standard and price | MRP, expiry date and ingredients on a pack |\n| **Right to choose** | Access to a variety of goods and services at competitive prices | Choosing between mobile networks |\n| **Right to be heard** | Consumer interests get due consideration in proper forums | Consumer councils, grievance cells |\n| **Right to seek redressal** | Relief against unfair trade practices, restrictive trade practices and exploitation | Filing a case in a consumer commission |\n| **Right to consumer awareness (education)** | To learn about rights and remedies | 'Jago Grahak Jago' campaign |\n\n**Unfair trade practice** includes false claims about quality, misleading advertisements, fake 'free gift' offers, hoarding and not issuing a proper bill or receipt. **Restrictive trade practice** means manipulating price or supply, or forcing a buyer to purchase something as a condition for buying something else.\n\n**Standard marks** help with the right to safety and information:\n\n| Mark | Used for |\n|---|---|\n| ISI | Industrial goods (BIS) |\n| AGMARK | Agricultural produce |\n| Hallmark | Gold jewellery (BIS) |\n| FSSAI logo | Packaged food |\n| BEE star label | Energy efficiency of appliances |\n\nThe **National Consumer Helpline** number is **1915**."
+    },
+    {
+     "heading": "Three-tier consumer commissions",
+     "body": "The Act sets up quasi-judicial **Consumer Disputes Redressal Commissions (ഉപഭോക്തൃ തർക്ക പരിഹാര കമ്മീഷൻ)** at three levels. Under the 1986 Act the district body was called a 'Forum'; since 2019 all three are 'Commissions'.\n\n| Level | Pecuniary jurisdiction (2021 Rules) | Appeal against its order |\n|---|---|---|\n| **District Commission** | Goods or services worth up to **Rs 50 lakh** | To the State Commission within **45 days** |\n| **State Commission** | Above Rs 50 lakh and up to **Rs 2 crore** | To the National Commission within **30 days** |\n| **National Commission (NCDRC)**, New Delhi | Above **Rs 2 crore** | To the **Supreme Court** within **30 days** |\n\nThe value counted is the **price actually paid** for the goods or services, not the compensation claimed. These limits were set by rules notified on **30 December 2021**. When the 2019 Act started, the limits were Rs 1 crore and Rs 10 crore.\n\n**Who can file a complaint?** Section 2(5) lists the **complainant**: a consumer; a **registered voluntary consumer association**; the **Central Government or a State Government**; the **CCPA**; one or more consumers with the same interest; the legal heir of a dead consumer; and a parent or guardian of a minor consumer.\n\n**Other key points:**\n\n- A complaint must be filed within **2 years** of the cause of action.\n- No fee is charged for claims up to **Rs 5 lakh**.\n- A complaint should be decided within **3 months**, or **5 months** if goods must be tested in a laboratory.\n- A consumer can appear in person; a lawyer is not compulsory.\n- Orders can direct replacement, refund, removal of defects, compensation, discontinuing unfair practices and withdrawal of hazardous goods."
+    },
+    {
+     "heading": "Central Consumer Protection Authority and other bodies",
+     "body": "The **Central Consumer Protection Authority (CCPA) (കേന്ദ്ര ഉപഭോക്തൃ സംരക്ഷണ അതോറിറ്റി)** is set up under **Section 10** of the 2019 Act. It started on **24 July 2020** and has its headquarters in **New Delhi**. It is headed by a **Chief Commissioner** and has an **Investigation Wing** headed by a Director-General.\n\n**Powers of the CCPA:**\n\n- Inquire into violations of consumer rights and **class actions** (complaints affecting consumers as a group).\n- Order **recall** of unsafe goods and refund of the price.\n- Order the discontinuation of unfair trade practices.\n- Act against **false or misleading advertisements**: penalty on a manufacturer or endorser up to **Rs 10 lakh**, and up to **Rs 50 lakh** for repeat offences. An endorser can be **banned from endorsing** for up to 1 year, and up to 3 years for a repeat.\n- Issue safety notices and guidelines, for example on dark patterns in online shopping.\n\nA manufacturer or service provider who makes a misleading advertisement can also be **punished by a court** with imprisonment up to 2 years and fine up to Rs 10 lakh; for every later offence, up to 5 years and Rs 50 lakh.\n\n**Consumer Protection Councils** are advisory bodies:\n\n| Council | Chaired by |\n|---|---|\n| Central Consumer Protection Council | Union Minister of Consumer Affairs |\n| State Consumer Protection Council | Minister in charge of consumer affairs in the state |\n| District Consumer Protection Council | **District Collector** |\n\n**Consumer Mediation Cells** are attached to each commission. A settlement reached in mediation is final, and **no appeal** lies against it.\n\n**Kerala corner:** the **Kerala State Consumer Disputes Redressal Commission** sits in **Thiruvananthapuram**, and every district has a District Commission. Consumer clubs in schools and colleges spread awareness."
+    },
+    {
+     "heading": "Quick facts for revision",
+     "body": "| Fact | Answer |\n|---|---|\n| First consumer law | Consumer Protection Act, 1986 |\n| National Consumer Day | 24 December |\n| World Consumer Rights Day | 15 March |\n| Current law | Consumer Protection Act, 2019 |\n| 2019 Act in force | 20 July 2020 |\n| CCPA set up | 24 July 2020, under Section 10 |\n| District Commission limit | Up to Rs 50 lakh |\n| State Commission limit | Rs 50 lakh to Rs 2 crore |\n| National Commission limit | Above Rs 2 crore |\n| Appeal from District | 45 days, to State Commission |\n| Appeal from State | 30 days, to National Commission |\n| Appeal from National | 30 days, to Supreme Court |\n| Limitation for complaint | 2 years |\n| Online filing portal | e-Daakhil |\n| National Consumer Helpline | 1915 |\n| District Consumer Protection Council head | District Collector |\n| Father of consumer movement | Ralph Nader |\n\n**Memory hooks**\n\n- **'50 lakh – 2 crore'** is the line between the three commissions; the appeal days run **45 – 30 – 30** as you climb up.\n- **S-I-C-H-R-A** for the six rights: Safety, Information, Choice, Heard, Redressal, Awareness.\n- **24 December** is near Christmas: the 1986 Act was India's Christmas gift to consumers.\n\nA common trap: a trader who buys goods to resell them is **not** a consumer. Another trap: complaints are not filed in civil courts but in consumer commissions, which are quasi-judicial bodies."
+    }
+   ],
+   "keyPoints": [
+    "The Consumer Protection Act 2019 replaced the 1986 Act and came into force on 20 July 2020.",
+    "National Consumer Day is 24 December; World Consumer Rights Day is 15 March.",
+    "Six consumer rights: safety, information, choice, to be heard, to seek redressal, consumer awareness.",
+    "District Commission: up to Rs 50 lakh; State: Rs 50 lakh to Rs 2 crore; National: above Rs 2 crore (2021 Rules).",
+    "Appeals: District to State in 45 days; State to National in 30 days; National to Supreme Court in 30 days.",
+    "A complaint must be filed within 2 years; it can be filed where the complainant lives, including online (e-Daakhil).",
+    "Central Consumer Protection Authority (CCPA) set up under Section 10 on 24 July 2020, headquartered in New Delhi.",
+    "CCPA can fine misleading ads up to Rs 10 lakh (Rs 50 lakh for repeats) and ban endorsers up to 1 year (3 years for repeats).",
+    "A person who buys goods for resale or commercial purpose is not a consumer.",
+    "Complainants include a consumer, a registered consumer association, the Central or State Government and the CCPA.",
+    "District Consumer Protection Council is chaired by the District Collector.",
+    "National Consumer Helpline: 1915."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Consumer Protection Act, 2019",
+     "url": "https://en.wikipedia.org/wiki/Consumer_Protection_Act,_2019"
+    },
+    {
+     "title": "PIB – New rules on pecuniary jurisdiction of consumer commissions (30 Dec 2021)",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1786342"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ഉപഭോക്തൃ ദിനമായി ആചരിക്കുന്നത് എന്ന്?\n\n*When is National Consumer Day observed in India?*",
+     "options": [
+      "മാർച്ച് 15 (15 March)",
+      "ഒക്ടോബർ 12 (12 October)",
+      "ജൂലൈ 20 (20 July)",
+      "ഡിസംബർ 24 (24 December)"
+     ],
+     "answer": "D",
+     "explanation": "National Consumer Day (ദേശീയ ഉപഭോക്തൃ ദിനം) is 24 December because the Consumer Protection Act, 1986 received the President's assent that day. 15 March is World Consumer Rights Day."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക ഉപഭോക്തൃ അവകാശ ദിനം എന്ന്?\n\n*When is World Consumer Rights Day?*",
+     "options": [
+      "ഡിസംബർ 24 (24 December)",
+      "ഏപ്രിൽ 7 (7 April)",
+      "ഡിസംബർ 10 (10 December)",
+      "മാർച്ച് 15 (15 March)"
+     ],
+     "answer": "D",
+     "explanation": "World Consumer Rights Day falls on 15 March, the date in 1962 when US President John F. Kennedy first spoke of consumer rights. 10 December is Human Rights Day and 7 April is World Health Day."
+    },
+    {
+     "type": "mcq",
+     "q": "ഉപഭോക്തൃ സംരക്ഷണ നിയമം 2019 നിലവിൽ വന്നത് എന്ന്?\n\n*When did the Consumer Protection Act, 2019 come into force?*",
+     "options": [
+      "2020 ജൂലൈ 20 (20 July 2020)",
+      "2019 ഓഗസ്റ്റ് 9 (9 August 2019)",
+      "2019 ഡിസംബർ 24 (24 December 2019)",
+      "2021 ജനുവരി 1 (1 January 2021)"
+     ],
+     "answer": "A",
+     "explanation": "The Act received assent on 9 August 2019, but most of it came into force on 20 July 2020. The Central Consumer Protection Authority followed on 24 July 2020."
+    },
+    {
+     "type": "mcq",
+     "q": "2021-ലെ ചട്ടങ്ങൾ പ്രകാരം ജില്ലാ ഉപഭോക്തൃ കമ്മീഷന്റെ സാമ്പത്തിക അധികാരപരിധി എത്ര വരെയാണ്?\n\n*Under the 2021 Rules, what is the pecuniary jurisdiction of a District Consumer Commission?*",
+     "options": [
+      "20 ലക്ഷം രൂപ വരെ (Up to Rs 20 lakh)",
+      "1 കോടി രൂപ വരെ (Up to Rs 1 crore)",
+      "50 ലക്ഷം രൂപ വരെ (Up to Rs 50 lakh)",
+      "2 കോടി രൂപ വരെ (Up to Rs 2 crore)"
+     ],
+     "answer": "C",
+     "explanation": "Since the rules of 30 December 2021, District Commissions hear cases where the goods or services cost up to Rs 50 lakh. State Commissions take Rs 50 lakh to Rs 2 crore, and the National Commission takes anything above Rs 2 crore. The original 2019 limits were Rs 1 crore and Rs 10 crore."
+    },
+    {
+     "type": "mcq",
+     "q": "ജില്ലാ കമ്മീഷന്റെ ഉത്തരവിനെതിരെ സംസ്ഥാന കമ്മീഷനിൽ അപ്പീൽ നൽകേണ്ട സമയപരിധി?\n\n*Within what time must an appeal against a District Commission order be filed before the State Commission?*",
+     "options": [
+      "30 ദിവസം (30 days)",
+      "45 ദിവസം (45 days)",
+      "60 ദിവസം (60 days)",
+      "90 ദിവസം (90 days)"
+     ],
+     "answer": "B",
+     "explanation": "An appeal from the District Commission lies to the State Commission within 45 days. Appeals from the State Commission to the National Commission, and from the National Commission to the Supreme Court, must be filed within 30 days."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ഉപഭോക്തൃ തർക്ക പരിഹാര കമ്മീഷന്റെ ഉത്തരവിനെതിരെ അപ്പീൽ നൽകേണ്ടത് എവിടെ?\n\n*Where does an appeal against an order of the National Consumer Disputes Redressal Commission lie?*",
+     "options": [
+      "സുപ്രീം കോടതി (Supreme Court)",
+      "ഹൈക്കോടതി (High Court)",
+      "കേന്ദ്ര ഉപഭോക്തൃ സംരക്ഷണ അതോറിറ്റി (CCPA)",
+      "രാഷ്ട്രപതി (President)"
+     ],
+     "answer": "A",
+     "explanation": "Orders of the National Commission (NCDRC) can be challenged only in the Supreme Court, within 30 days. The CCPA is a regulator and does not hear appeals from the commissions."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര ഉപഭോക്തൃ സംരക്ഷണ അതോറിറ്റി (CCPA) രൂപീകരിച്ചത് 2019-ലെ നിയമത്തിലെ ഏത് വകുപ്പ് പ്രകാരമാണ്?\n\n*Under which section of the 2019 Act was the Central Consumer Protection Authority set up?*",
+     "options": [
+      "വകുപ്പ് 2 (Section 2)",
+      "വകുപ്പ് 35 (Section 35)",
+      "വകുപ്പ് 10 (Section 10)",
+      "വകുപ്പ് 58 (Section 58)"
+     ],
+     "answer": "C",
+     "explanation": "Section 10 establishes the Central Consumer Protection Authority (കേന്ദ്ര ഉപഭോക്തൃ സംരക്ഷണ അതോറിറ്റി). It began on 24 July 2020, is based in New Delhi, and can order recalls and penalise misleading advertisements."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഉപഭോക്തൃ സംരക്ഷണ നിയമപ്രകാരം 'ഉപഭോക്താവ്' അല്ലാത്തത് ആര്?\n\n*Which of the following is NOT a 'consumer' under the Consumer Protection Act?*",
+     "options": [
+      "ഓൺലൈനായി മൊബൈൽ ഫോൺ വാങ്ങുന്ന വിദ്യാർത്ഥി (A student who buys a phone online)",
+      "ബസ് യാത്രയ്ക്ക് ടിക്കറ്റ് എടുത്ത യാത്രക്കാരൻ (A passenger who bought a bus ticket)",
+      "സ്വയംതൊഴിലിനായി തയ്യൽ മെഷീൻ വാങ്ങുന്ന സ്ത്രീ (A woman who buys a sewing machine for self-employment)",
+      "വീണ്ടും വിൽക്കാനായി സാധനങ്ങൾ വാങ്ങുന്ന വ്യാപാരി (A trader who buys goods for resale)"
+     ],
+     "answer": "D",
+     "explanation": "A person who buys goods for resale or for a commercial purpose is excluded from the definition of consumer (ഉപഭോക്താവ്). Buying for self-employment to earn a livelihood is allowed, and online buyers are expressly covered by the 2019 Act."
+    },
+    {
+     "type": "mcq",
+     "q": "ഉൽപ്പന്നത്തിലെ MRP, കാലാവധി തീയതി എന്നിവ അറിയാനുള്ള അവകാശം ഏത് ഉപഭോക്തൃ അവകാശത്തിൽ ഉൾപ്പെടുന്നു?\n\n*Knowing the MRP and expiry date of a product comes under which consumer right?*",
+     "options": [
+      "സുരക്ഷയ്ക്കുള്ള അവകാശം (Right to safety)",
+      "വിവരം അറിയാനുള്ള അവകാശം (Right to information)",
+      "തിരഞ്ഞെടുക്കാനുള്ള അവകാശം (Right to choose)",
+      "പരിഹാരം തേടാനുള്ള അവകാശം (Right to seek redressal)"
+     ],
+     "answer": "B",
+     "explanation": "The right to information covers knowing the quality, quantity, purity, standard and price of goods, so labels with MRP and expiry dates protect it. The right to safety is about protection from hazardous goods."
+    },
+    {
+     "type": "mcq",
+     "q": "ഉപഭോക്തൃ കമ്മീഷനിൽ പരാതി നൽകേണ്ട സമയപരിധി എത്ര?\n\n*Within what period must a complaint be filed before a consumer commission?*",
+     "options": [
+      "1 വർഷം (1 year)",
+      "3 വർഷം (3 years)",
+      "6 മാസം (6 months)",
+      "2 വർഷം (2 years)"
+     ],
+     "answer": "D",
+     "explanation": "A complaint must be filed within 2 years from the date the cause of action arose. A commission can admit a late complaint only if it records sufficient cause for the delay."
+    },
+    {
+     "type": "mcq",
+     "q": "ജില്ലാ ഉപഭോക്തൃ സംരക്ഷണ കൗൺസിലിന്റെ അധ്യക്ഷൻ ആര്?\n\n*Who chairs the District Consumer Protection Council?*",
+     "options": [
+      "ജില്ലാ ജഡ്ജി (District Judge)",
+      "ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റ് (District Panchayat President)",
+      "ജില്ലാ കളക്ടർ (District Collector)",
+      "ജില്ലാ സപ്ലൈ ഓഫീസർ (District Supply Officer)"
+     ],
+     "answer": "C",
+     "explanation": "The District Consumer Protection Council is an advisory body chaired by the District Collector. The Central Council is chaired by the Union Minister of Consumer Affairs, and the State Council by the state minister in charge."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഉപഭോക്തൃ സംരക്ഷണ നിയമം, 2019 പ്രകാരം ആർക്കു ‘പരാതിക്കാരൻ’ ആകാം?\n\n*Who can be a 'complainant' under the Consumer Protection Act, 2019?*",
+     "options": [
+      "ഒരു ഉപഭോക്താവോ അല്ലെങ്കിൽ ഏതെങ്കിലും രജിസ്റ്റർ ചെയ്ത സന്നദ്ധ ഉപഭോക്തൃ അസോസിയേഷനോ (A consumer or any registered voluntary consumer association)",
+      "കേന്ദ്ര ഗവൺമെന്റോ ഏതെങ്കിലും സംസ്ഥാന ഗവൺമെന്റോ (The Central Government or any State Government)",
+      "(A) മാത്രം ((A) only)",
+      "രണ്ടും (A) & (B) (Both (A) and (B))"
+     ],
+     "answer": "D",
+     "explanation": "Section 2(5) defines a complainant (പരാതിക്കാരൻ) to include a consumer, a registered voluntary consumer association, the Central Government or any State Government, the CCPA, a group of consumers with the same interest, and a legal heir or guardian. So both (A) and (B) are correct.",
+     "year": 2024,
+     "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
+     "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    }
+   ]
+  },
+  {
+   "id": "law-vulnerable",
+   "title": "Protection of Vulnerable Sections: SC/ST, Minorities, Human Rights and Senior Citizens",
+   "summary": "This topic covers the laws against untouchability and atrocities on Scheduled Castes and Scheduled Tribes, the national and Kerala commissions for SC/ST, minorities and human rights, and the law that protects parents and senior citizens. PSC asks about years, constitutional articles, who appoints and removes commission members, and Kerala firsts.",
+   "syllabusPoints": [
+    "Law for the Protection of Vulnerable Sections – Protection of Civil Rights – Atrocities against SC & ST",
+    "National Commission for SC / ST – Kerala State SC/ST Commission – National and State Minority Commission",
+    "National Human Rights Commission and State Human Rights Commission – Protection of Senior Citizens"
+   ],
+   "sections": [
+    {
+     "heading": "Protection of Civil Rights Act, 1955",
+     "body": "**Article 17** of the Constitution abolishes **untouchability (അയിത്തം)** and forbids its practice in any form. To enforce it, Parliament passed the **Untouchability (Offences) Act, 1955**, which came into force on **1 June 1955**. After a major amendment in 1976 it was renamed the **Protection of Civil Rights Act, 1955 (പൗരാവകാശ സംരക്ഷണ നിയമം)**; the new name took effect on **19 November 1976**.\n\n**Offences under the PCR Act** include preventing a person, on the ground of untouchability, from:\n\n- entering a temple or other place of worship, or bathing in a sacred tank or river,\n- using a shop, restaurant, hotel, public well, tank, tap or cremation ground,\n- using public transport, hospitals or educational institutions,\n- buying goods or getting services,\n- wearing ornaments or finery.\n\nInsulting a person of a Scheduled Caste on the ground of untouchability, or preaching untouchability, is also an offence.\n\n**Punishment:** for a first offence, imprisonment of **not less than 1 month and up to 6 months**, plus a fine; longer terms for repeat offences. Offences are **cognizable** and **non-compoundable**. A public servant who wilfully neglects to investigate such an offence is treated as having abetted it.\n\nThe PCR Act applies to **everyone**, not only SCs. Its weakness was the low punishment, which led to the stronger 1989 Act on atrocities."
+    },
+    {
+     "heading": "SC/ST (Prevention of Atrocities) Act, 1989",
+     "body": "The **Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989 (പട്ടികജാതി പട്ടികവർഗ അതിക്രമങ്ങൾ തടയൽ നിയമം)** was passed on **11 September 1989** and came into force on **30 January 1990**. It protects members of SCs and STs from crimes committed against them by persons who are **not** SC or ST.\n\n**Main features:**\n\n- **Section 3** lists the atrocities, for example forcing a victim to eat or drink obnoxious substances, dumping waste on their premises, wrongful occupation of their land, forced labour, insulting them in public by caste name, denying access to public places, and sexual exploitation of SC/ST women.\n- **Section 4:** a non-SC/ST **public servant who wilfully neglects** duties under the Act gets 6 months to 1 year of imprisonment.\n- **Section 14:** **Special Courts** in each district; the 2015 amendment added **Exclusive Special Courts** and **Special Public Prosecutors**.\n- **Section 18:** no **anticipatory bail** for accused persons.\n- Investigation by an officer **not below the rank of Deputy Superintendent of Police**.\n\n| Amendment | Change |\n|---|---|\n| 2015 (in force 26 January 2016) | New offences such as tonsuring, garlanding with footwear and social boycott; **Section 15A** on rights of victims and witnesses; charge-sheet within 60 days |\n| 2018 | **Section 18A** added after the Supreme Court's *Subhash Kashinath Mahajan* case (2018); no preliminary inquiry or prior approval needed before filing an FIR or arresting, and anticipatory bail stays barred |\n\nThe **SC/ST (PoA) Rules, 1995** give relief amounts and set up vigilance and monitoring committees at state and district level."
+    },
+    {
+     "heading": "Commissions for SCs and STs",
+     "body": "| Point | National Commission for Scheduled Castes | National Commission for Scheduled Tribes |\n|---|---|---|\n| Article | **338** | **338A** |\n| Created by | 89th Amendment, 2003 (bifurcation) | **89th Amendment, 2003** |\n| Started | 2004 | **19 February 2004** |\n| Nature | Constitutional body | Constitutional body |\n\n**History:** Article 338 first provided a **Special Officer** (Commissioner for SCs and STs). The **65th Amendment (1990)** replaced him with a multi-member **National Commission for SCs and STs**. The **89th Amendment (2003)** split it into two commissions. The **102nd Amendment (2018)** gave constitutional status to the **National Commission for Backward Classes (Article 338B)**.\n\n**Composition and powers:** each commission has a **Chairperson, a Vice-Chairperson and 3 members**, appointed by the **President** by warrant under his hand and seal. While investigating a complaint, it has the **powers of a civil court**. It submits annual reports to the **President**, who lays them before Parliament.\n\n**Functions:** investigate and monitor safeguards for SCs and STs, inquire into specific complaints of deprivation of rights, advise on planning for their development, and evaluate progress.\n\n**Kerala:** the **Kerala State Commission for Scheduled Castes and Scheduled Tribes (കേരള സംസ്ഥാന പട്ടികജാതി പട്ടികവർഗ കമ്മീഷൻ)** is a **statutory body** set up under the **Kerala State Commission for Scheduled Castes and Scheduled Tribes Act, 2007**. It inquires into complaints of atrocities and denial of rights, and has civil court powers during inquiries."
+    },
+    {
+     "heading": "Minority Commissions",
+     "body": "The **National Commission for Minorities (NCM) (ദേശീയ ന്യൂനപക്ഷ കമ്മീഷൻ)** was first set up in 1978 by an executive resolution. It became a **statutory body** under the **National Commission for Minorities Act, 1992**, and the first statutory commission was formed in **1993**. It is **not** a constitutional body. It works under the **Ministry of Minority Affairs**, created in **2006**.\n\n**Notified minority communities (central list):**\n\n| Community | Notified |\n|---|---|\n| Muslims, Christians, Sikhs, Buddhists, Parsis (Zoroastrians) | 1993 |\n| **Jains** | **2014** (sixth community) |\n\n**Composition:** a Chairperson, a Vice-Chairperson and 5 members nominated by the Central Government; at least five members including the Chairperson must be from the minority communities.\n\n**Functions:** evaluate the progress of minorities, monitor the working of constitutional and legal safeguards, look into specific complaints of deprivation of rights, and recommend measures. During inquiries it has civil court powers.\n\nThe constitutional safeguards it watches include **Articles 29 and 30** (cultural and educational rights of minorities) and **Article 350A** (instruction in the mother tongue at primary stage). **Article 350B** provides a separate **Special Officer for Linguistic Minorities**, appointed by the President.\n\n**Kerala:** the **Kerala State Commission for Minorities (കേരള സംസ്ഥാന ന്യൂനപക്ഷ കമ്മീഷൻ)** is a statutory body set up under the **Kerala State Commission for Minorities Act, 2014**. It protects the interests of minorities in the state and hears their complaints."
+    },
+    {
+     "heading": "Human Rights Commissions: NHRC and Kerala SHRC",
+     "body": "Both are **statutory bodies** under the **Protection of Human Rights Act, 1993 (മനുഷ്യാവകാശ സംരക്ഷണ നിയമം)**. Human rights means rights to life, liberty, equality and dignity guaranteed by the Constitution or international covenants. **Human Rights Day is 10 December.**\n\n| Point | National Human Rights Commission | State Human Rights Commission |\n|---|---|---|\n| Formed | **12 October 1993**, New Delhi | Kerala: **11 December 1998**, Thiruvananthapuram |\n| Chairperson | A former **Chief Justice of India or Supreme Court judge** | A former **Chief Justice or judge of a High Court** |\n| Appointed by | **President** | **Governor** |\n| Selection committee | **PM** (chair), Speaker of Lok Sabha, Union Home Minister, Leaders of Opposition in both Houses, Deputy Chairman of Rajya Sabha | **CM** (chair), Speaker, state Home Minister, Leader of Opposition in the Assembly |\n| Removed by | **President** | **President** (not the Governor) |\n| Term (since 2019) | **3 years** or age 70 | 3 years or age 70 |\n\nThe **2019 amendment** cut the term from 5 to 3 years and allowed a former Supreme Court judge, not only a former CJI, to head the NHRC. The NHRC's **ex-officio members** include the chairpersons of the National Commissions for SCs, STs, Women, Minorities, Backward Classes and Child Rights, and the Chief Commissioner for Persons with Disabilities.\n\n**Powers:** inquire into violations on a petition or **suo motu**, visit jails, intervene in court cases, and recommend compensation or prosecution. It has the powers of a civil court, but its recommendations are **not binding**. It **cannot** inquire into a matter more than **one year** after it happened. **Human Rights Courts** are designated Sessions Courts in each district.\n\n**People:** first NHRC chairperson **Justice Ranganath Misra**; NHRC chairperson as of 2026, **Justice V. Ramasubramanian**. First Kerala SHRC chairperson **Justice M.M. Pareed Pillay**; chairperson as of 2026, **Justice Alexander Thomas**."
+    },
+    {
+     "heading": "Protection of parents and senior citizens",
+     "body": "The **Maintenance and Welfare of Parents and Senior Citizens Act, 2007 (മാതാപിതാക്കളുടെയും മുതിർന്ന പൗരന്മാരുടെയും പരിപാലനവും ക്ഷേമവും നിയമം)** obliges children and relatives to look after the elderly.\n\n| Provision | Detail |\n|---|---|\n| Senior citizen | A **citizen of India aged 60 years or above** |\n| Who must maintain | Adult **children and grandchildren**; for a childless senior citizen, the **relative** who will inherit the property |\n| Maintenance Tribunal | Headed by an officer **not below Sub-Divisional Officer** (the **RDO** in Kerala) |\n| Maximum maintenance | **Rs 10,000 per month** |\n| Time to decide | **90 days** (extendable by 30 days) |\n| Appeal | To the **Appellate Tribunal** (District Collector level) within **60 days** |\n| Abandonment (Section 24) | Imprisonment up to **3 months**, or fine up to **Rs 5,000**, or both |\n| Property transfer (Section 23) | A gift made on condition of care can be **declared void** if the care is not given |\n| Old age homes | At least one in every district for **150** indigent senior citizens |\n\nA parent need not be a senior citizen to claim maintenance from children. Proceedings are informal and lawyers are not needed.\n\n**Kerala firsts and schemes:**\n\n- Kerala set up **India's first Senior Citizens Commission** under the **Kerala Senior Citizens Commission Act, 2025**, passed in March 2025. **K. Somaprasad** was appointed its first chairperson in September 2025.\n- **Vayomithram** gives health care and support to elderly people in urban areas through the Kerala Social Security Mission.\n- **Elderline 14567** is the national helpline for senior citizens.\n\n**International Day of Older Persons** is **1 October**; **World Elder Abuse Awareness Day** is **15 June**."
+    }
+   ],
+   "keyPoints": [
+    "Article 17 abolishes untouchability; the Untouchability (Offences) Act 1955 was renamed the Protection of Civil Rights Act in 1976.",
+    "SC/ST (Prevention of Atrocities) Act 1989 came into force on 30 January 1990; Section 18 bars anticipatory bail.",
+    "The 2018 amendment added Section 18A after the Subhash Kashinath Mahajan case.",
+    "NCSC is under Article 338 and NCST under Article 338A; the 89th Amendment (2003) split the joint commission.",
+    "Kerala State Commission for SC and ST was set up under a 2007 Act; Kerala State Commission for Minorities under a 2014 Act.",
+    "National Commission for Minorities is statutory (NCM Act 1992); Jains became the sixth notified minority in 2014.",
+    "NHRC was formed on 12 October 1993 under the Protection of Human Rights Act 1993; first chairperson Justice Ranganath Misra.",
+    "NHRC members are appointed by the President; SHRC members are appointed by the Governor but removed by the President.",
+    "Kerala State Human Rights Commission was formed on 11 December 1998; first chairperson Justice M.M. Pareed Pillay.",
+    "Under the Senior Citizens Act 2007, a senior citizen is an Indian citizen aged 60 or above; maximum maintenance is Rs 10,000 a month.",
+    "Abandoning a senior citizen: up to 3 months' jail or Rs 5,000 fine or both.",
+    "Kerala set up India's first Senior Citizens Commission (Act of 2025); first chairperson K. Somaprasad."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Kerala State Human Rights Commission",
+     "url": "https://en.wikipedia.org/wiki/Kerala_State_Human_Rights_Commission"
+    },
+    {
+     "title": "Wikipedia – National Human Rights Commission of India",
+     "url": "https://en.wikipedia.org/wiki/National_Human_Rights_Commission_of_India"
+    },
+    {
+     "title": "Wikipedia – Scheduled Caste and Scheduled Tribe (Prevention of Atrocities) Act, 1989",
+     "url": "https://en.wikipedia.org/wiki/Scheduled_Caste_and_Scheduled_Tribe_(Prevention_of_Atrocities)_Act,_1989"
+    },
+    {
+     "title": "Onmanorama – Kerala Senior Citizens Commission (Sept 2025)",
+     "url": "https://www.onmanorama.com/news/kerala/2025/09/03/kerala-senior-citizens-commission.html"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "അയിത്തം നിർമാർജനം ചെയ്യുന്ന ഭരണഘടനാ അനുച്ഛേദം ഏത്?\n\n*Which Article of the Constitution abolishes untouchability?*",
+     "options": [
+      "അനുച്ഛേദം 17 (Article 17)",
+      "അനുച്ഛേദം 14 (Article 14)",
+      "അനുച്ഛേദം 15 (Article 15)",
+      "അനുച്ഛേദം 23 (Article 23)"
+     ],
+     "answer": "A",
+     "explanation": "Article 17 abolishes untouchability (അയിത്തം) and makes its practice an offence. The Protection of Civil Rights Act, 1955 was made to enforce it. Article 23 forbids human trafficking and forced labour."
+    },
+    {
+     "type": "mcq",
+     "q": "അയിത്താചരണ (കുറ്റകൃത്യ) നിയമം, 1955 പൗരാവകാശ സംരക്ഷണ നിയമം എന്ന് പുനർനാമകരണം ചെയ്ത വർഷം?\n\n*In which year was the Untouchability (Offences) Act, 1955 renamed the Protection of Civil Rights Act?*",
+     "options": [
+      "1989",
+      "1976",
+      "1955",
+      "1990"
+     ],
+     "answer": "B",
+     "explanation": "A 1976 amendment strengthened the law and renamed it the Protection of Civil Rights Act (പൗരാവകാശ സംരക്ഷണ നിയമം), effective 19 November 1976. The year 1955 in its name is the year of the original Act."
+    },
+    {
+     "type": "mcq",
+     "q": "പട്ടികജാതി പട്ടികവർഗ (അതിക്രമങ്ങൾ തടയൽ) നിയമം നിലവിൽ വന്നത് എന്ന്?\n\n*When did the SC/ST (Prevention of Atrocities) Act come into force?*",
+     "options": [
+      "1989 സെപ്റ്റംബർ 11 (11 September 1989)",
+      "1990 ജനുവരി 30 (30 January 1990)",
+      "1955 ജൂൺ 1 (1 June 1955)",
+      "2016 ജനുവരി 26 (26 January 2016)"
+     ],
+     "answer": "B",
+     "explanation": "The Act was passed on 11 September 1989 and came into force on 30 January 1990, Martyrs' Day. 26 January 2016 is when the 2015 amendment took effect."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ പട്ടികവർഗ കമ്മീഷനെക്കുറിച്ച് പ്രതിപാദിക്കുന്ന ഭരണഘടനാ അനുച്ഛേദം ഏത്?\n\n*Which Article of the Constitution deals with the National Commission for Scheduled Tribes?*",
+     "options": [
+      "അനുച്ഛേദം 338 (Article 338)",
+      "അനുച്ഛേദം 338B (Article 338B)",
+      "അനുച്ഛേദം 338A (Article 338A)",
+      "അനുച്ഛേദം 340 (Article 340)"
+     ],
+     "answer": "C",
+     "explanation": "Article 338A, added by the 89th Amendment (2003), creates the National Commission for Scheduled Tribes (ദേശീയ പട്ടികവർഗ കമ്മീഷൻ). Article 338 is for Scheduled Castes and 338B for Backward Classes. Hook: the alphabet grows with time – 338, then A (2003), then B (2018)."
+    },
+    {
+     "type": "mcq",
+     "q": "ജൈന മതവിഭാഗത്തെ ന്യൂനപക്ഷ സമുദായമായി വിജ്ഞാപനം ചെയ്ത വർഷം?\n\n*In which year were Jains notified as a minority community at the national level?*",
+     "options": [
+      "2014",
+      "1993",
+      "2006",
+      "1992"
+     ],
+     "answer": "A",
+     "explanation": "Five communities – Muslims, Christians, Sikhs, Buddhists and Parsis – were notified in 1993. Jains were added as the sixth notified minority (ന്യൂനപക്ഷം) in 2014. 1992 is the year of the NCM Act and 2006 the year the Ministry of Minority Affairs was created."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ രൂപീകരിച്ചത് എന്ന്?\n\n*When was the National Human Rights Commission constituted?*",
+     "options": [
+      "1998 ഡിസംബർ 11 (11 December 1998)",
+      "1948 ഡിസംബർ 10 (10 December 1948)",
+      "1992 ജനുവരി 31 (31 January 1992)",
+      "1993 ഒക്ടോബർ 12 (12 October 1993)"
+     ],
+     "answer": "D",
+     "explanation": "The NHRC (ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ) was formed on 12 October 1993 under the Protection of Human Rights Act. 10 December 1948 is when the UN adopted the Universal Declaration of Human Rights; 11 December 1998 is the date of the Kerala SHRC; 31 January 1992 is the NCW."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ മനുഷ്യാവകാശ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷൻ ആര്?\n\n*Who was the first chairperson of the National Human Rights Commission?*",
+     "options": [
+      "ജസ്റ്റിസ് എം.എം. പരീത് പിള്ള (Justice M.M. Pareed Pillay)",
+      "ജസ്റ്റിസ് കെ.ജി. ബാലകൃഷ്ണൻ (Justice K.G. Balakrishnan)",
+      "ജസ്റ്റിസ് രംഗനാഥ് മിശ്ര (Justice Ranganath Misra)",
+      "ജസ്റ്റിസ് എച്ച്.എൽ. ദത്തു (Justice H.L. Dattu)"
+     ],
+     "answer": "C",
+     "explanation": "Justice Ranganath Misra, a former Chief Justice of India, was the first NHRC chairperson. Justice M.M. Pareed Pillay was the first chairperson of the Kerala State Human Rights Commission. Justice K.G. Balakrishnan, a Malayali, later headed the NHRC too."
+    },
+    {
+     "type": "mcq",
+     "q": "സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ അംഗങ്ങളെ നീക്കം ചെയ്യുന്നത് ആര്?\n\n*Who removes the members of a State Human Rights Commission?*",
+     "options": [
+      "ഗവർണർ (Governor)",
+      "മുഖ്യമന്ത്രി (Chief Minister)",
+      "ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ് (Chief Justice of the High Court)",
+      "രാഷ്ട്രപതി (President)"
+     ],
+     "answer": "D",
+     "explanation": "SHRC members are appointed by the Governor but can be removed only by the President. This mismatch is a favourite PSC trap. The same rule applies to State Public Service Commission members."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ നിലവിൽ വന്നത് എന്ന്?\n\n*When was the Kerala State Human Rights Commission established?*",
+     "options": [
+      "1998 ഡിസംബർ 11 (11 December 1998)",
+      "1993 ഒക്ടോബർ 12 (12 October 1993)",
+      "1996 മാർച്ച് 14 (14 March 1996)",
+      "2005 ഡിസംബർ 19 (19 December 2005)"
+     ],
+     "answer": "A",
+     "explanation": "The Kerala State Human Rights Commission (കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ) was set up on 11 December 1998 in Thiruvananthapuram. 14 March 1996 is the Kerala Women's Commission and 19 December 2005 the Kerala State Information Commission."
+    },
+    {
+     "type": "mcq",
+     "q": "2007-ലെ മുതിർന്ന പൗരന്മാരുടെ നിയമപ്രകാരം ട്രിബ്യൂണലിന് അനുവദിക്കാവുന്ന പരമാവധി പ്രതിമാസ ജീവനാംശം എത്ര?\n\n*Under the Senior Citizens Act 2007, what is the maximum monthly maintenance a tribunal can order?*",
+     "options": [
+      "5,000 രൂപ (Rs 5,000)",
+      "10,000 രൂപ (Rs 10,000)",
+      "15,000 രൂപ (Rs 15,000)",
+      "25,000 രൂപ (Rs 25,000)"
+     ],
+     "answer": "B",
+     "explanation": "The Maintenance Tribunal can order maintenance (ജീവനാംശം) of up to Rs 10,000 a month. Rs 5,000 is the maximum fine for abandoning a senior citizen, which is a common distractor."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ മുതിർന്ന പൗരന്മാരുടെ കമ്മീഷൻ രൂപീകരിച്ച സംസ്ഥാനം?\n\n*Which state set up India's first Senior Citizens Commission?*",
+     "options": [
+      "തമിഴ്‌നാട് (Tamil Nadu)",
+      "കേരളം (Kerala)",
+      "മഹാരാഷ്ട്ര (Maharashtra)",
+      "കർണാടക (Karnataka)"
+     ],
+     "answer": "B",
+     "explanation": "Kerala passed the Kerala Senior Citizens Commission Act in March 2025 and set up the country's first Senior Citizens Commission (മുതിർന്ന പൗരന്മാരുടെ കമ്മീഷൻ), with K. Somaprasad as chairperson."
+    }
+   ],
+   "pyqs": []
+  },
+  {
+   "id": "law-women",
+   "title": "Protection of Women: Offences, Women's Commissions and the Domestic Violence Act",
+   "summary": "This topic covers offences affecting public decency and morals and other offences against women, now in the Bharatiya Nyaya Sanhita (in force from 1 July 2024), the National and Kerala Women's Commissions, and the Protection of Women from Domestic Violence Act, 2005. PSC asks about years, first chairpersons, forms of domestic violence and the new BNS section numbers.",
+   "syllabusPoints": [
+    "Protection and Safeguarding of Women – Offences affecting Public Decency and Morals",
+    "National and State Commission for Women",
+    "The Protection of Women (from Domestic Violence) Act, 2005"
+   ],
+   "sections": [
+    {
+     "heading": "The new criminal laws of 2023",
+     "body": "From **1 July 2024**, three new laws replaced India's colonial-era criminal laws. Parliament passed them in December 2023 and the President gave assent on **25 December 2023**.\n\n| New law | Replaced | Sections |\n|---|---|---|\n| **Bharatiya Nyaya Sanhita, 2023 (BNS) (ഭാരതീയ ന്യായ സംഹിത)** | Indian Penal Code, 1860 (IPC) | **358** |\n| **Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)** | Code of Criminal Procedure, 1973 (CrPC) | **531** |\n| **Bharatiya Sakshya Adhiniyam, 2023 (BSA)** | Indian Evidence Act, 1872 | **170** |\n\nThe BNS brings **offences against women and children** together in one chapter, **Chapter V**, near the start of the code. Under the IPC they were spread across different chapters. Old cases (crimes before 1 July 2024) are still tried under the IPC, so PSC may ask either number. Learn both.\n\n**What changed for women in the BNS:**\n\n- **Section 69** – a new offence: sexual intercourse by **deceitful means**, such as a false promise of marriage or a job, or hiding one's identity.\n- Gang rape of a woman under 18 can be punished with death or life imprisonment.\n- **Sedition (IPC 124A)** is dropped as such; acts endangering India's sovereignty are now in BNS 152.\n- Under the BNSS, an FIR can be registered at **any police station (Zero FIR)** and by **e-FIR**; the statement of a rape victim is recorded by a **woman magistrate** where possible, and medical reports must be sent within 7 days.\n\nSpecial laws such as the **Dowry Prohibition Act, 1961**, the **Domestic Violence Act, 2005** and the **POCSO Act, 2012** were **not** replaced; they continue alongside the BNS."
+    },
+    {
+     "heading": "Offences affecting public decency and morals",
+     "body": "The syllabus line 'offences affecting public decency and morals' comes from the IPC chapter on **public health, safety, convenience, decency and morals** (IPC Chapter XIV, Sections 268–294A). In the BNS this is **Chapter XV (Sections 270–297)**. The obscenity provisions protect women and children from indecent material and acts in public.\n\n| Offence | IPC | BNS | Punishment in BNS |\n|---|---|---|---|\n| Public nuisance | 268 | **270** | Fine |\n| Sale, distribution or display of **obscene books** and objects, now including **electronic content** | 292 | **294** | Up to 2 years + fine up to Rs 5,000; repeat: up to 5 years + fine up to Rs 10,000 |\n| Sale of obscene objects to a **child** | 293 | **295** | Up to 3 years + fine up to Rs 2,000; repeat: up to 7 years + fine up to Rs 5,000 |\n| **Obscene acts and songs** in a public place | 294 | **296** | Up to 3 months, or fine up to Rs 1,000, or both |\n| Keeping a lottery office | 294A | **297** | Up to 6 months or fine or both |\n\nUnder the IPC, Section 293 protected persons under **20 years**; BNS 295 uses the word **child** (under 18).\n\n**Related laws on decency:**\n\n- **Indecent Representation of Women (Prohibition) Act, 1986** – bans indecent depiction of women in advertisements, books, pamphlets and posters.\n- **Immoral Traffic (Prevention) Act, 1956** – against trafficking for commercial sexual exploitation.\n- **IT Act, 2000, Sections 67 and 67A** – obscene and sexually explicit material in electronic form.\n\nThe test of obscenity in India has moved from the old British **Hicklin test** to the **community standards test**, adopted by the Supreme Court in *Aveek Sarkar* (2014)."
+    },
+    {
+     "heading": "Other offences against women: IPC to BNS",
+     "body": "PSC now frames questions with BNS numbers, but old IPC numbers are still widely known. This table links them.\n\n| Offence | IPC | BNS |\n|---|---|---|\n| Rape (definition) | 375 | **63** |\n| Punishment for rape | 376 | **64** |\n| Rape of a woman under 16 / under 12 | 376(3), 376AB | **65** |\n| Intercourse by deceitful means (new) | – | **69** |\n| Gang rape | 376D | **70** |\n| Assault to **outrage the modesty** of a woman | 354 | **74** (1–5 years + fine) |\n| **Sexual harassment** | 354A | **75** |\n| Assault to **disrobe** a woman | 354B | **76** (3–7 years + fine) |\n| **Voyeurism** | 354C | **77** |\n| **Stalking** | 354D | **78** |\n| Word, gesture or act to **insult the modesty** of a woman | 509 | **79** (up to 3 years + fine) |\n| **Dowry death** | 304B | **80** (minimum 7 years, up to life) |\n| **Cruelty** by husband or his relatives | 498A | **85** (definition in **86**) |\n| Procuring a minor girl | 366A | **96** |\n\n**Dowry death** means the death of a woman by burns or bodily injury, or in unnatural circumstances, within **7 years of marriage**, when she was harassed for dowry soon before death.\n\n**Hook:** BNS **74 to 79** are the six 'modesty' sections, in the same order as IPC 354, 354A, 354B, 354C, 354D and 509."
+    },
+    {
+     "heading": "National and Kerala Women's Commissions",
+     "body": "| Point | National Commission for Women | Kerala Women's Commission |\n|---|---|---|\n| Law | **National Commission for Women Act, 1990** | **Kerala Women's Commission Act, 1990** |\n| Formed | **31 January 1992** | **14 March 1996** |\n| Nature | Statutory body | Statutory body |\n| First chairperson | **Jayanti Patnaik** | **Sugathakumari** |\n| Headquarters | New Delhi | Thiruvananthapuram |\n\nThe **National Commission for Women (NCW) (ദേശീയ വനിതാ കമ്മീഷൻ)** has a chairperson, five members and a member-secretary, nominated by the Central Government. As of 2026 its chairperson is **Vijaya Rahatkar** (since October 2024).\n\n**Functions of the NCW:**\n\n- Review constitutional and legal safeguards for women and recommend amendments.\n- Look into complaints and take **suo motu** notice of deprivation of women's rights.\n- Hold **public hearings** and **Mahila Jan Sunwai**, and support **Parivarik Mahila Lok Adalats** for quick settlement of family disputes.\n- Inspect jails and remand homes where women are kept.\n- Fund litigation on issues affecting women.\n\nWhile investigating, the NCW has the **powers of a civil court**. Its reports go to the Central Government.\n\nThe **Kerala Women's Commission (കേരള വനിതാ കമ്മീഷൻ)** has similar functions in the state. It holds **adalats** in districts, runs awareness programmes, inquires into complaints against harassment and dowry, and advises the government. Its first chairperson, **Sugathakumari**, was a noted poet and environmentalist.\n\n**Kerala support services for women:** the **Mitra 181** women's helpline, **Pink Police** patrols, **One Stop Centres (Sakhi)** for survivors of violence, and **Snehitha** gender help desks run by Kudumbashree."
+    },
+    {
+     "heading": "Domestic Violence Act, 2005: meaning and officers",
+     "body": "The **Protection of Women from Domestic Violence Act, 2005 (ഗാർഹിക പീഡനത്തിൽ നിന്നുള്ള സ്ത്രീകളുടെ സംരക്ഷണ നിയമം)** was passed in September 2005 and came into force on **26 October 2006**. It is a **civil law**: it gives the woman quick relief such as protection and residence, instead of only punishing the abuser.\n\n**Who is protected?** An **aggrieved person** – any woman who is or has been in a **domestic relationship** with the respondent: a wife, a woman in a relationship in the nature of marriage (live-in), a mother, sister, daughter or widow living in a **shared household**.\n\n**Section 3 – meaning of domestic violence.** It covers four kinds of abuse:\n\n| Kind | Examples |\n|---|---|\n| **Physical abuse** | Beating, causing bodily pain or danger to life or health |\n| **Sexual abuse** | Conduct of a sexual nature that humiliates or violates her dignity |\n| **Verbal and emotional abuse** | Insults, ridicule, name-calling, insults for not having a child or a male child, threats |\n| **Economic abuse** | Denying money she is entitled to, taking away her stridhan, salary or property, stopping her from using the shared household |\n\nHarassment for **dowry** is also expressly included.\n\n**Officers and bodies under the Act:**\n\n- **Protection Officer** (Section 8) – appointed by the state in each district, preferably a **woman**. Helps the woman file a Domestic Incident Report and get relief. In Kerala, Protection Officers work under the **Women and Child Development Department**.\n- **Service Providers** (Section 10) – registered NGOs that give legal aid, medical help and shelter.\n- **Magistrate** – a **Judicial Magistrate of the First Class** or Metropolitan Magistrate hears the case.\n\nAny person who believes domestic violence is happening may inform the Protection Officer; a person who gives information in good faith faces no liability."
+    },
+    {
+     "heading": "Domestic Violence Act: reliefs and other women's laws",
+     "body": "**Reliefs a Magistrate can give:**\n\n| Section | Order | Purpose |\n|---|---|---|\n| 18 | **Protection order** | Stops the respondent from committing violence, contacting her or entering her workplace |\n| 19 | **Residence order** | She cannot be thrown out of the **shared household**, whether or not she owns it |\n| 20 | **Monetary relief** | Covers expenses, loss of earnings, medical costs and maintenance |\n| 21 | **Custody order** | Temporary custody of children |\n| 22 | **Compensation order** | For injuries, including mental torture and emotional distress |\n\nThe Magistrate must fix the **first hearing within 3 days** and try to dispose of the case within **60 days**. Breaking a protection order is an offence under **Section 31**: up to **1 year** in prison, or fine up to **Rs 20,000**, or both.\n\n**Other laws protecting women:**\n\n| Law | Key point |\n|---|---|\n| **Dowry Prohibition Act, 1961** | Giving or taking dowry: at least 5 years in prison and fine |\n| **Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013** | Based on the *Vishaka* guidelines (1997); every workplace with 10 or more employees needs an **Internal Committee**; a **Local Committee** in each district |\n| **Prohibition of Child Marriage Act, 2006** | Marriage age: 18 for women, 21 for men |\n| **Maternity Benefit (Amendment) Act, 2017** | Paid maternity leave raised to 26 weeks |\n| **106th Constitutional Amendment, 2023** (Nari Shakti Vandan Adhiniyam) | One-third of seats in Lok Sabha and state assemblies reserved for women |\n\n**Hook for the DV Act: 'P-S-V-E'** – Physical, Sexual, Verbal-emotional, Economic. If an option lists only physical and verbal abuse, it is incomplete."
+    }
+   ],
+   "keyPoints": [
+    "BNS, BNSS and BSA replaced the IPC, CrPC and Evidence Act from 1 July 2024; BNS has 358 sections.",
+    "Offences against women and children are grouped in Chapter V of the BNS.",
+    "Obscene books: IPC 292 → BNS 294; obscene acts and songs: IPC 294 → BNS 296.",
+    "Outraging modesty: IPC 354 → BNS 74; stalking: IPC 354D → BNS 78; insulting modesty: IPC 509 → BNS 79.",
+    "Dowry death: IPC 304B → BNS 80; cruelty by husband: IPC 498A → BNS 85.",
+    "BNS 69 is a new offence: sexual intercourse by deceitful means such as a false promise of marriage.",
+    "National Commission for Women: NCW Act 1990, formed 31 January 1992, first chairperson Jayanti Patnaik.",
+    "Kerala Women's Commission: Act of 1990, formed 14 March 1996, first chairperson Sugathakumari.",
+    "Domestic Violence Act 2005 came into force on 26 October 2006.",
+    "Domestic violence includes physical, sexual, verbal and emotional, and economic abuse.",
+    "Protection Officers and Service Providers help victims; a Judicial Magistrate First Class grants protection, residence, monetary, custody and compensation orders.",
+    "Breach of a protection order: up to 1 year or Rs 20,000 fine or both."
+   ],
+   "references": [
+    {
+     "title": "Taxmann – BNS Sections 74 to 79: Offences against women",
+     "url": "https://www.taxmann.com/post/blog/bns-section-74-to-79-offences-against-women"
+    },
+    {
+     "title": "The Legal Quotient – Offences related to obscenity, Ss. 294 to 296 BNS",
+     "url": "https://thelegalquotient.com/criminal-laws/bharatiya-nyaya-sanhita/offences-related-to-obscenity-ss-294-to-296-bns/6772/"
+    },
+    {
+     "title": "Wikipedia – Kerala Women's Commission",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Women%27s_Commission"
+    },
+    {
+     "title": "Wikipedia – Protection of Women from Domestic Violence Act, 2005",
+     "url": "https://en.wikipedia.org/wiki/Protection_of_Women_from_Domestic_Violence_Act,_2005"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഭാരതീയ ന്യായ സംഹിത (BNS) നിലവിൽ വന്നത് എന്ന്?\n\n*When did the Bharatiya Nyaya Sanhita come into force?*",
+     "options": [
+      "2023 ഡിസംബർ 25 (25 December 2023)",
+      "2024 ജനുവരി 26 (26 January 2024)",
+      "2024 ഓഗസ്റ്റ് 15 (15 August 2024)",
+      "2024 ജൂലൈ 1 (1 July 2024)"
+     ],
+     "answer": "D",
+     "explanation": "The Bharatiya Nyaya Sanhita (ഭാരതീയ ന്യായ സംഹിത) got assent on 25 December 2023 and came into force on 1 July 2024, replacing the IPC. The BNSS and BSA started the same day."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭാരതീയ ന്യായ സംഹിതയിൽ എത്ര വകുപ്പുകളുണ്ട്?\n\n*How many sections does the Bharatiya Nyaya Sanhita have?*",
+     "options": [
+      "511",
+      "358",
+      "531",
+      "170"
+     ],
+     "answer": "B",
+     "explanation": "The BNS has 358 sections, against 511 in the IPC. The BNSS, which replaced the CrPC, has 531 sections and the Bharatiya Sakshya Adhiniyam has 170."
+    },
+    {
+     "type": "mcq",
+     "q": "IPC 294-ന് (അശ്ലീല പ്രവൃത്തികളും ഗാനങ്ങളും) പകരമുള്ള BNS വകുപ്പ് ഏത്?\n\n*Which BNS section replaces IPC Section 294 (obscene acts and songs)?*",
+     "options": [
+      "വകുപ്പ് 294 (Section 294)",
+      "വകുപ്പ് 74 (Section 74)",
+      "വകുപ്പ് 296 (Section 296)",
+      "വകുപ്പ് 79 (Section 79)"
+     ],
+     "answer": "C",
+     "explanation": "Obscene acts and songs in public moved from IPC 294 to BNS 296. BNS 294 is the old IPC 292 on obscene books and material, so the same number now means a different offence – a classic trap."
+    },
+    {
+     "type": "mcq",
+     "q": "സ്ത്രീയുടെ മാനത്തെ അപമാനിക്കുന്ന വാക്കോ ആംഗ്യമോ (പഴയ IPC 509) ഇപ്പോൾ BNS-ലെ ഏത് വകുപ്പിലാണ്?\n\n*A word or gesture intended to insult the modesty of a woman (old IPC 509) is now under which BNS section?*",
+     "options": [
+      "വകുപ്പ് 74 (Section 74)",
+      "വകുപ്പ് 85 (Section 85)",
+      "വകുപ്പ് 79 (Section 79)",
+      "വകുപ്പ് 69 (Section 69)"
+     ],
+     "answer": "C",
+     "explanation": "IPC 509 became BNS 79, the last of the 'modesty' sections 74 to 79. BNS 74 is assault to outrage modesty (old IPC 354), and BNS 85 is cruelty by husband (old 498A)."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ വനിതാ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷ ആര്?\n\n*Who was the first chairperson of the National Commission for Women?*",
+     "options": [
+      "ജയന്തി പട്നായിക് (Jayanti Patnaik)",
+      "സുഗതകുമാരി (Sugathakumari)",
+      "ഗിരിജ വ്യാസ് (Girija Vyas)",
+      "മോഹിനി ഗിരി (Mohini Giri)"
+     ],
+     "answer": "A",
+     "explanation": "Jayanti Patnaik was the first chairperson of the NCW (ദേശീയ വനിതാ കമ്മീഷൻ), formed on 31 January 1992. Sugathakumari was the first chairperson of the Kerala Women's Commission."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള വനിതാ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷ ആര്?\n\n*Who was the first chairperson of the Kerala Women's Commission?*",
+     "options": [
+      "ഡി. ശ്രീദേവി (D. Sreedevi)",
+      "സുഗതകുമാരി (Sugathakumari)",
+      "കെ.ആർ. ഗൗരിയമ്മ (K.R. Gouri Amma)",
+      "ലിസി ജോസ് (Lissy Jose)"
+     ],
+     "answer": "B",
+     "explanation": "The poet and environmentalist Sugathakumari was the first chairperson of the Kerala Women's Commission (കേരള വനിതാ കമ്മീഷൻ), formed on 14 March 1996 under the Kerala Women's Commission Act, 1990."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ വനിതാ കമ്മീഷൻ രൂപീകരിച്ച വർഷം?\n\n*In which year was the National Commission for Women constituted?*",
+     "options": [
+      "1990",
+      "1996",
+      "1993",
+      "1992"
+     ],
+     "answer": "D",
+     "explanation": "The NCW Act was passed in 1990, but the commission was actually constituted on 31 January 1992. PSC sometimes asks the Act year (1990) and sometimes the formation year (1992), so read the question carefully."
+    },
+    {
+     "type": "mcq",
+     "q": "ഗാർഹിക പീഡന നിരോധന നിയമം 2005 നിലവിൽ വന്നത് എന്ന്?\n\n*When did the Protection of Women from Domestic Violence Act, 2005 come into force?*",
+     "options": [
+      "2005 സെപ്റ്റംബർ 13 (13 September 2005)",
+      "2005 ഒക്ടോബർ 12 (12 October 2005)",
+      "2007 ജനുവരി 1 (1 January 2007)",
+      "2006 ഒക്ടോബർ 26 (26 October 2006)"
+     ],
+     "answer": "D",
+     "explanation": "The Domestic Violence Act (ഗാർഹിക പീഡന നിരോധന നിയമം) was passed in 2005 but came into force on 26 October 2006. 12 October 2005 is the RTI Act's date, a common distractor."
+    },
+    {
+     "type": "mcq",
+     "q": "ഗാർഹിക പീഡന നിയമപ്രകാരം ഇരയെ സഹായിക്കാൻ ഓരോ ജില്ലയിലും നിയമിക്കപ്പെടുന്ന ഉദ്യോഗസ്ഥൻ?\n\n*Which officer is appointed in each district under the Domestic Violence Act to help the aggrieved woman?*",
+     "options": [
+      "പ്രൊട്ടക്ഷൻ ഓഫീസർ (Protection Officer)",
+      "പബ്ലിക് ഇൻഫർമേഷൻ ഓഫീസർ (Public Information Officer)",
+      "ചൈൽഡ് വെൽഫെയർ ഓഫീസർ (Child Welfare Officer)",
+      "പ്രൊബേഷൻ ഓഫീസർ (Probation Officer)"
+     ],
+     "answer": "A",
+     "explanation": "Section 8 provides for Protection Officers (സംരക്ഷണ ഉദ്യോഗസ്ഥ), preferably women, who help the aggrieved woman file a Domestic Incident Report and approach the Magistrate. The Public Information Officer belongs to the RTI Act."
+    },
+    {
+     "type": "mcq",
+     "q": "ഗാർഹിക പീഡന നിയമപ്രകാരം പ്രൊട്ടക്ഷൻ ഓർഡർ ലംഘിച്ചാലുള്ള പരമാവധി ശിക്ഷ?\n\n*What is the maximum punishment for breaching a protection order under the Domestic Violence Act?*",
+     "options": [
+      "3 മാസം തടവ് അല്ലെങ്കിൽ 5,000 രൂപ പിഴ (3 months or Rs 5,000 fine)",
+      "2 വർഷം തടവും 50,000 രൂപ പിഴയും (2 years and Rs 50,000 fine)",
+      "1 വർഷം തടവ് അല്ലെങ്കിൽ 20,000 രൂപ പിഴ അല്ലെങ്കിൽ രണ്ടും (1 year or Rs 20,000 fine or both)",
+      "7 വർഷം വരെ തടവ് (Up to 7 years)"
+     ],
+     "answer": "C",
+     "explanation": "Section 31 makes breach of a protection order punishable with imprisonment up to 1 year, or fine up to Rs 20,000, or both. The 3 months / Rs 5,000 option is the penalty for abandoning a senior citizen."
+    },
+    {
+     "type": "mcq",
+     "q": "തൊഴിലിടങ്ങളിലെ ലൈംഗിക പീഡനം തടയുന്ന നിയമം (POSH Act) പാസാക്കിയ വർഷം?\n\n*In which year was the law against sexual harassment of women at the workplace (POSH Act) passed?*",
+     "options": [
+      "1997",
+      "2013",
+      "2005",
+      "2006"
+     ],
+     "answer": "B",
+     "explanation": "The Sexual Harassment of Women at Workplace Act was passed in 2013. It gave statutory form to the Supreme Court's Vishaka guidelines of 1997. Every workplace with 10 or more employees must have an Internal Committee."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഗാർഹിക പീഡനത്തിൽ നിന്നുള്ള സ്ത്രീകളുടെ സംരക്ഷണ നിയമം, 2005 പ്രകാരമുള്ള ഗാർഹിക പീഡനത്തിന്റെ നിർവ്വചനത്തിൽ ഇവ ഉൾപ്പെടുന്നു :\n\n*The definition of domestic violence under the Protection of Women from Domestic Violence Act, 2005 includes:*",
+     "options": [
+      "ശാരീരികമോ വാക്കാലുള്ളതോ ആയവ (Physical or verbal)",
+      "സാമ്പത്തികമായവ (Economic)",
+      "(A) മാത്രം ((A) only)",
+      "രണ്ടും (A) & (B) (Both (A) and (B))"
+     ],
+     "answer": "D",
+     "explanation": "Section 3 of the Act defines domestic violence (ഗാർഹിക പീഡനം) to include physical, sexual, verbal and emotional, and economic abuse. So both (A) and (B) are part of the definition. Hook: P-S-V-E.",
+     "year": 2024,
+     "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
+     "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    }
+   ]
+  },
+  {
+   "id": "law-children",
+   "title": "Protection of Children: POCSO Act 2012 and Child Rights Commissions",
+   "summary": "This topic covers the Protection of Children from Sexual Offences (POCSO) Act, 2012 – its definitions, offences, punishments and child-friendly procedure – along with the child rights commissions and related child protection laws. PSC asks about the age of a child, the year the Act came into force, the 2019 amendment, reporting duties, special courts and the Kerala child rights commission.",
+   "syllabusPoints": [
+    "Protection and Safeguards of Children – Protection of Children from Sexual Offences (POCSO) Act, 2012"
+   ],
+   "sections": [
+    {
+     "heading": "POCSO Act: background and definitions",
+     "body": "The **Protection of Children from Sexual Offences Act, 2012 (ലൈംഗിക കുറ്റകൃത്യങ്ങളിൽ നിന്ന് കുട്ടികളെ സംരക്ഷിക്കുന്ന നിയമം – പോക്സോ)** is a special law for children. It received assent on **19 June 2012** and came into force on **14 November 2012** – **Children's Day**, the birthday of Jawaharlal Nehru. It is administered by the **Ministry of Women and Child Development**.\n\nBefore 2012, sexual offences against children were dealt with under general IPC sections, which did not cover many forms of abuse and treated boys poorly. The POCSO Act also fulfils India's duties under the **UN Convention on the Rights of the Child (1989)**, which India ratified in **1992**.\n\n**Key definitions:**\n\n- **Child – any person below 18 years of age** (Section 2(1)(d)). The law is **gender-neutral**: it protects boys and girls equally, and the offender can be of any gender.\n- The Act defines **penetrative sexual assault**, **sexual assault** (touching with sexual intent, without penetration), **sexual harassment** (words, gestures, showing objects, stalking, threatening) and **using a child for pornographic purposes**.\n- **Aggravated** forms are offences committed by a person in a position of trust or authority – a police officer, member of the armed forces, public servant, staff of a jail, hospital or school, a relative – or gang assault, assault on a child below 12, or repeated assault.\n\n**Relation to the new criminal laws:** the POCSO Act was **not replaced** by the Bharatiya Nyaya Sanhita (in force from 1 July 2024). It continues as a special law. BNS sections such as **65** (rape of a girl under 16 or under 12, old IPC 376(3) and 376AB), **95** (hiring a child to commit an offence) and **96** (procuring a child, old IPC 366A) also protect children. Where both apply, the law with the **greater punishment** is used (Section 42 of POCSO)."
+    },
+    {
+     "heading": "Offences and punishments",
+     "body": "The **POCSO (Amendment) Act, 2019** made punishments much stiffer and allowed the **death penalty** for aggravated penetrative sexual assault.\n\n| Section | Offence | Punishment (after 2019) |\n|---|---|---|\n| 3, 4 | **Penetrative sexual assault** | At least **10 years**, up to life + fine; at least **20 years** if the child is **below 16** |\n| 5, 6 | **Aggravated penetrative sexual assault** | At least **20 years**, up to life (rest of natural life) or **death** + fine |\n| 7, 8 | **Sexual assault** | **3 to 5 years** + fine |\n| 9, 10 | Aggravated sexual assault | **5 to 7 years** + fine |\n| 11, 12 | **Sexual harassment** | Up to **3 years** + fine |\n| 13, 14 | Using a child for **pornographic purposes** | At least **5 years**; repeat at least 7 years |\n| 15 | Storing child pornographic material | Fine, or up to 3–5 years depending on intent |\n| 16–18 | **Abetment** and attempt | Same as the offence abetted; attempt up to half |\n| 21 | **Failure to report** an offence | Up to **6 months** or fine or both; head of an institution up to 1 year |\n| 22 | **False complaint** made to harm someone | Up to 6 months (no punishment if a child makes it) |\n| 23 | Media revealing the child's identity | 6 months to 1 year |\n\n**Section 29 – presumption:** in cases of serious offences, the court **presumes the accused is guilty** unless he proves otherwise. **Section 30** presumes the culpable mental state. This reverses the usual rule of criminal law.\n\n**Hook – 10 / 20 / death:** basic penetrative assault starts at 10 years, under-16 or aggravated starts at 20 years, and the worst aggravated cases can get death."
+    },
+    {
+     "heading": "Child-friendly procedure",
+     "body": "The POCSO Act makes the justice process gentle for the child.\n\n**Reporting (Section 19):** anyone who knows or suspects an offence must report it to the **Special Juvenile Police Unit (SJPU)** or the **local police**. Doctors, teachers, hotel and hostel staff and media persons have a specific duty to report. The police must report the case to the **Child Welfare Committee** and the **Special Court within 24 hours**, and arrange care and protection for the child if needed.\n\n**Recording the child's statement (Section 24):**\n\n- at the child's **residence** or a place of the child's choice,\n- as far as possible by a **woman police officer not below the rank of Sub-Inspector**,\n- the officer should **not be in uniform**,\n- the child must not come into contact with the accused,\n- no child may be detained in a police station at night.\n\nA Magistrate records the statement in the child's own words, in the presence of a parent or a trusted person. An **interpreter, translator or special educator** helps where needed, and the child may get a **support person**.\n\n**Medical examination (Section 27):** in the presence of a parent or trusted person; a girl child must be examined by a **woman doctor**.\n\n**Special Courts (Section 28):** a Court of Session in each district is designated as a **Special Court** for speedy trial, with a **Special Public Prosecutor** (Section 32). The trial is held **in camera**, in the presence of the parents.\n\n| Step | Time limit (Section 35) |\n|---|---|\n| Recording the child's evidence | Within **30 days** of the court taking cognizance |\n| Completing the trial | As far as possible within **1 year** |\n\nThe child is not called again and again to testify, aggressive questioning is not allowed, and the child's **identity must never be disclosed** in the media. The court may order **compensation** to the child for medical treatment and rehabilitation."
+    },
+    {
+     "heading": "Commissions for Protection of Child Rights",
+     "body": "The **Commissions for Protection of Child Rights Act, 2005** provides for a national commission and state commissions.\n\n| Point | National Commission (NCPCR) | Kerala State Commission (KeSCPCR) |\n|---|---|---|\n| Formed | **March 2007** | **2013** |\n| Under | CPCR Act, 2005 | CPCR Act, 2005 |\n| Nature | Statutory body | Statutory body |\n| Headquarters | New Delhi | Thiruvananthapuram |\n| Composition | Chairperson + 6 members (at least 2 women) | Chairperson + 6 members |\n\nThe **Kerala State Commission for Protection of Child Rights (കേരള സംസ്ഥാന ബാലാവകാശ സംരക്ഷണ കമ്മീഷൻ)** protects the rights of children in the state.\n\n**Functions of the commissions:**\n\n- Examine and review legal safeguards for child rights and recommend measures.\n- Inquire into violations of child rights on complaints or **suo motu**.\n- Visit juvenile homes, children's homes and other institutions where children are kept.\n- **Monitor the implementation of the POCSO Act** (Section 44 of POCSO) and of the **Right to Education Act, 2009** (Section 31 of RTE).\n- Spread awareness of child rights.\n\nWhile inquiring, the commissions have the **powers of a civil court**.\n\n**Children's Day in India is 14 November**; **Universal Children's Day is 20 November**, the date on which the UN adopted the Convention on the Rights of the Child in 1989."
+    },
+    {
+     "heading": "Other child protection laws and services",
+     "body": "| Law | Key point |\n|---|---|\n| **Juvenile Justice (Care and Protection of Children) Act, 2015** | Deals with children in conflict with law and children in need of care; a **Juvenile Justice Board** in each district; children of **16–18** accused of **heinous offences** can be tried as adults after assessment; **Child Welfare Committees**; adoption through **CARA** |\n| **Right of Children to Free and Compulsory Education Act, 2009** | Free education for ages **6–14** under **Article 21A** (86th Amendment, 2002); in force 1 April 2010 |\n| **Prohibition of Child Marriage Act, 2006** | Child marriage is voidable; marriage age 18 for girls and 21 for boys |\n| **Child and Adolescent Labour (Prohibition and Regulation) Act, 1986** (amended 2016) | No employment of children below 14; adolescents (14–18) barred from hazardous work |\n| **Article 24** | No child below 14 in factories, mines or hazardous jobs |\n| **Article 39(e) and (f)** | Directive Principles on protecting children's health and childhood |\n\n**Helplines and schemes:**\n\n- **Childline 1098** – the national 24-hour helpline for children in distress.\n- **Integrated Child Protection Scheme**, now part of **Mission Vatsalya**, funds child protection units in districts.\n- Kerala runs a **District Child Protection Unit** in each district under the Women and Child Development Department, and Kerala Police has **child-friendly police stations**.\n\n**Remember:** POCSO protects all persons below **18**; the RTE Act covers **6–14**; child labour bans cover **below 14**; the JJ Act allows trial as adults only for **16–18** year olds accused of heinous offences."
+    }
+   ],
+   "keyPoints": [
+    "POCSO Act 2012 came into force on 14 November 2012 (Children's Day).",
+    "Under POCSO, a child is any person below 18 years; the Act is gender-neutral.",
+    "The 2019 amendment allowed the death penalty for aggravated penetrative sexual assault.",
+    "Penetrative sexual assault: at least 10 years; at least 20 years if the child is under 16.",
+    "Anyone aware of an offence must report it to the Special Juvenile Police Unit or local police (Section 19); failure to report is punishable (Section 21).",
+    "The child's statement is recorded at home where possible by a woman officer not below Sub-Inspector, not in uniform.",
+    "Special Courts must record the child's evidence within 30 days and finish the trial within 1 year, as far as possible.",
+    "Section 29 presumes the accused guilty unless proved otherwise.",
+    "POCSO was not replaced by the BNS; BNS 65 deals with rape of girls under 16 and under 12.",
+    "NCPCR was formed in March 2007 under the Commissions for Protection of Child Rights Act 2005; it monitors POCSO and RTE.",
+    "Kerala State Commission for Protection of Child Rights was formed in 2013.",
+    "Childline number is 1098."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Protection of Children from Sexual Offences Act",
+     "url": "https://en.wikipedia.org/wiki/Protection_of_Children_from_Sexual_Offences_Act"
+    },
+    {
+     "title": "Wikipedia – National Commission for Protection of Child Rights",
+     "url": "https://en.wikipedia.org/wiki/National_Commission_for_Protection_of_Child_Rights"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "പോക്സോ നിയമം നിലവിൽ വന്നത് എന്ന്?\n\n*When did the POCSO Act come into force?*",
+     "options": [
+      "2012 നവംബർ 14 (14 November 2012)",
+      "2012 ജൂൺ 19 (19 June 2012)",
+      "2013 ജനുവരി 26 (26 January 2013)",
+      "2012 ഓഗസ്റ്റ് 15 (15 August 2012)"
+     ],
+     "answer": "A",
+     "explanation": "The POCSO Act (പോക്സോ നിയമം) got assent on 19 June 2012 and came into force on 14 November 2012. That date is Children's Day, Jawaharlal Nehru's birthday – an easy hook."
+    },
+    {
+     "type": "mcq",
+     "q": "പോക്സോ നിയമത്തിലെ 'P', 'O' എന്നിവ എന്തിനെ സൂചിപ്പിക്കുന്നു?\n\n*In POCSO, what do 'P' and 'O' stand for?*",
+     "options": [
+      "Prevention of (പ്രിവൻഷൻ ഓഫ്)",
+      "Prohibition of (പ്രൊഹിബിഷൻ ഓഫ്)",
+      "Protection of (പ്രൊട്ടക്ഷൻ ഓഫ്)",
+      "Punishment of (പണിഷ്മെന്റ് ഓഫ്)"
+     ],
+     "answer": "C",
+     "explanation": "POCSO stands for Protection of Children from Sexual Offences. Do not confuse it with the SC/ST 'Prevention of Atrocities' Act or the 'Prohibition of Child Marriage' Act."
+    },
+    {
+     "type": "mcq",
+     "q": "2019-ലെ പോക്സോ ഭേദഗതിയിലൂടെ കൊണ്ടുവന്ന പ്രധാന മാറ്റം ഏത്?\n\n*What major change did the 2019 POCSO amendment bring?*",
+     "options": [
+      "കുട്ടിയുടെ പ്രായപരിധി 16 ആക്കി (Age of child reduced to 16)",
+      "പ്രത്യേക കോടതികൾ നിർത്തലാക്കി (Special Courts abolished)",
+      "പരാതി നൽകൽ ഐച്ഛികമാക്കി (Reporting made optional)",
+      "ഗുരുതര ലൈംഗികാതിക്രമത്തിന് വധശിക്ഷ (Death penalty for aggravated penetrative sexual assault)"
+     ],
+     "answer": "D",
+     "explanation": "The 2019 amendment raised minimum sentences and allowed the death penalty (വധശിക്ഷ) for aggravated penetrative sexual assault. The age of a child stays below 18, and reporting remains compulsory."
+    },
+    {
+     "type": "mcq",
+     "q": "പോക്സോ നിയമപ്രകാരം 16 വയസ്സിൽ താഴെയുള്ള കുട്ടിക്കെതിരായ പെനിട്രേറ്റീവ് ലൈംഗികാതിക്രമത്തിന് കുറഞ്ഞ ശിക്ഷ എത്ര?\n\n*Under POCSO, what is the minimum punishment for penetrative sexual assault on a child below 16?*",
+     "options": [
+      "7 വർഷം (7 years)",
+      "20 വർഷം (20 years)",
+      "10 വർഷം (10 years)",
+      "14 വർഷം (14 years)"
+     ],
+     "answer": "B",
+     "explanation": "After the 2019 amendment, penetrative sexual assault carries at least 10 years, but if the child is below 16 the minimum is 20 years, extendable to life. Hook: 10 for the basic offence, 20 for under-16."
+    },
+    {
+     "type": "mcq",
+     "q": "പോക്സോ കേസുകളിൽ കുട്ടിയുടെ മൊഴി രേഖപ്പെടുത്തേണ്ടത് ആര്?\n\n*Under POCSO, the child's statement should as far as possible be recorded by:*",
+     "options": [
+      "ഡിവൈഎസ്പി റാങ്കിലുള്ള ഉദ്യോഗസ്ഥൻ (An officer of DySP rank)",
+      "യൂണിഫോമിലുള്ള ഏതൊരു കോൺസ്റ്റബിളും (Any constable in uniform)",
+      "സ്കൂൾ പ്രിൻസിപ്പൽ (The school principal)",
+      "സബ് ഇൻസ്പെക്ടർ റാങ്കിൽ കുറയാത്ത വനിതാ പോലീസ് ഉദ്യോഗസ്ഥ (A woman police officer not below the rank of Sub-Inspector)"
+     ],
+     "answer": "D",
+     "explanation": "Section 24 says the statement should be recorded, as far as possible, by a woman police officer not below the rank of Sub-Inspector, at the child's home, and the officer should not be in uniform."
+    },
+    {
+     "type": "mcq",
+     "q": "പോക്സോ പ്രത്യേക കോടതി കുട്ടിയുടെ തെളിവ് രേഖപ്പെടുത്തേണ്ട സമയപരിധി?\n\n*Within what period must a POCSO Special Court record the child's evidence?*",
+     "options": [
+      "7 ദിവസം (7 days)",
+      "60 ദിവസം (60 days)",
+      "30 ദിവസം (30 days)",
+      "1 വർഷം (1 year)"
+     ],
+     "answer": "C",
+     "explanation": "Section 35 requires the child's evidence to be recorded within 30 days of the Special Court taking cognizance, and the trial to be completed within 1 year as far as possible."
+    },
+    {
+     "type": "mcq",
+     "q": "പോക്സോ കുറ്റകൃത്യം അറിഞ്ഞിട്ടും റിപ്പോർട്ട് ചെയ്യാതിരിക്കുന്നത് ശിക്ഷാർഹമാക്കുന്ന വകുപ്പ്?\n\n*Which section of POCSO punishes failure to report an offence?*",
+     "options": [
+      "വകുപ്പ് 21 (Section 21)",
+      "വകുപ്പ് 19 (Section 19)",
+      "വകുപ്പ് 29 (Section 29)",
+      "വകുപ്പ് 42 (Section 42)"
+     ],
+     "answer": "A",
+     "explanation": "Section 19 creates the duty to report, and Section 21 punishes failure to report with up to 6 months' imprisonment or fine (up to 1 year for the head of an institution). Section 29 is the presumption of guilt and Section 42 picks the law with the greater punishment."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ബാലാവകാശ സംരക്ഷണ കമ്മീഷൻ (NCPCR) രൂപീകരിച്ചത് ഏത് നിയമപ്രകാരമാണ്?\n\n*Under which law was the National Commission for Protection of Child Rights set up?*",
+     "options": [
+      "പോക്സോ നിയമം, 2012 (POCSO Act, 2012)",
+      "ബാലാവകാശ സംരക്ഷണ കമ്മീഷൻ നിയമം, 2005 (Commissions for Protection of Child Rights Act, 2005)",
+      "ബാലനീതി നിയമം, 2015 (Juvenile Justice Act, 2015)",
+      "വിദ്യാഭ്യാസ അവകാശ നിയമം, 2009 (Right to Education Act, 2009)"
+     ],
+     "answer": "B",
+     "explanation": "The NCPCR (ദേശീയ ബാലാവകാശ സംരക്ഷണ കമ്മീഷൻ) was set up in March 2007 under the Commissions for Protection of Child Rights Act, 2005. The POCSO and RTE Acts give it the extra job of monitoring their implementation."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാന ബാലാവകാശ സംരക്ഷണ കമ്മീഷൻ രൂപീകരിച്ച വർഷം?\n\n*In which year was the Kerala State Commission for Protection of Child Rights constituted?*",
+     "options": [
+      "2007",
+      "2013",
+      "2005",
+      "2015"
+     ],
+     "answer": "B",
+     "explanation": "The Kerala State Commission for Protection of Child Rights (കേരള സംസ്ഥാന ബാലാവകാശ സംരക്ഷണ കമ്മീഷൻ) was constituted in 2013 under the CPCR Act, 2005. 2007 is when the national commission (NCPCR) was formed."
+    },
+    {
+     "type": "mcq",
+     "q": "കുട്ടികൾക്കായുള്ള ദേശീയ ഹെൽപ്‌ലൈൻ (ചൈൽഡ്‌ലൈൻ) നമ്പർ ഏത്?\n\n*What is the national helpline number for children (Childline)?*",
+     "options": [
+      "1091",
+      "181",
+      "1098",
+      "1930"
+     ],
+     "answer": "C",
+     "explanation": "Childline 1098 is the 24-hour helpline for children in distress. 181 is the women's helpline (Mitra 181 in Kerala), 1091 is a women's police helpline, and 1930 is the cybercrime helpline."
+    },
+    {
+     "type": "mcq",
+     "q": "ബാലനീതി നിയമം 2015 പ്രകാരം ഹീനമായ കുറ്റകൃത്യങ്ങളിൽ മുതിർന്നവരെപ്പോലെ വിചാരണ ചെയ്യാവുന്ന കുട്ടികളുടെ പ്രായം?\n\n*Under the Juvenile Justice Act 2015, children of what age can be tried as adults for heinous offences?*",
+     "options": [
+      "16 മുതൽ 18 വയസ്സ് വരെ (16 to 18 years)",
+      "14 മുതൽ 18 വയസ്സ് വരെ (14 to 18 years)",
+      "12 മുതൽ 16 വയസ്സ് വരെ (12 to 16 years)",
+      "18 വയസ്സിന് മുകളിൽ (Above 18 years)"
+     ],
+     "answer": "A",
+     "explanation": "The Juvenile Justice Act, 2015 (ബാലനീതി നിയമം) allows a child aged 16 to 18 accused of a heinous offence to be tried as an adult after the Juvenile Justice Board assesses the child. The change followed public debate after the 2012 Delhi gang rape case."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "2012-ലെ ലൈംഗിക കുറ്റകൃത്യങ്ങളിൽ നിന്നുള്ള കുട്ടികളുടെ സംരക്ഷണ നിയമപ്രകാരം ‘‘കുട്ടി’’ എന്ന പദം നിർവ്വചിച്ചിരിക്കുന്നത്?\n\n*How is the term 'child' defined under the Protection of Children from Sexual Offences Act, 2012?*",
+     "options": [
+      "പതിനെട്ട് വയസ്സിന് താഴെയുള്ള ഏതൊരു പെൺകുട്ടിയും (Any girl below eighteen years)",
+      "പതിനെട്ട് വയസ്സിന് താഴെയുള്ള ഏതൊരു വ്യക്തിയും (Any person below eighteen years)",
+      "പതിനാറ് വയസ്സിന് താഴെയുള്ള ഏതൊരു വ്യക്തിയും (Any person below sixteen years)",
+      "പതിനെട്ട് വയസ്സിന് താഴെയുള്ള ഏതൊരു പെൺകുട്ടിയും അല്ലെങ്കിൽ ഇരുപത്തിയൊന്ന് വയസ്സിന് താഴെയുള്ള ആൺകുട്ടിയും (Any girl below eighteen or any boy below twenty-one)"
+     ],
+     "answer": "B",
+     "explanation": "Section 2(1)(d) of the POCSO Act defines a child (കുട്ടി) as any person below 18 years of age. The Act is gender-neutral, so options that mention only girls are wrong. The 18/21 split in option D is the marriage age rule, not POCSO.",
+     "year": 2024,
+     "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
+     "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    }
+   ]
+  }
+ ]
+}

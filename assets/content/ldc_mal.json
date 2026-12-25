@@ -1,0 +1,1357 @@
+{
+ "id": "mal",
+ "exam": "LDC",
+ "title": "Malayalam (മലയാളം)",
+ "topics": [
+  {
+   "id": "mal-padashuddhi-vakyashuddhi",
+   "title": "Correct Words and Sentences (പദശുദ്ധി, വാക്യശുദ്ധി)",
+   "summary": "Spotting the correctly spelt Malayalam word (പദശുദ്ധി) and the grammatically correct sentence (വാക്യശുദ്ധി). PSC gives four spellings of one word, or four versions of one sentence, and asks which is right – or which is wrong.",
+   "syllabusPoints": [
+    "പദശുദ്ധി",
+    "വാക്യശുദ്ധി"
+   ],
+   "sections": [
+    {
+     "heading": "Why words go wrong: the main patterns",
+     "body": "Most spelling questions in the Malayalam paper test a small number of patterns that come from Sanskrit loanwords (തത്സമങ്ങൾ). If you know the pattern, you can work out the answer even for a word you have not seen before.\n\n**1. ച്ഛ inside a word, not ഛ alone.** When ഛ comes after a vowel inside a word, it is written as the doubled cluster **ച്ഛ**.\n\n| Wrong | Correct |\n|---|---|\n| യാദൃശ്ചികം, യാദൃചികം | യാദൃച്ഛികം |\n| ശിരഛേദം | ശിരച്ഛേദം |\n| പ്രതിഛായ | പ്രതിച്ഛായ |\n| ഐശ്ചികം | ഐച്ഛികം |\n| അന്തഛിദ്രം | അന്തച്ഛിദ്രം |\n\n**2. Visarga (ഃ) before ശ/സ becomes a doubled letter.** നിഃ + ശബ്ദം → **നിശ്ശബ്ദം**, ദുഃ + ശീലം → **ദുശ്ശീലം**, മനഃ + സാക്ഷി → **മനസ്സാക്ഷി**. So \"നിശബ്ദം\" and \"ദുശീലം\" are wrong. Before other letters the visarga often stays: അന്തഃപുരം, മനഃപ്രയാസം, പരിതഃസ്ഥിതി, ദുഃഖം.\n\n**3. ത്ത്വ after a stem ending in ത്.** The suffix ത്വം added to a stem ending in ത് gives ത്ത്വം: **തത്ത്വം, സത്ത്വം, മഹത്ത്വം**. \"തത്വം\" and \"മഹത്വം\" are marked wrong in PSC keys.\n\n**4. -ത്തം for native words, -ത്വം for Sanskrit words.** അടിമ is a native word, so its abstract noun is **അടിമത്തം**, not \"അടിമത്വം\". Compare Sanskrit words such as ലഘുത്വം, ഗുരുത്വം.\n\n**5. ര്യ / ദ്ര്യ / ന്ത്ര്യ in abstract nouns.** **ദാരിദ്ര്യം, സ്വാതന്ത്ര്യം, ദൗർബല്യം, മാഹാത്മ്യം** – the final യ must not be dropped (\"ദാരിദ്രം\", \"സ്വാതന്ത്രം\" are wrong)."
+    },
+    {
+     "heading": "Words PSC asks again and again",
+     "body": "Learn these pairs. In each row the second column is the form accepted in Kerala PSC answer keys.\n\n| Common wrong form | Correct form | Hint |\n|---|---|---|\n| ഉൽഘാടനം, ഉത്ഘാടനം | ഉദ്ഘാടനം | ഉത് + ഘാടനം → ത് becomes ദ് before ഘ |\n| കവിയത്രി | കവയിത്രി | feminine of കവി |\n| ജേഷ്ഠൻ | ജ്യേഷ്ഠൻ | ജ്യ + ഷ്ഠ |\n| അടിയന്തിരം | അടിയന്തരം | no ി after ന്ത |\n| സൃഷ്ടാവ് | സ്രഷ്ടാവ് | സൃഷ്ടി, but സ്രഷ്ടാവ് |\n| ദൃഷ്ടാവ് | ദ്രഷ്ടാവ് | ദൃഷ്ടി, but ദ്രഷ്ടാവ് |\n| ശ്രംഖല | ശൃംഖല | ശൃ + ംഖല |\n| ആശിർവാദം | ആശീർവാദം | long ീ |\n| അസ്തമനം | അസ്തമയം | sunset |\n| പ്രായചിത്തം | പ്രായശ്ചിത്തം | ശ്ച cluster |\n| അനുഷ്ടാനം | അനുഷ്ഠാനം | ഷ്ഠ, as in നിഷ്ഠ |\n| ജാജ്ജ്വല്യമാനം | ജാജ്വല്യമാനം | single ജ before ്വ |\n| വിത്യാസം | വ്യത്യാസം | വ്യ at the start |\n| ദൃഷ്ടസാക്ഷി | ദൃക്സാക്ഷി | eye-witness |\n| കൃതൃമം | കൃത്രിമം | ത്രി |\n| മുഹുർത്തം | മുഹൂർത്തം | long ൂ |\n| ശുശ്രുഷ | ശുശ്രൂഷ | long ൂ |\n| ബീഫത്സം | ബീഭത്സം | ഭ, not ഫ |\n| പിന്നോക്കം | പിന്നാക്കം | backward |\n| പ്രവർത്തി (a deed) | പ്രവൃത്തി | ൃ |\n\n**ഋ (ൃ) or ്ര?** Agent nouns ending in -താവ് usually take **്ര**: സ്രഷ്ടാവ് (creator), ദ്രഷ്ടാവ് (seer). The related nouns take **ൃ**: സൃഷ്ടി, ദൃഷ്ടി. This one rule answers many questions.\n\n**Long or short vowel?** Words like ശുശ്രൂഷ, മുഹൂർത്തം, ആശീർവാദം, ദീപാവലി are favourites because the long vowel is easily shortened in careless writing.\n\n**Exam technique:** when four spellings look similar, compare them letter by letter and apply the pattern rules above. Usually three options break one rule and only one breaks none."
+    },
+    {
+     "heading": "Sentence correctness (വാക്യശുദ്ധി): redundancy",
+     "body": "The most common sentence error PSC tests is **redundancy (പുനരുക്തി)** – saying the same idea twice with two different words.\n\n| Wrong sentence | Correct sentence | Why |\n|---|---|---|\n| ഏകദേശം അഞ്ഞൂറോളം പേർ പങ്കെടുത്തു. | അഞ്ഞൂറോളം പേർ പങ്കെടുത്തു. / ഏകദേശം അഞ്ഞൂറ് പേർ പങ്കെടുത്തു. | ഏകദേശം and -ഓളം both mean \"about\" |\n| അവർ തമ്മിൽ പരസ്പരം കലഹിച്ചു. | അവർ പരസ്പരം കലഹിച്ചു. / അവർ തമ്മിൽ കലഹിച്ചു. | തമ്മിൽ and പരസ്പരം both mean \"each other\" |\n| എല്ലാ ഞായറാഴ്ചതോറും അവൻ വരും. | ഞായറാഴ്ചതോറും അവൻ വരും. / എല്ലാ ഞായറാഴ്ചയും അവൻ വരും. | എല്ലാ and -തോറും both mean \"every\" |\n| കേവലം ഒരാൾ മാത്രം വന്നു. | ഒരാൾ മാത്രം വന്നു. / കേവലം ഒരാൾ വന്നു. | കേവലം and മാത്രം both mean \"only\" |\n| കുറഞ്ഞത് നൂറു രൂപയെങ്കിലും വേണം. | നൂറു രൂപയെങ്കിലും വേണം. | കുറഞ്ഞത് and -എങ്കിലും both mean \"at least\" |\n| ദയവായി ഈ കത്ത് സ്വീകരിക്കണമെന്ന് അപേക്ഷിക്കുന്നു. | ഈ കത്ത് സ്വീകരിക്കണമെന്ന് അപേക്ഷിക്കുന്നു. | ദയവായി and അപേക്ഷിക്കുന്നു both make it a request |\n| പ്രായമുള്ള വൃദ്ധൻ | വൃദ്ധൻ | വൃദ്ധൻ already means an old man |\n\nA useful habit: whenever a sentence has two words meaning \"about\", \"only\", \"every\", \"each other\" or \"at least\", suspect redundancy. Remove one of them and see whether the meaning stays the same. If it does, the shorter sentence is the correct one."
+    },
+    {
+     "heading": "Sentence correctness: agreement, order and connectives",
+     "body": "**1. ഓരോ takes a singular noun.** *ഓരോ* already means \"each\", so the noun after it must be singular: **ഓരോ കുട്ടിയും** വന്നു – not \"ഓരോ കുട്ടികളും\".\n\n**2. Negative-only words.** *യാതൊരു, ഒട്ടും, തീരെ, ഒരിക്കലും* go with a negative verb: **യാതൊരു കുഴപ്പവുമില്ല**, **ഒട്ടും സമയമില്ല**. \"യാതൊരു കുഴപ്പവുമുണ്ട്\" is wrong.\n\n**3. Two connectives doing the same job.** Do not combine *എങ്കിലും* with *എന്നാൽ*, or *കാരണം* with *-ആൽ*.\n- Wrong: അവൻ ദരിദ്രനാണെങ്കിലും എന്നാൽ സത്യസന്ധനാണ്.\n- Right: അവൻ ദരിദ്രനാണെങ്കിലും സത്യസന്ധനാണ്.\n\n**4. Word order and clarity.** In Malayalam the verb comes last, and a modifying phrase should stand next to the word it describes. PSC's 2024 LDC paper (code 041/2024) chose **\"പഠിക്കാത്തതിന് കുട്ടിയെ അധ്യാപകൻ ശകാരിച്ചു\"** as the correct order. Putting *പഠിക്കാത്തതിന്* right before *കുട്ടിയെ* makes it clear that the child, not the teacher, failed to study.\n\n**5. Reflexive താൻ.** When the owner is the subject of the same sentence, use *തന്റെ*: **രാമൻ തന്റെ പുസ്തകം എടുത്തു** (his own book). *അവന്റെ* here would suggest someone else's book.\n\n**6. Respect forms agree.** If the subject is honoured (മന്ത്രി, ഗുരു, അധ്യക്ഷൻ), keep the sentence formal throughout: **മുഖ്യമന്ത്രി ഉദ്ഘാടനം നിർവഹിച്ചു**.\n\n**Exam technique:** read each option aloud in your mind. The correct sentence is usually the shortest one that is clear, has no repeated idea and has a negative verb where a negative-only word demands it."
+    }
+   ],
+   "keyPoints": [
+    "യാദൃച്ഛികം, ശിരച്ഛേദം, പ്രതിച്ഛായ, ഐച്ഛികം – ഛ inside a word becomes ച്ഛ.",
+    "നിശ്ശബ്ദം, ദുശ്ശീലം, മനസ്സാക്ഷി – visarga before ശ/സ doubles the letter.",
+    "തത്ത്വം, മഹത്ത്വം, സത്ത്വം are correct; തത്വം is wrong.",
+    "അടിമത്തം (not അടിമത്വം); അടിയന്തരം (not അടിയന്തിരം).",
+    "സ്രഷ്ടാവ്, ദ്രഷ്ടാവ് (agent nouns) but സൃഷ്ടി, ദൃഷ്ടി.",
+    "ഉദ്ഘാടനം, കവയിത്രി, ജ്യേഷ്ഠൻ, ആശീർവാദം, ശുശ്രൂഷ, മുഹൂർത്തം, പ്രായശ്ചിത്തം, ദൃക്സാക്ഷി.",
+    "ദാരിദ്ര്യം, സ്വാതന്ത്ര്യം, മാഹാത്മ്യം – don't drop the final യ.",
+    "Redundancy: ഏകദേശം + -ഓളം, തമ്മിൽ + പരസ്പരം, എല്ലാ + -തോറും, കേവലം + മാത്രം.",
+    "ഓരോ + singular noun: ഓരോ കുട്ടിയും.",
+    "യാതൊരു, ഒട്ടും go with a negative verb."
+   ],
+   "references": [
+    {
+     "title": "Sayahna – Keralapaniniyam (A. R. Raja Raja Varma), section 2.1",
+     "url": "https://books.sayahna.org/ml/pdf/kerala-panineeyam-2.1.pdf"
+    },
+    {
+     "title": "Wikipedia – Malayalam grammar",
+     "url": "https://wikipedia.com/wiki/Malayalam_grammar"
+    },
+    {
+     "title": "Kerala PSC – LDC 2024 question paper 041/2024 (booklet A)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'ആകസ്മികമായ' എന്നർഥമുള്ള പദത്തിന്റെ ശരിയായ എഴുത്ത് ഏത്?",
+     "options": [
+      "യാദൃച്ഛികം",
+      "യാദൃശ്ചികം",
+      "യാദൃച്ചികം",
+      "യാദൃശ്ഛികം"
+     ],
+     "answer": "A",
+     "explanation": "The correct spelling is യാദൃച്ഛികം (by chance). When ഛ follows a vowel inside a word it is written as the cluster ച്ഛ, as in ശിരച്ഛേദം and പ്രതിച്ഛായ."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഉടനടി ചെയ്യേണ്ട' എന്നർഥമുള്ള പദത്തിന്റെ ശുദ്ധരൂപം ഏത്?",
+     "options": [
+      "അടിയന്തിരം",
+      "അടിയന്തരം",
+      "അടിയന്ദിരം",
+      "അടിയന്ധരം"
+     ],
+     "answer": "B",
+     "explanation": "The accepted form is അടിയന്തരം (urgent/emergency), with no ി sign after ന്ത. 'അടിയന്തിരം' is the most common misspelling PSC tests."
+    },
+    {
+     "type": "mcq",
+     "q": "'സൃഷ്ടിക്കുന്നയാൾ' എന്നർഥമുള്ള പദത്തിന്റെ ശരിയായ രൂപം ഏത്?",
+     "options": [
+      "സൃഷ്ടാവ്",
+      "സൃഷ്ഠാവ്",
+      "സ്രഷ്ടാവ്",
+      "ശ്രഷ്ടാവ്"
+     ],
+     "answer": "C",
+     "explanation": "The agent noun 'creator' is സ്രഷ്ടാവ് (with ്ര), while the act of creation is സൃഷ്ടി (with ൃ). Remember the pair: സൃഷ്ടി – സ്രഷ്ടാവ്, ദൃഷ്ടി – ദ്രഷ്ടാവ്."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഔപചാരികമായ തുടക്കം കുറിക്കൽ' എന്നർഥമുള്ള പദത്തിന്റെ ശരിയായ എഴുത്ത് ഏത്?",
+     "options": [
+      "ഉൽഘാടനം",
+      "ഉത്ഘാടനം",
+      "ഉദ്ഗാടനം",
+      "ഉദ്ഘാടനം"
+     ],
+     "answer": "D",
+     "explanation": "ഉദ്ഘാടനം (inauguration) comes from ഉത് + ഘാടനം; the ത് changes to ദ് before the voiced letter ഘ. So 'ഉൽഘാടനം' and 'ഉത്ഘാടനം' are wrong."
+    },
+    {
+     "type": "mcq",
+     "q": "'കവിതയെഴുതുന്ന സ്ത്രീ' എന്നർഥമുള്ള പദത്തിന്റെ ശരിയായ രൂപം ഏത്?",
+     "options": [
+      "കവയിത്രി",
+      "കവിയത്രി",
+      "കവയത്രി",
+      "കവിയിത്രി"
+     ],
+     "answer": "A",
+     "explanation": "The feminine of കവി (poet) is കവയിത്രി. The spelling 'കവിയത്രി' is a frequent error; the correct word has ക-വ-യി-ത്രി."
+    },
+    {
+     "type": "mcq",
+     "q": "'ശബ്ദമില്ലാത്ത' എന്നർഥമുള്ള പദത്തിന്റെ ശരിയായ രൂപം ഏത്?",
+     "options": [
+      "നിശബ്ദം",
+      "നിശ്ശബ്ദം",
+      "നിസ്ശബ്ദം",
+      "നിഷ്ശബ്ദം"
+     ],
+     "answer": "B",
+     "explanation": "നിഃ + ശബ്ദം gives നിശ്ശബ്ദം (silent): the visarga before ശ turns into a doubled ശ്ശ. The same rule gives ദുശ്ശീലം and മനസ്സാക്ഷി."
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായ പദം ഏത്?",
+     "options": [
+      "തത്വചിന്ത",
+      "തദ്വചിന്ത",
+      "തത്ത്വചിന്ത",
+      "തത്വചിന്ദ"
+     ],
+     "answer": "C",
+     "explanation": "തത്ത്വം is തത് + ത്വം, so it keeps both ത sounds: തത്ത്വം, തത്ത്വചിന്ത (philosophy). PSC also accepts മഹത്ത്വം and സത്ത്വം on the same pattern."
+    },
+    {
+     "type": "mcq",
+     "q": "തെറ്റായ പദം ഏത്?",
+     "options": [
+      "ദാരിദ്ര്യം",
+      "സ്വാതന്ത്ര്യം",
+      "മാഹാത്മ്യം",
+      "വിത്യാസം"
+     ],
+     "answer": "D",
+     "explanation": "The correct word is വ്യത്യാസം (difference), which begins with വ്യ. The other three are correctly spelt abstract nouns that keep their final യ."
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായ വാക്യം ഏത്?",
+     "options": [
+      "അഞ്ഞൂറോളം ആളുകൾ യോഗത്തിൽ പങ്കെടുത്തു.",
+      "ഏകദേശം അഞ്ഞൂറോളം ആളുകൾ യോഗത്തിൽ പങ്കെടുത്തു.",
+      "ഏകദേശം അഞ്ഞൂറോളം ആളുകളോളം യോഗത്തിൽ പങ്കെടുത്തു.",
+      "സുമാർ ഏകദേശം അഞ്ഞൂറ് ആളുകൾ യോഗത്തിൽ പങ്കെടുത്തു."
+     ],
+     "answer": "A",
+     "explanation": "ഏകദേശം, സുമാർ and the suffix -ഓളം all mean 'about', so using two of them is redundancy (പുനരുക്തി). Only 'അഞ്ഞൂറോളം ആളുകൾ…' uses the idea once."
+    },
+    {
+     "type": "mcq",
+     "q": "തെറ്റില്ലാത്ത വാക്യം ഏത്?",
+     "options": [
+      "ഓരോ കുട്ടികളും സമ്മാനം വാങ്ങി.",
+      "ഓരോ കുട്ടിയും സമ്മാനം വാങ്ങി.",
+      "ഓരോരോ കുട്ടികളും സമ്മാനം വാങ്ങി.",
+      "ഓരോ കുട്ടികൾക്കും എല്ലാവരും സമ്മാനം വാങ്ങി."
+     ],
+     "answer": "B",
+     "explanation": "ഓരോ means 'each', so it must be followed by a singular noun: ഓരോ കുട്ടിയും. 'ഓരോ കുട്ടികളും' mixes singular and plural and is a classic PSC error."
+    },
+    {
+     "type": "mcq",
+     "q": "പുനരുക്തിദോഷമില്ലാത്ത വാക്യം ഏത്?",
+     "options": [
+      "അവർ തമ്മിൽ പരസ്പരം കലഹിച്ചു.",
+      "അവർ പരസ്പരം തമ്മിൽ കലഹിച്ചു.",
+      "അവർ പരസ്പരം കലഹിച്ചു.",
+      "അവർ തമ്മിൽ തമ്മിൽ പരസ്പരം കലഹിച്ചു."
+     ],
+     "answer": "C",
+     "explanation": "തമ്മിൽ and പരസ്പരം both mean 'with each other'. Using both is redundant, so the correct sentence uses only one: 'അവർ പരസ്പരം കലഹിച്ചു'."
+    },
+    {
+     "type": "mcq",
+     "q": "ശുദ്ധമായ വാക്യം തിരഞ്ഞെടുക്കുക.",
+     "options": [
+      "എല്ലാ ഞായറാഴ്ചതോറും അവൻ പള്ളിയിൽ പോകും.",
+      "എല്ലാ ഞായറാഴ്ചകൾതോറും അവൻ പള്ളിയിൽ പോകും.",
+      "ഞായറാഴ്ചതോറും എല്ലാ ദിവസവും അവൻ പള്ളിയിൽ പോകും.",
+      "ഞായറാഴ്ചതോറും അവൻ പള്ളിയിൽ പോകും."
+     ],
+     "answer": "D",
+     "explanation": "-തോറും already means 'every', so adding എല്ലാ repeats the idea. 'ഞായറാഴ്ചതോറും' (or 'എല്ലാ ഞായറാഴ്ചയും') is correct on its own."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്ന വാക്യങ്ങളിൽ ശരിയായ പ്രയോഗം ഏത് ?",
+     "options": [
+      "അധ്യാപകൻ പഠിക്കാത്തതിന് കുട്ടിയെ ശകാരിച്ചു.",
+      "പഠിക്കാത്തതിന് അധ്യാപകൻ കുട്ടിയെ ശകാരിച്ചു.",
+      "പഠിക്കാത്തതിന് കുട്ടിയെ അധ്യാപകൻ ശകാരിച്ചു.",
+      "കുട്ടിയെ പഠിക്കാത്തതിന് അധ്യാപകൻ ശകാരിച്ചു."
+     ],
+     "answer": "C",
+     "explanation": "In the key's answer the reason-phrase പഠിക്കാത്തതിന് stands right next to കുട്ടിയെ, so it clearly describes the child. In the other orders it sits beside അധ്യാപകൻ and could be read as the teacher not studying – a word-order (വാക്യശുദ്ധി) ambiguity.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mal-paribhasha",
+   "title": "Translation from English (പരിഭാഷ)",
+   "summary": "Choosing the best Malayalam rendering of an English sentence, proverb, idiom or official term (പരിഭാഷ). PSC usually gives one English line and four Malayalam versions; the right one carries the meaning naturally, not word for word.",
+   "syllabusPoints": [
+    "പരിഭാഷ"
+   ],
+   "sections": [
+    {
+     "heading": "How PSC tests translation",
+     "body": "In the Malayalam part of the LDC paper, one or two questions give an English sentence, proverb or idiom and ask for the **best Malayalam translation (പരിഭാഷ / വിവർത്തനം)**. Three ideas decide the answer:\n\n1. **Meaning over words.** A good translation carries the *sense* of the original. A word-for-word rendering that sounds unnatural in Malayalam is usually a distractor.\n2. **Proverbs have proverbs.** If the English line is a proverb, the answer is normally the matching **Malayalam proverb (പഴഞ്ചൊല്ല്)**, not a literal translation. In PSC's 2024 LDC paper (code 041/2024), \"Little drops of water make the mighty ocean\" was answered by **പലതുള്ളി പെരുവെള്ളം**, while the literal option \"ചെറിയ വെള്ളത്തുള്ളികൾ ശക്തമായ സമുദ്രത്തെ സൃഷ്ടിക്കുന്നു\" was wrong.\n3. **Tense, voice and person must match.** For ordinary sentences, check that the Malayalam option keeps the same time (past/present/future), the same doer and the same negative or positive sense.\n\n**Malayalam word order.** English is Subject–Verb–Object (*Ravi reads a book*); Malayalam is Subject–Object–Verb (**രവി ഒരു പുസ്തകം വായിക്കുന്നു**). The verb comes at the end.\n\n**Tense markers to watch**\n\n| English | Malayalam | Example |\n|---|---|---|\n| present continuous | -ഉന്നു | അവൾ പാടുന്നു |\n| simple past | -ഇ / -തു / -ച്ചു | അവൻ വന്നു |\n| future | -ഉം | ഞാൻ നാളെ പോകും |\n| present perfect | -ഇട്ടുണ്ട് | ഞാൻ ആ സിനിമ കണ്ടിട്ടുണ്ട് |\n| \"has been … for\" | -ആയി … -ഉന്നു | അഞ്ചു വർഷമായി ഇവിടെ താമസിക്കുന്നു |\n| passive | -പ്പെട്ടു | കള്ളൻ പിടിക്കപ്പെട്ടു |\n\nMalayalam prefers the active voice. \"The thief was caught by the police\" is more natural as **പോലീസ് കള്ളനെ പിടിച്ചു**, though **കള്ളൻ പോലീസിനാൽ പിടിക്കപ്പെട്ടു** is also grammatically correct."
+    },
+    {
+     "heading": "English proverbs and their Malayalam equivalents",
+     "body": "These pairs are the core of translation questions. Learn the Malayalam proverb, not a literal translation.\n\n| English proverb | Malayalam equivalent |\n|---|---|\n| Little drops of water make the mighty ocean. | പലതുള്ളി പെരുവെള്ളം |\n| All that glitters is not gold. | മിന്നുന്നതെല്ലാം പൊന്നല്ല |\n| Make hay while the sun shines. / Strike while the iron is hot. | കാറ്റുള്ളപ്പോൾ തൂറ്റണം |\n| Slow and steady wins the race. | പയ്യെ തിന്നാൽ പനയും തിന്നാം |\n| Union is strength. | ഒത്തുപിടിച്ചാൽ മലയും പോരും |\n| Where there is a will, there is a way. | മനസ്സുണ്ടെങ്കിൽ മാർഗമുണ്ട് |\n| Empty vessels make the most noise. | നിറകുടം തുളുമ്പില്ല |\n| Even Homer sometimes nods. (Anyone can err) | ആനയ്ക്കും അടി തെറ്റും |\n| Morning shows the day. | വിളയുന്ന വിത്ത് മുളയിലറിയാം |\n| Old habits die hard. | ചൊട്ടയിലെ ശീലം ചുടല വരെ |\n| To carry coal to Newcastle. | കൊല്ലക്കുടിയിൽ സൂചി വിൽക്കുക |\n| Familiarity breeds contempt. | മുറ്റത്തെ മുല്ലയ്ക്ക് മണമില്ല |\n| The grass is always greener on the other side. | അക്കരപ്പച്ച |\n| As you sow, so shall you reap. | വിതച്ചതേ കൊയ്യൂ |\n| Barking dogs seldom bite. | കുരയ്ക്കും പട്ടി കടിക്കില്ല |\n| Silence is golden. | മൗനം വിദ്വാനു ഭൂഷണം |\n| A little learning is a dangerous thing. | അല്പജ്ഞാനം ആപത്ത് |\n| Out of the frying pan into the fire. | വറചട്ടിയിൽ നിന്ന് എരിതീയിലേക്ക് |\n\n**Memory hook:** in most pairs the Malayalam proverb uses village images – a winnowing fan (തൂറ്റുക), a palm tree (പന), a pot (കുടം), an elephant (ആന), a seed (വിത്ത്), a blacksmith's shop (കൊല്ലക്കുടി). If an option sounds like a textbook sentence while another sounds like something your grandmother would say, the grandmother option is usually the proverb."
+    },
+    {
+     "heading": "English idioms in Malayalam",
+     "body": "English idioms also have fixed Malayalam renderings. Many are **ശൈലികൾ** in their own right.\n\n| English idiom | Malayalam rendering |\n|---|---|\n| a white elephant | വെള്ളാന |\n| crocodile tears | മുതലക്കണ്ണീർ |\n| a Herculean task | ഭഗീരഥപ്രയത്നം |\n| castles in the air | ആകാശക്കോട്ട |\n| a frog in the well | കിണറ്റിലെ തവള (കൂപമണ്ഡൂകം) |\n| a wolf in sheep's clothing | ആട്ടിൻതോലിട്ട ചെന്നായ |\n| to add fuel to the fire | എരിതീയിൽ എണ്ണ ഒഴിക്കുക |\n| to call a spade a spade | ഉള്ളത് ഉള്ളതുപോലെ പറയുക |\n| to beat about the bush | കാര്യം പറയാതെ ചുറ്റിക്കറങ്ങുക |\n| to bury the hatchet | ശത്രുത അവസാനിപ്പിക്കുക |\n| to be in the same boat | ഒരേ അവസ്ഥയിലായിരിക്കുക |\n| in black and white | രേഖാമൂലം |\n| bone of contention | തർക്കവിഷയം |\n| once in a blue moon | വല്ലപ്പോഴും ഒരിക്കൽ |\n| to turn a deaf ear | കേട്ടില്ലെന്നു നടിക്കുക |\n| apple of one's eye | കണ്ണിലുണ്ണി |\n| a crying in the wilderness | വനരോദനം (അരണ്യരോദനം) |\n\nNotice how *a Herculean task* becomes **ഭഗീരഥപ്രയത്നം**. Both refer to a hero from mythology – Hercules in Greek stories, Bhagiratha who brought the Ganga down to earth in Indian stories – so the translation swaps one cultural image for an equivalent one. Likewise *a frog in the well* is a direct match for the Sanskrit-derived **കൂപമണ്ഡൂകം** (കൂപം = well, മണ്ഡൂകം = frog).\n\nWhen a question gives such an idiom, look for the option that keeps the *figurative* meaning. A literal option such as \"വെളുത്ത ആന\" for *a white elephant* is a trap."
+    },
+    {
+     "heading": "Translating sentences and official terms",
+     "body": "For ordinary sentences, translate the whole thought and then check tense and negation.\n\n| English | Natural Malayalam |\n|---|---|\n| I have been living here for five years. | ഞാൻ അഞ്ചു വർഷമായി ഇവിടെ താമസിക്കുന്നു. |\n| He is too weak to walk. | നടക്കാൻ കഴിയാത്തവിധം അവൻ ദുർബലനാണ്. |\n| No sooner did he see the police than he ran away. | പോലീസിനെ കണ്ടതും അവൻ ഓടിപ്പോയി. |\n| Unless you work hard, you will not succeed. | കഠിനാധ്വാനം ചെയ്തില്ലെങ്കിൽ നീ വിജയിക്കില്ല. |\n| Honesty is the best policy. | സത്യസന്ധതയാണ് ഏറ്റവും നല്ല നയം. |\n| Knowledge is power. | അറിവാണ് ശക്തി. |\n| Prevention is better than cure. | രോഗം വന്നിട്ടു ചികിത്സിക്കുന്നതിനെക്കാൾ നല്ലത് വരാതെ നോക്കുന്നതാണ്. |\n\n**Notice:** \"too … to\" carries a negative meaning (*too weak to walk* = so weak that he cannot walk). \"No sooner … than\" means one action followed immediately by another (**-തും** in Malayalam: കണ്ടതും = as soon as he saw).\n\n**Official and administrative terms** (ഭരണഭാഷ) also appear, because Malayalam is the official language of Kerala:\n\n| English | Malayalam |\n|---|---|\n| Affidavit | സത്യവാങ്മൂലം |\n| Notification | വിജ്ഞാപനം |\n| Memorandum (petition) | നിവേദനം |\n| Rule of law | നിയമവാഴ്ച |\n| Secularism | മതേതരത്വം |\n| Fundamental rights | മൗലികാവകാശങ്ങൾ |\n| No-confidence motion | അവിശ്വാസപ്രമേയം |\n| Census | കാനേഷുമാരി (ജനസംഖ്യാ കണക്കെടുപ്പ്) |\n| Leave | അവധി |\n| Applicant | അപേക്ഷകൻ |\n| Democracy | ജനാധിപത്യം |\n| Bona fide | ഉത്തമവിശ്വാസത്തോടെയുള്ള |\n\n**Exam technique:** eliminate options that change the tense, drop a negative, or translate an idiom literally. Of the remaining options, choose the one that a Malayalam speaker would naturally say."
+    }
+   ],
+   "keyPoints": [
+    "Little drops of water make the mighty ocean – പലതുള്ളി പെരുവെള്ളം (asked in LDC 2024).",
+    "All that glitters is not gold – മിന്നുന്നതെല്ലാം പൊന്നല്ല.",
+    "Make hay while the sun shines – കാറ്റുള്ളപ്പോൾ തൂറ്റണം.",
+    "Slow and steady wins the race – പയ്യെ തിന്നാൽ പനയും തിന്നാം.",
+    "Union is strength – ഒത്തുപിടിച്ചാൽ മലയും പോരും.",
+    "To carry coal to Newcastle – കൊല്ലക്കുടിയിൽ സൂചി വിൽക്കുക.",
+    "Familiarity breeds contempt – മുറ്റത്തെ മുല്ലയ്ക്ക് മണമില്ല.",
+    "A white elephant – വെള്ളാന; crocodile tears – മുതലക്കണ്ണീർ; Herculean task – ഭഗീരഥപ്രയത്നം.",
+    "A frog in the well – കിണറ്റിലെ തവള / കൂപമണ്ഡൂകം.",
+    "Affidavit – സത്യവാങ്മൂലം; notification – വിജ്ഞാപനം; census – കാനേഷുമാരി.",
+    "Prefer the natural, meaning-based translation over a word-for-word one."
+   ],
+   "references": [
+    {
+     "title": "Kerala PSC – LDC 2024 question paper 041/2024 (booklet A)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "title": "Sayahna – ഒരായിരം പഴഞ്ചൊൽ (proverb collection)",
+     "url": "https://books.sayahna.org/ml/pdf/orayiram.pdf"
+    },
+    {
+     "title": "Wikipedia – Malayalam grammar",
+     "url": "https://wikipedia.com/wiki/Malayalam_grammar"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'All that glitters is not gold' എന്നതിന്റെ ഉചിതമായ മലയാള പരിഭാഷ ഏത്?",
+     "options": [
+      "തിളങ്ങുന്നതെല്ലാം സ്വർണമാണ്",
+      "മിന്നുന്നതെല്ലാം പൊന്നല്ല",
+      "പൊന്നിനു മിന്നലില്ല",
+      "സ്വർണം എപ്പോഴും തിളങ്ങും"
+     ],
+     "answer": "B",
+     "explanation": "The matching Malayalam proverb is മിന്നുന്നതെല്ലാം പൊന്നല്ല: outward shine does not prove real worth. Option A reverses the meaning."
+    },
+    {
+     "type": "mcq",
+     "q": "'Make hay while the sun shines' എന്നതിന് സമാനമായ പഴഞ്ചൊല്ല് ഏത്?",
+     "options": [
+      "കാറ്റുള്ളപ്പോൾ തൂറ്റണം",
+      "ആറിയ കഞ്ഞി പഴങ്കഞ്ഞി",
+      "മുളയിലറിയാം വിള",
+      "പയ്യെ തിന്നാൽ പനയും തിന്നാം"
+     ],
+     "answer": "A",
+     "explanation": "Both proverbs say: use the right moment. A farmer winnows (തൂറ്റുക) grain while the wind blows, just as hay is made while the sun shines. This പഴഞ്ചൊല്ല് also translates 'Strike while the iron is hot'."
+    },
+    {
+     "type": "mcq",
+     "q": "'Slow and steady wins the race' എന്നതിന്റെ മലയാള സമാനം ഏത്?",
+     "options": [
+      "അടി തെറ്റിയാൽ ആനയും വീഴും",
+      "പയ്യെ തിന്നാൽ പനയും തിന്നാം",
+      "ഒത്തുപിടിച്ചാൽ മലയും പോരും",
+      "നിറകുടം തുളുമ്പില്ല"
+     ],
+     "answer": "B",
+     "explanation": "പയ്യെ തിന്നാൽ പനയും തിന്നാം – eat slowly and you can eat even a palm tree – means steady, patient effort achieves big results, like the tortoise in the race."
+    },
+    {
+     "type": "mcq",
+     "q": "'Union is strength' എന്നതിന് ചേരുന്ന പഴഞ്ചൊല്ല് ഏത്?",
+     "options": [
+      "മൗനം വിദ്വാനു ഭൂഷണം",
+      "അല്പജ്ഞാനം ആപത്ത്",
+      "ഒത്തുപിടിച്ചാൽ മലയും പോരും",
+      "വിതച്ചതേ കൊയ്യൂ"
+     ],
+     "answer": "C",
+     "explanation": "ഒത്തുപിടിച്ചാൽ മലയും പോരും – if all pull together even a mountain will move – expresses the power of unity, matching 'Union is strength'."
+    },
+    {
+     "type": "mcq",
+     "q": "'To carry coal to Newcastle' എന്നതിന്റെ മലയാള സമാനം ഏത്?",
+     "options": [
+      "കതിരിൽ വളം വെക്കുക",
+      "പൊന്മുട്ടയിടുന്ന താറാവ്",
+      "ആനവായിൽ അമ്പഴങ്ങ",
+      "കൊല്ലക്കുടിയിൽ സൂചി വിൽക്കുക"
+     ],
+     "answer": "D",
+     "explanation": "Newcastle was famous for coal, so taking coal there is pointless; selling needles in a blacksmith's shop (കൊല്ലക്കുടി) is equally pointless. Both mean offering something where it is already plentiful."
+    },
+    {
+     "type": "mcq",
+     "q": "'Familiarity breeds contempt' എന്നതിന്റെ മലയാള സമാനം ഏത്?",
+     "options": [
+      "മുറ്റത്തെ മുല്ലയ്ക്ക് മണമില്ല",
+      "അക്കരപ്പച്ച",
+      "കാക്കയ്ക്കും തൻകുഞ്ഞ് പൊൻകുഞ്ഞ്",
+      "ഉള്ളതുകൊണ്ട് ഓണം പോലെ"
+     ],
+     "answer": "A",
+     "explanation": "മുറ്റത്തെ മുല്ലയ്ക്ക് മണമില്ല – the jasmine in one's own courtyard has no fragrance – means we undervalue what is close and familiar, which is the sense of 'Familiarity breeds contempt'."
+    },
+    {
+     "type": "mcq",
+     "q": "'A Herculean task' എന്നതിന് ഉചിതമായ മലയാള ശൈലി ഏത്?",
+     "options": [
+      "കുംഭകർണസേവ",
+      "ഭഗീരഥപ്രയത്നം",
+      "ശകുനി",
+      "ത്രിശങ്കുസ്വർഗം"
+     ],
+     "answer": "B",
+     "explanation": "A Herculean task is a task needing enormous effort. Its Malayalam equivalent, ഭഗീരഥപ്രയത്നം, recalls Bhagiratha's long penance to bring the Ganga to earth."
+    },
+    {
+     "type": "mcq",
+     "q": "'Crocodile tears' എന്നതിന്റെ പരിഭാഷ ഏത്?",
+     "options": [
+      "കണ്ണീർക്കടൽ",
+      "ആനന്ദക്കണ്ണീർ",
+      "മുതലക്കണ്ണീർ",
+      "മുതലയുടെ കരച്ചിൽ"
+     ],
+     "answer": "C",
+     "explanation": "'Crocodile tears' means pretended sorrow, and the established Malayalam idiom is മുതലക്കണ്ണീർ. 'മുതലയുടെ കരച്ചിൽ' is a literal translation that loses the figurative meaning."
+    },
+    {
+     "type": "mcq",
+     "q": "'I have been living here for five years' എന്നതിന്റെ ശരിയായ പരിഭാഷ ഏത്?",
+     "options": [
+      "ഞാൻ അഞ്ചു വർഷം ഇവിടെ താമസിക്കും.",
+      "ഞാൻ അഞ്ചു വർഷം മുമ്പ് ഇവിടെ താമസിച്ചു.",
+      "ഞാൻ അഞ്ചു വർഷത്തേക്ക് ഇവിടെ താമസിക്കാൻ പോകുന്നു.",
+      "ഞാൻ അഞ്ചു വർഷമായി ഇവിടെ താമസിക്കുന്നു."
+     ],
+     "answer": "D",
+     "explanation": "The English present perfect continuous describes something that began in the past and still continues. Malayalam expresses this with -ആയി + present tense: 'അഞ്ചു വർഷമായി … താമസിക്കുന്നു'."
+    },
+    {
+     "type": "mcq",
+     "q": "'He is too weak to walk' എന്നതിന്റെ ശരിയായ പരിഭാഷ ഏത്?",
+     "options": [
+      "അവൻ നടക്കാൻ മാത്രം ദുർബലനാണ്.",
+      "നടക്കാൻ കഴിയാത്തവിധം അവൻ ദുർബലനാണ്.",
+      "അവൻ നടന്നതുകൊണ്ട് ദുർബലനായി.",
+      "അവൻ ദുർബലനെങ്കിലും നടക്കും."
+     ],
+     "answer": "B",
+     "explanation": "'Too … to' carries a negative meaning: so weak that he cannot walk. Only 'നടക്കാൻ കഴിയാത്തവിധം അവൻ ദുർബലനാണ്' keeps that sense; option D reverses it."
+    },
+    {
+     "type": "mcq",
+     "q": "'Affidavit' എന്ന പദത്തിന്റെ മലയാളം ഏത്?",
+     "options": [
+      "സത്യവാങ്മൂലം",
+      "നിവേദനം",
+      "പരിപത്രം",
+      "വിജ്ഞാപനം"
+     ],
+     "answer": "A",
+     "explanation": "An affidavit is a written statement sworn before an authority, called സത്യവാങ്മൂലം in official Malayalam. വിജ്ഞാപനം is a notification and നിവേദനം is a memorandum or petition."
+    },
+    {
+     "type": "mcq",
+     "q": "'A frog in the well' എന്നതിന് സമാനമായ പദം ഏത്?",
+     "options": [
+      "കൂപജലം",
+      "കൂപമണ്ഡൂകം",
+      "മണ്ഡൂകവർഷം",
+      "ജലജം"
+     ],
+     "answer": "B",
+     "explanation": "കൂപമണ്ഡൂകം (കൂപം = well, മണ്ഡൂകം = frog) describes a person with narrow knowledge who thinks their small world is everything – exactly 'a frog in the well'."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "താഴെക്കൊടുത്തിരിക്കുന്ന ശൈലിയുടെ മികച്ച മലയാള വിവർത്തനം ഏത് ?\nLittle drops of water make the mighty ocean",
+     "options": [
+      "ചെറിയ വെള്ളത്തുള്ളികൾ ശക്തമായ സമുദ്രത്തെ സൃഷ്ടിക്കുന്നു",
+      "പലതുള്ളി പെരുവെള്ളം",
+      "പയ്യെ തിന്നാൽ പനയും തിന്നാം",
+      "ചെറിയ വെള്ളത്തുള്ളികൾ ചേർന്നാൽ വലിയ സമുദ്രം"
+     ],
+     "answer": "B",
+     "explanation": "An English proverb is best translated by the matching Malayalam proverb (പഴഞ്ചൊല്ല്), here പലതുള്ളി പെരുവെള്ളം – many small drops make a flood. Options A and D are literal translations, and C is the equivalent of 'Slow and steady wins the race'.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mal-ottappadam-paryayam-vipareetham",
+   "title": "One-Word Substitutes, Synonyms, Antonyms and Similar Words (ഒറ്റപ്പദം, പര്യായം, വിപരീതം, സമാനപദം)",
+   "summary": "Malayalam vocabulary: the single word for a phrase (ഒറ്റപ്പദം), words with the same meaning (പര്യായം, സമാനപദം), words with opposite meaning (വിപരീതം) and words with several meanings (നാനാർഥം). PSC asks the word for a phrase, the opposite of a word, or which option is not a synonym.",
+   "syllabusPoints": [
+    "ഒറ്റപ്പദം",
+    "പര്യായം",
+    "വിപരീതപദം",
+    "സമാനപദം"
+   ],
+   "sections": [
+    {
+     "heading": "One-word substitutes (ഒറ്റപ്പദം)",
+     "body": "An **ഒറ്റപ്പദം** replaces a whole phrase with one word. Many come from Sanskrit and follow regular patterns.\n\n**Words for \"desire to …\"** (Sanskrit desiderative forms – a PSC favourite):\n\n| Phrase | ഒറ്റപ്പദം |\n|---|---|\n| അറിയാനുള്ള ആഗ്രഹം | ജിജ്ഞാസ |\n| കുടിക്കാനുള്ള ആഗ്രഹം | പിപാസ |\n| ഭക്ഷിക്കാനുള്ള ആഗ്രഹം | ബുഭുക്ഷ |\n| ജയിക്കാനുള്ള ആഗ്രഹം | ജിഗീഷ |\n| ജീവിക്കാനുള്ള ആഗ്രഹം | ജിജീവിഷ |\n| കാണാനുള്ള ആഗ്രഹം | ദിദൃക്ഷ |\n| മോക്ഷം ആഗ്രഹിക്കുന്നയാൾ | മുമുക്ഷു |\n\n**Words for people**\n\n| Phrase | ഒറ്റപ്പദം |\n|---|---|\n| ഈശ്വരനിൽ വിശ്വാസമുള്ളയാൾ | ആസ്തികൻ |\n| ഈശ്വരനിൽ വിശ്വാസമില്ലാത്തയാൾ | നാസ്തികൻ |\n| ചെയ്ത ഉപകാരം ഓർക്കുന്നയാൾ | കൃതജ്ഞൻ |\n| ചെയ്ത ഉപകാരം മറക്കുന്നയാൾ | കൃതഘ്നൻ |\n| എല്ലാം അറിയുന്നയാൾ | സർവജ്ഞൻ |\n| ദൂരെയുള്ള കാര്യങ്ങൾ മുൻകൂട്ടി കാണുന്നയാൾ | ദീർഘദർശി |\n| കുറച്ചുമാത്രം സംസാരിക്കുന്നയാൾ | മിതഭാഷി |\n| ഭർത്താവ് മരിച്ച സ്ത്രീ | വിധവ |\n| ഭാര്യ മരിച്ച പുരുഷൻ | വിഭാര്യൻ |\n| രാത്രിയിൽ സഞ്ചരിക്കുന്നത് | നിശാചരൻ |\n\n**Words for things and qualities**\n\n| Phrase | ഒറ്റപ്പദം |\n|---|---|\n| ആകാശത്തിൽ സഞ്ചരിക്കുന്നത് | ഖഗം (പക്ഷി) |\n| വെള്ളത്തിൽ ജനിക്കുന്നത് | ജലജം |\n| രണ്ടു പ്രാവശ്യം ജനിക്കുന്നത് | ദ്വിജം (പക്ഷി, പല്ല്) |\n| പറഞ്ഞറിയിക്കാൻ കഴിയാത്തത് | അനിർവചനീയം |\n| പരമ്പരയായി പറഞ്ഞുകേട്ടു വരുന്ന കഥ | ഐതിഹ്യം |\n| അച്ഛനിൽ നിന്നു ലഭിച്ചത് | പൈതൃകം |\n\n**Memory hook:** the desire words double their first syllable – **ജി**ജ്ഞാസ, **പി**പാസ, **ബു**ഭുക്ഷ, **ജി**ഗീഷ, **ദി**ദൃക്ഷ, **മു**മുക്ഷു. If an option has this doubled start, it is probably a \"wish to…\" word."
+    },
+    {
+     "heading": "Synonyms (പര്യായം)",
+     "body": "A **പര്യായപദം** has the same meaning as another word. PSC lists four words and asks which is *not* a synonym, or which is a synonym of a given word.\n\n| Word | പര്യായങ്ങൾ |\n|---|---|\n| വെള്ളം | ജലം, നീര്, അംബു, തോയം, സലിലം, ഉദകം, വാരി |\n| സൂര്യൻ | ആദിത്യൻ, ഭാസ്കരൻ, ദിവാകരൻ, അർക്കൻ, രവി, ദിനകരൻ, മിത്രൻ |\n| ചന്ദ്രൻ | ശശി, ഇന്ദു, സോമൻ, ഹിമാംശു, നിശാകരൻ, സുധാംശു |\n| ആന | ഗജം, കരി, ദന്തി, ഹസ്തി, വാരണം, മാതംഗം, ദ്വിപം |\n| പർവതം | അദ്രി, ഗിരി, ശൈലം, നഗം, അചലം, ഭൂധരം |\n| ഭൂമി | ധര, ക്ഷിതി, ഉർവി, വസുധ, അവനി, മേദിനി, ധരിത്രി |\n| ആകാശം | വാനം, വിണ്ണ്, അംബരം, ഗഗനം, നഭസ്സ്, വ്യോമം |\n| കടൽ | സമുദ്രം, സാഗരം, ആഴി, അബ്ധി, ജലധി, വാരിധി, രത്നാകരം |\n| താമര | പങ്കജം, അംബുജം, സരോജം, കമലം, പത്മം, നളിനം, അരവിന്ദം, രാജീവം |\n| കാറ്റ് | വായു, അനിലൻ, പവനൻ, സമീരണൻ, മാരുതൻ |\n| തീ | അഗ്നി, അനലൻ, പാവകൻ, വഹ്നി, ദഹനൻ |\n| സ്വർണം | കനകം, ഹേമം, കാഞ്ചനം, ഹിരണ്യം, പൊന്ന് |\n| രാത്രി | നിശ, രജനി, യാമിനി, ശർവരി, ക്ഷപ |\n| സ്ത്രീ | വനിത, നാരി, അംഗന, മഹിള, ലലന |\n| മേഘം | ഘനം, ജലദം, അംബുദം, നീരദം, മുകിൽ, പയോദം |\n| കുതിര | അശ്വം, വാജി, ഹയം, തുരഗം, തുരംഗം |\n| പക്ഷി | ഖഗം, വിഹഗം, ദ്വിജം, പതംഗം, അണ്ഡജം |\n| മരം | തരു, വൃക്ഷം, ദ്രുമം, പാദപം, വിടപി |\n| കണ്ണ് | നേത്രം, നയനം, അക്ഷി, ലോചനം, ചക്ഷുസ്സ് |\n| വീട് | ഗൃഹം, ഭവനം, സദനം, ആലയം, നികേതനം |\n\n**Spotting the odd one:** words for *water* and *cloud* are linked (ജലദം = \"giver of water\" = cloud; അംബുദം, നീരദം, പയോദം likewise). In PSC's 2024 LDC paper, **ജലം** was the word that was *not* a synonym of പർവതം among ജലം, ഗിരി, നഗം, ശൈലം."
+    },
+    {
+     "heading": "Antonyms (വിപരീതപദം)",
+     "body": "A **വിപരീതപദം** has the opposite meaning. Many Sanskrit pairs are formed with prefixes such as അ-/അന്-, നിർ-/നിഃ-, ദുർ-/ദുഃ-, or by swapping prefixes like ഉത്- / നി-, ആ- / അവ-.\n\n| Word | വിപരീതം | Word | വിപരീതം |\n|---|---|---|---|\n| ആസ്തികൻ | നാസ്തികൻ | ജംഗമം | സ്ഥാവരം |\n| ഉച്ചം | നീചം | ജയം | പരാജയം |\n| ഉത്കൃഷ്ടം | നികൃഷ്ടം | ധീരൻ | ഭീരു |\n| ഉന്നതി | അവനതി | നിന്ദ | സ്തുതി |\n| ഉദയം | അസ്തമയം | പ്രത്യക്ഷം | പരോക്ഷം |\n| കൃതജ്ഞത | കൃതഘ്നത | ലാഭം | നഷ്ടം |\n| ഖണ്ഡനം | മണ്ഡനം | ശാശ്വതം | നശ്വരം |\n| ഗുരു | ലഘു | സ്ഥൂലം | സൂക്ഷ്മം |\n| ആരോഹണം | അവരോഹണം | സങ്കോചം | വികാസം |\n| അനുകൂലം | പ്രതികൂലം | സുകരം | ദുഷ്കരം |\n| ആവിർഭാവം | തിരോഭാവം | സജീവം | നിർജീവം |\n| ഇഹം | പരം | സാക്ഷരത | നിരക്ഷരത |\n| ഉത്തമം | അധമം | ഹിതം | അഹിതം |\n| ക്രയം | വിക്രയം | പ്രാചീനം | അർവാചീനം |\n| ആഗമനം | നിർഗമനം | സഗുണം | നിർഗുണം |\n| ഋജു | വക്രം | ഐക്യം | അനൈക്യം |\n\n**Meanings worth knowing:** ജംഗമം = moving, സ്ഥാവരം = fixed (ജംഗമസ്വത്ത് = movable property, സ്ഥാവരസ്വത്ത് = immovable property). ഖണ്ഡനം = refuting an argument, മണ്ഡനം = supporting it. ക്രയം = buying, വിക്രയം = selling (ക്രയവിക്രയം = trade). പ്രാചീനം = ancient, അർവാചീനം = modern.\n\n**Trap to avoid:** for ജംഗമം, an option like \"അജംഗമം\" looks like a formed opposite, but the standard answer in PSC keys is **സ്ഥാവരം**."
+    },
+    {
+     "heading": "Similar words (സമാനപദം) and words with many meanings (നാനാർഥം)",
+     "body": "**സമാനപദം** questions give a group of words with the same or nearly the same meaning and ask which one does not belong, or which word means the same as a given word. They work like synonym questions but often use everyday native words alongside Sanskrit ones.\n\n| Meaning | സമാനപദങ്ങൾ | Odd one often given |\n|---|---|---|\n| market | അങ്ങാടി, കമ്പോളം, ആപണം, ചന്ത | തെരുവ് (street) |\n| king | രാജാവ്, നൃപൻ, ഭൂപൻ, നരപതി | – |\n| enemy | ശത്രു, അരി, രിപു, വൈരി | മിത്രം (friend) |\n| friend | സുഹൃത്ത്, സഖാവ്, ചങ്ങാതി, മിത്രം | – |\n| body | ശരീരം, ദേഹം, ഗാത്രം, കായം | – |\n| world | ലോകം, ജഗത്ത്, ഭുവനം, വിശ്വം | – |\n| forest | കാട്, വനം, കാനനം, അടവി, ആരണ്യം | – |\n\nIn PSC's 2024 LDC paper, **തെരുവ്** was the word that did not belong with അങ്ങാടി, കമ്പോളം and ആപണം, all of which mean *market*.\n\n**നാനാർഥം** – one word, several meanings. These help you avoid traps when a word appears in two synonym lists.\n\n| Word | Meanings |\n|---|---|\n| അംബരം | ആകാശം, വസ്ത്രം |\n| കരം | കൈ, നികുതി, രശ്മി, ആനയുടെ തുമ്പിക്കൈ |\n| ദ്വിജൻ | ബ്രാഹ്മണൻ, പക്ഷി, പല്ല് |\n| ഗോ | പശു, ഭൂമി, രശ്മി, വാക്ക് |\n| പത്രം | ഇല, തൂവൽ, കത്ത് |\n| പക്ഷം | ചിറക്, ഭാഗം, പതിനഞ്ചു ദിവസം |\n| പദം | കാൽ, വാക്ക്, സ്ഥാനം |\n| ഹരി | വിഷ്ണു, സിംഹം, കുരങ്ങ് |\n| മിത്രൻ | സൂര്യൻ (മിത്രം = സുഹൃത്ത്) |\n| കല | അംശം, കലാവിദ്യ, പാട് |\n\n**Exam technique:** first decide the meaning shared by most of the options, then find the word that has a different meaning. Beware of നാനാർഥങ്ങൾ – for example അംബരം belongs in a list for ആകാശം *and* in one for വസ്ത്രം."
+    }
+   ],
+   "keyPoints": [
+    "ജിജ്ഞാസ – അറിയാനുള്ള ആഗ്രഹം; പിപാസ – കുടിക്കാനുള്ള ആഗ്രഹം; ബുഭുക്ഷ – ഭക്ഷിക്കാനുള്ള ആഗ്രഹം.",
+    "മുമുക്ഷു – മോക്ഷം ആഗ്രഹിക്കുന്നയാൾ; ജിജീവിഷ – ജീവിക്കാനുള്ള ആഗ്രഹം.",
+    "കൃതജ്ഞൻ ↔ കൃതഘ്നൻ; ആസ്തികൻ ↔ നാസ്തികൻ.",
+    "പർവതം: അദ്രി, ഗിരി, ശൈലം, നഗം, അചലം (ജലം is not a synonym – LDC 2024).",
+    "ജംഗമം ↔ സ്ഥാവരം (LDC 2024).",
+    "അങ്ങാടി, കമ്പോളം, ആപണം = market; തെരുവ് is the odd one (LDC 2024).",
+    "താമര: പങ്കജം, അംബുജം, സരോജം, പത്മം, അരവിന്ദം, രാജീവം.",
+    "ഖണ്ഡനം ↔ മണ്ഡനം; ക്രയം ↔ വിക്രയം; പ്രാചീനം ↔ അർവാചീനം.",
+    "അംബരം = ആകാശം, വസ്ത്രം; ദ്വിജൻ = ബ്രാഹ്മണൻ, പക്ഷി, പല്ല്.",
+    "മേഘം: ജലദം, അംബുദം, നീരദം, പയോദം – all mean 'giver of water'."
+   ],
+   "references": [
+    {
+     "title": "Kerala PSC – LDC 2024 question paper 041/2024 (booklet A)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "title": "Wikipedia – Malayalam grammar",
+     "url": "https://wikipedia.com/wiki/Malayalam_grammar"
+    },
+    {
+     "title": "Sayahna – Keralapaniniyam, section 2.1",
+     "url": "https://books.sayahna.org/ml/pdf/kerala-panineeyam-2.1.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'അറിയാനുള്ള ആഗ്രഹം' – ഒറ്റപ്പദം ഏത്?",
+     "options": [
+      "ജിഗീഷ",
+      "പിപാസ",
+      "ജിജ്ഞാസ",
+      "ബുഭുക്ഷ"
+     ],
+     "answer": "C",
+     "explanation": "ജിജ്ഞാസ means the desire to know (curiosity). ജിഗീഷ is the desire to win, പിപാസ the desire to drink and ബുഭുക്ഷ the desire to eat."
+    },
+    {
+     "type": "mcq",
+     "q": "'മോക്ഷം ആഗ്രഹിക്കുന്നയാൾ' – ഒറ്റപ്പദം ഏത്?",
+     "options": [
+      "മുമൂർഷു",
+      "ജിജീവിഷു",
+      "ബുഭുക്ഷു",
+      "മുമുക്ഷു"
+     ],
+     "answer": "D",
+     "explanation": "മുമുക്ഷു is one who seeks liberation (മോക്ഷം). The desire forms share a doubled first syllable, so read carefully: മുമൂർഷു relates to dying, not to liberation."
+    },
+    {
+     "type": "mcq",
+     "q": "'ചെയ്ത ഉപകാരം മറക്കുന്നയാൾ' – ഒറ്റപ്പദം ഏത്?",
+     "options": [
+      "കൃതഘ്നൻ",
+      "കൃതജ്ഞൻ",
+      "കൃതാർഥൻ",
+      "കൃപാലു"
+     ],
+     "answer": "A",
+     "explanation": "കൃതഘ്നൻ is an ungrateful person, one who forgets a favour. Its opposite is കൃതജ്ഞൻ, the grateful person who remembers it."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഭാര്യ മരിച്ച പുരുഷൻ' – ഒറ്റപ്പദം ഏത്?",
+     "options": [
+      "വിവാഹിതൻ",
+      "വിഭാര്യൻ",
+      "വിരക്തൻ",
+      "വിദേശി"
+     ],
+     "answer": "B",
+     "explanation": "The word PSC expects is വിഭാര്യൻ (വി = without, ഭാര്യ = wife). The feminine counterpart, a woman whose husband has died, is വിധവ."
+    },
+    {
+     "type": "mcq",
+     "q": "'സൂര്യൻ' എന്ന പദത്തിന്റെ പര്യായം അല്ലാത്തത് ഏത്?",
+     "options": [
+      "ആദിത്യൻ",
+      "ഭാസ്കരൻ",
+      "ശശി",
+      "ദിവാകരൻ"
+     ],
+     "answer": "C",
+     "explanation": "ശശി is a synonym of ചന്ദ്രൻ (moon), not of the sun. ആദിത്യൻ, ഭാസ്കരൻ and ദിവാകരൻ all mean the sun."
+    },
+    {
+     "type": "mcq",
+     "q": "'താമര' എന്ന പദത്തിന്റെ പര്യായം ഏത്?",
+     "options": [
+      "അനലൻ",
+      "ജലദം",
+      "ദ്വിപം",
+      "പങ്കജം"
+     ],
+     "answer": "D",
+     "explanation": "പങ്കജം (born in mud) is a synonym of താമര (lotus). ജലദം means cloud, ദ്വിപം means elephant and അനലൻ means fire."
+    },
+    {
+     "type": "mcq",
+     "q": "'ആന' എന്ന പദത്തിന്റെ പര്യായം അല്ലാത്തത് ഏത്?",
+     "options": [
+      "വാജി",
+      "ദന്തി",
+      "വാരണം",
+      "ഗജം"
+     ],
+     "answer": "A",
+     "explanation": "വാജി means horse (കുതിര), so it is not a synonym of ആന. ഗജം, ദന്തി and വാരണം all mean elephant."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഉത്കൃഷ്ടം' എന്ന പദത്തിന്റെ വിപരീതം ഏത്?",
+     "options": [
+      "ഉന്നതം",
+      "നികൃഷ്ടം",
+      "ഉത്തമം",
+      "പ്രകൃഷ്ടം"
+     ],
+     "answer": "B",
+     "explanation": "ഉത്കൃഷ്ടം (excellent, superior) is opposed by നികൃഷ്ടം (low, inferior). The prefix pair ഉത്- / നി- often gives Sanskrit opposites, as in ഉച്ചം – നീചം."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഖണ്ഡനം' എന്ന പദത്തിന്റെ വിപരീതം ഏത്?",
+     "options": [
+      "നിന്ദനം",
+      "ദണ്ഡനം",
+      "മണ്ഡനം",
+      "വന്ദനം"
+     ],
+     "answer": "C",
+     "explanation": "ഖണ്ഡനം means refuting or breaking down an argument, while മണ്ഡനം means supporting or establishing it. The pair is used for opposite sides of a debate."
+    },
+    {
+     "type": "mcq",
+     "q": "'പ്രാചീനം' എന്ന പദത്തിന്റെ വിപരീതം ഏത്?",
+     "options": [
+      "പുരാതനം",
+      "പ്രാക്തനം",
+      "പൗരാണികം",
+      "അർവാചീനം"
+     ],
+     "answer": "D",
+     "explanation": "പ്രാചീനം means ancient; its opposite is അർവാചീനം (modern, recent). പുരാതനം, പ്രാക്തനം and പൗരാണികം are near-synonyms of പ്രാചീനം."
+    },
+    {
+     "type": "mcq",
+     "q": "'ആസ്തികൻ' എന്ന പദത്തിന്റെ വിപരീതം ഏത്?",
+     "options": [
+      "നാസ്തികൻ",
+      "ഭക്തൻ",
+      "അധർമി",
+      "അവിശ്വാസം"
+     ],
+     "answer": "A",
+     "explanation": "ആസ്തികൻ believes in God, and the standard antonym is നാസ്തികൻ. 'അവിശ്വാസം' is a noun for disbelief, not a person, so it cannot be the opposite of ആസ്തികൻ."
+    },
+    {
+     "type": "mcq",
+     "q": "'അംബരം' എന്ന പദത്തിന് ചേരുന്ന രണ്ട് അർഥങ്ങൾ ഏവ?",
+     "options": [
+      "വെള്ളം, മേഘം",
+      "ആകാശം, വസ്ത്രം",
+      "സൂര്യൻ, ചന്ദ്രൻ",
+      "കടൽ, കര"
+     ],
+     "answer": "B",
+     "explanation": "അംബരം is a നാനാർഥപദം meaning both sky (ആകാശം) and cloth (വസ്ത്രം). That is why ദിഗംബരൻ means 'one clothed by the directions', i.e. unclothed."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ പർവതത്തിന് പര്യായപദമല്ലാത്തത് ഏത് ?",
+     "options": [
+      "ജലം",
+      "ഗിരി",
+      "നഗം",
+      "ശൈലം"
+     ],
+     "answer": "A",
+     "explanation": "ഗിരി, നഗം and ശൈലം are all പര്യായങ്ങൾ of പർവതം (mountain). ജലം means water, so it is the word that is not a synonym.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ജംഗമം എന്ന പദത്തിന്റെ വിപരീതം ഏത് ?",
+     "options": [
+      "അജംഗമം",
+      "ഗമം",
+      "സ്ഥിതം",
+      "സ്ഥാവരം"
+     ],
+     "answer": "D",
+     "explanation": "ജംഗമം means movable and its വിപരീതം is സ്ഥാവരം (immovable), as in ജംഗമസ്വത്ത് and സ്ഥാവരസ്വത്ത്. 'അജംഗമം' looks like an opposite but is not the standard antonym.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്നതിൽ സമാനപദമല്ലാത്തത് ഏത് ?",
+     "options": [
+      "അങ്ങാടി",
+      "കമ്പോളം",
+      "ആപണം",
+      "തെരുവ്"
+     ],
+     "answer": "D",
+     "explanation": "അങ്ങാടി, കമ്പോളം and ആപണം all mean a market, so they are സമാനപദങ്ങൾ. തെരുവ് means a street, so it is the odd one out.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mal-shailikal-pazhanchollukal",
+   "title": "Idioms and Proverbs (ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ)",
+   "summary": "The meaning of Malayalam idioms (ശൈലികൾ) – fixed expressions, many drawn from the epics and Puranas – and proverbs (പഴഞ്ചൊല്ലുകൾ), the short sayings of folk wisdom. PSC gives a ശൈലി or പഴഞ്ചൊല്ല് and asks for its meaning, or gives the meaning and asks for the expression.",
+   "syllabusPoints": [
+    "ശൈലികൾ",
+    "പഴഞ്ചൊല്ലുകൾ"
+   ],
+   "sections": [
+    {
+     "heading": "ശൈലി or പഴഞ്ചൊല്ല്? The difference",
+     "body": "A **ശൈലി (idiom)** is a phrase whose meaning is figurative and fixed. It is usually *part* of a sentence, not a complete statement: **അക്കരപ്പച്ച**, **വെള്ളാന**, **മുതലക്കണ്ണീർ**. You use it inside your own sentence: *ആ പുതിയ പദ്ധതി ഒരു വെള്ളാനയായി.*\n\nA **പഴഞ്ചൊല്ല് (proverb)** is a complete, self-contained saying that passes on practical wisdom: **മിന്നുന്നതെല്ലാം പൊന്നല്ല**, **പലതുള്ളി പെരുവെള്ളം**. It stands on its own as a statement. The saying **പഴഞ്ചൊല്ലിൽ പതിരില്ല** (there is no chaff in a proverb) shows how much weight people give them.\n\n| | ശൈലി | പഴഞ്ചൊല്ല് |\n|---|---|---|\n| Form | a phrase | a full sentence |\n| Use | inside another sentence | quoted whole |\n| Meaning | figurative | general truth or advice |\n| Example | കണ്ണിലുണ്ണി | ഒരുമയുണ്ടെങ്കിൽ ഉലക്കമേലും കിടക്കാം |\n\nPSC question papers sometimes use the word ശൈലി loosely for a proverb too (as in the 2024 LDC question on *കൈയാടിയെങ്കിലേ വായാടൂ*). Do not worry about the label in the question – focus on the meaning.\n\n**How to answer meaning questions**\n1. Recall the story or image behind the expression (Kumbhakarna slept for months; a crocodile seems to weep while eating).\n2. Choose the option that gives the *figurative* sense, not the literal one.\n3. Watch for options that are the meaning of a *different* well-known expression; PSC likes to mix them."
+    },
+    {
+     "heading": "Idioms from the epics and Puranas (പുരാണശൈലികൾ)",
+     "body": "Many Malayalam idioms come from characters and episodes of the Ramayana, Mahabharata and Puranas. Knowing the story makes the meaning obvious.\n\n| ശൈലി | Meaning | Story behind it |\n|---|---|---|\n| ഭഗീരഥപ്രയത്നം | കഠിനമായ പ്രയത്നം | Bhagiratha's long penance to bring the Ganga to earth |\n| ത്രിശങ്കുസ്വർഗം | രണ്ടിടത്തും എത്താത്ത അവസ്ഥ | King Trishanku was left hanging between heaven and earth |\n| കുംഭകർണസേവ | അമിതമായ ഉറക്കം | Kumbhakarna slept for months at a time |\n| ഭീഷ്മപ്രതിജ്ഞ | കഠിനമായ, ലംഘിക്കാനാവാത്ത ശപഥം | Bhishma's vow of lifelong celibacy |\n| ധൃതരാഷ്ട്രാലിംഗനം | സ്നേഹം നടിച്ചുള്ള ദ്രോഹം | Dhritarashtra tried to crush Bhima in an embrace |\n| നാരദൻ | ഏഷണിക്കാരൻ, കലഹമുണ്ടാക്കുന്നയാൾ | Narada carried tales between gods and others |\n| ശകുനി | കുതന്ത്രക്കാരൻ | Shakuni's tricks in the game of dice |\n| ഹരിശ്ചന്ദ്രൻ | സത്യസന്ധൻ | King Harishchandra never told a lie |\n| അജഗജാന്തരം | വലിയ വ്യത്യാസം | the gap between a goat (അജം) and an elephant (ഗജം) |\n| ശവത്തിൽ കുത്തുക | ദുഃഖിതനെ വീണ്ടും ദ്രോഹിക്കുക | stabbing a corpse |\n\n**Memory hook:** *Trishanku* = stuck in between, *Kumbhakarna* = sleep, *Bhagiratha* = effort, *Narada* = gossip, *Shakuni* = trickery, *Bhishma* = unbreakable vow, *Dhritarashtra* = a deadly hug.\n\n**Using them in sentences**\n- *പരീക്ഷയ്ക്കു മുമ്പുള്ള അവന്റെ പഠനം ഭഗീരഥപ്രയത്നം തന്നെയായിരുന്നു.*\n- *ജോലിയും ഇല്ല, പഠനവും ഇല്ല – അവൻ ഇപ്പോൾ ത്രിശങ്കുസ്വർഗത്തിലാണ്.*\n- *ഞായറാഴ്ചകളിൽ അവന് കുംഭകർണസേവയാണ്.*\n\nThese are among the most predictable questions in the paper, because the link between story and meaning is fixed."
+    },
+    {
+     "heading": "Everyday idioms (ശൈലികൾ)",
+     "body": "These idioms come from daily life, farming and the village. Learn the meaning together with the picture.\n\n| ശൈലി | Meaning |\n|---|---|\n| അക്കരപ്പച്ച | അകലെയുള്ളത് മെച്ചമാണെന്ന തോന്നൽ |\n| ആനവായിൽ അമ്പഴങ്ങ | വലിയ ആവശ്യത്തിന് തീരെ ചെറിയ പരിഹാരം |\n| ആകാശക്കോട്ട | നടക്കാത്ത മനോരാജ്യം |\n| ഉണ്ടചോറിൽ കല്ലിടുക | നന്ദികേട് കാണിക്കുക |\n| എരിതീയിൽ എണ്ണ ഒഴിക്കുക | വിഷമം കൂട്ടുക |\n| ഓണത്തിനിടയിൽ പുട്ടുകച്ചവടം | അവസരത്തിനു ചേരാത്ത പ്രവൃത്തി |\n| കടലാസുപുലി | പേരിനു മാത്രം ശക്തൻ |\n| കണ്ണിലുണ്ണി | ഏറ്റവും പ്രിയപ്പെട്ടയാൾ |\n| കതിരിൽ വളം വെക്കുക | കാലം തെറ്റി പ്രവർത്തിക്കുക |\n| കിണറ്റിലെ തവള | ലോകപരിചയമില്ലാത്തയാൾ |\n| ചക്കിനു വെച്ചത് കൊക്കിനു കൊണ്ടു | ഒരാളെ ലക്ഷ്യമിട്ടത് മറ്റൊരാൾക്ക് ഏറ്റു |\n| ചിറ്റമ്മനയം | പക്ഷപാതം |\n| ഞാണിന്മേൽ കളി | അപകടം നിറഞ്ഞ പ്രവൃത്തി |\n| താളത്തിനു തുള്ളുക | മറ്റൊരാൾ പറയുംപോലെ പ്രവർത്തിക്കുക |\n| പൊന്മുട്ടയിടുന്ന താറാവ് | സ്ഥിരമായി വലിയ ആദായം തരുന്നത് |\n| മുതലക്കണ്ണീർ | കപടദുഃഖം |\n| വെള്ളാന | വലിയ ചെലവും ഉപകാരമില്ലായ്മയും |\n| ഗജകേസരിയോഗം | വലിയ ഭാഗ്യം |\n| കുതിരക്കച്ചവടം | പണം നൽകി ജനപ്രതിനിധികളെ സ്വാധീനിക്കൽ |\n| ഇലയിട്ട് ചവിട്ടുക | ക്ഷണിച്ചുവരുത്തി അപമാനിക്കുക |\n\n**Pairs that are easy to confuse**\n- *കതിരിൽ വളം വെക്കുക* (acting too late, like manuring a crop when it is already in ear) vs *ഓണത്തിനിടയിൽ പുട്ടുകച്ചവടം* (doing something trivial and out of place at a busy, important time).\n- *ആനവായിൽ അമ്പഴങ്ങ* (a tiny remedy for a huge need – a hog-plum in an elephant's mouth) vs *വെള്ളാന* (something huge, costly and useless).\n- *ചിറ്റമ്മനയം* (partiality, the stepmother's treatment) vs *താളത്തിനു തുള്ളുക* (dancing to someone else's tune)."
+    },
+    {
+     "heading": "Proverbs (പഴഞ്ചൊല്ലുകൾ) and their meanings",
+     "body": "| പഴഞ്ചൊല്ല് | Meaning |\n|---|---|\n| അണ്ണാൻകുഞ്ഞും തന്നാലായത് | ചെറിയവരും കഴിവിനൊത്ത് സഹായിക്കണം |\n| അടി തെറ്റിയാൽ ആനയും വീഴും | എത്ര സമർഥനും തെറ്റുപറ്റാം |\n| ആറിയ കഞ്ഞി പഴങ്കഞ്ഞി | സമയത്തു ചെയ്യാത്തത് ഫലമില്ലാതാകും |\n| ഇരിക്കും കൊമ്പ് മുറിക്കരുത് | ആശ്രയം നൽകുന്നതിനെ നശിപ്പിക്കരുത് |\n| ഒരുമയുണ്ടെങ്കിൽ ഉലക്കമേലും കിടക്കാം | ഐക്യമുണ്ടെങ്കിൽ ഏതു വിഷമവും സഹിക്കാം |\n| കാക്കയ്ക്കും തൻകുഞ്ഞ് പൊൻകുഞ്ഞ് | സ്വന്തമായതെല്ലാം എല്ലാവർക്കും പ്രിയം |\n| ചൊട്ടയിലെ ശീലം ചുടല വരെ | ചെറുപ്പത്തിലെ ശീലം മരണം വരെ നിലനിൽക്കും |\n| നിറകുടം തുളുമ്പില്ല | അറിവുള്ളവർ ആത്മപ്രശംസ നടത്തില്ല |\n| ഉപ്പുതിന്നവൻ വെള്ളം കുടിക്കും | തെറ്റു ചെയ്തവൻ ഫലം അനുഭവിക്കും |\n| ഉള്ളതുകൊണ്ട് ഓണം പോലെ | ഉള്ളതുകൊണ്ട് തൃപ്തിപ്പെട്ട് ജീവിക്കുക |\n| കാണം വിറ്റും ഓണം ഉണ്ണണം | ഓണാഘോഷത്തിന്റെ പ്രാധാന്യം |\n| ഓണം വന്നാലും ഉണ്ണി പിറന്നാലും കോരന് കുമ്പിളിൽ തന്നെ കഞ്ഞി | ദരിദ്രന്റെ അവസ്ഥ മാറുന്നില്ല |\n| ആന കൊടുത്താലും ആശ കൊടുക്കരുത് | വെറുതെ പ്രതീക്ഷ നൽകരുത് |\n| തനിക്കു താനും പുരയ്ക്കു തൂണും | സ്വന്തം കാര്യത്തിന് സ്വയം ആശ്രയിക്കണം |\n| അരിയെത്ര? പയറഞ്ഞാഴി | ചോദ്യത്തിനു ബന്ധമില്ലാത്ത മറുപടി |\n| വിളയുന്ന വിത്ത് മുളയിലറിയാം | ഭാവി തുടക്കത്തിലേ അറിയാം |\n| മുറ്റത്തെ മുല്ലയ്ക്ക് മണമില്ല | അടുത്തുള്ളതിന് വില കല്പിക്കില്ല |\n| കൈയാടിയെങ്കിലേ വായാടൂ | പ്രവൃത്തി ചെയ്താലേ ഉപജീവനം നടക്കൂ |\n| പഴഞ്ചൊല്ലിൽ പതിരില്ല | പഴഞ്ചൊല്ലുകൾ സത്യമാണ് |\n\n**Notes on a few favourites**\n- *കാണം വിറ്റും ഓണം ഉണ്ണണം*: കാണം here means landed property; even if you must sell it, celebrate Onam.\n- *കൈയാടിയെങ്കിലേ വായാടൂ*: the mouth moves (eats) only if the hands move (work). This was asked in the 2024 LDC paper.\n- *അരിയെത്ര? പയറഞ്ഞാഴി*: asked how much rice, the reply is \"five measures of gram\" – an answer that has nothing to do with the question."
+    }
+   ],
+   "keyPoints": [
+    "ശൈലി = a fixed figurative phrase; പഴഞ്ചൊല്ല് = a complete saying with folk wisdom.",
+    "ഭഗീരഥപ്രയത്നം – കഠിനപ്രയത്നം; ത്രിശങ്കുസ്വർഗം – രണ്ടിടത്തും എത്താത്ത അവസ്ഥ.",
+    "കുംഭകർണസേവ – അമിതമായ ഉറക്കം; ധൃതരാഷ്ട്രാലിംഗനം – സ്നേഹം നടിച്ചുള്ള ദ്രോഹം.",
+    "അജഗജാന്തരം – വലിയ വ്യത്യാസം; നാരദൻ – ഏഷണിക്കാരൻ.",
+    "അക്കരപ്പച്ച – അകലെയുള്ളത് മെച്ചമെന്ന തോന്നൽ; വെള്ളാന – ചെലവേറിയതും പ്രയോജനമില്ലാത്തതും.",
+    "മുതലക്കണ്ണീർ – കപടദുഃഖം; ചിറ്റമ്മനയം – പക്ഷപാതം.",
+    "ആനവായിൽ അമ്പഴങ്ങ – വലിയ ആവശ്യത്തിന് ചെറിയ പരിഹാരം.",
+    "കതിരിൽ വളം വെക്കുക – കാലം തെറ്റിയ പ്രവൃത്തി.",
+    "കൈയാടിയെങ്കിലേ വായാടൂ – പ്രവൃത്തി ചെയ്താലേ ഉപജീവനം (LDC 2024).",
+    "അരിയെത്ര? പയറഞ്ഞാഴി – ചോദ്യത്തിനു ബന്ധമില്ലാത്ത മറുപടി."
+   ],
+   "references": [
+    {
+     "title": "Sayahna – ഒരായിരം പഴഞ്ചൊൽ (proverb collection)",
+     "url": "https://books.sayahna.org/ml/pdf/orayiram.pdf"
+    },
+    {
+     "title": "Granthappura – 1850, ഒരആയിരം പഴഞ്ചൊൽ",
+     "url": "https://gpura.org/item/1850-orayiram-pazhamchol"
+    },
+    {
+     "title": "Kerala PSC – LDC 2024 question paper 041/2024 (booklet A)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'ഭഗീരഥപ്രയത്നം' എന്ന ശൈലിയുടെ അർഥം എന്ത്?",
+     "options": [
+      "വെറുതെയുള്ള ശ്രമം",
+      "പരാജയപ്പെട്ട ശ്രമം",
+      "കഠിനമായ പ്രയത്നം",
+      "ഒറ്റയ്ക്കുള്ള യാത്ര"
+     ],
+     "answer": "C",
+     "explanation": "ഭഗീരഥപ്രയത്നം means a tremendous, persistent effort, recalling Bhagiratha's penance to bring the Ganga to earth. It is the Malayalam match for 'a Herculean task'."
+    },
+    {
+     "type": "mcq",
+     "q": "'ത്രിശങ്കുസ്വർഗം' എന്ന ശൈലിയുടെ അർഥം എന്ത്?",
+     "options": [
+      "വലിയ ഭാഗ്യം",
+      "സ്വർഗതുല്യമായ ജീവിതം",
+      "മൂന്നു ലോകങ്ങളും",
+      "രണ്ടിടത്തും എത്താത്ത അവസ്ഥ"
+     ],
+     "answer": "D",
+     "explanation": "King Trishanku was sent towards heaven but was pushed back, and was left hanging in between. So ത്രിശങ്കുസ്വർഗം means being stuck between two states, belonging to neither."
+    },
+    {
+     "type": "mcq",
+     "q": "'കുംഭകർണസേവ' എന്ന ശൈലിയുടെ അർഥം എന്ത്?",
+     "options": [
+      "അമിതമായ ഉറക്കം",
+      "അമിതമായ ഭക്ഷണം",
+      "അമിതമായ കോപം",
+      "അമിതമായ ഭക്തി"
+     ],
+     "answer": "A",
+     "explanation": "Kumbhakarna, Ravana's brother, slept for months at a stretch, so കുംഭകർണസേവ means excessive sleep."
+    },
+    {
+     "type": "mcq",
+     "q": "'ധൃതരാഷ്ട്രാലിംഗനം' എന്ന ശൈലി സൂചിപ്പിക്കുന്നത് എന്ത്?",
+     "options": [
+      "ആത്മാർഥമായ സ്നേഹം",
+      "അന്ധമായ പുത്രസ്നേഹം",
+      "സ്നേഹം നടിച്ചുള്ള ദ്രോഹം",
+      "രാജകീയ സ്വീകരണം"
+     ],
+     "answer": "C",
+     "explanation": "After the war, Dhritarashtra embraced an iron image of Bhima meaning to crush him. Hence ധൃതരാഷ്ട്രാലിംഗനം means harm done under a show of affection. Option B is a tempting trap linked to the same character."
+    },
+    {
+     "type": "mcq",
+     "q": "'അജഗജാന്തരം' എന്ന ശൈലിയുടെ അർഥം എന്ത്?",
+     "options": [
+      "ആനയും ആടും",
+      "വലിയ വ്യത്യാസം",
+      "ഒരുപോലെയുള്ളത്",
+      "മൃഗങ്ങൾക്കിടയിലെ യുദ്ധം"
+     ],
+     "answer": "B",
+     "explanation": "അജം is a goat and ഗജം an elephant; the gap between them is huge. So അജഗജാന്തരം means a vast difference."
+    },
+    {
+     "type": "mcq",
+     "q": "'അക്കരപ്പച്ച' എന്ന ശൈലിയുടെ അർഥം എന്ത്?",
+     "options": [
+      "നദിക്കക്കരെയുള്ള കൃഷി",
+      "പച്ചപ്പുള്ള നാട്",
+      "അകലെയുള്ളത് മെച്ചമാണെന്ന തോന്നൽ",
+      "പ്രകൃതിസ്നേഹം"
+     ],
+     "answer": "C",
+     "explanation": "അക്കരപ്പച്ച is the feeling that what lies on the other side, far away, is always better – the same idea as 'the grass is always greener on the other side'."
+    },
+    {
+     "type": "mcq",
+     "q": "'വെള്ളാന' എന്ന ശൈലി ആരെ/എന്തിനെ സൂചിപ്പിക്കുന്നു?",
+     "options": [
+      "വലിയ ശക്തിയുള്ളത്",
+      "വിശുദ്ധമായത്",
+      "അപൂർവമായത്",
+      "വലിയ ചെലവും ഉപകാരമില്ലായ്മയും ഉള്ളത്"
+     ],
+     "answer": "D",
+     "explanation": "വെള്ളാന (white elephant) is something that costs a lot to maintain but gives little benefit. PSC often applies it to loss-making public projects."
+    },
+    {
+     "type": "mcq",
+     "q": "'കതിരിൽ വളം വെക്കുക' എന്ന ശൈലിയുടെ അർഥം എന്ത്?",
+     "options": [
+      "കാലം തെറ്റി പ്രവർത്തിക്കുക",
+      "കൃഷിയിൽ ശ്രദ്ധിക്കുക",
+      "കഠിനമായി അധ്വാനിക്കുക",
+      "ലാഭമുണ്ടാക്കുക"
+     ],
+     "answer": "A",
+     "explanation": "Manure must be given while the plant grows; giving it when the grain is already in ear is useless. So the idiom means doing something too late to help."
+    },
+    {
+     "type": "mcq",
+     "q": "'ആനവായിൽ അമ്പഴങ്ങ' എന്ന ശൈലിയുടെ അർഥം എന്ത്?",
+     "options": [
+      "ആനയ്ക്ക് ഇഷ്ടമുള്ള ഭക്ഷണം",
+      "വലിയ ആവശ്യത്തിന് തീരെ ചെറിയ പരിഹാരം",
+      "അപ്രതീക്ഷിതമായ ഭാഗ്യം",
+      "വലിയ അപകടം"
+     ],
+     "answer": "B",
+     "explanation": "A small hog-plum (അമ്പഴങ്ങ) in an elephant's huge mouth does nothing to satisfy it. So the idiom means a remedy far too small for the need."
+    },
+    {
+     "type": "mcq",
+     "q": "'ചിറ്റമ്മനയം' എന്ന ശൈലിയുടെ അർഥം എന്ത്?",
+     "options": [
+      "വാത്സല്യം",
+      "കാർക്കശ്യം",
+      "പക്ഷപാതം",
+      "അനുസരണം"
+     ],
+     "answer": "C",
+     "explanation": "ചിറ്റമ്മനയം, literally 'the stepmother's policy', refers to unequal or partial treatment – favouring some and neglecting others."
+    },
+    {
+     "type": "mcq",
+     "q": "'ചൊട്ടയിലെ ശീലം ചുടല വരെ' എന്ന പഴഞ്ചൊല്ലിന്റെ അർഥം എന്ത്?",
+     "options": [
+      "കുട്ടികളെ ശിക്ഷിക്കണം",
+      "ശീലങ്ങൾ മാറിക്കൊണ്ടിരിക്കും",
+      "മരണം എല്ലാവർക്കും ഉറപ്പാണ്",
+      "ചെറുപ്പത്തിലെ ശീലം മരണം വരെ നിലനിൽക്കും"
+     ],
+     "answer": "D",
+     "explanation": "ചൊട്ട is early childhood and ചുടല is the cremation ground. The പഴഞ്ചൊല്ല് says habits formed in childhood last until death – like 'Old habits die hard'."
+    },
+    {
+     "type": "mcq",
+     "q": "'അരിയെത്ര? പയറഞ്ഞാഴി' എന്ന പഴഞ്ചൊല്ല് സൂചിപ്പിക്കുന്നത് എന്ത്?",
+     "options": [
+      "ചോദ്യത്തിനു ബന്ധമില്ലാത്ത മറുപടി",
+      "ധാന്യങ്ങളുടെ വില",
+      "കൃത്യമായ കണക്ക്",
+      "ദാരിദ്ര്യം"
+     ],
+     "answer": "A",
+     "explanation": "Someone asks how much rice there is and the reply is about five measures of gram. The proverb describes an answer that has nothing to do with the question."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "\"കൈയാടിയെങ്കിലേ വായാടൂ\" എന്ന ശൈലി ദ്യോതിപ്പിക്കുന്ന അർഥം എന്ത് ?",
+     "options": [
+      "കൈയും വായും ഒരുമിച്ച് പ്രവർത്തിക്കണം",
+      "പ്രവൃത്തി ചെയ്തെങ്കിലേ ഉപജീവനത്തിന് വഴിയുണ്ടാകൂ",
+      "അങ്ങോട്ടു ചെയ്താലേ ഇങ്ങോട്ടു കിട്ടൂ",
+      "ജോലി ചെയ്യുന്നവനേ സംസാരിക്കാൻ അവകാശമുള്ളൂ"
+     ],
+     "answer": "B",
+     "explanation": "The saying (a പഴഞ്ചൊല്ല്, though the paper calls it a ശൈലി) means the mouth gets food only when the hands work. So one must work to earn a living; option A is a literal reading.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mal-lingam-vachanam",
+   "title": "Gender and Number (ലിംഗം, വചനം)",
+   "summary": "How Malayalam nouns show gender (ലിംഗം: പുല്ലിംഗം, സ്ത്രീലിംഗം, നപുംസകലിംഗം) and number (വചനം: ഏകവചനം, ബഹുവചനം), including the three kinds of plural in Keralapaniniyam. PSC asks the feminine of a word, the plural suffix, or which kind of plural a word is.",
+   "syllabusPoints": [
+    "സ്ത്രീലിംഗം, പുല്ലിംഗം",
+    "വചനം"
+   ],
+   "sections": [
+    {
+     "heading": "Gender in Malayalam (ലിംഗം)",
+     "body": "Malayalam has three genders:\n\n| ലിംഗം | Meaning | Examples |\n|---|---|---|\n| പുല്ലിംഗം | masculine | അച്ഛൻ, രാജാവ്, കവി, അധ്യാപകൻ |\n| സ്ത്രീലിംഗം | feminine | അമ്മ, രാജ്ഞി, കവയിത്രി, അധ്യാപിക |\n| നപുംസകലിംഗം | neuter | മരം, പുസ്തകം, വീട്, പുഴ |\n\nUnlike Sanskrit, where a word's grammatical gender may have nothing to do with meaning, **Malayalam gender follows meaning (അർഥം)**. Male persons are masculine, female persons are feminine, and everything else – animals in general, objects, ideas – is treated as neuter in grammar. Keralapaniniyam points out that in Dravidian languages gender is decided by the sense of the word.\n\nFor animals, gender is shown when needed by separate words or by adding a word such as **പൂവൻ / പിട**, **കൊമ്പൻ / പിടി**, **ആൺ / പെൺ**:\n- പൂവൻകോഴി – പിടക്കോഴി\n- കൊമ്പനാന – പിടിയാന\n- ആൺകുട്ടി – പെൺകുട്ടി\n\n**Common gender:** some words are used for both men and women without change: **സാക്ഷി, മന്ത്രി, ശിശു, വ്യക്തി**. PSC sometimes asks which of four words has no separate feminine form.\n\n**Gender markers you will see often**\n- **-അൻ** (masculine): മകൻ, ഗായകൻ, അധ്യാപകൻ\n- **-ത്തി / -ട്ടി / -ഇ** (feminine, native words): ഇടയൻ → ഇടയത്തി, തട്ടാൻ → തട്ടാത്തി, തമ്പുരാൻ → തമ്പുരാട്ടി, മിടുക്കൻ → മിടുക്കി\n- **-ഇക** (feminine, Sanskrit -അകൻ words): ഗായകൻ → ഗായിക, ബാലകൻ → ബാലിക\n- **-ഇനി** (feminine, Sanskrit -ഇൻ words): ഏകാകി → ഏകാകിനി, തപസ്വി → തപസ്വിനി, യോഗി → യോഗിനി\n- **-ത്രി** (feminine, Sanskrit -താവ് words): കർത്താവ് → കർത്രി, ദാതാവ് → ദാത്രി, നേതാവ് → നേത്രി"
+    },
+    {
+     "heading": "Masculine and feminine pairs (പുല്ലിംഗം – സ്ത്രീലിംഗം)",
+     "body": "These pairs are asked most often. Learn the feminine form exactly as spelt.\n\n| പുല്ലിംഗം | സ്ത്രീലിംഗം | പുല്ലിംഗം | സ്ത്രീലിംഗം |\n|---|---|---|---|\n| കവി | കവയിത്രി | രാജാവ് | രാജ്ഞി |\n| നടൻ | നടി | യുവാവ് | യുവതി |\n| ദേവൻ | ദേവി | ശ്രീമാൻ | ശ്രീമതി |\n| ബാലൻ | ബാലിക | ഭഗവാൻ | ഭഗവതി |\n| ഗായകൻ | ഗായിക | വിദ്വാൻ | വിദുഷി |\n| അധ്യാപകൻ | അധ്യാപിക | ബുദ്ധിമാൻ | ബുദ്ധിമതി |\n| നായകൻ | നായിക | കർത്താവ് | കർത്രി |\n| സേവകൻ | സേവിക | ദാതാവ് | ദാത്രി |\n| ലേഖകൻ | ലേഖിക | നേതാവ് | നേത്രി |\n| കർഷകൻ | കർഷക | ഏകാകി | ഏകാകിനി |\n| പണ്ഡിതൻ | പണ്ഡിത | തപസ്വി | തപസ്വിനി |\n| സുന്ദരൻ | സുന്ദരി | യോഗി | യോഗിനി |\n| മിടുക്കൻ | മിടുക്കി | ഇന്ദ്രൻ | ഇന്ദ്രാണി |\n| തമ്പുരാൻ | തമ്പുരാട്ടി | മാതുലൻ | മാതുലാനി |\n| ഇടയൻ | ഇടയത്തി | ശ്വശുരൻ | ശ്വശ്രു |\n| വരൻ | വധു | പിതാവ് | മാതാവ് |\n| പൂവൻ (കോഴി) | പിട | കൊമ്പൻ (ആന) | പിടി |\n| കാള | പശു | പോത്ത് | എരുമ |\n\n**Traps PSC sets**\n- **കവി → കവയിത്രി**, not \"കവിയത്രി\" (also a spelling question).\n- **വിദ്വാൻ → വിദുഷി**, not \"വിദ്വതി\".\n- **രാജാവ് → രാജ്ഞി**; *റാണി* is a borrowed word for queen, but the grammatical feminine is രാജ്ഞി.\n- **കർഷകൻ → കർഷക** – the 2024 LDC paper offered കർഷകി, കർഷിക and കർഷിണി as distractors.\n- **ആചാര്യൻ** has two feminines with different meanings: **ആചാര്യ** = a woman teacher, **ആചാര്യാനി** = the teacher's wife. In the same way, **മാതുലാനി** is the wife of the മാതുലൻ (maternal uncle) and **ഇന്ദ്രാണി** is Indra's wife."
+    },
+    {
+     "heading": "Number in Malayalam (വചനം)",
+     "body": "**വചനം** shows whether a noun means one or more than one. Sanskrit has three numbers (singular, dual and plural), but Malayalam, like other Dravidian languages, has only two:\n\n- **ഏകവചനം** – singular: കുട്ടി, മരം, അധ്യാപകൻ\n- **ബഹുവചനം** – plural: കുട്ടികൾ, മരങ്ങൾ, അധ്യാപകർ / അധ്യാപകന്മാർ\n\n**Plural suffixes**\n\n| Suffix | Used for | Examples |\n|---|---|---|\n| **-അർ** | persons, often a group of mixed gender | അധ്യാപകർ, പണ്ഡിതർ, മിടുക്കർ |\n| **-മാർ** | persons of one gender | രാമന്മാർ, അമ്മമാർ, അധ്യാപികമാർ, മന്ത്രിമാർ |\n| **-കൾ** | neuter nouns (animals and things) | മലകൾ, മരങ്ങൾ, പശുക്കൾ, പുസ്തകങ്ങൾ |\n\nNote the sound changes before **-കൾ**: a noun ending in -അം takes **-ങ്ങൾ** (മരം → മരങ്ങൾ, പുസ്തകം → പുസ്തകങ്ങൾ), and some nouns double the k (പശു → പശുക്കൾ). Before **-മാർ**, -അൻ nouns take **-ന്മാർ** (രാമൻ → രാമന്മാർ); മകൻ and മകൾ share the irregular plural മക്കൾ.\n\nKeralapaniniyam notes that **-കൾ** is sometimes used with persons (കുട്ടികൾ, ഉണ്ണികൾ), where the speaker treats them as not yet grown – which is why കുട്ടികൾ takes -കൾ rather than -മാർ.\n\n**Collective nouns** (സമൂഹവാചി) such as **ജനം, സൈന്യം, സംഘം, കൂട്ടം** refer to many but are singular in form: *ജനം ഇളകിമറിഞ്ഞു*. They can also take a plural (ജനങ്ങൾ) when the members are thought of individually.\n\n**Numerals** are followed by the plural for countable persons and things: *മൂന്നു കുട്ടികൾ, പത്തു മരങ്ങൾ*."
+    },
+    {
+     "heading": "The three kinds of plural (Keralapaniniyam)",
+     "body": "A. R. Raja Raja Varma's **Keralapaniniyam** divides the plural into three kinds. PSC asks you to name the kind for a given word.\n\n| Kind | What it means | Suffix | Examples |\n|---|---|---|---|\n| **സലിംഗബഹുവചനം** | plural of a group of one gender (with gender shown) | -മാർ, -കൾ | രാമന്മാർ, അമ്മമാർ, അധ്യാപികമാർ, മലകൾ, മരങ്ങൾ |\n| **അലിംഗബഹുവചനം** | plural that does not show gender; the group may include men and women | -അർ | മിടുക്കർ, പണ്ഡിതർ, അധ്യാപകർ |\n| **പൂജകബഹുവചനം** | plural form used for respect, even for one person | -അർ, -കൾ, -മാർ | ഭട്ടർ, തമ്പുരാക്കൾ, ഗുരുക്കൾ, രാജാക്കന്മാർ |\n\n**How to tell them apart**\n- If the word clearly refers to one gender – **അമ്മമാർ** (only women), **രാമന്മാർ** (only men), **മലകൾ** (neuter) – it is **സലിംഗം** (\"with gender\").\n- If the word ends in **-അർ** and could cover both men and women – **മിടുക്കർ** (clever ones, from മിടുക്കൻ and മിടുക്കി), **അധ്യാപകർ** – it is **അലിംഗം** (\"without gender\").\n- If the plural is used out of respect for **one** person – *ഗുരുക്കൾ വന്നു* (the master has come), *തമ്പുരാക്കൾ എഴുന്നള്ളി* – it is **പൂജകം** (\"honorific\").\n\n**Compare:** *അധ്യാപകന്മാർ* (male teachers only: സലിംഗം), *അധ്യാപികമാർ* (female teachers only: സലിംഗം), *അധ്യാപകർ* (teachers, any gender: അലിംഗം).\n\n**Honorific usage in everyday Malayalam:** the respectful pronouns **താങ്കൾ, അവർ, അദ്ദേഹം** and addresses like **ഗുരുക്കൾ** show how plural or special forms express respect. In exams, the safest examples of പൂജകബഹുവചനം are **ഗുരുക്കൾ** and **തമ്പുരാക്കൾ**.\n\n**Memory hook:** സ-ലിംഗം = *with* gender (one gender shown); അ-ലിംഗം = *without* gender (-അർ); പൂജകം = *worship/respect*."
+    }
+   ],
+   "keyPoints": [
+    "Malayalam has three genders: പുല്ലിംഗം, സ്ത്രീലിംഗം, നപുംസകലിംഗം; gender follows meaning.",
+    "കവി – കവയിത്രി; വിദ്വാൻ – വിദുഷി; രാജാവ് – രാജ്ഞി; യുവാവ് – യുവതി.",
+    "കർഷകൻ – കർഷക (LDC 2024); ഗായകൻ – ഗായിക; ബാലൻ – ബാലിക.",
+    "കർത്താവ് – കർത്രി; ദാതാവ് – ദാത്രി; നേതാവ് – നേത്രി.",
+    "ഏകാകി – ഏകാകിനി; തപസ്വി – തപസ്വിനി; ഇന്ദ്രൻ – ഇന്ദ്രാണി; മാതുലൻ – മാതുലാനി.",
+    "ആചാര്യ = woman teacher; ആചാര്യാനി = teacher's wife.",
+    "Malayalam has only two numbers: ഏകവചനം and ബഹുവചനം (no dual).",
+    "Plural suffixes: -അർ, -മാർ, -കൾ.",
+    "സലിംഗബഹുവചനം: അമ്മമാർ, രാമന്മാർ, മരങ്ങൾ (one gender).",
+    "അലിംഗബഹുവചനം: -അർ – മിടുക്കർ, പണ്ഡിതർ, അധ്യാപകർ.",
+    "പൂജകബഹുവചനം (respect): ഗുരുക്കൾ, തമ്പുരാക്കൾ, ഭട്ടർ."
+   ],
+   "references": [
+    {
+     "title": "Sayahna – Keralapaniniyam (A. R. Raja Raja Varma), section 3.2 (വചനം)",
+     "url": "https://books.sayahna.org/ml/pdf/kerala-panineeyam-3.2.pdf"
+    },
+    {
+     "title": "Medium (Pacasa Academy) – Plurals and gender of nouns in Malayalam",
+     "url": "https://medium.com/pacasa-academy-for-indian-languages/plurals-and-gender-of-nouns-in-malayalam-debf3beafba5"
+    },
+    {
+     "title": "Kerala PSC – LDC 2024 question paper 041/2024 (booklet A)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'കവി' എന്ന പദത്തിന്റെ സ്ത്രീലിംഗം ഏത്?",
+     "options": [
+      "കവിയത്രി",
+      "കവയിത്രി",
+      "കവിനി",
+      "കവയി"
+     ],
+     "answer": "B",
+     "explanation": "The feminine of കവി is കവയിത്രി. It is a frequent PSC item both as a gender question and as a spelling question, since 'കവിയത്രി' is the usual error."
+    },
+    {
+     "type": "mcq",
+     "q": "'വിദ്വാൻ' എന്ന പദത്തിന്റെ സ്ത്രീലിംഗം ഏത്?",
+     "options": [
+      "വിദ്വതി",
+      "വിദ്വാനി",
+      "വിദുഷി",
+      "വിദ്യ"
+     ],
+     "answer": "C",
+     "explanation": "The Sanskrit feminine of വിദ്വാൻ (learned man) is വിദുഷി. Compare ശ്രീമാൻ – ശ്രീമതി and ബുദ്ധിമാൻ – ബുദ്ധിമതി, which follow a different pattern."
+    },
+    {
+     "type": "mcq",
+     "q": "'രാജാവ്' എന്ന പദത്തിന്റെ സ്ത്രീലിംഗം ഏത്?",
+     "options": [
+      "രാജി",
+      "രാജാത്തി",
+      "രാജിക",
+      "രാജ്ഞി"
+     ],
+     "answer": "D",
+     "explanation": "The grammatical feminine of രാജാവ് is രാജ്ഞി (queen). The word റാണി is also used but is a borrowed form, not the answer PSC expects."
+    },
+    {
+     "type": "mcq",
+     "q": "'നേതാവ്' എന്ന പദത്തിന്റെ സ്ത്രീലിംഗം ഏത്?",
+     "options": [
+      "നേത്രി",
+      "നേതാവി",
+      "നേതിക",
+      "നേതാത്തി"
+     ],
+     "answer": "A",
+     "explanation": "Sanskrit nouns ending in -താവ് form the feminine with -ത്രി: നേതാവ് → നേത്രി, like കർത്താവ് → കർത്രി and ദാതാവ് → ദാത്രി."
+    },
+    {
+     "type": "mcq",
+     "q": "'തപസ്വി' എന്ന പദത്തിന്റെ സ്ത്രീലിംഗം ഏത്?",
+     "options": [
+      "തപസ്വിക",
+      "തപസ്വിനി",
+      "താപസി",
+      "തപസ്വതി"
+     ],
+     "answer": "B",
+     "explanation": "Words ending in -ഇ from Sanskrit -ഇൻ stems take -ഇനി in the feminine: തപസ്വി → തപസ്വിനി, ഏകാകി → ഏകാകിനി, യോഗി → യോഗിനി."
+    },
+    {
+     "type": "mcq",
+     "q": "'മാതുലൻ' എന്ന പദത്തിന്റെ സ്ത്രീലിംഗം ഏത്?",
+     "options": [
+      "മാതുലി",
+      "മാതുലിക",
+      "മാതുലാനി",
+      "മാതാവ്"
+     ],
+     "answer": "C",
+     "explanation": "മാതുലൻ is the maternal uncle, and his wife is മാതുലാനി. The -ആനി suffix for a man's wife also appears in ഇന്ദ്രൻ → ഇന്ദ്രാണി."
+    },
+    {
+     "type": "mcq",
+     "q": "'ആചാര്യന്റെ ഭാര്യ' എന്ന അർഥത്തിലുള്ള പദം ഏത്?",
+     "options": [
+      "ആചാര്യ",
+      "ആചാര്യക",
+      "ആചാര്യി",
+      "ആചാര്യാനി"
+     ],
+     "answer": "D",
+     "explanation": "ആചാര്യാനി means the wife of an ആചാര്യൻ, while ആചാര്യ means a woman who is herself a teacher. PSC uses this pair to test the -ആനി suffix."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഇടയൻ' എന്ന പദത്തിന്റെ സ്ത്രീലിംഗം ഏത്?",
+     "options": [
+      "ഇടയത്തി",
+      "ഇടയിക",
+      "ഇടയി",
+      "ഇടച്ചി"
+     ],
+     "answer": "A",
+     "explanation": "Many native Malayalam words form the feminine with -ത്തി: ഇടയൻ → ഇടയത്തി, തട്ടാൻ → തട്ടാത്തി. തമ്പുരാൻ → തമ്പുരാട്ടി is a similar pattern."
+    },
+    {
+     "type": "mcq",
+     "q": "'സലിംഗബഹുവചനം' ഏത്?",
+     "options": [
+      "പണ്ഡിതർ",
+      "അമ്മമാർ",
+      "മിടുക്കർ",
+      "ഗുരുക്കൾ"
+     ],
+     "answer": "B",
+     "explanation": "അമ്മമാർ is a plural that clearly shows one gender (only women), so it is സലിംഗബഹുവചനം. പണ്ഡിതർ and മിടുക്കർ are അലിംഗം (-അർ), and ഗുരുക്കൾ is the honorific പൂജകബഹുവചനം."
+    },
+    {
+     "type": "mcq",
+     "q": "'അലിംഗബഹുവചനം' ആയ പദം ഏത്?",
+     "options": [
+      "രാമന്മാർ",
+      "മരങ്ങൾ",
+      "മിടുക്കർ",
+      "അമ്മമാർ"
+     ],
+     "answer": "C",
+     "explanation": "മിടുക്കർ uses -അർ and can cover both മിടുക്കൻ and മിടുക്കി, so it does not show gender: അലിംഗബഹുവചനം. The other three show a single gender."
+    },
+    {
+     "type": "mcq",
+     "q": "'പൂജകബഹുവചന'ത്തിന് ഉദാഹരണം ഏത്?",
+     "options": [
+      "കുട്ടികൾ",
+      "മലകൾ",
+      "അധ്യാപികമാർ",
+      "ഗുരുക്കൾ"
+     ],
+     "answer": "D",
+     "explanation": "പൂജകബഹുവചനം is a plural form used to show respect, often for a single person. ഗുരുക്കൾ (said of one revered teacher) is the standard example."
+    },
+    {
+     "type": "mcq",
+     "q": "മലയാളത്തിൽ എത്ര വചനങ്ങളുണ്ട്?",
+     "options": [
+      "രണ്ട്",
+      "ഒന്ന്",
+      "മൂന്ന്",
+      "നാല്"
+     ],
+     "answer": "A",
+     "explanation": "Malayalam has two numbers, ഏകവചനം and ബഹുവചനം. Sanskrit's third number, the dual (ദ്വിവചനം), does not exist in Malayalam or other Dravidian languages."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "കർഷകൻ എന്ന പദത്തിന്റെ സ്ത്രീലിംഗം ഏത് ?",
+     "options": [
+      "കർഷകി",
+      "കർഷിക",
+      "കർഷിണി",
+      "കർഷക"
+     ],
+     "answer": "D",
+     "explanation": "Per the answer key the സ്ത്രീലിംഗം of കർഷകൻ is കർഷക, following the Sanskrit pattern. The forms കർഷകി, കർഷിക and കർഷിണി are made-up distractors.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mal-sandhi-samasam",
+   "title": "Joining and Splitting Words: Sandhi and Compounds (സന്ധി, ചേർത്തെഴുതൽ, പിരിച്ചെഴുതൽ, ഘടകപദം)",
+   "summary": "How sounds change when words join (സന്ധി), joining words correctly (ചേർത്തെഴുതൽ), splitting a joined word (പിരിച്ചെഴുതൽ), and breaking a compound word into its parts (ഘടകപദം / സമാസം). PSC asks how a word is split, what two words make up a compound, or which kind of സന്ധി or സമാസം it is.",
+   "syllabusPoints": [
+    "ചേർത്തെഴുതൽ",
+    "പിരിച്ചെഴുതൽ",
+    "ഘടകപദം"
+   ],
+   "sections": [
+    {
+     "heading": "Sandhi in Malayalam: the four kinds",
+     "body": "**സന്ധി** is the change in sound that happens when two sounds (വർണങ്ങൾ) meet at the join of two words or of a word and a suffix. **Keralapaniniyam** classifies Malayalam sandhi into four kinds.\n\n| സന്ധി | What happens | Examples |\n|---|---|---|\n| **ലോപസന്ധി** | a sound is dropped | കണ്ടു + ഇല്ല = കണ്ടില്ല; അല്ല + എന്ന് = അല്ലെന്ന്; കാറ്റ് + അടിച്ചു = കാറ്റടിച്ചു |\n| **ആഗമസന്ധി** | a new sound (usually യ or വ) is added | തിരു + ഓണം = തിരുവോണം; പന + ഓല = പനയോല; പൂ + അമ്പ് = പൂവമ്പ്; മണി + അറ = മണിയറ |\n| **ദ്വിത്വസന്ധി** | the first consonant of the second word is doubled | ആന + കൊമ്പ് = ആനക്കൊമ്പ്; പച്ച + കറി = പച്ചക്കറി; കിളി + കൊഞ്ചൽ = കിളിക്കൊഞ്ചൽ; പുലി + തോൽ = പുലിത്തോൽ |\n| **ആദേശസന്ധി** | one sound is replaced by another | കൺ + തു = കണ്ടു; വിൺ + തലം = വിണ്ടലം; നൽ + മ = നന്മ; ചെം + താമര = ചെന്താമര; തൺ + താർ = തണ്ടാർ |\n\n**How to recognise each kind**\n- **Lost a letter?** → ലോപം. In കണ്ടില്ല, the ഉ of കണ്ടു has disappeared.\n- **Extra യ or വ appeared between two vowels?** → ആഗമം. In തിരുവോണം, a വ has come in between ഉ and ഓ.\n- **Same consonant now doubled?** → ദ്വിത്വം. In ആനക്കൊമ്പ്, the ക became ക്ക.\n- **A letter changed into a different letter?** → ആദേശം. In വിണ്ടലം, the ത of തലം became ട after ൺ.\n\n**Rule of thumb for ആഗമം:** after **ഇ, ഈ, എ, ഏ, ഐ** the glide added is usually **യ** (മണി + അറ = മണിയറ); after **ഉ, ഊ, ഓ** it is usually **വ** (തിരു + ഓണം = തിരുവോണം). After **അ** either may appear (പന + ഓല = പനയോല)."
+    },
+    {
+     "heading": "Sanskrit sandhi in Malayalam words",
+     "body": "Many Malayalam words are Sanskrit compounds, so PSC also tests the main **Sanskrit sandhi** rules.\n\n| സന്ധി | Rule | Examples |\n|---|---|---|\n| **സവർണദീർഘം** | two similar vowels merge into one long vowel | വിദ്യ + ആലയം = വിദ്യാലയം; ഹിമ + ആലയം = ഹിമാലയം; രവി + ഇന്ദ്രൻ = രവീന്ദ്രൻ; ഗുരു + ഉപദേശം = ഗുരൂപദേശം |\n| **ഗുണസന്ധി** | അ/ആ + ഇ/ഈ = ഏ; അ/ആ + ഉ/ഊ = ഓ; അ/ആ + ഋ = അർ | ദേവ + ഇന്ദ്രൻ = ദേവേന്ദ്രൻ; ഗണ + ഈശൻ = ഗണേശൻ; മഹാ + ഉത്സവം = മഹോത്സവം; സൂര്യ + ഉദയം = സൂര്യോദയം; മഹാ + ഋഷി = മഹർഷി |\n| **വൃദ്ധിസന്ധി** | അ/ആ + ഏ/ഐ = ഐ; അ/ആ + ഓ/ഔ = ഔ | ഏക + ഏകം = ഏകൈകം; സദാ + ഏവ = സദൈവ; മഹാ + ഔഷധം = മഹൗഷധം |\n| **യൺസന്ധി** | ഇ/ഈ + unlike vowel → യ; ഉ/ഊ + unlike vowel → വ | ഇതി + ആദി = ഇത്യാദി; അതി + അധികം = അത്യധികം; പ്രതി + ഏകം = പ്രത്യേകം; സു + ആഗതം = സ്വാഗതം; അനു + അയം = അന്വയം |\n\n**Visarga (ഃ) sandhi**\n- നിഃ + ആശ = **നിരാശ**; ദുഃ + ആഗ്രഹം = **ദുരാഗ്രഹം**; നിഃ + മലം = **നിർമലം**; നിഃ + ഗുണം = **നിർഗുണം**\n- നിഃ + ശബ്ദം = **നിശ്ശബ്ദം**; മനഃ + സാക്ഷി = **മനസ്സാക്ഷി**; ദുഃ + ശീലം = **ദുശ്ശീലം**\n- അന്തഃ + പുരം = **അന്തഃപുരം** (visarga stays)\n\n**Consonant sandhi**\n- സത് + ആചാരം = **സദാചാരം**; ചിത് + ആനന്ദം = **ചിദാനന്ദം**; ദിക് + അംബരൻ = **ദിഗംബരൻ** (hard consonant becomes soft before a vowel)\n- വാക് + ദാനം = **വാഗ്ദാനം**; ഉത് + ഘാടനം = **ഉദ്ഘാടനം**\n- ജഗത് + നാഥൻ = **ജഗന്നാഥൻ**; ഷട് + മുഖൻ = **ഷണ്മുഖൻ**; വാക് + മയം = **വാങ്മയം** (becomes nasal before a nasal)\n- സത് + ജനം = **സജ്ജനം**; സത് + ചിത് = **സച്ചിത്**\n\n**Memory hook:** *ഗുണം gives ഏ/ഓ, വൃദ്ധി gives ഐ/ഔ* – vṛddhi means \"growth\", and ഐ/ഔ are the \"grown-up\" forms of ഏ/ഓ."
+    },
+    {
+     "heading": "Splitting words (പിരിച്ചെഴുതൽ): worked examples",
+     "body": "**പിരിച്ചെഴുതൽ** means writing a joined word as its original parts. Work backwards: find the join, then ask which sandhi rule produced it.\n\n| Word | Split | സന്ധി |\n|---|---|---|\n| വിണ്ടലം | വിൺ + തലം | ആദേശം |\n| കണ്ടു | കൺ + തു | ആദേശം |\n| നന്മ | നൽ + മ | ആദേശം |\n| നെന്മണി | നെൽ + മണി | ആദേശം |\n| കന്മതിൽ | കൽ + മതിൽ | ആദേശം |\n| ചെന്താമര | ചെം + താമര | ആദേശം |\n| മരത്തിൽ | മരം + ഇൽ | ആദേശം |\n| തിരുവോണം | തിരു + ഓണം | ആഗമം |\n| പനയോല | പന + ഓല | ആഗമം |\n| കണ്ടില്ല | കണ്ടു + ഇല്ല | ലോപം |\n| അല്ലെന്ന് | അല്ല + എന്ന് | ലോപം |\n| ആനക്കൊമ്പ് | ആന + കൊമ്പ് | ദ്വിത്വം |\n| പച്ചക്കറി | പച്ച + കറി | ദ്വിത്വം |\n| വിദ്യാലയം | വിദ്യ + ആലയം | സവർണദീർഘം |\n| ദേവേന്ദ്രൻ | ദേവ + ഇന്ദ്രൻ | ഗുണം |\n| മഹോത്സവം | മഹാ + ഉത്സവം | ഗുണം |\n| ഇത്യാദി | ഇതി + ആദി | യൺ |\n| സ്വാഗതം | സു + ആഗതം | യൺ |\n| നിരാശ | നിഃ + ആശ | visarga |\n| സദാചാരം | സത് + ആചാരം | consonant |\n| വാഗ്ദാനം | വാക് + ദാനം | consonant |\n\n**Common traps**\n- **വിണ്ടലം** is **വിൺ + തലം** (sky + surface = the sky), not \"വിണ്ട + അലം\". The ൺ stays and the ത becomes ട (ആദേശം). This exact question appeared in the 2024 LDC paper.\n- **മരത്തിൽ** is മരം + ഇൽ: the -ം of മരം is replaced by -ത്ത് before the case ending (ആദേശം), so it is not \"മര + ത്തിൽ\".\n- **അത്യധികം** is അതി + അധികം (യൺസന്ധി), not \"അത്യ + അധികം\".\n- **ചേർത്തെഴുതൽ** is the reverse: given the parts, write the joined word. Apply the rule forwards: ചെം + താമര → ചെന്താമര, not \"ചെംതാമര\"."
+    },
+    {
+     "heading": "Compounds (സമാസം) and their parts (ഘടകപദം)",
+     "body": "A **സമാസം** is a compound word formed by joining two or more words, dropping the case endings between them. Writing out the meaning in full is called **വിഗ്രഹം**, and the individual words are the **ഘടകപദങ്ങൾ**.\n\n| സമാസം | Feature | Example → വിഗ്രഹം |\n|---|---|---|\n| **അവ്യയീഭാവൻ** | first word (an indeclinable) dominates | അനുദിനം → ദിനം തോറും; യഥാശക്തി → ശക്തിക്കനുസരിച്ച് |\n| **തത്പുരുഷൻ** | second word dominates; a case relation links them | വിദ്യാലയം → വിദ്യയുടെ ആലയം; ദേശസ്നേഹം → ദേശത്തോടുള്ള സ്നേഹം; പൊൻകുടം → പൊന്നുകൊണ്ടുള്ള കുടം; കാട്ടുപോത്ത് → കാട്ടിലെ പോത്ത് |\n| **കർമധാരയൻ** | first word describes the second | നീലാകാശം → നീലയായ ആകാശം; മഹാരാജാവ് → മഹാനായ രാജാവ് |\n| **ദ്വിഗു** | first word is a number; a collection is meant | ത്രിലോകം → മൂന്നു ലോകങ്ങളുടെ സമാഹാരം; നവരത്നം → ഒമ്പതു രത്നങ്ങളുടെ സമാഹാരം |\n| **ബഹുവ്രീഹി** | the compound points to something outside its parts | മുക്കണ്ണൻ → മൂന്നു കണ്ണുള്ളവൻ (ശിവൻ); നീലകണ്ഠൻ → നീലയായ കണ്ഠത്തോടു കൂടിയവൻ (ശിവൻ); പീതാംബരൻ → പീതമായ അംബരത്തോടു കൂടിയവൻ (വിഷ്ണു) |\n| **ദ്വന്ദ്വൻ** | both words are equal, joined by \"and\" | രാപകൽ → രാവും പകലും; അച്ഛനമ്മമാർ → അച്ഛനും അമ്മയും; കൈകാലുകൾ → കൈയും കാലും |\n| **ഉപമിതൻ** | one word is compared to the other | തേന്മൊഴി → തേൻ പോലുള്ള മൊഴി |\n| **രൂപകം** | one thing is identified with the other | വിദ്യാധനം → വിദ്യയാകുന്ന ധനം; മുഖപത്മം → മുഖമാകുന്ന പത്മം |\n\n**Quick test for the type**\n- Can you say \"A *and* B\"? → ദ്വന്ദ്വൻ (രാവും പകലും).\n- Does it start with a number and mean a group? → ദ്വിഗു (ത്രിലോകം).\n- Does it describe a *person or thing* that is neither part, with \"-ഉള്ളവൻ / -ഉള്ളവൾ\"? → ബഹുവ്രീഹി (മുക്കണ്ണൻ = Shiva, not \"three eyes\").\n- Is the first word an adjective for the second? → കർമധാരയൻ (നീലാകാശം).\n- Is there a case link like -ന്റെ, -ഓട്, -കൊണ്ട്, -ഇൽ? → തത്പുരുഷൻ.\n\n**From the 2024 LDC paper:** \"കഞ്ജത്തോട് നേരായ മിഴിയുള്ളവൾ\" (she whose eyes are equal to a lotus) becomes **കഞ്ജനേർമിഴി**. Because it describes a woman outside the words themselves, it is a ബഹുവ്രീഹി-type compound."
+    }
+   ],
+   "keyPoints": [
+    "Malayalam sandhi (Keralapaniniyam): ലോപം, ആഗമം, ദ്വിത്വം, ആദേശം.",
+    "തിരു + ഓണം = തിരുവോണം (ആഗമം, വ); പന + ഓല = പനയോല (ആഗമം, യ).",
+    "ആന + കൊമ്പ് = ആനക്കൊമ്പ് (ദ്വിത്വം); കണ്ടു + ഇല്ല = കണ്ടില്ല (ലോപം).",
+    "വിണ്ടലം = വിൺ + തലം (ആദേശം, LDC 2024); നന്മ = നൽ + മ; ചെന്താമര = ചെം + താമര.",
+    "ദേവ + ഇന്ദ്രൻ = ദേവേന്ദ്രൻ, മഹാ + ഉത്സവം = മഹോത്സവം (ഗുണസന്ധി).",
+    "ഏക + ഏകം = ഏകൈകം, മഹാ + ഔഷധം = മഹൗഷധം (വൃദ്ധിസന്ധി).",
+    "ഇതി + ആദി = ഇത്യാദി, സു + ആഗതം = സ്വാഗതം (യൺസന്ധി).",
+    "വിദ്യ + ആലയം = വിദ്യാലയം (സവർണദീർഘം).",
+    "ദ്വന്ദ്വൻ: രാപകൽ; ദ്വിഗു: ത്രിലോകം; കർമധാരയൻ: നീലാകാശം.",
+    "ബഹുവ്രീഹി: മുക്കണ്ണൻ, നീലകണ്ഠൻ, പീതാംബരൻ, കഞ്ജനേർമിഴി.",
+    "രൂപകം: വിദ്യാധനം (വിദ്യയാകുന്ന ധനം); ഉപമിതൻ: തേന്മൊഴി."
+   ],
+   "references": [
+    {
+     "title": "Sayahna – Keralapaniniyam (A. R. Raja Raja Varma), section 2.1",
+     "url": "https://books.sayahna.org/ml/pdf/kerala-panineeyam-2.1.pdf"
+    },
+    {
+     "title": "UT Austin Malayalam – Malayalam Sandhi",
+     "url": "https://malayalam.la.utexas.edu/?p=82"
+    },
+    {
+     "title": "Sayahna – Keralapaniniyam, section 7.1",
+     "url": "https://books.sayahna.org/ml/pdf/kerala-panineeyam-7.1.pdf"
+    },
+    {
+     "title": "Kerala PSC – LDC 2024 question paper 041/2024 (booklet A)",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'തിരുവോണം' എന്ന പദത്തിലെ സന്ധി ഏത്?",
+     "options": [
+      "ലോപസന്ധി",
+      "ആഗമസന്ധി",
+      "ദ്വിത്വസന്ധി",
+      "ആദേശസന്ധി"
+     ],
+     "answer": "B",
+     "explanation": "തിരു + ഓണം = തിരുവോണം: a new sound വ has been added between the two vowels. Adding a sound is ആഗമസന്ധി."
+    },
+    {
+     "type": "mcq",
+     "q": "'ആനക്കൊമ്പ്' എന്ന പദത്തിലെ സന്ധി ഏത്?",
+     "options": [
+      "ആഗമസന്ധി",
+      "ലോപസന്ധി",
+      "ദ്വിത്വസന്ധി",
+      "ആദേശസന്ധി"
+     ],
+     "answer": "C",
+     "explanation": "ആന + കൊമ്പ് = ആനക്കൊമ്പ്: the ക at the start of കൊമ്പ് is doubled to ക്ക. Doubling a consonant is ദ്വിത്വസന്ധി."
+    },
+    {
+     "type": "mcq",
+     "q": "'കണ്ടില്ല' എന്ന പദം പിരിച്ചെഴുതുന്നത് എങ്ങനെ?",
+     "options": [
+      "കണ്ട + ഇല്ല",
+      "കൺ + ഇല്ല",
+      "കണ്ടി + ല്ല",
+      "കണ്ടു + ഇല്ല"
+     ],
+     "answer": "D",
+     "explanation": "കണ്ടില്ല = കണ്ടു + ഇല്ല. The ഉ at the end of കണ്ടു is dropped when it meets ഇ, so this is ലോപസന്ധി."
+    },
+    {
+     "type": "mcq",
+     "q": "'നന്മ' എന്ന പദം പിരിച്ചെഴുതുന്നത് എങ്ങനെ?",
+     "options": [
+      "നൽ + മ",
+      "നൻ + മ",
+      "നന് + മ",
+      "ന + ന്മ"
+     ],
+     "answer": "A",
+     "explanation": "നന്മ = നൽ + മ. The ൽ changes to ന് before മ, so one sound replaces another: ആദേശസന്ധി. നെൽ + മണി = നെന്മണി works the same way."
+    },
+    {
+     "type": "mcq",
+     "q": "'ചെം + താമര' ചേർത്തെഴുതുമ്പോൾ ലഭിക്കുന്ന രൂപം ഏത്?",
+     "options": [
+      "ചെംതാമര",
+      "ചെന്താമര",
+      "ചെത്താമര",
+      "ചെമ്മ്താമര"
+     ],
+     "answer": "B",
+     "explanation": "Before ത, the nasal ം of ചെം is replaced by ന്, giving ചെന്താമര (red lotus). This is ആദേശസന്ധി."
+    },
+    {
+     "type": "mcq",
+     "q": "'ദേവേന്ദ്രൻ' എന്ന പദം പിരിച്ചെഴുതുന്നത് എങ്ങനെ?",
+     "options": [
+      "ദേവ + ഏന്ദ്രൻ",
+      "ദേവേ + ഇന്ദ്രൻ",
+      "ദേവ + ഇന്ദ്രൻ",
+      "ദേവൻ + ഇന്ദ്രൻ"
+     ],
+     "answer": "C",
+     "explanation": "ദേവ + ഇന്ദ്രൻ = ദേവേന്ദ്രൻ: അ + ഇ becomes ഏ. This Sanskrit rule is called ഗുണസന്ധി, as in ഗണ + ഈശൻ = ഗണേശൻ."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഇത്യാദി' എന്ന പദം പിരിച്ചെഴുതുന്നത് എങ്ങനെ?",
+     "options": [
+      "ഇത് + ആദി",
+      "ഇതി + യാദി",
+      "ഇത്യ + ആദി",
+      "ഇതി + ആദി"
+     ],
+     "answer": "D",
+     "explanation": "ഇതി + ആദി = ഇത്യാദി: the ഇ of ഇതി becomes യ before the unlike vowel ആ. This is യൺസന്ധി, as in സു + ആഗതം = സ്വാഗതം."
+    },
+    {
+     "type": "mcq",
+     "q": "'നിരാശ' എന്ന പദം പിരിച്ചെഴുതുന്നത് എങ്ങനെ?",
+     "options": [
+      "നിഃ + ആശ",
+      "നിര + ആശ",
+      "നി + രാശ",
+      "നിർ + ആശ"
+     ],
+     "answer": "A",
+     "explanation": "The prefix is നിഃ (with visarga). Before a vowel the visarga becomes ര്, so നിഃ + ആശ = നിരാശ, just as ദുഃ + ആഗ്രഹം = ദുരാഗ്രഹം."
+    },
+    {
+     "type": "mcq",
+     "q": "'രാപകൽ' ഏത് സമാസമാണ്?",
+     "options": [
+      "ദ്വിഗു",
+      "ദ്വന്ദ്വസമാസം",
+      "ബഹുവ്രീഹി",
+      "കർമധാരയൻ"
+     ],
+     "answer": "B",
+     "explanation": "രാപകൽ = രാവും പകലും: two equal words joined by 'and'. A compound of equal partners is ദ്വന്ദ്വസമാസം."
+    },
+    {
+     "type": "mcq",
+     "q": "'മുക്കണ്ണൻ' എന്ന പദത്തിന്റെ വിഗ്രഹം ഏത്?",
+     "options": [
+      "മൂന്നു കണ്ണുകൾ",
+      "മുഖത്തെ കണ്ണ്",
+      "മൂന്നു കണ്ണുള്ളവൻ",
+      "മൂന്നിന്റെ കണ്ണ്"
+     ],
+     "answer": "C",
+     "explanation": "മുക്കണ്ണൻ means 'one who has three eyes', i.e. Shiva. Because it points to someone outside the two words, it is a ബഹുവ്രീഹി compound; 'മൂന്നു കണ്ണുകൾ' misses this."
+    },
+    {
+     "type": "mcq",
+     "q": "'ത്രിലോകം' ഏത് സമാസത്തിന് ഉദാഹരണമാണ്?",
+     "options": [
+      "ഉപമിതൻ",
+      "ദ്വന്ദ്വൻ",
+      "അവ്യയീഭാവൻ",
+      "ദ്വിഗു"
+     ],
+     "answer": "D",
+     "explanation": "ത്രിലോകം = മൂന്നു ലോകങ്ങളുടെ സമാഹാരം. A compound whose first word is a number and which means a collection is ദ്വിഗു."
+    },
+    {
+     "type": "mcq",
+     "q": "'വിദ്യാധനം' എന്ന പദത്തിന്റെ വിഗ്രഹം ഏത്?",
+     "options": [
+      "വിദ്യയാകുന്ന ധനം",
+      "വിദ്യയ്ക്കുള്ള ധനം",
+      "വിദ്യയും ധനവും",
+      "വിദ്യ കൊണ്ടുള്ള ധനം"
+     ],
+     "answer": "A",
+     "explanation": "വിദ്യാധനം treats learning itself as wealth: വിദ്യയാകുന്ന ധനം. Identifying one thing with another in this way is രൂപകസമാസം."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "വിണ്ടലം എന്ന പദം പിരിച്ചെഴുതുന്നതെങ്ങനെ ?",
+     "options": [
+      "വിൺ + തലം",
+      "വിണ്ട + അലം",
+      "വിൺ + അലം",
+      "വിണ്ട + തലം"
+     ],
+     "answer": "A",
+     "explanation": "വിണ്ടലം = വിൺ (sky) + തലം (surface). After ൺ the ത changes to ട, so this is ആദേശസന്ധി. Options B and C wrongly assume a word 'അലം'.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "\"കഞ്ജത്തോട് നേരായ മിഴിയുള്ളവൾ\" എന്നതിന്റെ ശരിയായ സമാസം ഏത് ?",
+     "options": [
+      "കഞ്ജമിഴി",
+      "കഞ്ജമിഴിയാൾ",
+      "കഞ്ജനേർമിഴിയാൾ",
+      "കഞ്ജനേർമിഴി"
+     ],
+     "answer": "D",
+     "explanation": "The phrase means 'she whose eyes are equal (നേർ) to a lotus (കഞ്ജം)', and the compound keeps നേർ: കഞ്ജനേർമിഴി. It describes a woman outside the words themselves, a ബഹുവ്രീഹി-type സമാസം.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  }
+ ]
+}

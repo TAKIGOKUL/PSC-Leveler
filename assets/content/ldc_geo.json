@@ -1,0 +1,1209 @@
+{
+ "id": "geo",
+ "exam": "LDC",
+ "title": "Geography (ഭൂമിശാസ്ത്രം)",
+ "topics": [
+  {
+   "id": "geo-earth-atmosphere",
+   "title": "The Earth, Rocks, Atmosphere, Winds and Seasons",
+   "summary": "The interior of the earth and types of rocks, the layers of the atmosphere, pressure belts, planetary and local winds, cyclones, the earth's motions, seasons, latitudes, longitudes and time. PSC asks definitions, 'which layer/wind/line' questions and dates of solstices and equinoxes.",
+   "syllabusPoints": [
+    "Earth: structure",
+    "Atmosphere",
+    "Rocks",
+    "Pressure belts and winds",
+    "Seasons",
+    "Latitudes, longitudes and time"
+   ],
+   "sections": [
+    {
+     "heading": "Interior of the earth and rocks",
+     "body": "The earth has three main layers:\n\n| Layer | Facts |\n|---|---|\n| **Crust (ഭൂവൽക്കം)** | Thin outer layer; continental crust (**SIAL** – silica + aluminium) and oceanic crust (**SIMA** – silica + magnesium) |\n| **Mantle (മാന്റിൽ)** | Extends to about 2,900 km; the upper part (asthenosphere) is the source of magma |\n| **Core (കാമ്പ്)** | Mainly nickel and iron (**NIFE**); outer core liquid, inner core solid |\n\nBoundaries (discontinuities): **Mohorovičić (Moho)** between crust and mantle; **Gutenberg** between mantle and core. The **lithosphere** is the crust plus the uppermost mantle. The most abundant element in the crust is **oxygen**, then silicon; the most abundant metal is **aluminium**.\n\n**Rocks (ശിലകൾ)** – the study of rocks is *petrology*:\n- **Igneous rocks (ആഗ്നേയ ശിലകൾ)** form from cooled magma or lava; called *primary rocks*. Examples: granite, basalt (the Deccan Traps are basalt).\n- **Sedimentary rocks (അവസാദ ശിലകൾ)** form in layers from deposits and may contain **fossils**. Examples: sandstone, limestone, shale, coal.\n- **Metamorphic rocks (കായാന്തരിത ശിലകൾ)** form when rocks change under heat and pressure: limestone → **marble**, shale → **slate**, granite → **gneiss**, sandstone → **quartzite**.\n\nRocks keep changing from one type to another in the **rock cycle**."
+    },
+    {
+     "heading": "The atmosphere",
+     "body": "The **atmosphere (അന്തരീക്ഷം)** is the blanket of gases around the earth held by gravity.\n\n**Composition (dry air):** Nitrogen about **78%**, Oxygen about **21%**, **Argon** about 0.93% (most abundant inert gas), Carbon dioxide about 0.04%, plus water vapour and dust.\n\n| Layer | Height (approx.) | Features |\n|---|---|---|\n| **Troposphere (ട്രോപ്പോസ്ഫിയർ)** | Up to ~8 km at the poles, ~18 km at the equator | All **weather** happens here; temperature falls about 6.5 °C per km |\n| **Stratosphere (സ്ട്രാറ്റോസ്ഫിയർ)** | Up to ~50 km | **Ozone layer**; calm air ideal for **jet aircraft** |\n| **Mesosphere (മിസോസ്ഫിയർ)** | Up to ~80–85 km | **Coldest** layer; **meteors burn up** here |\n| **Thermosphere / Ionosphere** | ~80–400 km and above | Ionised layers **reflect radio waves**; auroras |\n| **Exosphere** | Outermost | Very thin air merging into space |\n\nThe **ozone layer (ഓസോൺ പാളി)** absorbs harmful ultraviolet rays. It is measured in **Dobson units**. It is damaged by **CFCs (chlorofluorocarbons)**; the **Montreal Protocol (1987)** controls them, and **16 September** is World Ozone Day. The boundary between the troposphere and stratosphere is the **tropopause**."
+    },
+    {
+     "heading": "Pressure belts and planetary winds",
+     "body": "Atmospheric pressure is measured with a **barometer**; normal sea-level pressure is about **1013 millibars**. Lines joining places of equal pressure are **isobars**. Wind always blows from **high pressure to low pressure**.\n\n**Pressure belts:**\n- **Equatorial Low (Doldrums)** – near the equator, calm hot rising air.\n- **Subtropical Highs (~30° N and S)** – called the **Horse Latitudes**.\n- **Subpolar Lows (~60° N and S)**.\n- **Polar Highs** – at the poles.\n\nBecause the earth rotates, winds are deflected by the **Coriolis force** – to the **right in the Northern Hemisphere** and to the left in the Southern (**Ferrel's Law**).\n\n| Planetary wind | Blows from → to | Note |\n|---|---|---|\n| **Trade winds (വാണിജ്യവാതങ്ങൾ)** | Subtropical high → Equatorial low | North-east trades and south-east trades |\n| **Westerlies (പശ്ചിമവാതങ്ങൾ)** | Subtropical high → Subpolar low | Very strong in the south: **Roaring Forties, Furious Fifties, Screaming Sixties** |\n| **Polar easterlies** | Polar high → Subpolar low | Cold winds |\n\n**Periodic winds** change with time: **monsoons** change direction with the season; the **sea breeze** blows from sea to land by **day** and the **land breeze** from land to sea at **night**."
+    },
+    {
+     "heading": "Local winds and cyclones",
+     "body": "| Local wind | Region | Nature |\n|---|---|---|\n| **Loo (ലൂ)** | North India (May–June) | Hot, dry |\n| **Chinook** | Rocky Mountains, USA/Canada | Warm; called the **'snow eater'** |\n| **Foehn** | Alps (Switzerland) | Warm, dry |\n| **Sirocco** | From the Sahara to Italy | Hot, dusty |\n| **Harmattan** | West Africa | Dry; called **'the Doctor'** because it brings relief from humid heat |\n| **Mistral** | France (Rhône valley) | Cold |\n| **Bora** | Adriatic coast | Cold |\n| Kal Baisakhi | West Bengal, Assam | Pre-monsoon thunderstorms |\n\n**Cyclones (ചുഴലിക്കാറ്റ്)** are low-pressure systems with winds spiralling inward – **anticlockwise in the Northern Hemisphere** and clockwise in the Southern. The calm centre is the **eye**. **Anticyclones** are high-pressure systems with the opposite rotation.\n\n| Name | Region |\n|---|---|\n| Hurricane | Atlantic / Caribbean (USA) |\n| Typhoon | China Sea, West Pacific |\n| Willy-willy | Australia |\n| Tornado | USA (small but most violent) |\n| Cyclone | Indian Ocean |\n\nInstruments: **anemometer** (wind speed), **wind vane** (direction), **hygrometer** (humidity), **rain gauge** (rainfall). Cyclone **Ockhi** (2017) hit the south Kerala coast."
+    },
+    {
+     "heading": "Earth's motions, seasons and time",
+     "body": "- **Rotation** (west to east) takes about 24 hours and causes **day and night**.\n- **Revolution** around the sun takes about **365¼ days** and, with the **tilt of the axis (23½°)**, causes **seasons**.\n- The earth is nearest the sun (**perihelion**) around **3 January** and farthest (**aphelion**) around **4 July**.\n\n| Date | Event | Sun overhead |\n|---|---|---|\n| **21 March** | Vernal (spring) **equinox** – equal day and night | Equator |\n| **21 June** | **Summer solstice** – longest day in the Northern Hemisphere | **Tropic of Cancer (23½° N)** |\n| **23 September** | Autumnal **equinox** | Equator |\n| **22 December** | **Winter solstice** – shortest day in the Northern Hemisphere | **Tropic of Capricorn (23½° S)** |\n\n**Latitudes and longitudes:** The **Equator (0°)** is the longest latitude. The **Arctic Circle** is at 66½° N. The **Prime Meridian (0°)** passes through **Greenwich**, London. The earth turns 15° in one hour, so **1° of longitude = 4 minutes**. **Indian Standard Time** is based on **82½° E**, passing near **Mirzapur** (Uttar Pradesh); IST is **5 hours 30 minutes ahead of GMT**. The **International Date Line** roughly follows **180°**; crossing it changes the date by one day."
+    }
+   ],
+   "keyPoints": [
+    "The core is made mainly of nickel and iron (NIFE); Moho separates crust and mantle.",
+    "Oxygen is the most abundant element and aluminium the most abundant metal in the crust.",
+    "Marble is metamorphosed limestone; slate comes from shale.",
+    "Nitrogen ~78%, oxygen ~21%; argon is the most abundant inert gas in air.",
+    "All weather occurs in the troposphere; the ozone layer is in the stratosphere.",
+    "Meteors burn in the mesosphere; the ionosphere reflects radio waves.",
+    "Coriolis force deflects winds to the right in the Northern Hemisphere (Ferrel's Law).",
+    "Roaring Forties are westerlies of the Southern Hemisphere.",
+    "Chinook is the 'snow eater'; Harmattan is 'the Doctor'; Loo blows in north India.",
+    "Cyclones rotate anticlockwise in the Northern Hemisphere.",
+    "Summer solstice 21 June; winter solstice 22 December; equinoxes 21 March and 23 September.",
+    "IST is based on 82½° E and is 5 h 30 min ahead of GMT."
+   ],
+   "references": [
+    {
+     "title": "UCAR Center for Science Education – Layers of Earth's Atmosphere",
+     "url": "https://scied.ucar.edu/learning-zone/atmosphere/layers-earths-atmosphere"
+    },
+    {
+     "title": "NASA Science – Earth's Atmosphere: A Multi-layered Cake",
+     "url": "https://science.nasa.gov/earth/earths-atmosphere/earths-atmosphere-a-multi-layered-cake/"
+    },
+    {
+     "title": "Kerala PSC – Question paper 102/2024-M",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഭൂവൽക്കത്തെയും മാന്റിലിനെയും വേർതിരിക്കുന്ന അതിർവരമ്പ്?\n\n*Which discontinuity separates the crust and the mantle?*",
+     "options": [
+      "ഗുട്ടൻബർഗ് (Gutenberg)",
+      "മോഹോറോവിസിക് (Mohorovičić)",
+      "ലേമാൻ (Lehmann)",
+      "കോൺറാഡ് (Conrad)"
+     ],
+     "answer": "B",
+     "explanation": "The Mohorovičić (മോഹോറോവിസിക്) or Moho discontinuity is the boundary between the crust and the mantle. The Gutenberg discontinuity separates the mantle from the core."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂമിയുടെ കാമ്പ് പ്രധാനമായും ഏതെല്ലാം മൂലകങ്ങൾ കൊണ്ടാണ് നിർമ്മിച്ചിരിക്കുന്നത്?\n\n*The earth's core is mainly made of which elements?*",
+     "options": [
+      "സിലിക്കൺ, അലുമിനിയം (Silicon, Aluminium)",
+      "സിലിക്കൺ, മഗ്നീഷ്യം (Silicon, Magnesium)",
+      "നിക്കൽ, ഇരുമ്പ് (Nickel, Iron)",
+      "ഓക്സിജൻ, സിലിക്കൺ (Oxygen, Silicon)"
+     ],
+     "answer": "C",
+     "explanation": "The core (കാമ്പ്) is called NIFE because it is made mostly of nickel (Ni) and iron (Fe). SIAL refers to the continental crust and SIMA to the oceanic crust."
+    },
+    {
+     "type": "mcq",
+     "q": "ചുണ്ണാമ്പുകല്ലിന് രൂപാന്തരം സംഭവിച്ചുണ്ടാകുന്ന ശില?\n\n*Which rock is formed by the metamorphism of limestone?*",
+     "options": [
+      "മാർബിൾ (Marble)",
+      "സ്ലേറ്റ് (Slate)",
+      "ക്വാർട്സൈറ്റ് (Quartzite)",
+      "നീസ് (Gneiss)"
+     ],
+     "answer": "A",
+     "explanation": "Heat and pressure turn limestone into marble (മാർബിൾ), a metamorphic rock. Shale becomes slate, sandstone becomes quartzite and granite becomes gneiss."
+    },
+    {
+     "type": "mcq",
+     "q": "ഫോസിലുകൾ കാണപ്പെടുന്ന ശിലകൾ?\n\n*In which type of rocks are fossils found?*",
+     "options": [
+      "ആഗ്നേയ ശിലകൾ (Igneous rocks)",
+      "കായാന്തരിത ശിലകൾ (Metamorphic rocks)",
+      "പ്രാഥമിക ശിലകൾ (Primary rocks)",
+      "അവസാദ ശിലകൾ (Sedimentary rocks)"
+     ],
+     "answer": "D",
+     "explanation": "Sedimentary rocks (അവസാദ ശിലകൾ) form from layers of deposits, which can trap the remains of plants and animals as fossils. Igneous rocks form from molten magma, so they contain no fossils."
+    },
+    {
+     "type": "mcq",
+     "q": "അന്തരീക്ഷത്തിൽ ഏറ്റവും കൂടുതലുള്ള വാതകം?\n\n*Which gas is most abundant in the atmosphere?*",
+     "options": [
+      "ഓക്സിജൻ (Oxygen)",
+      "നൈട്രജൻ (Nitrogen)",
+      "ആർഗൺ (Argon)",
+      "കാർബൺ ഡൈ ഓക്സൈഡ് (Carbon dioxide)"
+     ],
+     "answer": "B",
+     "explanation": "Nitrogen (നൈട്രജൻ) makes up about 78% of dry air, oxygen about 21% and argon about 0.93%. Carbon dioxide is only about 0.04%."
+    },
+    {
+     "type": "mcq",
+     "q": "കാലാവസ്ഥാ പ്രതിഭാസങ്ങൾ നടക്കുന്ന അന്തരീക്ഷ പാളി?\n\n*In which layer of the atmosphere do weather phenomena occur?*",
+     "options": [
+      "ട്രോപ്പോസ്ഫിയർ (Troposphere)",
+      "സ്ട്രാറ്റോസ്ഫിയർ (Stratosphere)",
+      "മിസോസ്ഫിയർ (Mesosphere)",
+      "തെർമോസ്ഫിയർ (Thermosphere)"
+     ],
+     "answer": "A",
+     "explanation": "Clouds, rain, storms and almost all water vapour are in the troposphere (ട്രോപ്പോസ്ഫിയർ), the lowest layer. It is thickest at the equator (about 18 km)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഉൽക്കകൾ കത്തിയെരിയുന്ന അന്തരീക്ഷ പാളി?\n\n*In which layer of the atmosphere do meteors burn up?*",
+     "options": [
+      "അയണോസ്ഫിയർ (Ionosphere)",
+      "ട്രോപ്പോസ്ഫിയർ (Troposphere)",
+      "എക്സോസ്ഫിയർ (Exosphere)",
+      "മിസോസ്ഫിയർ (Mesosphere)"
+     ],
+     "answer": "D",
+     "explanation": "Meteors entering from space burn up in the mesosphere (മിസോസ്ഫിയർ), which is also the coldest layer. The ionosphere, above it, reflects radio waves."
+    },
+    {
+     "type": "mcq",
+     "q": "ദക്ഷിണാർദ്ധഗോളത്തിലെ 'അലറുന്ന നാല്പതുകൾ' (Roaring Forties) ഏത് കാറ്റുകളാണ്?\n\n*The 'Roaring Forties' of the Southern Hemisphere are which winds?*",
+     "options": [
+      "വാണിജ്യവാതങ്ങൾ (Trade winds)",
+      "ധ്രുവീയ പൂർവവാതങ്ങൾ (Polar easterlies)",
+      "പശ്ചിമവാതങ്ങൾ (Westerlies)",
+      "മൺസൂൺ കാറ്റുകൾ (Monsoon winds)"
+     ],
+     "answer": "C",
+     "explanation": "Over the open southern oceans the westerlies (പശ്ചിമവാതങ്ങൾ) blow very strongly; around 40° S they are called the Roaring Forties, then the Furious Fifties and Screaming Sixties."
+    },
+    {
+     "type": "mcq",
+     "q": "'മഞ്ഞുതീനി' (Snow eater) എന്നറിയപ്പെടുന്ന പ്രാദേശിക വാതം?\n\n*Which local wind is called the 'snow eater'?*",
+     "options": [
+      "ചിനൂക്ക് (Chinook)",
+      "ഹർമാട്ടൻ (Harmattan)",
+      "സിറോക്കോ (Sirocco)",
+      "ലൂ (Loo)"
+     ],
+     "answer": "A",
+     "explanation": "The Chinook (ചിനൂക്ക്) is a warm, dry wind descending the eastern slopes of the Rocky Mountains; it melts snow quickly, hence 'snow eater'. Harmattan is called 'the Doctor'."
+    },
+    {
+     "type": "mcq",
+     "q": "ഉത്തരാർദ്ധഗോളത്തിൽ ചുഴലിക്കാറ്റുകളുടെ ചലനദിശ?\n\n*In which direction do cyclones rotate in the Northern Hemisphere?*",
+     "options": [
+      "ഘടികാര ദിശയിൽ (Clockwise)",
+      "അപ്രദക്ഷിണ ദിശയിൽ (Anticlockwise)",
+      "നേർരേഖയിൽ (In a straight line)",
+      "ദിശ മാറിക്കൊണ്ടിരിക്കും (Keeps changing)"
+     ],
+     "answer": "B",
+     "explanation": "Because of the Coriolis force, winds around a cyclone (ചുഴലിക്കാറ്റ്) spiral anticlockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere."
+    },
+    {
+     "type": "mcq",
+     "q": "സൂര്യൻ ഉത്തരായന രേഖയ്ക്ക് നേർമുകളിൽ വരുന്ന ദിവസം?\n\n*On which day is the sun directly overhead the Tropic of Cancer?*",
+     "options": [
+      "മാർച്ച് 21 (21 March)",
+      "ഡിസംബർ 22 (22 December)",
+      "ജൂൺ 21 (21 June)",
+      "സെപ്റ്റംബർ 23 (23 September)"
+     ],
+     "answer": "C",
+     "explanation": "On 21 June, the summer solstice (ഉത്തരായനാന്തം), the sun is overhead at the Tropic of Cancer and the Northern Hemisphere has its longest day. On 22 December it is over the Tropic of Capricorn."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ സ്റ്റാൻഡേർഡ് സമയം ഗ്രീനിച്ച് സമയത്തേക്കാൾ എത്ര മുന്നിലാണ്?\n\n*By how much is Indian Standard Time ahead of Greenwich Mean Time?*",
+     "options": [
+      "4 മണിക്കൂർ 30 മിനിറ്റ് (4 h 30 min)",
+      "6 മണിക്കൂർ (6 h)",
+      "5 മണിക്കൂർ (5 h)",
+      "5 മണിക്കൂർ 30 മിനിറ്റ് (5 h 30 min)"
+     ],
+     "answer": "D",
+     "explanation": "IST (ഇന്ത്യൻ സ്റ്റാൻഡേർഡ് സമയം) is based on 82½° E. Since 1° = 4 minutes, 82.5 × 4 = 330 minutes = 5 hours 30 minutes ahead of GMT."
+    }
+   ],
+   "pyqs": []
+  },
+  {
+   "id": "geo-oceans-maps-environment",
+   "title": "Continents, Oceans, Maps, Remote Sensing and the Environment",
+   "summary": "Continents and oceans, ocean currents and tides, maps and isolines, remote sensing, GIS and satellite navigation, global warming and climate agreements, and pollution. PSC asks 'largest/deepest', 'warm or cold current', 'which isoline', agreements and pollution facts.",
+   "syllabusPoints": [
+    "Continents and oceans",
+    "Ocean currents and tides",
+    "Maps, scale and isolines",
+    "Remote sensing and GIS",
+    "Global warming and climate change",
+    "Pollution"
+   ],
+   "sections": [
+    {
+     "heading": "Continents and oceans",
+     "body": "About **71%** of the earth's surface is water. There are **7 continents** and **5 oceans**.\n\n| Continents (by area) | Note |\n|---|---|\n| 1. **Asia** | Largest and most populous |\n| 2. Africa | Second largest; the Equator and both tropics cross it |\n| 3. North America | |\n| 4. South America | |\n| 5. Antarctica | Coldest; no permanent population |\n| 6. Europe | |\n| 7. **Australia** | Smallest; also called an island continent |\n\n| Ocean | Facts |\n|---|---|\n| **Pacific (ശാന്തസമുദ്രം)** | Largest and deepest; **Mariana Trench** (Challenger Deep, about 11 km) is the deepest point on earth; named by Magellan |\n| **Atlantic** | Second largest; 'S'-shaped; busiest ocean for trade |\n| **Indian Ocean** | Only ocean **named after a country**; deepest point in the Java (Sunda) Trench |\n| Southern Ocean | Around Antarctica |\n| **Arctic** | Smallest and shallowest |\n\nThe average **salinity** of sea water is about **35 parts per thousand (‰)**. Salinity is high in enclosed seas in hot, dry regions. The **Dead Sea** and **Lake Van** are among the saltiest water bodies."
+    },
+    {
+     "heading": "Ocean currents and tides",
+     "body": "**Ocean currents (സമുദ്രജലപ്രവാഹങ്ങൾ)** are large-scale movements of sea water caused by winds, differences in temperature and salinity, and the earth's rotation. Warm currents flow from the equator towards the poles; cold currents flow towards the equator.\n\n| Warm currents | Cold currents |\n|---|---|\n| **Gulf Stream** (keeps NW European ports ice-free) | **Labrador** (meets the Gulf Stream near Newfoundland, causing fog and rich fishing grounds) |\n| **Kuroshio** (Japan) | **Oyashio** (Kurile) |\n| North Atlantic Drift | **Humboldt / Peru** (west coast of South America) |\n| Brazil, Agulhas | **Benguela** (SW Africa), **Canary** (NW Africa), California |\n\nCold currents along west coasts help form deserts (Atacama, Namib). **El Niño** is the unusual warming of the Pacific off Peru; it often weakens the Indian monsoon.\n\n**Tides (വേലിയേറ്റം / വേലിയിറക്കം)** are the regular rise and fall of sea level caused mainly by the **gravitational pull of the moon**, and partly the sun.\n- **Spring tides** (highest range) occur at **new moon and full moon**, when the sun, moon and earth are in a line.\n- **Neap tides** (lowest range) occur at the **first and third quarters**, when the sun and moon are at right angles.\n- There are usually two high tides in about 24 hours 52 minutes.\n- The **Bay of Fundy** (Canada) has the highest tidal range. In India, the **Gulf of Khambhat** and **Gulf of Kutch** suit tidal power.\n\nA **tsunami** (Japanese: 'harbour wave') is caused by undersea earthquakes; the Indian Ocean tsunami struck on **26 December 2004**."
+    },
+    {
+     "heading": "Maps, scale and isolines",
+     "body": "A **map (ഭൂപടം)** is a drawing of the earth's surface on a flat sheet. The science of map-making is **cartography**.\n\n**Scale** shows the ratio between map distance and ground distance:\n- **Statement scale** – e.g., '1 cm represents 1 km'.\n- **Representative Fraction (RF)** – e.g., 1 : 50,000; it has **no unit**, so it is understood worldwide.\n- **Linear (graphical) scale** – a line divided into parts.\n\n**Large-scale maps** (village maps, cadastral maps) show small areas in detail; **small-scale maps** (atlas, wall maps) show large areas. Topographic maps (toposheets) of India are made by the **Survey of India** (founded 1767, HQ **Dehradun**). On toposheets, **contour lines are brown**, water bodies blue and forests green.\n\n| Isoline | Joins places of equal |\n|---|---|\n| **Contour** | Height (elevation) |\n| **Isobar** | Atmospheric pressure |\n| **Isotherm** | Temperature |\n| **Isohyet** | Rainfall |\n| **Isohaline** | Salinity |\n| **Isobath** | Depth of water |\n| Isoseismal | Earthquake intensity |\n| Isohel | Sunshine |\n\nClosely spaced contours mean a **steep slope**; widely spaced contours mean a gentle slope."
+    },
+    {
+     "heading": "Remote sensing, GIS and GPS",
+     "body": "**Remote sensing (വിദൂര സംവേദനം)** is collecting information about the earth's surface **without physical contact**, using sensors on aircraft or satellites that record **electromagnetic radiation**.\n- **Passive remote sensing** uses sunlight reflected from objects (e.g., ordinary cameras).\n- **Active remote sensing** sends its own energy and records the echo (e.g., **RADAR**, LiDAR); it works at night and through clouds.\n- Uses: crop estimation, forest mapping, flood and drought monitoring, urban planning, mineral exploration.\n\nIndia's first indigenous remote sensing satellite was **IRS-1A (1988)**. The **National Remote Sensing Centre (NRSC)** is at **Hyderabad**. Kerala has the **Kerala State Remote Sensing and Environment Centre** at Thiruvananthapuram.\n\n**GIS – Geographic Information System (ഭൗമ വിവര സംവിധാനം)** is a computer system for capturing, storing, analysing and displaying **spatial (location-based) data**. Its parts are hardware, software, data and people. Data are stored as **raster** (grid of cells/pixels) or **vector** (points, lines, polygons). Different themes are stored as **layers** and combined by **overlay**.\n\n**Satellite navigation:**\n\n| System | Country |\n|---|---|\n| GPS | USA |\n| GLONASS | Russia |\n| Galileo | European Union |\n| BeiDou | China |\n| **NavIC (IRNSS)** | **India** (regional system) |\n\n**Bhuvan** is ISRO's web-based map and satellite-image portal."
+    },
+    {
+     "heading": "Global warming and climate agreements",
+     "body": "The **greenhouse effect (ഹരിതഗൃഹ പ്രഭാവം)** is the trapping of the earth's heat by certain gases. It is natural and keeps the earth warm, but extra greenhouse gases from human activity cause **global warming (ആഗോളതാപനം)**.\n\n**Greenhouse gases:** carbon dioxide (main human-made one), **methane** (paddy fields, cattle, wetlands), nitrous oxide (fertilisers), **CFCs**, and water vapour.\n\n**Effects:** rising temperatures, melting glaciers and ice caps, **sea-level rise**, coral bleaching, extreme rainfall and droughts.\n\n| Year | Agreement / event |\n|---|---|\n| 1972 | **Stockholm Conference** – first UN environment conference; **5 June** became **World Environment Day**; UNEP set up |\n| 1987 | **Montreal Protocol** – to protect the ozone layer (CFCs) |\n| 1988 | **IPCC** set up by WMO and UNEP |\n| 1992 | **Earth Summit, Rio de Janeiro** – UNFCCC, Agenda 21, Convention on Biological Diversity |\n| 1997 | **Kyoto Protocol** – binding emission cuts for developed countries (in force 2005) |\n| 2015 | **Paris Agreement** (COP21) – keep warming well below 2 °C, aiming for 1.5 °C |\n\nIndia launched its **National Action Plan on Climate Change (2008)** with eight missions and announced a **net-zero target for 2070** at COP26 (Glasgow, 2021). India and France started the **International Solar Alliance** (2015)."
+    },
+    {
+     "heading": "Pollution",
+     "body": "**Pollution (മലിനീകരണം)** is the addition of harmful substances to the environment.\n\n| Type | Main causes and facts |\n|---|---|\n| **Air** | Vehicles and industries release carbon monoxide, sulphur dioxide, nitrogen oxides and particulate matter (PM2.5). **SO₂ and NOx cause acid rain**, which damages the marble of the **Taj Mahal**. |\n| **Water** | Sewage, industrial waste, fertilisers. Excess nutrients cause **eutrophication** (algal bloom). **BOD** (biochemical oxygen demand) measures organic pollution. |\n| **Soil** | Pesticides, plastics, industrial waste. |\n| **Noise** | Measured in **decibels (dB)**; long exposure to loud noise damages hearing. |\n\n| Disease / disaster | Cause |\n|---|---|\n| **Minamata disease** (Japan) | Mercury |\n| **Itai-itai disease** (Japan) | Cadmium |\n| **Blue baby syndrome** | Nitrates in water |\n| **Fluorosis** | Excess fluoride |\n| **Bhopal gas tragedy (2–3 December 1984)** | **Methyl isocyanate (MIC)** leak from the Union Carbide plant |\n| **Endosulfan tragedy** (Kasaragod) | Aerial spraying of the pesticide on cashew plantations |\n\nLaws in India: **Water Act 1974**, **Air Act 1981**, **Environment (Protection) Act 1986** (after Bhopal). The **Central Pollution Control Board** was set up in 1974, and the **National Green Tribunal** in 2010."
+    }
+   ],
+   "keyPoints": [
+    "Asia is the largest continent; Australia the smallest.",
+    "Pacific is the largest and deepest ocean; Mariana Trench is the deepest point.",
+    "The Indian Ocean is the only ocean named after a country.",
+    "Gulf Stream and Kuroshio are warm currents; Labrador, Humboldt and Benguela are cold.",
+    "Spring tides occur at new and full moon; neap tides at quarter moons.",
+    "Representative Fraction (e.g., 1:50,000) has no unit.",
+    "Contours join equal heights; isohyets equal rainfall; isobaths equal depths.",
+    "Survey of India (1767) is headquartered at Dehradun.",
+    "RADAR is active remote sensing; IRS-1A (1988) was India's first remote sensing satellite.",
+    "NavIC is India's regional satellite navigation system; Bhuvan is ISRO's geoportal.",
+    "Kyoto Protocol 1997; Paris Agreement 2015; Montreal Protocol 1987 (ozone).",
+    "Bhopal gas tragedy (1984) was caused by methyl isocyanate."
+   ],
+   "references": [
+    {
+     "title": "NASA – Remote Sensing (Earth Science Applications)",
+     "url": "https://www.nasa.gov/earth-science/applications/remote-sensing"
+    },
+    {
+     "title": "Wikipedia – Remote sensing",
+     "url": "https://www.wikiwand.com/en/Remote_sensing"
+    },
+    {
+     "title": "Wikipedia – Paris Agreement",
+     "url": "https://www.wikipedia.org/wiki/Paris_Agreement"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഏറ്റവും വലുതും ആഴം കൂടിയതുമായ സമുദ്രം?\n\n*Which is the largest and deepest ocean?*",
+     "options": [
+      "അറ്റ്ലാന്റിക് സമുദ്രം (Atlantic Ocean)",
+      "ഇന്ത്യൻ മഹാസമുദ്രം (Indian Ocean)",
+      "ശാന്തസമുദ്രം (Pacific Ocean)",
+      "ആർട്ടിക് സമുദ്രം (Arctic Ocean)"
+     ],
+     "answer": "C",
+     "explanation": "The Pacific Ocean (ശാന്തസമുദ്രം) is the largest and deepest; its Mariana Trench has the deepest point on earth, the Challenger Deep. The Arctic is the smallest."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു രാജ്യത്തിന്റെ പേരിൽ അറിയപ്പെടുന്ന ഏക സമുദ്രം?\n\n*Which is the only ocean named after a country?*",
+     "options": [
+      "ഇന്ത്യൻ മഹാസമുദ്രം (Indian Ocean)",
+      "അറ്റ്ലാന്റിക് സമുദ്രം (Atlantic Ocean)",
+      "ദക്ഷിണ സമുദ്രം (Southern Ocean)",
+      "ശാന്തസമുദ്രം (Pacific Ocean)"
+     ],
+     "answer": "A",
+     "explanation": "The Indian Ocean (ഇന്ത്യൻ മഹാസമുദ്രം) is named after India. It is the third largest ocean and its deepest point is in the Java (Sunda) Trench."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഉഷ്ണജലപ്രവാഹം ഏത്?\n\n*Which of the following is a warm ocean current?*",
+     "options": [
+      "ലാബ്രഡോർ (Labrador)",
+      "ഗൾഫ് സ്ട്രീം (Gulf Stream)",
+      "ബെംഗ്വേല (Benguela)",
+      "ഹംബോൾട്ട് (Humboldt)"
+     ],
+     "answer": "B",
+     "explanation": "The Gulf Stream (ഗൾഫ് സ്ട്രീം) carries warm water from the Gulf of Mexico across the Atlantic, keeping NW Europe's ports ice-free. Labrador, Benguela and Humboldt are cold currents."
+    },
+    {
+     "type": "mcq",
+     "q": "വാവുദിവസങ്ങളിൽ (അമാവാസി, പൗർണമി) ഉണ്ടാകുന്ന ശക്തമായ വേലിയേറ്റം?\n\n*What are the strong tides that occur on new moon and full moon days called?*",
+     "options": [
+      "സംക്ഷിപ്ത വേലി (Neap tide)",
+      "സുനാമി (Tsunami)",
+      "ഭൂകമ്പ തിര (Seismic wave)",
+      "വാവുവേലി (Spring tide)"
+     ],
+     "answer": "D",
+     "explanation": "At new and full moon the sun, moon and earth are in a straight line, so their pulls add up and produce spring tides (വാവുവേലി) with the highest range. Neap tides occur at quarter moons."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂപടത്തിൽ ഒരേ ഉയരമുള്ള സ്ഥലങ്ങളെ യോജിപ്പിച്ച് വരയ്ക്കുന്ന രേഖകൾ?\n\n*Lines on a map joining places of the same height are called:*",
+     "options": [
+      "കോണ്ടൂർ രേഖകൾ (Contour lines)",
+      "ഐസോബാറുകൾ (Isobars)",
+      "ഐസോഹൈറ്റുകൾ (Isohyets)",
+      "ഐസോതേമുകൾ (Isotherms)"
+     ],
+     "answer": "A",
+     "explanation": "Contour lines (കോണ്ടൂർ രേഖകൾ) join places of equal elevation; on Survey of India toposheets they are drawn in brown. Close contours show a steep slope."
+    },
+    {
+     "type": "mcq",
+     "q": "തുല്യ മഴ ലഭിക്കുന്ന സ്ഥലങ്ങളെ യോജിപ്പിക്കുന്ന രേഖ?\n\n*A line joining places receiving equal rainfall is called:*",
+     "options": [
+      "ഐസോബാത്ത് (Isobath)",
+      "ഐസോഹാലൈൻ (Isohaline)",
+      "ഐസോഹൈറ്റ് (Isohyet)",
+      "ഐസോബാർ (Isobar)"
+     ],
+     "answer": "C",
+     "explanation": "An isohyet (ഐസോഹൈറ്റ്) joins places with equal rainfall. Isobaths join equal depths, isohalines equal salinity and isobars equal pressure. Memory hook: 'hyetos' is Greek for rain."
+    },
+    {
+     "type": "mcq",
+     "q": "സർവേ ഓഫ് ഇന്ത്യയുടെ ആസ്ഥാനം?\n\n*Where is the headquarters of the Survey of India?*",
+     "options": [
+      "ഹൈദരാബാദ് (Hyderabad)",
+      "ന്യൂഡൽഹി (New Delhi)",
+      "കൊൽക്കത്ത (Kolkata)",
+      "ഡെറാഡൂൺ (Dehradun)"
+     ],
+     "answer": "D",
+     "explanation": "The Survey of India (സർവേ ഓഫ് ഇന്ത്യ), founded in 1767, prepares the country's topographic maps and is headquartered at Dehradun, Uttarakhand. NRSC (remote sensing) is at Hyderabad."
+    },
+    {
+     "type": "mcq",
+     "q": "സ്വന്തം ഊർജം ഉപയോഗിച്ച് വിവരങ്ങൾ ശേഖരിക്കുന്ന സജീവ വിദൂര സംവേദനത്തിന് ഉദാഹരണം?\n\n*Which is an example of active remote sensing that uses its own energy source?*",
+     "options": [
+      "റഡാർ (RADAR)",
+      "സാധാരണ ക്യാമറ (Ordinary camera)",
+      "മനുഷ്യന്റെ കണ്ണ് (Human eye)",
+      "ആകാശ ഫോട്ടോഗ്രാഫ് (Aerial photograph using sunlight)"
+     ],
+     "answer": "A",
+     "explanation": "RADAR (റഡാർ) sends out microwaves and records their echoes, so it is active remote sensing (വിദൂര സംവേദനം) and works at night and through clouds. Cameras using sunlight are passive sensors."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ പ്രാദേശിക ഉപഗ്രഹ ഗതിനിർണയ സംവിധാനം?\n\n*What is India's regional satellite navigation system called?*",
+     "options": [
+      "ഗലീലിയോ (Galileo)",
+      "നാവിക് (NavIC)",
+      "ഗ്ലോനാസ് (GLONASS)",
+      "ബെയ്ദൗ (BeiDou)"
+     ],
+     "answer": "B",
+     "explanation": "NavIC (നാവിക്), also called IRNSS, is India's regional navigation satellite system built by ISRO. Galileo belongs to the EU, GLONASS to Russia and BeiDou to China."
+    },
+    {
+     "type": "mcq",
+     "q": "ക്യോട്ടോ ഉടമ്പടി ഏത് വിഷയവുമായി ബന്ധപ്പെട്ടതാണ്?\n\n*The Kyoto Protocol is related to:*",
+     "options": [
+      "ഓസോൺ ശോഷണം (Ozone depletion)",
+      "ജൈവവൈവിധ്യം (Biodiversity)",
+      "ഹരിതഗൃഹ വാതക ബഹിർഗമനം (Greenhouse gas emissions)",
+      "ആണവ നിരായുധീകരണം (Nuclear disarmament)"
+     ],
+     "answer": "C",
+     "explanation": "The Kyoto Protocol (1997) set binding targets for developed countries to cut greenhouse gas (ഹരിതഗൃഹ വാതകം) emissions. Ozone depletion is dealt with by the Montreal Protocol (1987)."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക പരിസ്ഥിതി ദിനം?\n\n*When is World Environment Day observed?*",
+     "options": [
+      "സെപ്റ്റംബർ 16 (16 September)",
+      "ഏപ്രിൽ 22 (22 April)",
+      "മാർച്ച് 22 (22 March)",
+      "ജൂൺ 5 (5 June)"
+     ],
+     "answer": "D",
+     "explanation": "World Environment Day (ലോക പരിസ്ഥിതി ദിനം) is 5 June, the opening date of the 1972 Stockholm Conference. 16 September is Ozone Day, 22 April Earth Day and 22 March Water Day."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭോപ്പാൽ ദുരന്തത്തിന് കാരണമായ വാതകം?\n\n*Which gas caused the Bhopal gas tragedy?*",
+     "options": [
+      "മീഥൈൽ ഐസോസയനേറ്റ് (Methyl isocyanate)",
+      "കാർബൺ മോണോക്സൈഡ് (Carbon monoxide)",
+      "ക്ലോറിൻ (Chlorine)",
+      "സൾഫർ ഡൈ ഓക്സൈഡ് (Sulphur dioxide)"
+     ],
+     "answer": "A",
+     "explanation": "On the night of 2–3 December 1984, methyl isocyanate (മീഥൈൽ ഐസോസയനേറ്റ്) leaked from the Union Carbide pesticide plant in Bhopal, killing thousands. It led to the Environment (Protection) Act, 1986."
+    }
+   ],
+   "pyqs": []
+  },
+  {
+   "id": "geo-india-physical",
+   "title": "India: Location, Physiography, Rivers, Climate and Vegetation",
+   "summary": "India's location, size, neighbours and states; the Himalaya, northern plains, peninsular plateau, coasts and islands; Himalayan and peninsular rivers and dams; the monsoon climate; soils, natural vegetation and protected areas. PSC asks 'longest/highest/largest', river–dam pairs and statement-type questions.",
+   "syllabusPoints": [
+    "India: physical features",
+    "States and their features",
+    "Himalaya, northern plains, peninsular plateau, coastal plains",
+    "Rivers",
+    "Climate",
+    "Natural vegetation and soils"
+   ],
+   "sections": [
+    {
+     "heading": "Location, size and states",
+     "body": "India lies wholly in the **Northern and Eastern Hemispheres**, between **8°4' N and 37°6' N** latitude and **68°7' E and 97°25' E** longitude. Area: about **32.87 lakh sq km** – **7th largest** country (2.4% of the world's land). The **Tropic of Cancer** passes through **8 states**: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.\n\n| Fact | Answer |\n|---|---|\n| Southernmost point | **Indira Point** (Great Nicobar); mainland – **Kanyakumari** |\n| Standard meridian | **82½° E** |\n| Longest land border | **Bangladesh** |\n| India–Pakistan line | **Radcliffe Line** |\n| India–China line (east) | **McMahon Line** |\n| India and Sri Lanka separated by | **Palk Strait** and Gulf of Mannar |\n| Andaman and Nicobar separated by | **Ten Degree Channel** |\n| Largest state (area) | **Rajasthan** |\n| Smallest state | **Goa** |\n| Most populous state | **Uttar Pradesh** |\n| Coastal states | 9 |\n\nIndia has **28 states and 8 union territories** (as of 2026). India's traditional coastline figure is **7,516.6 km**; a recent re-measurement using modern methods gives a much longer figure (about 11,098 km).\n\nIndia's neighbours by land are Pakistan, Afghanistan, China, Nepal, Bhutan, Myanmar and Bangladesh; Sri Lanka and the Maldives are sea neighbours."
+    },
+    {
+     "heading": "The Himalaya and the Northern Plains",
+     "body": "The **Himalaya (ഹിമാലയം)** are young **fold mountains** stretching about 2,400 km from the Indus to the Brahmaputra. They have three parallel ranges:\n\n| Range | Features |\n|---|---|\n| **Himadri (Greater Himalaya)** | Highest; average about 6,000 m; peaks such as Kanchenjunga (8,586 m, India's highest peak in Indian-administered territory) |\n| **Himachal (Lesser Himalaya)** | Pir Panjal, Dhauladhar; hill stations Shimla, Mussoorie, Nainital, Darjeeling |\n| **Shiwaliks (Outer Himalaya)** | Lowest; longitudinal valleys called **duns** (Dehradun) |\n\nThe **Trans-Himalaya** includes the Karakoram, Ladakh and Zaskar ranges; **K2 (Godwin Austen, 8,611 m)** is in the Karakoram. The **Purvanchal** hills (Patkai, Naga, Garo–Khasi–Jaintia, Mizo) lie in the north-east. By rivers, the Himalaya are divided into **Punjab (Indus–Sutlej), Kumaon (Sutlej–Kali), Nepal (Kali–Tista) and Assam (Tista–Dihang)** Himalaya. **Siachen** is the largest glacier in India.\n\n**Northern Plains (ഉത്തരമഹാസമതലം)** are formed of alluvium deposited by the Indus, Ganga and Brahmaputra.\n- **Bhabar** – pebbly belt at the foot of the Shiwaliks, where streams disappear.\n- **Terai** – marshy belt south of the Bhabar.\n- **Bhangar** – older alluvium; **Khadar** – newer, more fertile alluvium.\n\nThe **Sundarbans** delta of the Ganga–Brahmaputra is the world's largest delta. The **Thar Desert** lies in Rajasthan."
+    },
+    {
+     "heading": "Peninsular plateau, coasts and islands",
+     "body": "The **Peninsular Plateau (ഉപദ്വീപീയ പീഠഭൂമി)** is the oldest landmass of India, part of ancient Gondwana land.\n- **Central Highlands**: Malwa plateau, Vindhya and Satpura ranges. The **Aravalli** are the **oldest fold mountains** of India; highest peak **Guru Shikhar** (Mount Abu).\n- **Deccan Plateau**: made of lava (the **Deccan Traps**, basalt), giving black soil.\n- **Chota Nagpur Plateau**: rich in minerals.\n- **Western Ghats (Sahyadri)**: continuous; highest peak **Anamudi (2,695 m)** in Kerala – the highest peak in south India. A UNESCO World Heritage Site since 2012.\n- **Eastern Ghats**: broken by rivers; they meet the Western Ghats in the **Nilgiris** (Doddabetta).\n\n**Coastal plains:**\n\n| West coast (north to south) | East coast |\n|---|---|\n| Gujarat coast (Kutch, Kathiawar) | Utkal coast (Odisha) – **Chilika Lake**, India's largest brackish-water lagoon |\n| **Konkan** (Mumbai–Goa) | Andhra coast |\n| **Kannad / Karnataka** coast | **Coromandel** coast (Tamil Nadu) – Pulicat Lake |\n| **Malabar** coast (Kerala) – lagoons called *kayals* | |\n\nThe west coast is narrow and has estuaries; the east coast is wider and has large deltas.\n\n**Islands**: **Andaman and Nicobar** (Bay of Bengal) – **Barren Island** is India's only active volcano; the capital Port Blair was renamed **Sri Vijaya Puram** in 2024. **Lakshadweep** (Arabian Sea) – coral islands; capital **Kavaratti**."
+    },
+    {
+     "heading": "Rivers and dams",
+     "body": "**Himalayan rivers** are perennial (fed by snow and rain); **peninsular rivers** are mostly rain-fed and seasonal.\n\n| River | Key facts |\n|---|---|\n| **Indus** | Tributaries Jhelum, Chenab, Ravi, Beas, **Sutlej**; Indus Waters Treaty 1960 |\n| **Ganga** | **Longest river in India**; formed at **Devprayag** by the Bhagirathi and Alaknanda; **National River** (2008); tributaries Yamuna (joins at Prayagraj), Ghaghra, Gandak, **Kosi ('Sorrow of Bihar')**, Son |\n| **Brahmaputra** | Called **Tsangpo** in Tibet and Jamuna in Bangladesh; **Majuli** (Assam) is the largest river island |\n| Damodar | 'Sorrow of Bengal'; Damodar Valley Corporation (1948) |\n| **Godavari** | **Longest peninsular river**; called **Dakshina Ganga**; rises at Trimbakeshwar (Nashik) |\n| Krishna | Tributaries Tungabhadra, Bhima |\n| **Kaveri** | Rises at Talakaveri (Kodagu); Kerala's **Kabani** and **Bhavani** join it |\n| Mahanadi | Hirakud Dam |\n| **Narmada** | West-flowing through a **rift valley** between the Vindhya and Satpura; forms an estuary |\n| Tapi | West-flowing, parallel to the Narmada |\n\n| Dam | River |\n|---|---|\n| **Bhakra Nangal** | **Sutlej** |\n| **Hirakud** (longest dam) | Mahanadi |\n| **Tehri** (highest dam) | Bhagirathi |\n| **Sardar Sarovar** | Narmada |\n| Nagarjuna Sagar | Krishna |\n| Mettur | Kaveri |\n\nNehru called dams the 'temples of modern India'."
+    },
+    {
+     "heading": "Climate and the monsoon",
+     "body": "India has a **tropical monsoon climate (ഉഷ്ണമേഖലാ മൺസൂൺ കാലാവസ്ഥ)**. The word *monsoon* comes from the Arabic *mausim* (season). The **India Meteorological Department (IMD)** was set up in 1875.\n\n| Season (IMD) | Months | Notes |\n|---|---|---|\n| Cold weather | December – February | **Western disturbances** bring winter rain to north-west India – good for rabi wheat |\n| Hot weather | March – May | **Loo** in the north; pre-monsoon showers: **mango showers** (Kerala, Karnataka), **cherry blossoms** (coffee, Karnataka), **Kal Baisakhi** (Bengal) |\n| South-west monsoon | June – September | Reaches **Kerala around 1 June**; Arabian Sea and Bay of Bengal branches |\n| Retreating (north-east) monsoon | October – November | Main rainy season for **Tamil Nadu** (Coromandel coast) |\n\n- **Mawsynram** and **Cherrapunji** (Meghalaya) receive the highest rainfall.\n- Western Rajasthan receives the least; **Leh** (Ladakh) is a cold desert.\n- The Himalaya block cold winds from Central Asia and force the monsoon winds to shed rain.\n- A sudden onset of heavy rain is called the **'burst of the monsoon'**; dry spells in between are **'breaks'**.\n- **El Niño** years often bring weak monsoons."
+    },
+    {
+     "heading": "Soils, natural vegetation and protected areas",
+     "body": "| Soil | Facts |\n|---|---|\n| **Alluvial** | Most widespread; northern plains; very fertile |\n| **Black (Regur)** | From Deccan basalt; holds moisture; best for **cotton** |\n| **Red** | Iron oxide gives the red colour; Tamil Nadu, Karnataka, Odisha |\n| **Laterite** | Formed by **leaching** in heavy rain and heat; Kerala, Karnataka; suits cashew, tea, coffee, rubber |\n| Arid, mountain, saline, peaty | Desert, hills, dry regions, marshes (e.g., Kuttanad) |\n\n| Vegetation | Where | Trees |\n|---|---|---|\n| **Tropical evergreen** | Western Ghats, North-East, Andamans (rain > 200 cm) | Ebony, mahogany, rosewood |\n| **Tropical deciduous (monsoon forests)** | Most widespread type | **Teak, sal**, sandalwood, bamboo |\n| Thorn forests | Rajasthan, dry Deccan | Acacia, babool, cactus |\n| Montane | Himalaya | Deodar, pine, fir |\n| **Mangroves** | Deltas, especially the **Sundarbans** | **Sundari** tree |\n\n**Protected areas:** **Jim Corbett** (Uttarakhand, 1936) is India's first national park; **Project Tiger** began there in **1973**. **Kaziranga** (Assam) – one-horned rhinoceros; **Gir** (Gujarat) – Asiatic lion; **Kuno** (Madhya Pradesh) – cheetahs reintroduced in 2022; **Keibul Lamjao** (Manipur) – floating national park; **Hemis** (Ladakh) – largest national park. The **Nilgiri Biosphere Reserve (1986)** was India's first biosphere reserve."
+    }
+   ],
+   "keyPoints": [
+    "India is the 7th largest country; the Tropic of Cancer passes through 8 states.",
+    "Indira Point is India's southernmost point; Kanyakumari is the mainland's.",
+    "India shares its longest border with Bangladesh; Ten Degree Channel separates Andaman and Nicobar.",
+    "Shiwalik valleys are called duns; Aravalli are India's oldest fold mountains.",
+    "Anamudi (2,695 m) is the highest peak of the Western Ghats and south India.",
+    "Ganga is India's longest river and National River; Godavari is the longest peninsular river.",
+    "Narmada flows west through a rift valley; Kosi is the 'Sorrow of Bihar'.",
+    "Bhakra Nangal – Sutlej; Hirakud – Mahanadi; Tehri – Bhagirathi.",
+    "Majuli (Assam) is the largest river island; Chilika is the largest brackish-water lagoon.",
+    "Mawsynram and Cherrapunji receive the highest rainfall; the NE monsoon is Tamil Nadu's main rainy season.",
+    "Black soil suits cotton; laterite forms by leaching.",
+    "Jim Corbett is India's first national park; Kuno (MP) received cheetahs in 2022."
+   ],
+   "references": [
+    {
+     "title": "Know India (Govt of India) – Physical Features",
+     "url": "https://knowindia.india.gov.in/profile/physical-features.php"
+    },
+    {
+     "title": "Kerala PSC – Question paper 104/2024-M",
+     "url": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "title": "Kerala PSC – Question paper 102/2024-M",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഉത്തരായന രേഖ (Tropic of Cancer) കടന്നുപോകുന്ന ഇന്ത്യൻ സംസ്ഥാനങ്ങളുടെ എണ്ണം?\n\n*Through how many Indian states does the Tropic of Cancer pass?*",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "answer": "C",
+     "explanation": "The Tropic of Cancer (ഉത്തരായന രേഖ) passes through 8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Do not confuse it with the 9 coastal states."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുമായി ഏറ്റവും നീളം കൂടിയ കര അതിർത്തി പങ്കിടുന്ന രാജ്യം?\n\n*Which country shares the longest land border with India?*",
+     "options": [
+      "ബംഗ്ലാദേശ് (Bangladesh)",
+      "ചൈന (China)",
+      "പാകിസ്ഥാൻ (Pakistan)",
+      "നേപ്പാൾ (Nepal)"
+     ],
+     "answer": "A",
+     "explanation": "India's longest land border is with Bangladesh (ബംഗ്ലാദേശ്), over 4,000 km, followed by China and Pakistan. The shortest is with Afghanistan."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹിമാലയത്തിലെ ഷിവാലിക് നിരകൾക്കിടയിലുള്ള നീളമേറിയ താഴ്വരകൾ അറിയപ്പെടുന്നത്?\n\n*The longitudinal valleys in the Shiwalik ranges of the Himalaya are called:*",
+     "options": [
+      "ദൂണുകൾ (Duns)",
+      "മർഗ്ഗുകൾ (Margs)",
+      "ഖാദർ (Khadar)",
+      "ഭാബർ (Bhabar)"
+     ],
+     "answer": "A",
+     "explanation": "Flat valleys between the Shiwaliks and the Lesser Himalaya are called duns (ദൂണുകൾ); Dehradun is the best-known example. Bhabar and Khadar belong to the northern plains."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഏറ്റവും പഴക്കമുള്ള മടക്കു പർവ്വതനിര?\n\n*Which is the oldest fold mountain range in India?*",
+     "options": [
+      "ഹിമാലയം (Himalaya)",
+      "സത്പുര (Satpura)",
+      "പശ്ചിമഘട്ടം (Western Ghats)",
+      "ആരവല്ലി (Aravalli)"
+     ],
+     "answer": "D",
+     "explanation": "The Aravalli (ആരവല്ലി) range in Rajasthan is the oldest fold mountain range in India; its highest peak is Guru Shikhar at Mount Abu. The Himalaya are the youngest."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഏറ്റവും നീളം കൂടിയ ഉപദ്വീപീയ നദി?\n\n*Which is the longest peninsular river of India?*",
+     "options": [
+      "കൃഷ്ണ (Krishna)",
+      "ഗോദാവരി (Godavari)",
+      "കാവേരി (Kaveri)",
+      "മഹാനദി (Mahanadi)"
+     ],
+     "answer": "B",
+     "explanation": "The Godavari (ഗോദാവരി), rising at Trimbakeshwar near Nashik, is the longest river of peninsular India and is called the Dakshina Ganga."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭ്രംശ താഴ്വരയിലൂടെ പടിഞ്ഞാറോട്ട് ഒഴുകുന്ന നദി?\n\n*Which river flows westward through a rift valley?*",
+     "options": [
+      "നർമ്മദ (Narmada)",
+      "ഗോദാവരി (Godavari)",
+      "മഹാനദി (Mahanadi)",
+      "കൃഷ്ണ (Krishna)"
+     ],
+     "answer": "A",
+     "explanation": "The Narmada (നർമ്മദ) flows west through a rift valley between the Vindhya and Satpura ranges into the Arabian Sea, forming an estuary rather than a delta."
+    },
+    {
+     "type": "mcq",
+     "q": "'ബിഹാറിന്റെ ദുഃഖം' എന്നറിയപ്പെടുന്ന നദി?\n\n*Which river is known as the 'Sorrow of Bihar'?*",
+     "options": [
+      "ദാമോദർ (Damodar)",
+      "ഗന്തക് (Gandak)",
+      "കോസി (Kosi)",
+      "സോൺ (Son)"
+     ],
+     "answer": "C",
+     "explanation": "The Kosi (കോസി) frequently changes its course and floods north Bihar, so it is called the Sorrow of Bihar. The Damodar was called the Sorrow of Bengal."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ഏറ്റവും വലിയ നദീദ്വീപായ മാജുലി സ്ഥിതി ചെയ്യുന്ന നദി?\n\n*Majuli, the largest river island, is located in which river?*",
+     "options": [
+      "ഗംഗ (Ganga)",
+      "സിന്ധു (Indus)",
+      "ഗോദാവരി (Godavari)",
+      "ബ്രഹ്മപുത്ര (Brahmaputra)"
+     ],
+     "answer": "D",
+     "explanation": "Majuli (മാജുലി) lies in the Brahmaputra (ബ്രഹ്മപുത്ര) in Assam and is the largest river island. The Brahmaputra is called Tsangpo in Tibet."
+    },
+    {
+     "type": "mcq",
+     "q": "തമിഴ്നാട്ടിൽ ഏറ്റവും കൂടുതൽ മഴ ലഭിക്കുന്നത് ഏത് കാലവർഷത്തിലാണ്?\n\n*Tamil Nadu gets most of its rainfall from which monsoon?*",
+     "options": [
+      "തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ (South-west monsoon)",
+      "വടക്കുകിഴക്കൻ മൺസൂൺ (North-east monsoon)",
+      "പശ്ചിമ അസ്വസ്ഥതകൾ (Western disturbances)",
+      "മാമ്പഴ മഴ (Mango showers)"
+     ],
+     "answer": "B",
+     "explanation": "The Coromandel coast of Tamil Nadu lies in the rain shadow of the south-west monsoon but receives heavy rain from the north-east (retreating) monsoon (വടക്കുകിഴക്കൻ മൺസൂൺ) in October–December."
+    },
+    {
+     "type": "mcq",
+     "q": "പരുത്തി കൃഷിക്ക് ഏറ്റവും അനുയോജ്യമായ മണ്ണ്?\n\n*Which soil is best suited for cotton cultivation?*",
+     "options": [
+      "ലാറ്ററൈറ്റ് മണ്ണ് (Laterite soil)",
+      "എക്കൽ മണ്ണ് (Alluvial soil)",
+      "കറുത്ത മണ്ണ് (Black soil)",
+      "ചുവന്ന മണ്ണ് (Red soil)"
+     ],
+     "answer": "C",
+     "explanation": "Black soil (കറുത്ത മണ്ണ്), also called regur, forms from Deccan basalt and holds moisture well, which is ideal for cotton. That is why it is also called black cotton soil."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ കാണപ്പെടുന്ന വനം?\n\n*Which is the most widespread forest type in India?*",
+     "options": [
+      "ഉഷ്ണമേഖലാ ഇലപൊഴിയും വനങ്ങൾ (Tropical deciduous forests)",
+      "ഉഷ്ണമേഖലാ നിത്യഹരിത വനങ്ങൾ (Tropical evergreen forests)",
+      "കണ്ടൽക്കാടുകൾ (Mangrove forests)",
+      "മുൾക്കാടുകൾ (Thorn forests)"
+     ],
+     "answer": "A",
+     "explanation": "Tropical deciduous or monsoon forests (ഇലപൊഴിയും വനങ്ങൾ) cover the largest area of India. Their trees, such as teak and sal, shed leaves in the dry season."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ ദേശീയോദ്യാനം?\n\n*Which is India's first national park?*",
+     "options": [
+      "കാസിരംഗ (Kaziranga)",
+      "ഗിർ (Gir)",
+      "ജിം കോർബറ്റ് (Jim Corbett)",
+      "സൈലന്റ് വാലി (Silent Valley)"
+     ],
+     "answer": "C",
+     "explanation": "Jim Corbett National Park (ജിം കോർബറ്റ്) in Uttarakhand, set up in 1936 as Hailey National Park, is India's first. Project Tiger was launched there in 1973."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഭക്രാനംഗൽ ഡാം ഏതു നദിയിലാണ് നിർമ്മിച്ചിട്ടുള്ളത്?\n\n*On which river is the Bhakra Nangal Dam built?*",
+     "options": [
+      "മഹാനദി (Mahanadi)",
+      "സത്‌ലജ് നദി (Sutlej)",
+      "നർമ്മദ (Narmada)",
+      "ഗോദാവരി (Godavari)"
+     ],
+     "answer": "B",
+     "explanation": "Bhakra Nangal (ഭക്രാനംഗൽ) is on the Sutlej on the Himachal Pradesh–Punjab border; its reservoir is the Gobind Sagar. Hirakud is on the Mahanadi and Sardar Sarovar on the Narmada.",
+     "year": 2024,
+     "paper": "Seaman (Port), Qn. 104/2024-M, 07-08-2024 (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കുനോ ദേശീയോദ്യാനം സ്ഥിതി ചെയ്യുന്നത് എവിടെ?\n\n*Where is Kuno National Park located?*",
+     "options": [
+      "മഹാരാഷ്ട്ര (Maharashtra)",
+      "മധ്യപ്രദേശ് (Madhya Pradesh)",
+      "രാജസ്ഥാൻ (Rajasthan)",
+      "കർണാടക (Karnataka)"
+     ],
+     "answer": "B",
+     "explanation": "Kuno National Park (കുനോ ദേശീയോദ്യാനം) is in Madhya Pradesh. Cheetahs brought from Namibia were released there in September 2022, the first reintroduction of the cheetah in India.",
+     "year": 2024,
+     "paper": "Sales Assistant Gr II, Qn. 102/2024-M, 06-08-2024 (final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "geo-india-economic",
+   "title": "India: Agriculture, Minerals, Industries, Energy and Transport",
+   "summary": "Crop seasons and major crops of India, mineral resources and where they are found, major industries and industrial regions, sources of energy, and the rail, road, water and air transport network. PSC asks 'leading state', 'which place is famous for', and 'first' questions.",
+   "syllabusPoints": [
+    "India: agriculture",
+    "Minerals",
+    "Industries",
+    "Energy sources",
+    "Transport system"
+   ],
+   "sections": [
+    {
+     "heading": "Agriculture and crops",
+     "body": "About half of India's workforce depends on agriculture. There are three crop seasons:\n\n| Season | Sowing – harvest | Crops |\n|---|---|---|\n| **Kharif (ഖാരിഫ്)** | With the SW monsoon (June–July) – September/October | Rice, maize, jowar, bajra, cotton, groundnut, soybean, jute |\n| **Rabi (റാബി)** | October–December – March/April | **Wheat**, barley, gram, mustard, peas |\n| **Zaid** | Short summer season between rabi and kharif | Watermelon, cucumber, muskmelon, fodder |\n\n| Crop | Leading producer (generally) |\n|---|---|\n| Wheat, sugarcane | Uttar Pradesh |\n| Rice | West Bengal |\n| Tea | Assam |\n| Coffee | Karnataka |\n| Natural rubber | Kerala |\n| Jute | West Bengal |\n| Saffron | Jammu and Kashmir |\n\n**Green Revolution (ഹരിതവിപ്ലവം)** in the 1960s used high-yielding seeds, fertilisers and irrigation, mainly for **wheat** in Punjab, Haryana and western UP. **M.S. Swaminathan** is called its father in India; **Norman Borlaug** developed the dwarf wheat varieties.\n\nOther 'revolutions': **White** (milk – Verghese Kurien, Operation Flood), **Yellow** (oilseeds), **Blue** (fish), **Silver** (eggs). **Shifting cultivation** is called **Jhum** in north-east India."
+    },
+    {
+     "heading": "Minerals",
+     "body": "| Mineral | Important areas |\n|---|---|\n| **Coal** | Jharkhand (**Jharia** – largest coalfield, Bokaro), Odisha, Chhattisgarh; lignite at **Neyveli** (Tamil Nadu) |\n| **Iron ore** | Odisha (largest producer), Chhattisgarh (**Bailadila**), Karnataka (**Kudremukh**, Ballari), Jharkhand, Goa |\n| **Manganese** | Odisha, Madhya Pradesh, Maharashtra |\n| **Bauxite** (aluminium ore) | Odisha (largest), Jharkhand, Gujarat |\n| **Mica** | Jharkhand (Koderma), Andhra Pradesh, Rajasthan |\n| **Copper** | **Khetri** (Rajasthan), Singhbhum (Jharkhand), Malanjkhand (MP) |\n| **Gold** | **Hutti** (Karnataka); Kolar Gold Fields closed in 2001 |\n| Zinc and lead | Zawar (Rajasthan) |\n| **Petroleum** | **Digboi** (Assam) – oldest oilfield; **Mumbai High** – largest offshore field; Ankleshwar (Gujarat) |\n| **Uranium** | **Jaduguda** (Jharkhand) |\n| **Thorium** (monazite) | Beach sands of **Kerala** and Odisha |\n| Diamond | **Panna** (Madhya Pradesh) |\n\nThe **Chota Nagpur plateau** is India's richest mineral belt. **Digboi** in Assam has India's oldest working oil refinery (1901). Kerala's beach sands at **Chavara** and **Neendakara** are rich in ilmenite, monazite and zircon."
+    },
+    {
+     "heading": "Industries and industrial regions",
+     "body": "| Industry | Key facts |\n|---|---|\n| **Cotton textiles** | First successful mill at **Mumbai (1854)**; Mumbai is called **Cottonopolis**; **Ahmedabad** – 'Manchester of India'; **Coimbatore** – 'Manchester of South India' |\n| **Jute** | First mill at **Rishra** (near Kolkata, 1855); concentrated along the **Hooghly** |\n| **Iron and steel** | **TISCO, Jamshedpur (1907)** – first large modern steel plant; public-sector plants at **Bhilai** (USSR help), **Rourkela** (West Germany), **Durgapur** (UK), **Bokaro** (USSR); **Visakhapatnam** – first shore-based integrated plant |\n| Information technology | **Bengaluru** – 'Silicon Valley of India' |\n| Automobiles | **Chennai** – 'Detroit of Asia' |\n| Fireworks and printing | **Sivakasi** (Tamil Nadu) |\n| Diamond cutting | **Surat** |\n| Glass bangles | **Firozabad** |\n\n**Major industrial regions:** Mumbai–Pune, Hooghly, Bengaluru–Chennai, Gujarat, **Chota Nagpur** (called the **'Ruhr of India'** for its coal and steel), Vishakhapatnam–Guntur, Gurugram–Delhi–Meerut, Kollam–Thiruvananthapuram.\n\nThe **Steel Authority of India (SAIL)** was formed in 1973. Kerala's **Cochin Shipyard** is India's largest shipbuilding yard and built **INS Vikrant**, the first indigenous aircraft carrier (commissioned 2022)."
+    },
+    {
+     "heading": "Energy resources",
+     "body": "India's electricity comes mostly from **thermal (coal)** power, but renewable energy is growing fast.\n\n| Source | Key facts |\n|---|---|\n| **Thermal** | **NTPC** (1975) is the largest power producer; Vindhyachal (MP) is a very large thermal station |\n| **Hydroelectric** | First hydro plant: **Sidrapong, Darjeeling (1897)**; **Sivasamudram** (Karnataka, 1902) on the Kaveri; big projects at Bhakra Nangal, Tehri, Koyna |\n| **Nuclear** | First plant: **Tarapur (Maharashtra, 1969)**; others at Rawatbhata, **Kalpakkam**, Narora, Kakrapar, Kaiga and **Kudankulam** (Tamil Nadu, built with Russian help); **Apsara (1956)** at Trombay was Asia's first research reactor |\n| **Solar** | **Bhadla Solar Park** (Rajasthan) is among the largest; **Khavda** (Gujarat) is a huge renewable energy park under development |\n| **Wind** | Muppandal (Tamil Nadu) is a major wind farm; Gujarat and Tamil Nadu lead in wind capacity |\n| Tidal | Potential in the Gulfs of Khambhat and Kutch and the Sundarbans |\n| Geothermal | Puga Valley (Ladakh) |\n\nAtomic energy in India was led by **Homi J. Bhabha**; the **Bhabha Atomic Research Centre** is at Trombay, Mumbai. The **International Solar Alliance** (2015) has its headquarters at **Gurugram**. Thorium from Kerala's monazite sands is important for India's future nuclear programme."
+    },
+    {
+     "heading": "Transport",
+     "body": "**Railways (റെയിൽവേ):** India's first passenger train ran on **16 April 1853** from **Bori Bunder (Mumbai) to Thane** (34 km). The **Konkan Railway** (1998) runs along the west coast. **Kolkata Metro (1984)** was India's first metro. The first **Vande Bharat Express** ran in 2019. The **Chenab Bridge** in Jammu and Kashmir, opened in 2025, is the world's highest railway arch bridge.\n\n**Roads:** The **National Highways Authority of India** was set up in 1988. **NH 44** (Srinagar–Kanyakumari) is the longest national highway. The **Golden Quadrilateral** links Delhi, Mumbai, Chennai and Kolkata; the **North–South** and **East–West** corridors cross it. **PMGSY** (2000) builds village roads.\n\n**Inland waterways** (Inland Waterways Authority of India, 1986):\n\n| National Waterway | Route |\n|---|---|\n| **NW 1** (longest) | Ganga: Prayagraj – Haldia |\n| NW 2 | Brahmaputra: Dhubri – Sadiya |\n| **NW 3** | **West Coast Canal, Kerala**: Kollam – Kottapuram (with Champakara and Udyogamandal canals) |\n\n**Major ports:** Kandla (Deendayal), Mumbai, **JNPT (Nhava Sheva – largest container port)**, Mormugao (iron ore), New Mangalore, **Kochi**, V.O. Chidambaranar (Tuticorin), Chennai, **Kamarajar (Ennore – first corporate port)**, **Visakhapatnam** (deepest landlocked harbour), Paradip and Kolkata (riverine port, with Haldia). Kerala's **Vizhinjam** deep-water transshipment port was commissioned in 2025.\n\n**Air:** **J.R.D. Tata** flew the first commercial flight (Karachi–Bombay, 1932) for Tata Airlines, which became **Air India**. **Cochin International Airport** was the first airport built under public–private partnership and became the world's first fully solar-powered airport (2015)."
+    }
+   ],
+   "keyPoints": [
+    "Kharif crops are sown with the SW monsoon; wheat is the main rabi crop.",
+    "Kerala leads in natural rubber; Assam in tea; Karnataka in coffee.",
+    "M.S. Swaminathan – Green Revolution; Verghese Kurien – White Revolution.",
+    "Jharia is the largest coalfield; Digboi is the oldest oilfield; Mumbai High the largest offshore field.",
+    "Khetri – copper; Kudremukh – iron ore; Jaduguda – uranium; Panna – diamond.",
+    "Mumbai is Cottonopolis; the first jute mill was at Rishra (1855).",
+    "TISCO Jamshedpur (1907); Bhilai and Bokaro built with Soviet help, Rourkela with German help.",
+    "Chota Nagpur is the 'Ruhr of India'; Bengaluru the 'Silicon Valley of India'.",
+    "Tarapur (1969) was India's first nuclear power plant; Sidrapong (1897) the first hydro plant.",
+    "First train: 16 April 1853, Bori Bunder to Thane.",
+    "NH 44 is the longest national highway; NW 3 is Kerala's West Coast Canal.",
+    "JNPT is the largest container port; Kamarajar (Ennore) the first corporate port."
+   ],
+   "references": [
+    {
+     "title": "Kerala PSC – Question paper 102/2024-M",
+     "url": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "title": "Wikipedia – Bori Bunder",
+     "url": "https://en.wikipedia.org/wiki/Bori_Bunder"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ റാബി വിള ഏത്?\n\n*Which of the following is a rabi crop?*",
+     "options": [
+      "നെല്ല് (Rice)",
+      "പരുത്തി (Cotton)",
+      "ഗോതമ്പ് (Wheat)",
+      "ചണം (Jute)"
+     ],
+     "answer": "C",
+     "explanation": "Rabi (റാബി) crops are sown in winter (October–December) and harvested in spring; wheat is the most important. Rice, cotton and jute are kharif crops sown with the monsoon."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ഹരിതവിപ്ലവത്തിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നത്?\n\n*Who is known as the Father of the Green Revolution in India?*",
+     "options": [
+      "എം.എസ്. സ്വാമിനാഥൻ (M.S. Swaminathan)",
+      "വർഗീസ് കുര്യൻ (Verghese Kurien)",
+      "നോർമൻ ബോർലോഗ് (Norman Borlaug)",
+      "സി. സുബ്രഹ്മണ്യം (C. Subramaniam)"
+     ],
+     "answer": "A",
+     "explanation": "M.S. Swaminathan (എം.എസ്. സ്വാമിനാഥൻ) led the introduction of high-yielding wheat and rice varieties in India. Norman Borlaug is the father of the Green Revolution worldwide; Verghese Kurien led the White Revolution."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ തേയില ഉൽപാദിപ്പിക്കുന്ന സംസ്ഥാനം?\n\n*Which state produces the most tea in India?*",
+     "options": [
+      "കേരളം (Kerala)",
+      "പശ്ചിമ ബംഗാൾ (West Bengal)",
+      "തമിഴ്നാട് (Tamil Nadu)",
+      "അസം (Assam)"
+     ],
+     "answer": "D",
+     "explanation": "Assam (അസം) is the largest tea-producing state, followed by West Bengal (Darjeeling, Dooars). Kerala's Munnar is a well-known tea area but much smaller."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഏറ്റവും പഴക്കമുള്ള എണ്ണപ്പാടം?\n\n*Which is the oldest oilfield in India?*",
+     "options": [
+      "മുംബൈ ഹൈ (Mumbai High)",
+      "ദിഗ്ബോയ് (Digboi)",
+      "അങ്കലേശ്വർ (Ankleshwar)",
+      "കലോൾ (Kalol)"
+     ],
+     "answer": "B",
+     "explanation": "Digboi (ദിഗ്ബോയ്) in Assam is India's oldest oilfield and has one of the world's oldest working refineries (1901). Mumbai High is the largest offshore field."
+    },
+    {
+     "type": "mcq",
+     "q": "ഖേത്രി ഏത് ധാതുവിന് പ്രസിദ്ധമാണ്?\n\n*Khetri is famous for which mineral?*",
+     "options": [
+      "ചെമ്പ് (Copper)",
+      "ഇരുമ്പയിര് (Iron ore)",
+      "സ്വർണം (Gold)",
+      "യുറേനിയം (Uranium)"
+     ],
+     "answer": "A",
+     "explanation": "Khetri (ഖേത്രി) in Rajasthan is India's best-known copper mining area. Iron ore is mined at Kudremukh and Bailadila, gold at Hutti and uranium at Jaduguda."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ കടൽത്തീര മണലിൽ നിന്ന് ലഭിക്കുന്ന, ആണവോർജ്ജത്തിന് ഉപയോഗിക്കുന്ന തോറിയത്തിന്റെ അയിര്?\n\n*Which mineral found in Kerala's beach sands is an ore of thorium, used for nuclear energy?*",
+     "options": [
+      "ബോക്സൈറ്റ് (Bauxite)",
+      "മൈക്ക (Mica)",
+      "ഹേമറ്റൈറ്റ് (Hematite)",
+      "മോണസൈറ്റ് (Monazite)"
+     ],
+     "answer": "D",
+     "explanation": "Monazite (മോണസൈറ്റ്) sand found along the Kerala coast, especially at Chavara, is the main source of thorium in India. Bauxite is aluminium ore and hematite is iron ore."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഇന്ത്യയുടെ റൂർ' എന്നറിയപ്പെടുന്ന പ്രദേശം?\n\n*Which region is called the 'Ruhr of India'?*",
+     "options": [
+      "ഹൂഗ്ലി മേഖല (Hooghly region)",
+      "മുംബൈ–പൂനെ മേഖല (Mumbai–Pune region)",
+      "ഛോട്ടാനാഗ്പൂർ മേഖല (Chota Nagpur region)",
+      "ബെംഗളൂരു–ചെന്നൈ മേഖല (Bengaluru–Chennai region)"
+     ],
+     "answer": "C",
+     "explanation": "Like Germany's Ruhr valley, the Chota Nagpur (ഛോട്ടാനാഗ്പൂർ) region has rich coal and iron ore and many iron and steel plants, so it is called the Ruhr of India."
+    },
+    {
+     "type": "mcq",
+     "q": "സോവിയറ്റ് യൂണിയന്റെ സഹായത്തോടെ സ്ഥാപിച്ച ഇരുമ്പുരുക്ക് ശാല?\n\n*Which steel plant was set up with Soviet help?*",
+     "options": [
+      "റൂർക്കേല (Rourkela)",
+      "ഭിലായ് (Bhilai)",
+      "ദുർഗാപ്പൂർ (Durgapur)",
+      "ജംഷഡ്പൂർ (Jamshedpur)"
+     ],
+     "answer": "B",
+     "explanation": "Bhilai (ഭിലായ്) in Chhattisgarh was built with Soviet (USSR) help, as was Bokaro. Rourkela had West German help, Durgapur British help, and Jamshedpur is the private TISCO plant (1907)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ ആണവ വൈദ്യുത നിലയം?\n\n*Which was India's first nuclear power station?*",
+     "options": [
+      "കൂടംകുളം (Kudankulam)",
+      "കൽപ്പാക്കം (Kalpakkam)",
+      "താരാപ്പൂർ (Tarapur)",
+      "നറോറ (Narora)"
+     ],
+     "answer": "C",
+     "explanation": "The Tarapur (താരാപ്പൂർ) Atomic Power Station in Maharashtra began operating in 1969, the first in India. Kudankulam in Tamil Nadu, built with Russian help, is the largest."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ പാസഞ്ചർ ട്രെയിൻ ഓടിയത് ഏത് സ്ഥലങ്ങൾക്കിടയിലാണ്?\n\n*Between which places did India's first passenger train run?*",
+     "options": [
+      "ബോറിബന്ദർ – താനെ (Bori Bunder – Thane)",
+      "ഹൗറ – ഹൂഗ്ലി (Howrah – Hooghly)",
+      "റോയപുരം – വാലാജ (Royapuram – Wallajah)",
+      "ബേപ്പൂർ – തിരൂർ (Beypore – Tirur)"
+     ],
+     "answer": "A",
+     "explanation": "On 16 April 1853 the first passenger train ran 34 km from Bori Bunder (ബോറിബന്ദർ), Mumbai, to Thane. Kerala's first railway line was Beypore–Tirur (1861)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഏറ്റവും നീളം കൂടിയ ദേശീയപാത?\n\n*Which is the longest National Highway in India?*",
+     "options": [
+      "എൻ.എച്ച്. 66 (NH 66)",
+      "എൻ.എച്ച്. 48 (NH 48)",
+      "എൻ.എച്ച്. 27 (NH 27)",
+      "എൻ.എച്ച്. 44 (NH 44)"
+     ],
+     "answer": "D",
+     "explanation": "NH 44 (എൻ.എച്ച്. 44) runs from Srinagar to Kanyakumari and is India's longest national highway. NH 66 runs along the west coast through Kerala."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ജലപാത 3 (NW 3) ഏത് സംസ്ഥാനത്താണ്?\n\n*National Waterway 3 is in which state?*",
+     "options": [
+      "കേരളം (Kerala)",
+      "അസം (Assam)",
+      "ഗോവ (Goa)",
+      "പശ്ചിമ ബംഗാൾ (West Bengal)"
+     ],
+     "answer": "A",
+     "explanation": "National Waterway 3 (ദേശീയ ജലപാത 3) is the West Coast Canal in Kerala, from Kollam to Kottapuram, with the Champakara and Udyogamandal canals. NW 1 is on the Ganga and NW 2 on the Brahmaputra."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ വ്യാവസായിക മേഖലകളെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായത് ഏത്?\n\n*Which one of the following statements is correct about Indian industrial regions?*",
+     "options": [
+      "ഹൂഗ്ലി വ്യാവസായിക മേഖല 'ഇന്ത്യയുടെ കോട്ടണോപോളിസ്' എന്നറിയപ്പെടുന്നു (Hugli industrial region is known as the 'Cottonopolis of India')",
+      "സേലം 'തമിഴ്നാടിന്റെ മാഞ്ചസ്റ്റർ' എന്നറിയപ്പെടുന്നു (Salem is known as the 'Manchester of Tamil Nadu')",
+      "തോട്ടവിളകൃഷിയാണ് ഹൂഗ്ലി വ്യാവസായിക മേഖലയുടെ അടിസ്ഥാനം (Plantation agriculture is the industrial base of Hugli industrial region)",
+      "ഛോട്ടാനാഗ്പൂർ വ്യാവസായിക മേഖല 'ഇന്ത്യയുടെ റൂർ' എന്നറിയപ്പെടുന്നു (Chotanagpur industrial region is known as 'Ruhr of India')"
+     ],
+     "answer": "D",
+     "explanation": "The Chota Nagpur region (ഛോട്ടാനാഗ്പൂർ) is the Ruhr of India because of its coal, iron ore and steel plants. Mumbai, not Hooghly, is Cottonopolis, and Coimbatore is the Manchester of South India.",
+     "year": 2024,
+     "paper": "Sales Assistant Gr II, Qn. 102/2024-M, 06-08-2024 (final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "geo-kerala",
+   "title": "Kerala Geography",
+   "summary": "Kerala's location, districts, physical divisions, rivers, lakes, climate, soils, forests and wildlife, agricultural research institutions, minerals, industries, energy and transport. Kerala geography gives sure-shot marks in every PSC paper: 'largest/longest/first', district–place pairs and research station locations.",
+   "syllabusPoints": [
+    "Kerala: physical features",
+    "Districts",
+    "Rivers and lakes",
+    "Climate",
+    "Natural vegetation and wildlife",
+    "Agricultural research institutions",
+    "Minerals and industries",
+    "Energy",
+    "Transport"
+   ],
+   "sections": [
+    {
+     "heading": "Location, size and districts",
+     "body": "Kerala lies on the south-west coast of India between the **Lakshadweep Sea** and the **Western Ghats**. Area **38,863 sq km** (about **1.18%** of India). Neighbours: **Karnataka** (north) and **Tamil Nadu** (east). The coastline is about **580 km**.\n\n**Census 2011:** population about 3.34 crore; sex ratio **1084** (highest among states); literacy about **94%**; density **860** per sq km.\n\n| District fact | Answer |\n|---|---|\n| Number of districts | **14** |\n| Largest (area) | **Idukki** |\n| Smallest (area) | **Alappuzha** |\n| Most populous | **Malappuram** |\n| Least populous | **Wayanad** |\n| Youngest district | **Kasaragod (24 May 1984)** |\n| Northernmost / southernmost | Kasaragod / Thiruvananthapuram |\n| Districts with no sea coast | **Idukki, Wayanad, Palakkad, Kottayam, Pathanamthitta** |\n\n| District | Formed |\n|---|---|\n| Thiruvananthapuram, Kollam, Kottayam, Thrissur | 1 Nov 1956 |\n| Kozhikode, Palakkad, Kannur | 1 Jan 1957 (from Malabar) |\n| Alappuzha | 1957 |\n| Ernakulam | 1958 |\n| Malappuram | 1969 |\n| Idukki | 1972 |\n| Wayanad | 1980 |\n| Pathanamthitta | 1982 |\n| Kasaragod | 1984 |\n\nKerala has six municipal corporations: Thiruvananthapuram, Kollam, Kochi, Thrissur, Kozhikode and Kannur."
+    },
+    {
+     "heading": "Physical divisions, peaks and passes",
+     "body": "Kerala has three natural divisions running north–south:\n\n| Division | Share of area | Features |\n|---|---|---|\n| **Highland (മലനാട്)** | about 48% | Western Ghats; forests, plantations of tea, coffee, cardamom; source of rivers |\n| **Midland (ഇടനാട്)** | about 42% | Hills and valleys; laterite soil; rubber, coconut, cashew, pepper |\n| **Lowland (തീരപ്രദേശം)** | about 10% | Coastal plain; backwaters, rice fields, coconut |\n\n**Peaks:**\n- **Anamudi (ആനമുടി) – 2,695 m**, Idukki (in Eravikulam National Park): highest peak in Kerala and in India south of the Himalaya.\n- **Meesapulimala** – second highest.\n- **Agasthyamala** (Thiruvananthapuram) – part of the Agasthyamala Biosphere Reserve.\n- **Chembra** peak (Wayanad) has a heart-shaped lake; **Banasura Mala** is also in Wayanad.\n\n**Passes / gaps through the Western Ghats:**\n\n| Pass | Connects |\n|---|---|\n| **Palakkad Gap** | Palakkad – Coimbatore; the widest gap in the Western Ghats; lets dry winds in, so Palakkad is hot |\n| **Aryankavu Pass** | Kollam – Tenkasi (Shenkottai) |\n| **Bodinayakkanur Pass** | Idukki – Theni/Madurai |\n| **Thamarassery Churam** | Kozhikode – Wayanad |\n| **Perambadi Churam** | Kannur – Kodagu |\n\nHill plateaus include the **Wayanad plateau**, **Munnar** (Idukki), **Nelliyampathy** (Palakkad) and **Ponmudi** (Thiruvananthapuram)."
+    },
+    {
+     "heading": "Rivers, lakes and backwaters",
+     "body": "Kerala has **44 rivers**: **41 flow west** into the Arabian Sea and **3 flow east** – **Kabani, Bhavani and Pambar** (all tributaries of the Kaveri).\n\n| River | Facts |\n|---|---|\n| **Periyar (പെരിയാർ)** | **Longest (244 km)**; 'lifeline of Kerala'; dams: **Mullaperiyar** (1895), **Idukki**, Cheruthoni, Bhoothathankettu |\n| **Bharathapuzha (Nila)** | Second longest; Kerala Kalamandalam on its bank; **Malampuzha** dam on a tributary |\n| **Pamba** | Third longest; 'Dakshina Bhagirathi'; Sabarimala; Aranmula boat race |\n| Chaliyar | Kozhikode–Malappuram; Beypore; Nilambur teak forests |\n| Chalakudy | **Athirappilly** and **Vazhachal** waterfalls (Thrissur) |\n| Kabani | Flows east from Wayanad to the **Kaveri** |\n| Bhavani | Flows through Attappadi (Palakkad) to the Kaveri |\n| Chandragiri | Longest river in Kasaragod |\n| **Manjeshwaram** | Northernmost and **shortest** river (16 km) |\n| **Neyyar** | Southernmost river |\n\n**Backwaters and lakes (കായലുകൾ):**\n- **Vembanad (വേമ്പനാട്)** – **largest lake/backwater in Kerala**; spread over Alappuzha, Kottayam and Ernakulam; **Nehru Trophy boat race** on its Punnamada part; **Thanneermukkom barrier** keeps out salt water; Pathiramanal island.\n- **Ashtamudi** (Kollam) – second largest backwater.\n- **Sasthamkotta** (Kollam) – **largest freshwater lake**.\n- **Vellayani** (Thiruvananthapuram) – freshwater lake; **Pookode** lake (Wayanad).\n\nKerala's **Ramsar sites**: **Vembanad–Kol, Ashtamudi and Sasthamkotta**.\n\n**Waterfalls:** Athirappilly and Vazhachal (Thrissur), Palaruvi (Kollam), Thusharagiri (Kozhikode), Cheeyappara (Idukki), Meenmutty and Soochippara (Wayanad)."
+    },
+    {
+     "heading": "Climate, soils, forests and wildlife",
+     "body": "Kerala has a **tropical monsoon climate** with average annual rainfall of about **3,000 mm**.\n- **South-west monsoon – Edavappathi (ഇടവപ്പാതി)**, June–September, gives most of the rain.\n- **North-east monsoon – Thulavarsham (തുലാവർഷം)**, October–November, with afternoon thunderstorms.\n- **Mango showers** – pre-monsoon showers in March–May.\n- **Lakkidi** (Wayanad) is called the **'Cherrapunji of Kerala'**; **Chinnar** (Idukki) gets the least rain (rain shadow). Palakkad is the hottest district.\n\n**Soils:** **Laterite** is the most widespread; **black soil** is found only in **Chittur taluk (Palakkad)**; **Kari soil** (peaty, acidic) in **Kuttanad**; coastal sandy and alluvial soils near the coast.\n\n**Forests and wildlife:**\n\n| National park | Year | District | Known for |\n|---|---|---|---|\n| **Eravikulam** | 1978 | Idukki | **Nilgiri tahr (വരയാട്)**; first national park of Kerala |\n| Periyar | 1982 | Idukki | Tiger reserve (1978) |\n| **Silent Valley** | 1984 | Palakkad | **Lion-tailed macaque**; Kunthi river |\n| Mathikettan Shola, Anamudi Shola, Pambadum Shola | 2003 | Idukki | Shola forests |\n\nKerala has **6 national parks** (5 of them in Idukki) and **2 tiger reserves – Periyar and Parambikulam**. Important sanctuaries: **Thattekkad** (first bird sanctuary, named after Dr. Salim Ali), **Chinnar** (grizzled giant squirrel), **Choolannur** (peafowl), **Kurinjimala** (Neelakurinji), **Mangalavanam** (Kochi), **Karimpuzha** (Malappuram, 2020 – newest). Biosphere reserves: **Nilgiri** (1986) and **Agasthyamala** (2001).\n\nState symbols: animal – **elephant**; bird – **great hornbill**; fish – **karimeen (pearl spot)**; tree – **coconut**; flower – **kanikonna**; fruit – **jackfruit**."
+    },
+    {
+     "heading": "Agriculture and research institutions",
+     "body": "Kerala is famous for cash crops: it is India's leading producer of **natural rubber** and **small cardamom**. **Kuttanad** (Alappuzha) practises **farming below sea level** and is a **FAO Globally Important Agricultural Heritage System**; **Palakkad** is the largest rice-producing district (the 'rice bowl of Kerala'). **Idukki** is the spice district; **Wayanad** grows most of Kerala's coffee; **Kottayam** is the rubber district; **Kollam** is the centre of cashew processing.\n\n| Institution | Location |\n|---|---|\n| **Central Plantation Crops Research Institute (CPCRI)** | **Kasaragod** |\n| **Central Tuber Crops Research Institute (CTCRI)** | **Sreekariyam, Thiruvananthapuram** |\n| **Indian Institute of Spices Research (IISR)** | **Kozhikode** |\n| **Rubber Research Institute of India** | **Kottayam** (Rubber Board HQ also Kottayam) |\n| **Kerala Agricultural University** | **Vellanikkara (Mannuthy), Thrissur** |\n| Rice Research Station | **Moncompu** (Kuttanad) and **Pattambi** (Palakkad) |\n| **Pepper Research Station** | **Panniyur** (Kannur) – developed the hybrid pepper Panniyur-1 |\n| Cardamom Research Station | **Pampadumpara** (Idukki) |\n| Banana Research Station | **Kannara** (Thrissur) |\n| Cashew Research Station | **Anakkayam** (Malappuram), **Madakkathara** (Thrissur) |\n| Sugarcane Research Station | **Thiruvalla** |\n| Central Marine Fisheries Research Institute (CMFRI) | **Kochi** |\n| Kerala Forest Research Institute (KFRI) | **Peechi** (Thrissur) |\n| Spices Board, Coconut Development Board, Coir Board | **Kochi** |"
+    },
+    {
+     "heading": "Minerals, industries, energy and transport",
+     "body": "**Minerals:** The beach sands of **Chavara and Neendakara** (Kollam) contain **ilmenite, rutile, zircon, monazite** and sillimanite. **China clay** is mined at **Kundara** (Kollam); bauxite near Nileswaram; gold traces in the Chaliyar valley (Nilambur).\n\n| Industry | Place |\n|---|---|\n| **FACT** (fertilisers, 1943) | **Udyogamandal (Eloor)**, Ernakulam |\n| **Kerala Minerals and Metals Ltd (KMML)** – titanium dioxide | **Chavara** |\n| Indian Rare Earths Ltd | Aluva, Chavara |\n| Travancore Titanium Products | Thiruvananthapuram |\n| **Cochin Shipyard** | Kochi |\n| BPCL Kochi Refinery | Ambalamugal |\n| HMT | Kalamassery |\n| Malabar Cements | Walayar (Palakkad) |\n| Newsprint (Kerala Paper Products) | Velloor (Kottayam) |\n| **Technopark** – India's first technology park (1990) | Thiruvananthapuram |\n\nTraditional industries: **coir** (Alappuzha), **cashew** (Kollam), **handloom** (Balaramapuram, Kannur), beedi.\n\n**Energy:** **Pallivasal (1940)** was Kerala's first hydroelectric project. **Idukki** is the largest hydroelectric project, with an **arch dam** between the Kuravanmala and Kurathimala hills and an underground power house at **Moolamattom**. Others: **Sabarigiri** (Pathanamthitta), **Kakkad** (Pathanamthitta), Sholayar, Poringalkuthu, Kuttiyadi. The **NTPC Rajiv Gandhi Combined Cycle Power Plant** is at **Kayamkulam**.\n\n**Transport:** Kerala's first railway line was **Beypore–Tirur (1861)**. **Kochi Metro** began in 2017 and the **Kochi Water Metro** (2023) is India's first water metro. **NH 66** is the longest national highway in Kerala. **National Waterway 3** runs from Kollam to Kottapuram. Airports: **Thiruvananthapuram, Kochi (Nedumbassery), Kozhikode (Karipur), Kannur (Mattannur, 2018)**. Ports: Kochi (major port), and **Vizhinjam International Seaport** (commissioned 2025), India's first deep-water container transshipment port."
+    }
+   ],
+   "keyPoints": [
+    "Kerala has 14 districts; Idukki is the largest and Alappuzha the smallest.",
+    "Kasaragod (1984) is the youngest district; Malappuram the most populous.",
+    "Five districts have no sea coast: Idukki, Wayanad, Palakkad, Kottayam, Pathanamthitta.",
+    "Anamudi (2,695 m) is Kerala's highest peak; the Palakkad Gap is the widest gap in the Western Ghats.",
+    "Kerala has 44 rivers; 3 flow east: Kabani, Bhavani, Pambar.",
+    "Periyar is the longest river (244 km); Manjeshwaram the shortest.",
+    "Vembanad is the largest lake; Sasthamkotta the largest freshwater lake.",
+    "Eravikulam (Nilgiri tahr) was Kerala's first national park; Silent Valley is in Palakkad.",
+    "Tiger reserves: Periyar and Parambikulam; Thattekkad is the first bird sanctuary.",
+    "CPCRI – Kasaragod; CTCRI – Sreekariyam; IISR – Kozhikode; Rubber Research Institute – Kottayam.",
+    "Pallivasal (1940) was the first hydroelectric project; Idukki is the largest.",
+    "First railway in Kerala: Beypore–Tirur, 1861; Kochi Water Metro (2023) is India's first."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – List of districts of Kerala",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Kerala"
+    },
+    {
+     "title": "Wikipedia – Protected areas of Kerala",
+     "url": "https://en.wikipedia.org/wiki/Protected_areas_of_Kerala"
+    },
+    {
+     "title": "Wikipedia – Karimpuzha Wildlife Sanctuary",
+     "url": "https://en.wikipedia.org/wiki/Karimpuzha_Wildlife_Sanctuary"
+    },
+    {
+     "title": "Kerala PSC – Question paper 104/2024-M",
+     "url": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "വിസ്തീർണ്ണത്തിൽ കേരളത്തിലെ ഏറ്റവും വലിയ ജില്ല?\n\n*Which is the largest district of Kerala by area?*",
+     "options": [
+      "പാലക്കാട് (Palakkad)",
+      "ഇടുക്കി (Idukki)",
+      "മലപ്പുറം (Malappuram)",
+      "വയനാട് (Wayanad)"
+     ],
+     "answer": "B",
+     "explanation": "Idukki (ഇടുക്കി) is the largest district by area (about 4,612 sq km); Alappuzha is the smallest. Malappuram is the most populous."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ ഏറ്റവും ഒടുവിൽ രൂപീകൃതമായ ജില്ല?\n\n*Which was the last district to be formed in Kerala?*",
+     "options": [
+      "പത്തനംതിട്ട (Pathanamthitta)",
+      "വയനാട് (Wayanad)",
+      "കാസർഗോഡ് (Kasaragod)",
+      "ഇടുക്കി (Idukki)"
+     ],
+     "answer": "C",
+     "explanation": "Kasaragod (കാസർഗോഡ്) was formed on 24 May 1984 and is the youngest of the 14 districts. Wayanad came in 1980 and Pathanamthitta in 1982."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ഏറ്റവും ഉയരം കൂടിയ കൊടുമുടി?\n\n*Which is the highest peak in Kerala?*",
+     "options": [
+      "ആനമുടി (Anamudi)",
+      "മീശപ്പുലിമല (Meesapulimala)",
+      "അഗസ്ത്യമല (Agasthyamala)",
+      "ചെമ്പ്ര (Chembra)"
+     ],
+     "answer": "A",
+     "explanation": "Anamudi (ആനമുടി), 2,695 m, in Eravikulam National Park, Idukki, is the highest peak in Kerala and in India south of the Himalaya. Meesapulimala is second."
+    },
+    {
+     "type": "mcq",
+     "q": "പശ്ചിമഘട്ടത്തിലെ ഏറ്റവും വീതി കൂടിയ ചുരം?\n\n*Which is the widest pass (gap) in the Western Ghats?*",
+     "options": [
+      "ആര്യങ്കാവ് ചുരം (Aryankavu Pass)",
+      "താമരശ്ശേരി ചുരം (Thamarassery Churam)",
+      "ബോഡിനായ്ക്കന്നൂർ ചുരം (Bodinayakkanur Pass)",
+      "പാലക്കാട് ചുരം (Palakkad Gap)"
+     ],
+     "answer": "D",
+     "explanation": "The Palakkad Gap (പാലക്കാട് ചുരം) between the Nilgiris and the Anamalai hills is the widest break in the Western Ghats. It carries the road and rail link to Coimbatore and lets dry winds into Palakkad."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ കിഴക്കോട്ടൊഴുകുന്ന നദികളുടെ എണ്ണം?\n\n*How many rivers of Kerala flow eastward?*",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "B",
+     "explanation": "Of Kerala's 44 rivers, 41 flow west and 3 flow east: Kabani, Bhavani and Pambar (കബനി, ഭവാനി, പാമ്പാർ). All three join the Kaveri."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി?\n\n*Which is the longest river in Kerala?*",
+     "options": [
+      "ഭാരതപ്പുഴ (Bharathapuzha)",
+      "പമ്പ (Pamba)",
+      "പെരിയാർ (Periyar)",
+      "ചാലിയാർ (Chaliyar)"
+     ],
+     "answer": "C",
+     "explanation": "The Periyar (പെരിയാർ), 244 km long, is the longest river and is called the lifeline of Kerala. Bharathapuzha is second and Pamba third."
+    },
+    {
+     "type": "mcq",
+     "q": "നെഹ്റു ട്രോഫി വള്ളംകളി നടക്കുന്ന കായൽ?\n\n*On which lake is the Nehru Trophy boat race held?*",
+     "options": [
+      "വേമ്പനാട് (Punnamada, Vembanad)",
+      "അഷ്ടമുടി (Ashtamudi)",
+      "ശാസ്താംകോട്ട (Sasthamkotta)",
+      "കായംകുളം (Kayamkulam)"
+     ],
+     "answer": "A",
+     "explanation": "The Nehru Trophy boat race is held on the Punnamada part of Vembanad (വേമ്പനാട്) lake at Alappuzha. Vembanad is Kerala's largest lake and a Ramsar site."
+    },
+    {
+     "type": "mcq",
+     "q": "വരയാടുകൾക്ക് (നീലഗിരി താർ) പ്രസിദ്ധമായ ദേശീയോദ്യാനം?\n\n*Which national park is famous for the Nilgiri tahr (Varayadu)?*",
+     "options": [
+      "സൈലന്റ് വാലി (Silent Valley)",
+      "പെരിയാർ (Periyar)",
+      "പാമ്പാടുംചോല (Pambadum Shola)",
+      "ഇരവികുളം (Eravikulam)"
+     ],
+     "answer": "D",
+     "explanation": "Eravikulam National Park (ഇരവികുളം) in Idukki, Kerala's first national park (1978), protects the endangered Nilgiri tahr. Silent Valley is famous for the lion-tailed macaque."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യത്തെ പക്ഷി സങ്കേതം?\n\n*Which is the first bird sanctuary of Kerala?*",
+     "options": [
+      "കുമരകം (Kumarakom)",
+      "തട്ടേക്കാട് (Thattekkad)",
+      "മംഗളവനം (Mangalavanam)",
+      "ചൂലന്നൂർ (Choolannur)"
+     ],
+     "answer": "B",
+     "explanation": "Thattekkad Bird Sanctuary (തട്ടേക്കാട്) in Ernakulam district was Kerala's first bird sanctuary and is named after the ornithologist Dr. Salim Ali. Choolannur is a peafowl sanctuary."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര തോട്ടവിള ഗവേഷണ കേന്ദ്രം (CPCRI) സ്ഥിതി ചെയ്യുന്നത്?\n\n*Where is the Central Plantation Crops Research Institute (CPCRI) located?*",
+     "options": [
+      "കാസർഗോഡ് (Kasaragod)",
+      "കോഴിക്കോട് (Kozhikode)",
+      "ശ്രീകാര്യം (Sreekariyam)",
+      "കോട്ടയം (Kottayam)"
+     ],
+     "answer": "A",
+     "explanation": "CPCRI (കേന്ദ്ര തോട്ടവിള ഗവേഷണ കേന്ദ്രം) is at Kasaragod and researches coconut, arecanut and cocoa. The tuber crops institute is at Sreekariyam and the spices institute at Kozhikode."
+    },
+    {
+     "type": "mcq",
+     "q": "കുരുമുളക് ഗവേഷണ കേന്ദ്രം സ്ഥിതി ചെയ്യുന്നത്?\n\n*Where is the Pepper Research Station located?*",
+     "options": [
+      "മൊങ്കൊമ്പ് (Moncompu)",
+      "പാമ്പാടുംപാറ (Pampadumpara)",
+      "കണ്ണാറ (Kannara)",
+      "പന്നിയൂർ (Panniyur)"
+     ],
+     "answer": "D",
+     "explanation": "The Pepper Research Station is at Panniyur (പന്നിയൂർ) in Kannur district; it released Panniyur-1, India's first hybrid pepper. Moncompu is for rice, Pampadumpara for cardamom and Kannara for banana."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യത്തെ ജലവൈദ്യുത പദ്ധതി?\n\n*Which was the first hydroelectric project in Kerala?*",
+     "options": [
+      "ഇടുക്കി (Idukki)",
+      "ശബരിഗിരി (Sabarigiri)",
+      "പള്ളിവാസൽ (Pallivasal)",
+      "കുറ്റ്യാടി (Kuttiyadi)"
+     ],
+     "answer": "C",
+     "explanation": "Pallivasal (പള്ളിവാസൽ) in Idukki, commissioned in 1940 in Travancore, was Kerala's first hydroelectric project. Idukki is the largest, with its power house at Moolamattom."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ഏറ്റവും വലിയ ശുദ്ധജല തടാകം ഏത്?\n\n*Which is the largest freshwater lake in Kerala?*",
+     "options": [
+      "ശാസ്താംകോട്ട (Sasthamkotta)",
+      "വേമ്പനാട് (Vembanad)",
+      "വെള്ളായണി (Vellayani)",
+      "അഷ്ടമുടി (Ashtamudi)"
+     ],
+     "answer": "A",
+     "explanation": "Sasthamkotta (ശാസ്താംകോട്ട) in Kollam is the largest freshwater lake in Kerala and a Ramsar site. Vembanad and Ashtamudi are brackish backwaters, not freshwater lakes.",
+     "year": 2024,
+     "paper": "Seaman (Port), Qn. 104/2024-M, 07-08-2024 (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ കടൽതീരം ഇല്ലാത്ത ജില്ല ഏത്?\n\n*Which of the following districts has no sea coast?*",
+     "options": [
+      "തൃശ്ശൂർ (Thrissur)",
+      "കൊല്ലം (Kollam)",
+      "കോട്ടയം (Kottayam)",
+      "കണ്ണൂർ (Kannur)"
+     ],
+     "answer": "C",
+     "explanation": "Kottayam (കോട്ടയം) touches Vembanad lake but not the sea. The five districts without a sea coast are Idukki, Wayanad, Palakkad, Kottayam and Pathanamthitta.",
+     "year": 2024,
+     "paper": "Seaman (Port), Qn. 104/2024-M, 07-08-2024 (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കക്കാട് ജലവൈദ്യുത പദ്ധതി ഏത് ജില്ലയിലാണ്?\n\n*In which district is the Kakkad hydroelectric project?*",
+     "options": [
+      "ഇടുക്കി (Idukki)",
+      "തൃശ്ശൂർ (Thrissur)",
+      "പത്തനംതിട്ട (Pathanamthitta)",
+      "എറണാകുളം (Ernakulam)"
+     ],
+     "answer": "C",
+     "explanation": "The Kakkad hydroelectric project (കക്കാട്) is in Pathanamthitta district, in the Pamba basin near the Sabarigiri project. Idukki district has Pallivasal and Idukki projects.",
+     "year": 2024,
+     "paper": "Seaman (Port), Qn. 104/2024-M, 07-08-2024 (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഏത് നദിയുടെ പോഷകനദിയാണ് കബനി?\n\n*Kabani is a tributary of which river?*",
+     "options": [
+      "കൃഷ്ണ (Krishna)",
+      "മഹാനദി (Mahanadi)",
+      "കാവേരി (Kaveri)",
+      "ഗോദാവരി (Godavari)"
+     ],
+     "answer": "C",
+     "explanation": "The Kabani (കബനി) rises in Wayanad and flows east into Karnataka to join the Kaveri. It is one of Kerala's three east-flowing rivers with the Bhavani and Pambar.",
+     "year": 2024,
+     "paper": "Seaman (Port), Qn. 104/2024-M, 07-08-2024 (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ വിവിധ വെള്ളച്ചാട്ടങ്ങൾ, ജില്ലകൾ എന്നിവയുടെ പട്ടിക ചുവടെ നൽകുന്നവയിൽ നിന്ന് ശരിയല്ലാത്തത് കണ്ടെത്തുക.\n\n*From the pairs of waterfalls and districts of Kerala given below, find the incorrect one.*",
+     "options": [
+      "തുഷാരഗിരി – കോഴിക്കോട് (Thusharagiri – Kozhikode)",
+      "വാഴച്ചാൽ – പത്തനംതിട്ട (Vazhachal – Pathanamthitta)",
+      "ചീയപ്പാറ – ഇടുക്കി (Cheeyappara – Idukki)",
+      "പാലരുവി – കൊല്ലം (Palaruvi – Kollam)"
+     ],
+     "answer": "B",
+     "explanation": "Vazhachal (വാഴച്ചാൽ) waterfall is on the Chalakudy river in Thrissur district, near Athirappilly, not in Pathanamthitta. The other three pairs are correct.",
+     "year": 2024,
+     "paper": "Seaman (Port), Qn. 104/2024-M, 07-08-2024 (provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ശരിയല്ലാത്ത ജോഡി ഏത്?\n\n*Which one of the following pairs is not correct?*",
+     "options": [
+      "നെല്ലിയാമ്പതി പീഠഭൂമി – മിനാരപ്പാറ മല (Nelliyampathi Plateau – Minarapara Mala)",
+      "മൂന്നാർ പീഠഭൂമി – ആനമുടി കൊടുമുടി (Munnar Plateau – Anamudi Peak)",
+      "പൊന്മുടി – അഗസ്ത്യമല നിര – അഗസ്ത്യമല കൊടുമുടി (Ponmudi – Agasthamalai Ridge – Agasthamalai Peak)",
+      "പെരിയാർ പീഠഭൂമി – ബാണാസുരമല (Periyar Plateau – Banasuramala)"
+     ],
+     "answer": "D",
+     "explanation": "Banasura Mala (ബാണാസുരമല) is in Wayanad, on the Wayanad plateau, not on the Periyar plateau of Idukki. Anamudi rises from the Munnar region.",
+     "year": 2024,
+     "paper": "Sales Assistant Gr II, Qn. 102/2024-M, 06-08-2024 (final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    }
+   ]
+  }
+ ]
+}

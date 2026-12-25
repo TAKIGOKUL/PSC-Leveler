@@ -1,0 +1,116 @@
+{
+ "id": "his",
+ "exam": "LDC",
+ "title": "History (ചരിത്രം)",
+ "topics": [
+  {
+   "id": "his-europeans",
+   "title": "Arrival of the Europeans",
+   "summary": "Test fixture: how the Portuguese, Dutch and English came to Kerala. PSC asks for years, places and people.",
+   "syllabusPoints": [
+    "Arrival of the Europeans"
+   ],
+   "sections": [
+    {
+     "heading": "The Portuguese",
+     "body": "Vasco da Gama (വാസ്കോ ഡ ഗാമ) reached Kappad (കാപ്പാട്) near Kozhikode in 1498. He was the first European to reach India by sea.\n\nThe Portuguese built forts along the coast."
+    },
+    {
+     "heading": "The Dutch",
+     "body": "The Dutch (ഡച്ചുകാർ) came next and took Kochi from the Portuguese.\n\n| Year | Event |\n|---|---|\n| 1741 | Battle of Colachel (കുളച്ചൽ യുദ്ധം) |"
+    },
+    {
+     "heading": "The English",
+     "body": "The English East India Company traded from several ports. Marthanda Varma (മാർത്താണ്ഡവർമ്മ) defeated the Dutch at Colachel in 1741."
+    }
+   ],
+   "keyPoints": [
+    "Vasco da Gama reached Kappad in 1498.",
+    "Marthanda Varma defeated the Dutch at Colachel in 1741."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Vasco da Gama",
+     "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "വാസ്കോ ഡ ഗാമ കാപ്പാട് എത്തിയ വർഷം?\n\n*In which year did Vasco da Gama reach Kappad?*",
+     "options": [
+      "1492",
+      "1498",
+      "1500",
+      "1502"
+     ],
+     "answer": "B",
+     "explanation": "He landed at Kappad (കാപ്പാട്) in 1498."
+    },
+    {
+     "type": "mcq",
+     "q": "കുളച്ചൽ യുദ്ധം നടന്ന വർഷം?\n\n*In which year was the Battle of Colachel fought?*",
+     "options": [
+      "1729",
+      "1741",
+      "1750",
+      "1758"
+     ],
+     "answer": "B",
+     "explanation": "Marthanda Varma defeated the Dutch at Colachel in 1741."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "വാസ്കോ ഡ ഗാമ ആദ്യമായി എത്തിയ സ്ഥലം?\n\n*Where did Vasco da Gama first land?*",
+     "options": [
+      "കൊച്ചി (Kochi)",
+      "കാപ്പാട് (Kappad)",
+      "കൊല്ലം (Kollam)",
+      "കണ്ണൂർ (Kannur)"
+     ],
+     "answer": "B",
+     "explanation": "Kappad near Kozhikode.",
+     "year": 2019,
+     "paper": "Fixture paper 2019"
+    },
+    {
+     "type": "mcq",
+     "q": "കുളച്ചൽ യുദ്ധത്തിൽ മാർത്താണ്ഡവർമ്മ തോൽപ്പിച്ചത് ആരെ?\n\n*Whom did Marthanda Varma defeat at Colachel?*",
+     "options": [
+      "പോർച്ചുഗീസുകാർ (Portuguese)",
+      "ഡച്ചുകാർ (Dutch)",
+      "ഫ്രഞ്ചുകാർ (French)",
+      "ഇംഗ്ലീഷുകാർ (English)"
+     ],
+     "answer": "B",
+     "explanation": "The Dutch East India Company.",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "his-travancore",
+   "title": "Travancore",
+   "summary": "Test fixture: Travancore rulers.",
+   "syllabusPoints": [],
+   "sections": [
+    {
+     "heading": "Marthanda Varma",
+     "body": "Marthanda Varma (മാർത്താണ്ഡവർമ്മ) is called the maker of modern Travancore."
+    },
+    {
+     "heading": "Later rulers",
+     "body": "Sree Chithira Thirunal (ശ്രീ ചിത്തിര തിരുനാൾ) was the last ruler of Travancore."
+    }
+   ],
+   "keyPoints": [
+    "Marthanda Varma is the maker of modern Travancore."
+   ],
+   "references": [],
+   "practice": [],
+   "pyqs": []
+  }
+ ]
+}

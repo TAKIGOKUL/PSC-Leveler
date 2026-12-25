@@ -1,0 +1,896 @@
+{
+ "id": "eco",
+ "exam": "LDC",
+ "title": "Economics (സാമ്പത്തിക ശാസ്ത്രം)",
+ "topics": [
+  {
+   "id": "eco-sectors-basics",
+   "title": "Economic Sectors and Basic Concepts",
+   "summary": "The three sectors of an economy, national income terms (GDP, GNP, per capita income) and the type of economy India follows, with Kerala's latest sector figures. PSC asks which activity belongs to which sector, who first estimated India's national income, and which agency does it now.",
+   "syllabusPoints": [
+    "Economics: economic sectors",
+    "Basic concepts of the Indian economy (national income, mixed economy)",
+    "Kerala administration: basic statistics (sector shares of Kerala's economy)"
+   ],
+   "sections": [
+    {
+     "heading": "The three sectors of an economy",
+     "body": "Economists group all economic activity into three sectors (മേഖലകൾ). The grouping is based on what the activity does with natural resources.\n\n| Sector | Malayalam | What it does | Examples |\n|---|---|---|---|\n| Primary | പ്രാഥമിക മേഖല | Uses natural resources directly | Agriculture, animal husbandry, fishing, forestry, mining |\n| Secondary | ദ്വിതീയ മേഖല | Turns raw materials into goods | Manufacturing, construction, electricity, gas and water supply |\n| Tertiary | തൃതീയ മേഖല | Provides services | Trade, transport, banking, insurance, communication, education, health, tourism |\n\n- The **primary sector** is also called the agricultural sector, the **secondary** the industrial sector, and the **tertiary** the **service sector** (സേവന മേഖല).\n- Mining is primary because minerals are taken straight from nature. Making steel from iron ore is secondary.\n- Some books add a **quaternary sector** for knowledge-based work (IT, research). PSC still treats IT services as tertiary.\n\n**How PSC asks it:** \"Fishing belongs to which sector?\" (primary), \"Banking and transport belong to?\" (tertiary), or a list where you pick the odd one out. A common trap is construction: it is **secondary**, not tertiary.\n\nAs an economy develops, the share of the primary sector in income falls and the share of services rises. India and Kerala both follow this pattern. In India, services contribute more than half of Gross Value Added (GVA), while agriculture still employs the largest number of workers."
+    },
+    {
+     "heading": "National income: key terms",
+     "body": "**National income** (ദേശീയ വരുമാനം) is the total value of all final goods and services produced in a country in one financial year (1 April to 31 March in India).\n\n| Term | Meaning |\n|---|---|\n| GDP (Gross Domestic Product) | Value of final goods and services produced **within the country's borders** |\n| GNP (Gross National Product) | GDP **plus net factor income from abroad** |\n| NNP (Net National Product) | GNP **minus depreciation** |\n| Per capita income (ആളോഹരി വരുമാനം) | National income ÷ population |\n| GVA (Gross Value Added) | Value of output minus value of inputs used up |\n\n- Income at **current prices** includes price rise. Income at **constant prices** removes inflation and shows real growth.\n- **Inflation** (പണപ്പെരുപ്പം) is a continuous rise in the general price level. India measures it with the Consumer Price Index (CPI) and the Wholesale Price Index (WPI).\n\n**Who measured it first?**\n\n| Person or body | Contribution |\n|---|---|\n| Dadabhai Naoroji (ദാദാഭായ് നവറോജി) | First estimate of India's national income (1867-68), in *Poverty and Un-British Rule in India* |\n| V.K.R.V. Rao | First scientific estimate (1931-32) |\n| National Income Committee (1949) | Chaired by **P.C. Mahalanobis** |\n| Central Statistical Organisation (CSO), 1951 | Official estimates; merged with NSSO in 2019 to form the **National Statistics Office (NSO)** under the Ministry of Statistics and Programme Implementation |\n\nP.C. Mahalanobis is called the father of Indian statistics; his birthday (29 June) is National Statistics Day."
+    },
+    {
+     "heading": "Types of economy and India's choice",
+     "body": "Economies are classified by who owns the means of production.\n\n| Type | Ownership | Example |\n|---|---|---|\n| Capitalist (മുതലാളിത്ത സമ്പദ്‌വ്യവസ്ഥ) | Private individuals, profit motive, market decides prices | USA |\n| Socialist (സോഷ്യലിസ്റ്റ് സമ്പദ്‌വ്യവസ്ഥ) | State owns resources, central planning | former USSR |\n| Mixed (മിശ്ര സമ്പദ്‌വ്യവസ്ഥ) | Public and private sectors work side by side | India |\n\nIndia chose a **mixed economy** after independence. The **Industrial Policy Resolution of 1948** first set out roles for the public and private sectors, and the **Industrial Policy Resolution of 1956** gave the public sector the \"commanding heights\" of the economy. The word **\"socialist\"** was added to the Preamble by the 42nd Amendment (1976).\n\n**Features of the Indian economy often asked:**\n- A developing economy with a large population and a young workforce.\n- Agriculture employs a large share of workers but contributes a smaller share of income.\n- Services are the largest contributor to GDP.\n- Planned development through Five-Year Plans (1951-2017), now guided by NITI Aayog.\n- Since 1991, a shift towards liberalisation, privatisation and globalisation (LPG)."
+    },
+    {
+     "heading": "Kerala's economy in figures",
+     "body": "Kerala's economy is strongly **service-led**. The **Kerala State Planning Board** (സംസ്ഥാന ആസൂത്രണ ബോർഡ്) publishes the **Economic Review** every year, just before the state budget. The Economic Review 2025 was released on 28 January 2026 and gives figures for 2024-25:\n\n| Indicator (2024-25) | Figure |\n|---|---|\n| Real GSDP growth (constant prices) | 6.19% (6.73% in 2023-24) |\n| GSDP growth at current prices | 9.97% |\n| Real GSDP | about ₹6.85 lakh crore |\n| Real per capita GSDP | ₹1,90,149 (all-India per capita GDP: ₹1,33,501) |\n| Share of tertiary sector in GSVA | 63.45% |\n| Share of secondary sector | 28.49% |\n| Share of primary sector | about 8% |\n| Fiscal deficit | 3.86% of GSDP |\n\n- **District level:** Ernakulam has the highest district income and the highest per capita income (₹2,61,319 at constant prices); Thrissur and Thiruvananthapuram follow. Pathanamthitta grew fastest. Malappuram and Wayanad have the lowest per capita income.\n- **Remittances** from Keralites abroad, especially the Gulf, are a big support to the state's income and consumption.\n- The **\"Kerala model of development\"** (കേരള മാതൃക) refers to Kerala's high literacy, life expectancy and low infant mortality achieved at a relatively modest income level.\n\n*These figures change every year; learn the latest Economic Review before the exam.*"
+    }
+   ],
+   "keyPoints": [
+    "Agriculture, fishing, forestry and mining are in the primary sector.",
+    "Manufacturing and construction are in the secondary sector.",
+    "Trade, transport, banking, education and health are in the tertiary (service) sector.",
+    "GNP = GDP + net factor income from abroad; NNP = GNP − depreciation.",
+    "Per capita income = national income ÷ population.",
+    "Dadabhai Naoroji made the first estimate of India's national income (1867-68).",
+    "V.K.R.V. Rao made the first scientific estimate (1931-32).",
+    "National Income Committee 1949 was chaired by P.C. Mahalanobis.",
+    "National income is now estimated by the National Statistics Office (NSO), MoSPI.",
+    "India follows a mixed economy (Industrial Policy Resolutions 1948 and 1956).",
+    "Kerala Economic Review is published by the Kerala State Planning Board.",
+    "Kerala 2024-25: services 63.45% of GSVA, real GSDP growth 6.19% (Economic Review 2025)."
+   ],
+   "references": [
+    {
+     "title": "Onmanorama – Kerala Economic Review 2025: GSDP grows 6.19%",
+     "url": "https://www.onmanorama.com/news/business/2026/01/28/kerala-economic-review-2025-gsdp-growth-rate-fiscal-revenue-deficits.html"
+    },
+    {
+     "title": "Lokmat Times – Kerala economy 2024-25, services lead expansion",
+     "url": "https://www.lokmattimes.com/business/kerala-economy-records-robust-growth-in-2024-25-services-lead-expansion/amp"
+    },
+    {
+     "title": "Onmanorama – Ernakulam leads Kerala districts in income chart",
+     "url": "https://www.onmanorama.com/news/business/2026/01/28/kerala-economic-review-districts-ernakulam-highest-income.amp.html"
+    },
+    {
+     "title": "Wikipedia – Economy of Kerala",
+     "url": "https://en.wikipedia.org/wiki/Economy_of_Kerala"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "മത്സ്യബന്ധനം സമ്പദ്‌വ്യവസ്ഥയുടെ ഏത് മേഖലയിൽ ഉൾപ്പെടുന്നു?\n\n*Fishing belongs to which sector of the economy?*",
+     "options": [
+      "പ്രാഥമിക മേഖല (Primary sector)",
+      "ദ്വിതീയ മേഖല (Secondary sector)",
+      "തൃതീയ മേഖല (Tertiary sector)",
+      "ചതുർഥ മേഖല (Quaternary sector)"
+     ],
+     "answer": "A",
+     "explanation": "Fishing takes a resource directly from nature, so it is a primary sector (പ്രാഥമിക മേഖല) activity, like agriculture, forestry and mining. Hook: 'primary = straight from nature'."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ദ്വിതീയ മേഖലയിൽ ഉൾപ്പെടുന്നത് ഏത്?\n\n*Which of the following belongs to the secondary sector?*",
+     "options": [
+      "ബാങ്കിങ് (Banking)",
+      "ഖനനം (Mining)",
+      "നിർമ്മാണ പ്രവർത്തനം (Construction)",
+      "ഗതാഗതം (Transport)"
+     ],
+     "answer": "C",
+     "explanation": "Construction and manufacturing are secondary sector (ദ്വിതീയ മേഖല) activities because they make goods or structures from raw materials. Mining is primary; banking and transport are services (tertiary)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ ദേശീയ വരുമാനം ആദ്യമായി കണക്കാക്കിയത് ആര്?\n\n*Who first estimated the national income of India?*",
+     "options": [
+      "വി.കെ.ആർ.വി. റാവു (V.K.R.V. Rao)",
+      "പി.സി. മഹലനോബിസ് (P.C. Mahalanobis)",
+      "ദാദാഭായ് നവറോജി (Dadabhai Naoroji)",
+      "എം. വിശ്വേശ്വരയ്യ (M. Visvesvaraya)"
+     ],
+     "answer": "C",
+     "explanation": "Dadabhai Naoroji (ദാദാഭായ് നവറോജി) made the first estimate of India's national income for 1867-68, published in 'Poverty and Un-British Rule in India'. V.K.R.V. Rao later made the first scientific estimate."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ ദേശീയ വരുമാനം ശാസ്ത്രീയമായി ആദ്യമായി കണക്കാക്കിയത് ആര്?\n\n*Who made the first scientific estimate of India's national income?*",
+     "options": [
+      "ദാദാഭായ് നവറോജി (Dadabhai Naoroji)",
+      "വി.കെ.ആർ.വി. റാവു (V.K.R.V. Rao)",
+      "ആർ.സി. ദത്ത് (R.C. Dutt)",
+      "ഗുൽസാരിലാൽ നന്ദ (Gulzarilal Nanda)"
+     ],
+     "answer": "B",
+     "explanation": "V.K.R.V. Rao made the first scientific estimate of national income (ദേശീയ വരുമാനം) for 1931-32. Remember the pair: Naoroji = first estimate, Rao = first scientific estimate."
+    },
+    {
+     "type": "mcq",
+     "q": "1949-ൽ രൂപീകരിച്ച ദേശീയ വരുമാന കമ്മിറ്റിയുടെ അധ്യക്ഷൻ ആര്?\n\n*Who chaired the National Income Committee formed in 1949?*",
+     "options": [
+      "ജവഹർലാൽ നെഹ്റു (Jawaharlal Nehru)",
+      "സി.ഡി. ദേശ്മുഖ് (C.D. Deshmukh)",
+      "വി.കെ.ആർ.വി. റാവു (V.K.R.V. Rao)",
+      "പി.സി. മഹലനോബിസ് (P.C. Mahalanobis)"
+     ],
+     "answer": "D",
+     "explanation": "The National Income Committee (1949) was chaired by P.C. Mahalanobis (മഹലനോബിസ്), the father of Indian statistics. His birthday, 29 June, is observed as National Statistics Day."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ഇപ്പോൾ ദേശീയ വരുമാനം കണക്കാക്കുന്ന ഏജൻസി ഏത്?\n\n*Which agency now estimates India's national income?*",
+     "options": [
+      "നാഷണൽ സ്റ്റാറ്റിസ്റ്റിക്സ് ഓഫീസ് (National Statistics Office)",
+      "റിസർവ് ബാങ്ക് (Reserve Bank of India)",
+      "നീതി ആയോഗ് (NITI Aayog)",
+      "ധനകാര്യ കമ്മീഷൻ (Finance Commission)"
+     ],
+     "answer": "A",
+     "explanation": "National income is estimated by the National Statistics Office (NSO) under the Ministry of Statistics and Programme Implementation. NSO was formed in 2019 by merging the CSO (1951) and the NSSO."
+    },
+    {
+     "type": "mcq",
+     "q": "ആളോഹരി വരുമാനം കണക്കാക്കുന്നത് എങ്ങനെ?\n\n*How is per capita income calculated?*",
+     "options": [
+      "ദേശീയ വരുമാനം × ജനസംഖ്യ (National income × population)",
+      "ജനസംഖ്യ ÷ ദേശീയ വരുമാനം (Population ÷ national income)",
+      "ദേശീയ വരുമാനം − തേയ്മാനം (National income − depreciation)",
+      "ദേശീയ വരുമാനം ÷ ജനസംഖ്യ (National income ÷ population)"
+     ],
+     "answer": "D",
+     "explanation": "Per capita income (ആളോഹരി വരുമാനം) is the average income per person: national income divided by the population. Subtracting depreciation gives net product, a different concept."
+    },
+    {
+     "type": "mcq",
+     "q": "GDP-യോട് വിദേശത്തുനിന്നുള്ള അറ്റ ഘടക വരുമാനം കൂട്ടിയാൽ ലഭിക്കുന്നത്?\n\n*GDP plus net factor income from abroad gives:*",
+     "options": [
+      "NNP",
+      "GNP",
+      "NDP",
+      "ആളോഹരി വരുമാനം (Per capita income)"
+     ],
+     "answer": "B",
+     "explanation": "Gross National Product (GNP, മൊത്ത ദേശീയ ഉൽപ്പന്നം) = GDP + net factor income from abroad. GDP counts production inside the borders; GNP counts what the country's residents earn, wherever they earn it."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യ പിന്തുടരുന്ന സമ്പദ്‌വ്യവസ്ഥ ഏത്?\n\n*Which type of economy does India follow?*",
+     "options": [
+      "മുതലാളിത്ത സമ്പദ്‌വ്യവസ്ഥ (Capitalist economy)",
+      "സോഷ്യലിസ്റ്റ് സമ്പദ്‌വ്യവസ്ഥ (Socialist economy)",
+      "മിശ്ര സമ്പദ്‌വ്യവസ്ഥ (Mixed economy)",
+      "കമ്മ്യൂണിസ്റ്റ് സമ്പദ്‌വ്യവസ്ഥ (Communist economy)"
+     ],
+     "answer": "C",
+     "explanation": "India has a mixed economy (മിശ്ര സമ്പദ്‌വ്യവസ്ഥ) in which the public and private sectors work side by side. The Industrial Policy Resolutions of 1948 and 1956 laid this down."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിന്റെ സാമ്പത്തിക അവലോകന റിപ്പോർട്ട് (Economic Review) പ്രസിദ്ധീകരിക്കുന്നത് ആര്?\n\n*Who publishes Kerala's annual Economic Review?*",
+     "options": [
+      "സംസ്ഥാന ധനകാര്യ വകുപ്പ് (State Finance Department)",
+      "കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡ് (Kerala State Planning Board)",
+      "റിസർവ് ബാങ്ക് (Reserve Bank of India)",
+      "നീതി ആയോഗ് (NITI Aayog)"
+     ],
+     "answer": "B",
+     "explanation": "The Kerala State Planning Board (സംസ്ഥാന ആസൂത്രണ ബോർഡ്) publishes the Economic Review every year, the day before the state budget. The Economic Review 2025 came out on 28 January 2026."
+    },
+    {
+     "type": "mcq",
+     "q": "സാമ്പത്തിക അവലോകനം 2025 പ്രകാരം 2024-25-ൽ കേരളത്തിന്റെ GSVA-യിൽ ഏറ്റവും കൂടുതൽ പങ്ക് വഹിക്കുന്ന മേഖല ഏത്?\n\n*As per the Economic Review 2025, which sector had the largest share in Kerala's GSVA in 2024-25?*",
+     "options": [
+      "പ്രാഥമിക മേഖല (Primary)",
+      "ദ്വിതീയ മേഖല (Secondary)",
+      "കാർഷിക മേഖല (Agriculture)",
+      "തൃതീയ മേഖല (Tertiary)"
+     ],
+     "answer": "D",
+     "explanation": "The tertiary or service sector (തൃതീയ മേഖല) contributed about 63.45% of Kerala's GSVA in 2024-25, the secondary sector about 28.49% and the primary sector about 8%. Kerala is a service-led economy."
+    }
+   ],
+   "pyqs": []
+  },
+  {
+   "id": "eco-planning-niti",
+   "title": "Five-Year Plans, Planning Commission and NITI Aayog",
+   "summary": "Early planning ideas, the Planning Commission (1950-2014), the twelve Five-Year Plans and their focus, and NITI Aayog which replaced the Commission in 2015, plus Kerala's own planning. PSC asks years, chairpersons, models behind each plan and slogans.",
+   "syllabusPoints": [
+    "Economics: Five-Year Plans",
+    "Planning Commission",
+    "NITI Aayog"
+   ],
+   "sections": [
+    {
+     "heading": "Origins of economic planning in India",
+     "body": "Economic planning (സാമ്പത്തിക ആസൂത്രണം) means setting targets for the economy for a fixed period and using public resources to reach them. The idea came from the **Soviet Union (USSR)**, which began Five-Year Plans in 1928.\n\n| Year | Plan or step | By |\n|---|---|---|\n| 1934 | Book *Planned Economy for India* | **M. Visvesvaraya** (father of Indian planning) |\n| 1938 | National Planning Committee of the Congress | Set up under Subhas Chandra Bose's presidency, chaired by **Jawaharlal Nehru** |\n| 1944 | **Bombay Plan** | Eight leading industrialists (J.R.D. Tata, G.D. Birla and others) |\n| 1944 | **Gandhian Plan** | Sriman Narayan Agarwal |\n| 1945 | **People's Plan** | M.N. Roy |\n| 1950 | **Sarvodaya Plan** | Jayaprakash Narayan |\n\nM. Visvesvaraya (എം. വിശ്വേശ്വരയ്യ), the engineer behind the Krishna Raja Sagar dam, is remembered as the **father of Indian planning**; his birthday, 15 September, is Engineers' Day.\n\n**How PSC asks it:** \"Who wrote *Planned Economy for India*?\", \"Who prepared the People's Plan?\", \"Which country first introduced Five-Year Plans?\" (USSR)."
+    },
+    {
+     "heading": "Planning Commission and National Development Council",
+     "body": "The **Planning Commission** (ആസൂത്രണ കമ്മീഷൻ) was set up on **15 March 1950** by a resolution of the Union Cabinet.\n\n- It was **neither constitutional nor statutory** (an extra-constitutional, advisory body).\n- **Chairman:** the Prime Minister (first chairman: Jawaharlal Nehru).\n- **First Deputy Chairman:** Gulzarilal Nanda.\n- It prepared the Five-Year Plans and allocated plan funds to states.\n\nThe **National Development Council** (ദേശീയ വികസന സമിതി, NDC) was formed on **6 August 1952**. It had the Prime Minister, Union Cabinet ministers and Chief Ministers of all states, and it gave final approval to every Five-Year Plan. It was called the \"supreme body\" for planning.\n\nThe Planning Commission was abolished in 2014. Prime Minister Narendra Modi announced its end in his Independence Day speech of **15 August 2014**, and **NITI Aayog** took its place on **1 January 2015**.\n\n**Kerala's planning bodies**\n- **Kerala State Planning Board** (1967): the Chief Minister is its chairman; a Vice Chairman runs it day to day.\n- **People's Plan Campaign** (ജനകീയാസൂത്രണം): launched on 17 August 1996 at the start of the Ninth Plan; about 35-40% of plan funds were given to local bodies to plan from below.\n- Unlike the Union, **Kerala still makes Five-Year Plans**; the **Fourteenth Five-Year Plan** covers 2022-27."
+    },
+    {
+     "heading": "The twelve Five-Year Plans at a glance",
+     "body": "| Plan | Years | Focus and facts |\n|---|---|---|\n| 1st | 1951-56 | Agriculture, irrigation; based on the **Harrod-Domar model**; successful |\n| 2nd | 1956-61 | Heavy industry; **P.C. Mahalanobis model**; Bhilai, Rourkela, Durgapur steel plants |\n| 3rd | 1961-66 | Self-reliant economy (Gadgil plan); failed due to the 1962 and 1965 wars and drought |\n| Plan holiday | 1966-69 | Three annual plans; **Green Revolution** began |\n| 4th | 1969-74 | Growth with stability and progressive self-reliance; 14 banks nationalised (1969) |\n| 5th | 1974-79 | **Garibi Hatao** (remove poverty); ended a year early by the Janata government (1978) |\n| Rolling plan | 1978-80 | Introduced by the Janata government |\n| 6th | 1980-85 | Poverty removal; IRDP and NREP |\n| 7th | 1985-90 | Food, work and productivity; Jawahar Rozgar Yojana (1989) |\n| Annual plans | 1990-92 | Political instability, economic crisis |\n| 8th | 1992-97 | Human resource development; started with the 1991 reforms |\n| 9th | 1997-2002 | Growth with social justice and equality |\n| 10th | 2002-07 | 8% growth target; first plan to set state-wise targets |\n| 11th | 2007-12 | Faster and more inclusive growth |\n| 12th | 2012-17 | Faster, more inclusive and sustainable growth (last plan) |\n\nMemory hook: **\"1 Agri, 2 Industry, 3 Self-reliance, 5 Garibi Hatao, 8 Human resources, 11 Inclusive.\"**"
+    },
+    {
+     "heading": "NITI Aayog",
+     "body": "**NITI Aayog** (നീതി ആയോഗ്) stands for **National Institution for Transforming India**. It was created by a Union Cabinet resolution and began on **1 January 2015**.\n\n| Feature | Planning Commission | NITI Aayog |\n|---|---|---|\n| Role | Made plans and gave funds | **Policy think tank**; advises, no power to allocate funds |\n| Approach | Top-down | Bottom-up, **cooperative federalism** |\n| States | Little say | **Governing Council** with all Chief Ministers and Lieutenant Governors |\n\n**Structure**\n- **Chairperson:** the Prime Minister.\n- **Vice Chairperson:** first was **Arvind Panagariya**; then Rajiv Kumar and Suman Bery. **Ashok Lahiri** became Vice Chairperson in April 2026 when NITI was reconstituted (as of 2026).\n- **CEO:** first was Sindhushree Khullar; **Anurag Jain** took charge in July 2026 (as of 2026).\n- Full-time members, part-time members and four Union ministers as ex-officio members.\n\n**What NITI does:** publishes indices that rank states, such as the **SDG India Index**, in which Kerala has repeatedly been ranked at or near the top; runs the **Atal Innovation Mission**; and prepares long-term vision documents in place of Five-Year Plans.\n\n**Related body:** the Finance Commission (Article 280) decides how tax revenue is shared between the Union and states. After the Planning Commission ended, it became the main channel of transfers. The **16th Finance Commission** (chair: Arvind Panagariya) kept the states' share at **41%** for 2026-31."
+    }
+   ],
+   "keyPoints": [
+    "M. Visvesvaraya is the father of Indian planning (Planned Economy for India, 1934).",
+    "Bombay Plan 1944 (industrialists), Gandhian Plan 1944 (Sriman Narayan), People's Plan 1945 (M.N. Roy), Sarvodaya Plan 1950 (Jayaprakash Narayan).",
+    "Planning Commission: 15 March 1950; chairman PM; first Deputy Chairman Gulzarilal Nanda.",
+    "National Development Council: 6 August 1952; approved Five-Year Plans.",
+    "1st Plan: agriculture, Harrod-Domar model; 2nd Plan: industry, Mahalanobis model.",
+    "Plan holiday: 1966-69; rolling plan: 1978-80 (Janata government).",
+    "5th Plan slogan: Garibi Hatao; 12th Plan (2012-17) was the last.",
+    "NITI Aayog: 1 January 2015; chairperson PM; first Vice Chairperson Arvind Panagariya.",
+    "NITI Aayog in 2026: Vice Chairperson Ashok Lahiri (April 2026), CEO Anurag Jain (July 2026).",
+    "Kerala State Planning Board was formed in 1967; CM is chairman.",
+    "Kerala's People's Plan Campaign began in 1996 (Ninth Plan); Kerala's 14th Five-Year Plan covers 2022-27."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Five-Year Plans of India",
+     "url": "https://en.wikipedia.org/wiki/Five-Year_Plans_of_India"
+    },
+    {
+     "title": "Wikipedia – Planning Commission (India)",
+     "url": "https://en.wikipedia.org/wiki/Planning_Commission_(India)"
+    },
+    {
+     "title": "Wikipedia – NITI Aayog",
+     "url": "https://en.wikipedia.org/wiki/NITI_Aayog"
+    },
+    {
+     "title": "AIR News – Economist Ashok Lahiri appointed Vice Chairperson of NITI Aayog",
+     "url": "https://www.newsonair.gov.in/economist-ashok-lahiri-appointed-as-vice-chairperson-of-niti-aayog/"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'ഇന്ത്യൻ ആസൂത്രണത്തിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നത് ആര്?\n\n*Who is known as the 'father of Indian planning'?*",
+     "options": [
+      "പി.സി. മഹലനോബിസ് (P.C. Mahalanobis)",
+      "എം. വിശ്വേശ്വരയ്യ (M. Visvesvaraya)",
+      "ജവഹർലാൽ നെഹ്റു (Jawaharlal Nehru)",
+      "എം.എൻ. റോയ് (M.N. Roy)"
+     ],
+     "answer": "B",
+     "explanation": "M. Visvesvaraya (വിശ്വേശ്വരയ്യ) wrote 'Planned Economy for India' in 1934 and is called the father of Indian planning. Mahalanobis designed the Second Plan model, a different fact PSC also asks."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ആസൂത്രണ കമ്മീഷൻ നിലവിൽ വന്ന വർഷം?\n\n*In which year was the Planning Commission of India set up?*",
+     "options": [
+      "1947",
+      "1951",
+      "1952",
+      "1950"
+     ],
+     "answer": "D",
+     "explanation": "The Planning Commission (ആസൂത്രണ കമ്മീഷൻ) was set up on 15 March 1950 by a Union Cabinet resolution, so it was an extra-constitutional body. The First Plan began in 1951 and the NDC came in 1952."
+    },
+    {
+     "type": "mcq",
+     "q": "ആസൂത്രണ കമ്മീഷന്റെ ആദ്യ ഉപാധ്യക്ഷൻ ആര്?\n\n*Who was the first Deputy Chairman of the Planning Commission?*",
+     "options": [
+      "ഗുൽസാരിലാൽ നന്ദ (Gulzarilal Nanda)",
+      "ജവഹർലാൽ നെഹ്റു (Jawaharlal Nehru)",
+      "സി.ഡി. ദേശ്മുഖ് (C.D. Deshmukh)",
+      "വി.ടി. കൃഷ്ണമാചാരി (V.T. Krishnamachari)"
+     ],
+     "answer": "A",
+     "explanation": "Gulzarilal Nanda was the first Deputy Chairman, while Jawaharlal Nehru, as Prime Minister, was its first Chairman. Nanda later served twice as acting Prime Minister."
+    },
+    {
+     "type": "mcq",
+     "q": "രണ്ടാം പഞ്ചവത്സര പദ്ധതി ഏത് മാതൃകയെ അടിസ്ഥാനമാക്കിയായിരുന്നു?\n\n*The Second Five-Year Plan was based on which model?*",
+     "options": [
+      "ഹാരോഡ്-ഡോമർ മാതൃക (Harrod-Domar model)",
+      "ഗാന്ധിയൻ മാതൃക (Gandhian model)",
+      "മഹലനോബിസ് മാതൃക (Mahalanobis model)",
+      "ലൂയിസ് മാതൃക (Lewis model)"
+     ],
+     "answer": "C",
+     "explanation": "The Second Plan (1956-61) followed the P.C. Mahalanobis model, which stressed heavy industry; the Bhilai, Rourkela and Durgapur steel plants came up then. The First Plan used the Harrod-Domar model."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ 'പ്ലാൻ ഹോളിഡേ' ആയി കണക്കാക്കുന്ന കാലഘട്ടം ഏത്?\n\n*Which period is known as the 'plan holiday' in India?*",
+     "options": [
+      "1966-69",
+      "1978-80",
+      "1990-92",
+      "1962-65"
+     ],
+     "answer": "A",
+     "explanation": "After the failure of the Third Plan (wars of 1962 and 1965 and drought), India had three annual plans from 1966 to 1969, called the plan holiday (പദ്ധതി അവധി). The Green Revolution began in this period."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഗരീബി ഹഠാവോ' ഏത് പഞ്ചവത്സര പദ്ധതിയുടെ മുദ്രാവാക്യമായിരുന്നു?\n\n*'Garibi Hatao' was the slogan of which Five-Year Plan?*",
+     "options": [
+      "നാലാം പദ്ധതി (Fourth Plan)",
+      "അഞ്ചാം പദ്ധതി (Fifth Plan)",
+      "ആറാം പദ്ധതി (Sixth Plan)",
+      "മൂന്നാം പദ്ധതി (Third Plan)"
+     ],
+     "answer": "B",
+     "explanation": "The Fifth Plan (1974-79) carried the slogan Garibi Hatao (remove poverty), raised by Indira Gandhi. The Janata government ended it a year early in 1978 and began the rolling plan."
+    },
+    {
+     "type": "mcq",
+     "q": "റോളിങ് പ്ലാൻ (Rolling Plan) നടപ്പാക്കിയ സർക്കാർ ഏത്?\n\n*Which government introduced the Rolling Plan?*",
+     "options": [
+      "ഇന്ദിരാഗാന്ധി സർക്കാർ (Indira Gandhi government)",
+      "രാജീവ്ഗാന്ധി സർക്കാർ (Rajiv Gandhi government)",
+      "നരസിംഹറാവു സർക്കാർ (Narasimha Rao government)",
+      "ജനതാ സർക്കാർ (Janata government)"
+     ],
+     "answer": "D",
+     "explanation": "The Janata government led by Morarji Desai introduced the rolling plan (1978-80), in which targets were revised every year. Economist Gunnar Myrdal's idea is often linked to it."
+    },
+    {
+     "type": "mcq",
+     "q": "നീതി ആയോഗ് നിലവിൽ വന്നത് എന്ന്?\n\n*When did NITI Aayog come into existence?*",
+     "options": [
+      "2014 ഓഗസ്റ്റ് 15 (15 August 2014)",
+      "2015 ജനുവരി 1 (1 January 2015)",
+      "2015 ഓഗസ്റ്റ് 15 (15 August 2015)",
+      "2014 ജനുവരി 26 (26 January 2014)"
+     ],
+     "answer": "B",
+     "explanation": "NITI Aayog (നീതി ആയോഗ്) began on 1 January 2015. The end of the Planning Commission was announced on 15 August 2014, which is why that date is a common wrong option."
+    },
+    {
+     "type": "mcq",
+     "q": "നീതി ആയോഗിന്റെ ആദ്യ ഉപാധ്യക്ഷൻ ആര്?\n\n*Who was the first Vice Chairperson of NITI Aayog?*",
+     "options": [
+      "രാജീവ് കുമാർ (Rajiv Kumar)",
+      "സുമൻ ബെറി (Suman Bery)",
+      "അരവിന്ദ് പനഗരിയ (Arvind Panagariya)",
+      "അമിതാഭ് കാന്ത് (Amitabh Kant)"
+     ],
+     "answer": "C",
+     "explanation": "Arvind Panagariya was NITI Aayog's first Vice Chairperson (2015-17); he also chaired the 16th Finance Commission. Ashok Lahiri became Vice Chairperson in April 2026."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ വികസന സമിതി (NDC) രൂപീകരിച്ച വർഷം?\n\n*In which year was the National Development Council (NDC) formed?*",
+     "options": [
+      "1950",
+      "1951",
+      "1956",
+      "1952"
+     ],
+     "answer": "D",
+     "explanation": "The National Development Council (ദേശീയ വികസന സമിതി) was formed on 6 August 1952 with the Prime Minister, Union ministers and all Chief Ministers. It gave final approval to the Five-Year Plans."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ ജനകീയാസൂത്രണ പ്രസ്ഥാനം ആരംഭിച്ചത് ഏത് പഞ്ചവത്സര പദ്ധതിക്കാലത്ത്?\n\n*During which Five-Year Plan did Kerala launch the People's Plan Campaign?*",
+     "options": [
+      "ഒൻപതാം പദ്ധതി (Ninth Plan)",
+      "എട്ടാം പദ്ധതി (Eighth Plan)",
+      "പത്താം പദ്ധതി (Tenth Plan)",
+      "ഏഴാം പദ്ധതി (Seventh Plan)"
+     ],
+     "answer": "A",
+     "explanation": "Kerala began the People's Plan Campaign (ജനകീയാസൂത്രണം) in 1996, at the start of the Ninth Plan, handing a large share of plan funds to local bodies. It followed the 73rd and 74th Amendments."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ആസൂത്രണ കമ്മീഷന്റെ ഒന്നാം പഞ്ചവത്സര പദ്ധതി ഏത് മാതൃകയെ അടിസ്ഥാനമാക്കിയുള്ളതായിരുന്നു?\n\n*The first Five-Year Plan of the Planning Commission was based on which model?*",
+     "options": [
+      "മഹലനോബിസ് മാതൃക (Mahalanobis model)",
+      "ലൂയിസ് മാതൃക (Lewis model)",
+      "ഇൻപുട്ട്-ഔട്ട്പുട്ട് മാതൃക (Input-Output model)",
+      "ഇവയൊന്നുമല്ല (None of these)"
+     ],
+     "answer": "D",
+     "explanation": "The First Plan (1951-56) was based on the Harrod-Domar model, which is not among the options, so the key is 'None of these'. The Mahalanobis model was used for the Second Plan.",
+     "year": 2024,
+     "paper": "Sales Assistant Gr II, Q.P. 102/2024 M (06-08-2024); final key 102-24M",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സ്വാതന്ത്ര്യാനന്തരം ഇന്ത്യയിൽ സ്ഥാപിച്ച വ്യവസായശാലകളും അവയ്ക്ക് സഹായം നൽകിയ രാജ്യങ്ങളും: ശരിയായ ജോഡികൾ ഏവ? (i) ദുർഗാപൂർ – ബ്രിട്ടൻ (ii) ബൊക്കാറോ – അമേരിക്ക (iii) റൂർക്കേല – ജപ്പാൻ (iv) ഭിലായ് – സോവിയറ്റ് യൂണിയൻ\n\n*Industrial plants set up in India after independence and the countries that helped: which pairs are correct? (i) Durgapur – Britain (ii) Bokaro – America (iii) Rourkela – Japan (iv) Bhilai – Soviet Union*",
+     "options": [
+      "(i), (ii)",
+      "(iii), (iv)",
+      "(i), (iv)",
+      "(ii), (iii)"
+     ],
+     "answer": "C",
+     "explanation": "Durgapur was built with British help and Bhilai with Soviet help, both under the Second Plan. Rourkela was built with West German help, and Bokaro with Soviet help, so pairs (ii) and (iii) are wrong.",
+     "year": 2024,
+     "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024 M (26-10-2024); final key 147-24M",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സ്വയംപര്യാപ്തതയും ഘടനാപരമായ ആധുനികവൽക്കരണവും പ്രധാന ലക്ഷ്യങ്ങളായിരുന്ന പഞ്ചവത്സര പദ്ധതി ഏത്?\n\n*Which Five-Year Plan had self-sufficiency and structural modernisation as its main goals?*",
+     "options": [
+      "ഒന്നാം പദ്ധതി (First Plan)",
+      "മൂന്നാം പദ്ധതി (Third Plan)",
+      "ആറാം പദ്ധതി (Sixth Plan)",
+      "എട്ടാം പദ്ധതി (Eighth Plan)"
+     ],
+     "answer": "B",
+     "explanation": "The Third Plan (1961-66) aimed at a self-reliant, self-generating economy and self-sufficiency in food grains. It failed because of the wars of 1962 and 1965 and the drought of 1965-66.",
+     "year": 2024,
+     "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024 M (26-10-2024); final key 147-24M",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "eco-reforms-finance",
+   "title": "New Economic Reforms and Financial Institutions",
+   "summary": "The 1991 crisis and the LPG reforms, GST, and the main financial institutions: RBI, commercial banks, NABARD, SIDBI, SEBI and others, with Kerala's own banks. PSC asks founding years, headquarters, committees and who chairs what.",
+   "syllabusPoints": [
+    "Economics: new economic reforms",
+    "Financial institutions (RBI, banks, SEBI, NABARD etc.)"
+   ],
+   "sections": [
+    {
+     "heading": "The 1991 crisis and LPG reforms",
+     "body": "In 1991 India faced a severe **balance of payments crisis**: foreign exchange reserves fell to about two weeks of imports, and India had to pledge gold with the Bank of England and the Bank of Japan. The government of Prime Minister **P.V. Narasimha Rao** and Finance Minister **Dr. Manmohan Singh** launched the **New Economic Policy** (പുത്തൻ സാമ്പത്തിക നയം).\n\nIts three parts are called **LPG**:\n- **Liberalisation** (ഉദാരവൽക്കരണം): ended most industrial licensing (\"licence raj\"), reduced controls.\n- **Privatisation** (സ്വകാര്യവൽക്കരണം): disinvestment (selling government shares in public sector units), opening sectors to private firms.\n- **Globalisation** (ആഗോളവൽക്കരണം): lower import duties, welcome to foreign direct investment (FDI).\n\n| Step | Fact |\n|---|---|\n| Rupee devaluation | July 1991, in **two stages** (1 and 3 July), to boost exports |\n| New Industrial Policy | 24 July 1991 |\n| Banking reforms | **Narasimham Committee** (1991 and 1998) |\n| Tax reforms | Raja Chelliah Committee |\n| Insurance reforms | Malhotra Committee (1993); led to IRDA in 1999 |\n| WTO | India became a founding member on 1 January 1995 |\n\n**GST** (Goods and Services Tax, ചരക്ക് സേവന നികുതി), the biggest indirect tax reform, came into force on **1 July 2017** through the **101st Amendment (2016)**. The **GST Council** (Article 279A) is chaired by the **Union Finance Minister**; state finance ministers are members. The idea was first proposed nationally by the **Kelkar Task Force** (2004). From **22 September 2025** (\"GST 2.0\") most goods fall into two main slabs, **5% and 18%**, with a special 40% rate for luxury and harmful goods."
+    },
+    {
+     "heading": "Reserve Bank of India",
+     "body": "The **Reserve Bank of India** (റിസർവ് ബാങ്ക്) is India's central bank.\n\n| Fact | Detail |\n|---|---|\n| Recommended by | Hilton Young Commission (1926) |\n| Act | RBI Act, 1934 |\n| Began | **1 April 1935** (as a private shareholders' bank) |\n| Nationalised | **1 January 1949** |\n| Headquarters | **Mumbai** (Kolkata until 1937) |\n| First Governor | Sir Osborne Smith |\n| First Indian Governor | **C.D. Deshmukh** |\n| Governor (as of 2026) | **Sanjay Malhotra** (since December 2024) |\n\n**Functions**\n- Issues currency notes (except the ₹1 note and coins, which the Ministry of Finance issues).\n- Banker to the government and **banker's bank**; **lender of last resort**.\n- Controls credit and inflation through monetary policy.\n- Manages foreign exchange under FEMA (1999).\n\n**Monetary policy tools**\n- **Repo rate:** rate at which RBI lends short-term to banks. Raising it makes loans costlier and controls inflation.\n- **Reverse repo:** rate at which RBI borrows from banks.\n- **CRR** (Cash Reserve Ratio): share of deposits banks must keep with RBI.\n- **SLR** (Statutory Liquidity Ratio): share banks must keep as cash, gold or government securities.\n\nThe **Monetary Policy Committee** (MPC), set up in 2016, has six members and is chaired by the RBI Governor. Its inflation target is **4% (±2%)** on CPI."
+    },
+    {
+     "heading": "Commercial banks and development institutions",
+     "body": "**Bank nationalisation**\n- **State Bank of India**: formed on **1 July 1955** from the Imperial Bank of India (Gorwala Committee).\n- **14 major banks** nationalised on **19 July 1969** (Indira Gandhi).\n- **6 more banks** nationalised on 15 April 1980.\n- **Regional Rural Banks** (RRBs): from **2 October 1975**; the first was Prathama Bank, Moradabad.\n\n**Development and regulatory institutions**\n\n| Institution | Year | HQ | Role |\n|---|---|---|---|\n| IFCI | 1948 | New Delhi | First development finance institution |\n| IDBI | 1964 | Mumbai | Industrial finance |\n| NABARD (നബാർഡ്) | **12 July 1982** | Mumbai | Apex bank for agriculture and rural development; supervises RRBs and co-operative banks; set up on the **B. Sivaraman Committee** report |\n| EXIM Bank | 1982 | Mumbai | Export-import finance |\n| SIDBI | 1990 | **Lucknow** | Small industries |\n| SEBI (സെബി) | 1988; statutory body **1992** | Mumbai | Regulates the stock market and protects investors |\n| IRDAI | 1999 | Hyderabad | Insurance regulator |\n| PFRDA | 2003 | New Delhi | Pension regulator |\n\n**Recent milestones:** Pradhan Mantri Jan Dhan Yojana (28 August 2014) for bank accounts for all; **UPI** (2016) by the National Payments Corporation of India; demonetisation of ₹500 and ₹1,000 notes (8 November 2016)."
+    },
+    {
+     "heading": "Banks and financial institutions of Kerala",
+     "body": "Kerala has a long banking history and some of India's best-known private banks.\n\n| Institution | Fact |\n|---|---|\n| **Nedungadi Bank** | First bank in Kerala, founded at **Kozhikode in 1899**; merged with Punjab National Bank in 2003 |\n| Catholic Syrian Bank (now CSB Bank) | 1920, Thrissur |\n| Dhanlaxmi Bank | 1927, Thrissur |\n| South Indian Bank | 1929, Thrissur |\n| Federal Bank | 1931 (as Travancore Federal Bank); HQ Aluva |\n| **KSFE** (Kerala State Financial Enterprises) | 1969, HQ Thrissur; state-owned chitty (chit fund) company |\n| **Kerala Bank** (Kerala State Co-operative Bank) | Formed on **29 November 2019** by merging the State Co-operative Bank with district co-operative banks; Malappuram DCB joined in 2022 |\n| Kerala Gramin Bank | Regional Rural Bank; HQ Malappuram |\n\nThrissur is called the **\"banking capital\" of Kerala** because several private banks began there.\n\n**Co-operative movement in Kerala:** Primary Agricultural Credit Societies (PACS) form the base of Kerala's co-operative credit network. Many social security pensions in Kerala are delivered at home through PACS agents.\n\n**How PSC asks it:** \"First bank in Kerala?\" (Nedungadi Bank), \"Headquarters of Federal Bank?\" (Aluva), \"When was Kerala Bank formed?\" (2019), \"KSFE headquarters?\" (Thrissur)."
+    }
+   ],
+   "keyPoints": [
+    "1991 reforms: PM P.V. Narasimha Rao, FM Manmohan Singh; LPG = Liberalisation, Privatisation, Globalisation.",
+    "Rupee devalued in two stages in July 1991; New Industrial Policy 24 July 1991.",
+    "Narasimham Committee: banking sector reforms (1991, 1998).",
+    "GST: 1 July 2017, 101st Amendment; GST Council (Art. 279A) chaired by Union Finance Minister.",
+    "RBI: 1 April 1935, nationalised 1 January 1949, HQ Mumbai; first Indian Governor C.D. Deshmukh.",
+    "RBI Governor (as of 2026): Sanjay Malhotra; MPC (2016) has 6 members, target 4% ±2%.",
+    "14 banks nationalised 19 July 1969; 6 more in 1980; SBI formed 1 July 1955.",
+    "NABARD: 12 July 1982, Mumbai, B. Sivaraman Committee.",
+    "SIDBI: 1990, Lucknow; SEBI: 1988, statutory in 1992, Mumbai.",
+    "Nedungadi Bank (Kozhikode, 1899) was Kerala's first bank.",
+    "Kerala Bank formed 29 November 2019; KSFE (1969) HQ Thrissur."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Economic liberalisation in India",
+     "url": "https://en.wikipedia.org/wiki/Economic_liberalisation_in_India"
+    },
+    {
+     "title": "Wikipedia – Narasimham Committee",
+     "url": "https://en.wikipedia.org/wiki/Narasimham_Committee"
+    },
+    {
+     "title": "Wikipedia – Financial regulation in India",
+     "url": "https://en.wikipedia.org/wiki/Financial_regulation_in_India"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "1991-ലെ പുത്തൻ സാമ്പത്തിക പരിഷ്കാരങ്ങൾ നടപ്പാക്കുമ്പോൾ കേന്ദ്ര ധനമന്ത്രി ആരായിരുന്നു?\n\n*Who was the Union Finance Minister when the 1991 economic reforms were launched?*",
+     "options": [
+      "പി. ചിദംബരം (P. Chidambaram)",
+      "യശ്വന്ത് സിൻഹ (Yashwant Sinha)",
+      "മൻമോഹൻ സിങ് (Manmohan Singh)",
+      "പ്രണബ് മുഖർജി (Pranab Mukherjee)"
+     ],
+     "answer": "C",
+     "explanation": "Dr. Manmohan Singh was Finance Minister in P.V. Narasimha Rao's government and presented the reform budget of 1991. The New Economic Policy (പുത്തൻ സാമ്പത്തിക നയം) is summed up as LPG."
+    },
+    {
+     "type": "mcq",
+     "q": "റിസർവ് ബാങ്ക് ഓഫ് ഇന്ത്യ പ്രവർത്തനം ആരംഭിച്ച വർഷം?\n\n*In which year did the Reserve Bank of India begin functioning?*",
+     "options": [
+      "1935",
+      "1934",
+      "1949",
+      "1947"
+     ],
+     "answer": "A",
+     "explanation": "RBI (റിസർവ് ബാങ്ക്) began on 1 April 1935 under the RBI Act of 1934, on the advice of the Hilton Young Commission. It was nationalised on 1 January 1949. Hook: Act 34, start 35, state-owned 49."
+    },
+    {
+     "type": "mcq",
+     "q": "റിസർവ് ബാങ്കിന്റെ ആദ്യ ഇന്ത്യക്കാരനായ ഗവർണർ ആര്?\n\n*Who was the first Indian Governor of the Reserve Bank of India?*",
+     "options": [
+      "ഓസ്ബോൺ സ്മിത്ത് (Osborne Smith)",
+      "സി.ഡി. ദേശ്മുഖ് (C.D. Deshmukh)",
+      "ബെനഗൽ രാമറാവു (Benegal Rama Rau)",
+      "മൻമോഹൻ സിങ് (Manmohan Singh)"
+     ],
+     "answer": "B",
+     "explanation": "C.D. Deshmukh was the first Indian Governor of RBI (1943-49) and later Union Finance Minister. Sir Osborne Smith was the first Governor. Manmohan Singh also served as RBI Governor, from 1982 to 1985."
+    },
+    {
+     "type": "mcq",
+     "q": "നബാർഡ് (NABARD) രൂപീകരിക്കാൻ ശുപാർശ ചെയ്ത കമ്മിറ്റി ഏത്?\n\n*Which committee recommended the setting up of NABARD?*",
+     "options": [
+      "നരസിംഹം കമ്മിറ്റി (Narasimham Committee)",
+      "ഹിൽട്ടൺ യങ് കമ്മീഷൻ (Hilton Young Commission)",
+      "രാജാ ചെല്ലയ്യ കമ്മിറ്റി (Raja Chelliah Committee)",
+      "ബി. ശിവരാമൻ കമ്മിറ്റി (B. Sivaraman Committee)"
+     ],
+     "answer": "D",
+     "explanation": "NABARD (നബാർഡ്) was set up on 12 July 1982 on the recommendation of the B. Sivaraman Committee (CRAFICARD). It is the apex bank for agriculture and rural development, headquartered in Mumbai."
+    },
+    {
+     "type": "mcq",
+     "q": "സെബിക്ക് (SEBI) നിയമപരമായ (statutory) പദവി ലഭിച്ച വർഷം?\n\n*In which year did SEBI get statutory status?*",
+     "options": [
+      "1988",
+      "1991",
+      "1992",
+      "1995"
+     ],
+     "answer": "C",
+     "explanation": "SEBI (സെബി) was set up in 1988 as a non-statutory body and became statutory under the SEBI Act in 1992. It regulates the securities market and is headquartered in Mumbai."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ചരക്ക് സേവന നികുതി (GST) നിലവിൽ വന്നത് എന്ന്?\n\n*When did GST come into force in India?*",
+     "options": [
+      "2016 സെപ്റ്റംബർ 8 (8 September 2016)",
+      "2017 ഏപ്രിൽ 1 (1 April 2017)",
+      "2017 ജൂലൈ 1 (1 July 2017)",
+      "2018 ജനുവരി 1 (1 January 2018)"
+     ],
+     "answer": "C",
+     "explanation": "GST (ചരക്ക് സേവന നികുതി) came into force on 1 July 2017. The 101st Constitutional Amendment Act received assent on 8 September 2016 and created the GST Council under Article 279A."
+    },
+    {
+     "type": "mcq",
+     "q": "റിസർവ് ബാങ്കിന്റെ പണനയ സമിതിയുടെ (MPC) അധ്യക്ഷൻ ആര്?\n\n*Who chairs the Monetary Policy Committee of RBI?*",
+     "options": [
+      "കേന്ദ്ര ധനമന്ത്രി (Union Finance Minister)",
+      "പ്രധാനമന്ത്രി (Prime Minister)",
+      "ആർ.ബി.ഐ. ഗവർണർ (RBI Governor)",
+      "നീതി ആയോഗ് ഉപാധ്യക്ഷൻ (NITI Aayog Vice Chairperson)"
+     ],
+     "answer": "C",
+     "explanation": "The six-member Monetary Policy Committee (പണനയ സമിതി), formed in 2016, is chaired by the RBI Governor and sets the repo rate to keep CPI inflation at 4% (±2%)."
+    },
+    {
+     "type": "mcq",
+     "q": "14 പ്രമുഖ വാണിജ്യ ബാങ്കുകൾ ദേശസാൽക്കരിച്ച വർഷം?\n\n*In which year were 14 major commercial banks nationalised?*",
+     "options": [
+      "1955",
+      "1969",
+      "1975",
+      "1980"
+     ],
+     "answer": "B",
+     "explanation": "Fourteen major banks were nationalised on 19 July 1969 under Indira Gandhi; six more followed in 1980. SBI was formed in 1955 and Regional Rural Banks began in 1975."
+    },
+    {
+     "type": "mcq",
+     "q": "സിഡ്ബിയുടെ (SIDBI) ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of SIDBI?*",
+     "options": [
+      "ലഖ്നൗ (Lucknow)",
+      "മുംബൈ (Mumbai)",
+      "ന്യൂഡൽഹി (New Delhi)",
+      "കൊൽക്കത്ത (Kolkata)"
+     ],
+     "answer": "A",
+     "explanation": "The Small Industries Development Bank of India (SIDBI), set up in 1990, is headquartered in Lucknow. Most other financial institutions such as RBI, NABARD and SEBI are in Mumbai, which makes Lucknow a favourite PSC question."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യത്തെ ബാങ്ക് ഏത്?\n\n*Which was the first bank in Kerala?*",
+     "options": [
+      "സൗത്ത് ഇന്ത്യൻ ബാങ്ക് (South Indian Bank)",
+      "ഫെഡറൽ ബാങ്ക് (Federal Bank)",
+      "കാത്തലിക് സിറിയൻ ബാങ്ക് (Catholic Syrian Bank)",
+      "നെടുങ്ങാടി ബാങ്ക് (Nedungadi Bank)"
+     ],
+     "answer": "D",
+     "explanation": "Nedungadi Bank (നെടുങ്ങാടി ബാങ്ക്), founded at Kozhikode in 1899, was Kerala's first bank; it merged with Punjab National Bank in 2003."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള ബാങ്ക് (കേരള സംസ്ഥാന സഹകരണ ബാങ്ക്) രൂപീകൃതമായ വർഷം?\n\n*In which year was Kerala Bank (Kerala State Co-operative Bank) formed?*",
+     "options": [
+      "2017",
+      "2018",
+      "2020",
+      "2019"
+     ],
+     "answer": "D",
+     "explanation": "Kerala Bank (കേരള ബാങ്ക്) was formed on 29 November 2019 by merging the Kerala State Co-operative Bank with district co-operative banks. The Malappuram district bank joined later, in 2022."
+    },
+    {
+     "type": "mcq",
+     "q": "നരസിംഹം കമ്മിറ്റി ഏത് മേഖലയിലെ പരിഷ്കാരങ്ങളുമായി ബന്ധപ്പെട്ടതാണ്?\n\n*The Narasimham Committee is associated with reforms in which sector?*",
+     "options": [
+      "നികുതി (Taxation)",
+      "ബാങ്കിങ് (Banking)",
+      "ഇൻഷുറൻസ് (Insurance)",
+      "കൃഷി (Agriculture)"
+     ],
+     "answer": "B",
+     "explanation": "The Narasimham Committee (1991 and 1998), headed by M. Narasimham, recommended banking sector reforms. Tax reform is linked with Raja Chelliah, and insurance with the Malhotra Committee."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "നബാർഡിനെ (NABARD) സംബന്ധിച്ച് ശരിയായ പ്രസ്താവന/കൾ ഏത്? (i) 1980-ൽ സ്ഥാപിതമായി (ii) പ്രാദേശിക ഗ്രാമീണ ബാങ്കുകളുടെ മേൽനോട്ടം വഹിക്കുന്നു\n\n*Which statement(s) about NABARD is/are correct? (i) It was established in 1980. (ii) It supervises Regional Rural Banks.*",
+     "options": [
+      "(i) മാത്രം ((i) only)",
+      "(i), (ii) എന്നിവ ((i) and (ii))",
+      "(ii) മാത്രം ((ii) only)",
+      "(i)-ഉം (ii)-ഉം അല്ല (Neither (i) nor (ii))"
+     ],
+     "answer": "C",
+     "explanation": "NABARD was established on 12 July 1982, not 1980, so statement (i) is wrong. It does supervise Regional Rural Banks and co-operative banks, so only (ii) is correct.",
+     "year": 2024,
+     "paper": "Sales Assistant Gr II, Q.P. 102/2024 M (06-08-2024); final key 102-24M",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1991-ലെ സാമ്പത്തിക പരിഷ്കാരങ്ങളുമായി ബന്ധപ്പെട്ട്: (i) കയറ്റുമതി വർധിപ്പിക്കാൻ രൂപയുടെ മൂല്യം കുറച്ചു (ii) മൂന്ന് ഘട്ടങ്ങളിലായാണ് രൂപയുടെ മൂല്യം കുറച്ചത്\n\n*Regarding the 1991 economic reforms: (i) The rupee was devalued to increase exports. (ii) The rupee was devalued in three stages.*",
+     "options": [
+      "(i) മാത്രം ((i) alone)",
+      "രണ്ടും (Both)",
+      "രണ്ടുമല്ല (Neither)",
+      "(ii) മാത്രം ((ii) alone)"
+     ],
+     "answer": "A",
+     "explanation": "The rupee was devalued in July 1991 to make exports cheaper and earn foreign exchange, but this was done in two stages (1 and 3 July), not three. So only statement (i) is correct.",
+     "year": 2024,
+     "paper": "Sales Assistant Gr II, Q.P. 102/2024 M (06-08-2024); final key 102-24M",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ജി.എസ്.ടി. കൗൺസിലിന്റെ അധ്യക്ഷൻ ആര്?\n\n*Who is the Chairperson of the GST Council?*",
+     "options": [
+      "ഇന്ത്യൻ രാഷ്ട്രപതി (President of India)",
+      "ഇന്ത്യൻ പ്രധാനമന്ത്രി (Prime Minister of India)",
+      "ആർ.ബി.ഐ. ഗവർണർ (Governor of RBI)",
+      "ഇവയൊന്നുമല്ല (None of these)"
+     ],
+     "answer": "D",
+     "explanation": "The GST Council under Article 279A is chaired by the Union Finance Minister, who is not in the options, so the answer is 'None of these'. The Union Minister of State for Finance and state finance ministers are members.",
+     "year": 2024,
+     "paper": "Sales Assistant Gr II, Q.P. 102/2024 M (06-08-2024); final key 102-24M",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "eco-agriculture-minerals",
+   "title": "Agriculture, Cash Crops, Minerals and the Green Revolution",
+   "summary": "Crop seasons, food and cash crops, the Green Revolution and other 'revolutions', Kerala's crops, commodity boards and research stations, and India's and Kerala's minerals. PSC loves boards and their headquarters, research station locations, and Kerala's mineral sands.",
+   "syllabusPoints": [
+    "Economics: cash crops",
+    "Minerals",
+    "Green Revolution",
+    "Geography (Kerala): agricultural research institutions, minerals"
+   ],
+   "sections": [
+    {
+     "heading": "Crop seasons, food crops and cash crops",
+     "body": "**India's crop seasons**\n\n| Season | Sowing - harvest | Main crops |\n|---|---|---|\n| **Kharif** (ഖാരിഫ്) | June-July (monsoon) to September-October | Rice, maize, cotton, jute, groundnut, sugarcane |\n| **Rabi** (റാബി) | October-November to March-April | Wheat, barley, mustard, gram |\n| **Zaid** | Summer, between rabi and kharif | Watermelon, cucumber, vegetables |\n\n**Kerala's three paddy seasons**\n\n| Season | Period |\n|---|---|\n| **Virippu** (വിരിപ്പ്) – autumn crop | April-May to September-October |\n| **Mundakan** (മുണ്ടകൻ) – winter crop | September-October to December-January |\n| **Puncha** (പുഞ്ച) – summer crop | December-January to March-April |\n\n**Food crops** (ഭക്ഷ്യവിളകൾ) such as rice, wheat, millets and pulses are grown mainly to eat. **Cash crops** (നാണ്യവിളകൾ) are grown mainly to sell: cotton, jute, sugarcane, tea, coffee, rubber, tobacco, coconut and spices.\n\n**India's position (often asked):** India is the world's **largest producer of milk and pulses** and among the top two producers of rice, wheat, sugarcane, tea, fruits and vegetables. **Jute** is called the \"golden fibre\"; West Bengal grows most of it.\n\n**Agricultural support:** the Commission for Agricultural Costs and Prices (1965) recommends **Minimum Support Prices (MSP)**; the Food Corporation of India (1965) procures and stores grain; **PM-KISAN** (2019) gives eligible farmers ₹6,000 a year in three instalments."
+    },
+    {
+     "heading": "The Green Revolution and other revolutions",
+     "body": "The **Green Revolution** (ഹരിതവിപ്ലവം) was the sharp rise in food grain output from the mid-1960s, during the plan holiday (1966-69), using:\n- **High-yielding variety (HYV) seeds**, especially Mexican dwarf wheat;\n- assured **irrigation**;\n- chemical **fertilisers** and pesticides;\n- cheap **credit** and machinery.\n\n| Person | Role |\n|---|---|\n| **Norman Borlaug** | Father of the Green Revolution in the world (Nobel Peace Prize 1970) |\n| **M.S. Swaminathan** | Father of the Green Revolution in India |\n| C. Subramaniam | Union Agriculture Minister who backed the programme |\n\n- **Wheat** gained the most; rice gained later.\n- **Punjab, Haryana and western Uttar Pradesh** benefited most.\n- Problems: regional inequality, soil damage, falling groundwater, overuse of chemicals.\n\n**Other revolutions**\n\n| Revolution | Product |\n|---|---|\n| **White** (ധവളവിപ്ലവം) | Milk (Operation Flood, 1970; **Verghese Kurien**, born in Kozhikode) |\n| **Blue** | Fish |\n| **Yellow** | Oilseeds |\n| **Golden** | Horticulture (fruits) and honey |\n| **Silver** | Eggs (poultry) |\n| **Pink** | Prawns / onions |\n| **Round** | Potato |\n| **Grey** | Fertilisers |\n| **Brown** | Cocoa / leather |\n\nThe National Dairy Development Board (NDDB, 1965) is at **Anand, Gujarat**. Verghese Kurien is called the \"Father of the White Revolution\" and the \"Milkman of India\"; his birthday, 26 November, is National Milk Day."
+    },
+    {
+     "heading": "Kerala's crops, boards and research stations",
+     "body": "**Kerala's main crops**\n- **Coconut** occupies the largest cropped area in Kerala; the name \"Kerala\" is often linked to *kera* (coconut palm).\n- **Rubber**: Kerala grows most of India's natural rubber; Kottayam is the main centre.\n- **Cardamom**: Idukki is the leading district; Kerala is India's top cardamom producer.\n- **Pepper** (\"black gold\"): Idukki and Wayanad.\n- **Rice**: **Palakkad** is the \"rice bowl of Kerala\"; **Kuttanad** practises farming below sea level and is a FAO Globally Important Agricultural Heritage System (2013). **Pokkali** rice grows in saline coastal fields; Navara and Palakkadan Matta rice have GI tags.\n- **Tea**: Munnar (Idukki); **coffee**: Wayanad; **cashew processing**: Kollam.\n\n**Commodity boards**\n\n| Board | HQ |\n|---|---|\n| Rubber Board (1947) | **Kottayam** |\n| Coconut Development Board (1981) | **Kochi** |\n| Spices Board (1987) | **Kochi** |\n| Coir Board (1953) | **Kochi** |\n| Coffee Board | Bengaluru |\n| Tea Board | Kolkata |\n\n**Research institutions in Kerala**\n\n| Institution | Place |\n|---|---|\n| Central Plantation Crops Research Institute (CPCRI) | **Kasaragod** |\n| Central Tuber Crops Research Institute (CTCRI) | **Sreekariyam**, Thiruvananthapuram |\n| Indian Institute of Spices Research (IISR) | **Kozhikode** |\n| Rice Research Station | **Moncompu** (Alappuzha) |\n| Pepper Research Station | **Panniyur** (Kannur) |\n| Cardamom Research Station | Pampadumpara (Idukki) |\n| Kerala Agricultural University (1971) | **Vellanikkara**, Thrissur |"
+    },
+    {
+     "heading": "Minerals of India and Kerala",
+     "body": "**India's important minerals**\n\n| Mineral | Leading areas |\n|---|---|\n| Coal | Jharkhand (Jharia has the largest coal reserves), Odisha, Chhattisgarh |\n| Iron ore | Odisha, Jharkhand, Chhattisgarh, Karnataka |\n| Bauxite (aluminium ore) | Odisha |\n| Mica | Jharkhand (Koderma), Andhra Pradesh |\n| Copper | Khetri (Rajasthan), Malanjkhand (Madhya Pradesh) |\n| Gold | Hutti (Karnataka); Kolar Gold Fields closed in 2001 |\n| Petroleum | Digboi (Assam) – first refinery 1901; Mumbai High (offshore) |\n| Uranium | Jaduguda (Jharkhand) |\n\n**Kerala's minerals** (ധാതുക്കൾ)\n- **Mineral sands** (കരിമണൽ) on the **Chavara-Neendakara coast in Kollam**: **ilmenite, rutile, monazite, zircon, sillimanite**. **Monazite** is the source of **thorium**, a nuclear fuel.\n- Firms using them: **Indian Rare Earths Ltd (IREL)** at Chavara, **Kerala Minerals and Metals Ltd (KMML)** at Chavara, and Travancore Titanium Products at Thiruvananthapuram. Ilmenite and rutile give **titanium**.\n- **China clay** (kaolin): **Kundara** (Kollam) and Thonnakkal (Thiruvananthapuram).\n- **Limestone**: **Walayar** (Palakkad) for Malabar Cements.\n- **Gold**: traces in the **Chaliyar river** basin near **Nilambur**.\n- **Bauxite**: Kasaragod district.\n- **Graphite**: Thiruvananthapuram and Kollam.\n\nKerala has almost **no coal or petroleum**, which is why it depends on hydroelectric power and power from other states.\n\n**How PSC asks it:** \"Monazite is the ore of?\" (thorium), \"Chavara is famous for?\" (mineral sands), \"Where is china clay found in Kerala?\" (Kundara)."
+    }
+   ],
+   "keyPoints": [
+    "Kharif: monsoon crops (rice, cotton); Rabi: winter crops (wheat, mustard).",
+    "Kerala paddy seasons: Virippu (autumn), Mundakan (winter), Puncha (summer).",
+    "Father of Green Revolution: Norman Borlaug (world), M.S. Swaminathan (India); wheat gained most.",
+    "White Revolution: milk, Operation Flood (1970), Verghese Kurien; NDDB at Anand.",
+    "Blue = fish, Yellow = oilseeds, Silver = eggs, Golden = fruits/honey, Round = potato.",
+    "Rubber Board: Kottayam; Coconut Development Board, Spices Board, Coir Board: Kochi.",
+    "CPCRI Kasaragod; CTCRI Sreekariyam; IISR Kozhikode; Rice Research Station Moncompu; Pepper Research Station Panniyur.",
+    "Palakkad is the rice bowl of Kerala; Kuttanad farms below sea level (FAO GIAHS 2013).",
+    "Chavara-Neendakara (Kollam) mineral sands: ilmenite, rutile, monazite, zircon.",
+    "Monazite gives thorium; ilmenite and rutile give titanium.",
+    "China clay: Kundara (Kollam); limestone: Walayar (Palakkad); gold traces: Nilambur."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Five-Year Plans of India (Green Revolution period)",
+     "url": "https://en.wikipedia.org/wiki/Five-Year_Plans_of_India"
+    },
+    {
+     "title": "Wikipedia – Economy of Kerala",
+     "url": "https://en.wikipedia.org/wiki/Economy_of_Kerala"
+    },
+    {
+     "title": "Wikipedia – Kerala backwaters (Kuttanad)",
+     "url": "https://en.wikipedia.org/wiki/Kerala_backwaters"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ ഹരിതവിപ്ലവത്തിന്റെ പിതാവ് ആര്?\n\n*Who is the father of the Green Revolution in India?*",
+     "options": [
+      "നോർമൻ ബോർലോഗ് (Norman Borlaug)",
+      "വർഗീസ് കുര്യൻ (Verghese Kurien)",
+      "സി. സുബ്രഹ്മണ്യം (C. Subramaniam)",
+      "എം.എസ്. സ്വാമിനാഥൻ (M.S. Swaminathan)"
+     ],
+     "answer": "D",
+     "explanation": "M.S. Swaminathan is called the father of the Green Revolution (ഹരിതവിപ്ലവം) in India. Norman Borlaug is the father of the Green Revolution worldwide, and C. Subramaniam was the Agriculture Minister who supported it."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹരിതവിപ്ലവത്തിന്റെ ഏറ്റവും കൂടുതൽ നേട്ടം ലഭിച്ച വിള ഏത്?\n\n*Which crop benefited the most from the Green Revolution?*",
+     "options": [
+      "ഗോതമ്പ് (Wheat)",
+      "നെല്ല് (Rice)",
+      "പരുത്തി (Cotton)",
+      "പയറുവർഗങ്ങൾ (Pulses)"
+     ],
+     "answer": "A",
+     "explanation": "Wheat gained most because Mexican high-yielding dwarf wheat varieties were introduced first, mainly in Punjab, Haryana and western Uttar Pradesh. Rice followed later; pulses gained little."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഓപ്പറേഷൻ ഫ്ലഡ്' എന്തുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?\n\n*'Operation Flood' is related to:*",
+     "options": [
+      "വെള്ളപ്പൊക്ക നിയന്ത്രണം (Flood control)",
+      "മത്സ്യ ഉൽപ്പാദനം (Fish production)",
+      "പാൽ ഉൽപ്പാദനം (Milk production)",
+      "ജലസേചനം (Irrigation)"
+     ],
+     "answer": "C",
+     "explanation": "Operation Flood (1970), led by Verghese Kurien through the NDDB, made India the world's largest milk producer; it is the White Revolution (ധവളവിപ്ലവം). The name 'flood' tricks students into choosing flood control."
+    },
+    {
+     "type": "mcq",
+     "q": "നീലവിപ്ലവം (Blue Revolution) എന്തിന്റെ ഉൽപ്പാദനവുമായി ബന്ധപ്പെട്ടതാണ്?\n\n*The Blue Revolution is associated with the production of:*",
+     "options": [
+      "മത്സ്യം (Fish)",
+      "പാൽ (Milk)",
+      "എണ്ണക്കുരുക്കൾ (Oilseeds)",
+      "മുട്ട (Eggs)"
+     ],
+     "answer": "A",
+     "explanation": "The Blue Revolution (നീലവിപ്ലവം) refers to fish production. Milk is the White, oilseeds the Yellow and eggs the Silver Revolution."
+    },
+    {
+     "type": "mcq",
+     "q": "റബ്ബർ ബോർഡിന്റെ ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of the Rubber Board?*",
+     "options": [
+      "കൊച്ചി (Kochi)",
+      "കോട്ടയം (Kottayam)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "പാലക്കാട് (Palakkad)"
+     ],
+     "answer": "B",
+     "explanation": "The Rubber Board (റബ്ബർ ബോർഡ്, 1947) is headquartered in Kottayam, the centre of Kerala's rubber belt. The Spices Board, Coconut Development Board and Coir Board are in Kochi."
+    },
+    {
+     "type": "mcq",
+     "q": "സ്പൈസസ് ബോർഡിന്റെ ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of the Spices Board?*",
+     "options": [
+      "കോഴിക്കോട് (Kozhikode)",
+      "ഇടുക്കി (Idukki)",
+      "കൊച്ചി (Kochi)",
+      "ബെംഗളൂരു (Bengaluru)"
+     ],
+     "answer": "C",
+     "explanation": "The Spices Board (സുഗന്ധവ്യഞ്ജന ബോർഡ്, 1987) is in Kochi. Do not confuse it with the Indian Institute of Spices Research, which is a research body at Kozhikode."
+    },
+    {
+     "type": "mcq",
+     "q": "'കേരളത്തിന്റെ നെല്ലറ' എന്നറിയപ്പെടുന്ന ജില്ല ഏത്?\n\n*Which district is known as the 'rice bowl of Kerala'?*",
+     "options": [
+      "ആലപ്പുഴ (Alappuzha)",
+      "തൃശൂർ (Thrissur)",
+      "കോട്ടയം (Kottayam)",
+      "പാലക്കാട് (Palakkad)"
+     ],
+     "answer": "D",
+     "explanation": "Palakkad is the rice bowl (നെല്ലറ) of Kerala because it has the largest area under paddy. Kuttanad in Alappuzha is famous for below-sea-level farming and is also called the rice bowl in some books, so read the question carefully: 'district' points to Palakkad."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര തോട്ടവിള ഗവേഷണ കേന്ദ്രം (CPCRI) സ്ഥിതി ചെയ്യുന്നത് എവിടെ?\n\n*Where is the Central Plantation Crops Research Institute (CPCRI) located?*",
+     "options": [
+      "കാസർഗോഡ് (Kasaragod)",
+      "കോഴിക്കോട് (Kozhikode)",
+      "ശ്രീകാര്യം (Sreekariyam)",
+      "മോങ്കൊമ്പ് (Moncompu)"
+     ],
+     "answer": "A",
+     "explanation": "CPCRI (തോട്ടവിള ഗവേഷണ കേന്ദ്രം), which works on coconut, arecanut and cocoa, is at Kasaragod. CTCRI (tuber crops) is at Sreekariyam and the Rice Research Station at Moncompu."
+    },
+    {
+     "type": "mcq",
+     "q": "മോണസൈറ്റ് ഏത് മൂലകത്തിന്റെ പ്രധാന സ്രോതസ്സാണ്?\n\n*Monazite is the main source of which element?*",
+     "options": [
+      "യുറേനിയം (Uranium)",
+      "ടൈറ്റാനിയം (Titanium)",
+      "സിർക്കോണിയം (Zirconium)",
+      "തോറിയം (Thorium)"
+     ],
+     "answer": "D",
+     "explanation": "Monazite (മോണസൈറ്റ്), found in the mineral sands of the Chavara-Neendakara coast, is the main source of thorium, a nuclear fuel. Titanium comes from ilmenite and rutile."
+    },
+    {
+     "type": "mcq",
+     "q": "ധാതുമണലിന് പ്രസിദ്ധമായ ചവറ ഏത് ജില്ലയിലാണ്?\n\n*Chavara, famous for mineral sands, is in which district?*",
+     "options": [
+      "ആലപ്പുഴ (Alappuzha)",
+      "കൊല്ലം (Kollam)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "എറണാകുളം (Ernakulam)"
+     ],
+     "answer": "B",
+     "explanation": "Chavara is in Kollam district. Indian Rare Earths Ltd and Kerala Minerals and Metals Ltd (KMML) process its ilmenite, rutile, monazite and zircon. Kundara, also in Kollam, is known for china clay."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ മൂന്ന് നെൽകൃഷിക്കാലങ്ങളിൽ 'മുണ്ടകൻ' ഏതാണ്?\n\n*Among Kerala's three paddy seasons, 'Mundakan' is the:*",
+     "options": [
+      "ശരത്കാല വിള (Autumn crop)",
+      "വേനൽക്കാല വിള (Summer crop)",
+      "ശൈത്യകാല വിള (Winter crop)",
+      "വർഷകാല വിള (Monsoon crop)"
+     ],
+     "answer": "C",
+     "explanation": "Mundakan (മുണ്ടകൻ) is the winter crop, sown in September-October and harvested in December-January. Virippu is the autumn crop and Puncha the summer crop. Hook: V-M-P follows the calendar from April."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ഹരിതവിപ്ലവത്തിന് വഴിയൊരുക്കിയ ഘടകങ്ങൾ ഏവ? (i) അത്യുൽപ്പാദനശേഷിയുള്ള വിത്തിനങ്ങൾ (ii) ഉറപ്പായ ജലസേചന സൗകര്യം (iii) കുറഞ്ഞ പലിശയ്ക്കുള്ള സാമ്പത്തിക സഹായം\n\n*Which factors paved the way for the Green Revolution in India? (i) High-yielding varieties of seeds (ii) Assured irrigation (iii) Financial assistance at low interest*",
+     "options": [
+      "(i), (ii)",
+      "(iii), (ii)",
+      "(i), (iii)",
+      "ഇവയെല്ലാം ശരിയാണ് (All of the above are correct)"
+     ],
+     "answer": "D",
+     "explanation": "The Green Revolution package combined high-yielding seeds, assured irrigation, fertilisers and cheap institutional credit. All three listed factors contributed, so the answer is 'all'.",
+     "year": 2024,
+     "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024 M (26-10-2024); final key 147-24M",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    }
+   ]
+  }
+ ]
+}

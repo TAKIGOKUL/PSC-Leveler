@@ -1,0 +1,1380 @@
+{
+ "id": "eng",
+ "exam": "LDC",
+ "title": "General English",
+ "topics": [
+  {
+   "id": "eng-sentences-parts-articles-agreement",
+   "title": "Sentences, Parts of Speech, Articles and Subject-Verb Agreement",
+   "summary": "The building blocks of English grammar: kinds of sentences, the eight parts of speech, the articles a, an and the, and the rules that make a verb agree with its subject. PSC asks you to fill a blank with the right article or verb form, or to spot the part of speech of an underlined word.",
+   "syllabusPoints": [
+    "Grammar: Types of sentences and interchange of sentences",
+    "Grammar: Different parts of speech",
+    "Grammar: Agreement of subject and verb",
+    "Grammar: Articles – definite and indefinite"
+   ],
+   "sections": [
+    {
+     "heading": "Kinds of sentences",
+     "body": "A **sentence** is a group of words that makes complete sense. By *purpose*, there are four kinds:\n\n| Kind | What it does | Example |\n|---|---|---|\n| Declarative (assertive) | states a fact or opinion | Kerala has fourteen districts. |\n| Interrogative | asks a question | Where do you live? |\n| Imperative | gives a command, request or advice | Please close the door. |\n| Exclamatory | shows strong feeling | What a beautiful view! |\n\nBy *structure*, there are three kinds:\n\n- **Simple sentence** – one main clause: *She sings well.*\n- **Compound sentence** – two or more main clauses joined by a coordinating conjunction (and, but, or, so, yet): *She sings well, but her brother dances.*\n- **Complex sentence** – one main clause plus at least one subordinate clause (introduced by because, although, when, if, who, which, that): *She sings well because she practises daily.*\n\n**Interchange of sentences** is a common PSC item. An assertive sentence can become exclamatory (*It is a very beautiful view* → *What a beautiful view it is!*), an affirmative can become negative without changing meaning (*He is always late* → *He is never on time*), and a simple sentence can become complex (*I know his address* → *I know where he lives*).\n\nEvery sentence has a **subject** (who or what the sentence is about) and a **predicate** (what is said about the subject). In imperatives the subject *you* is understood: *(You) Sit down.*"
+    },
+    {
+     "heading": "The eight parts of speech",
+     "body": "Every word in a sentence does a job. The job, not the word itself, decides its **part of speech**. The same word can change its class: in *He runs fast*, \"fast\" is an adverb; in *a fast train*, it is an adjective; in *a seven-day fast*, it is a noun.\n\n| Part of speech | Job | Examples |\n|---|---|---|\n| Noun | names a person, place, thing or idea | Gandhi, Kochi, table, honesty |\n| Pronoun | stands for a noun | he, they, it, who, myself |\n| Adjective | describes a noun | tall, three, this, Indian |\n| Verb | shows action or state | run, write, is, seem |\n| Adverb | modifies a verb, adjective or another adverb | quickly, very, never, here |\n| Preposition | shows relation of a noun to another word | in, on, at, under, between |\n| Conjunction | joins words or clauses | and, but, because, although |\n| Interjection | expresses sudden feeling | Oh! Alas! Hurrah! |\n\n**Kinds of nouns:** proper (Kerala), common (river), collective (a herd, a team), material (gold, wood) and abstract (kindness, childhood). Abstract nouns are often formed from adjectives or verbs: brave → bravery, wise → wisdom, child → childhood, free → freedom.\n\n**Kinds of pronouns:** personal (I, you, he), reflexive/emphatic (myself, themselves), relative (who, whom, whose, which, that), interrogative (who? what?), demonstrative (this, those), indefinite (someone, each, none) and distributive (each, either, neither).\n\nRemember *who* is a subject form and *whom* an object form: *the man who called*; *the man whom we met*."
+    },
+    {
+     "heading": "Articles: a, an and the",
+     "body": "English has two **indefinite articles** (a, an) and one **definite article** (the).\n\n**A or an depends on the first sound, not the first letter.**\n\n- *an* before a vowel sound: an apple, an hour, an honest man, an MLA, an X-ray, an LDC post\n- *a* before a consonant sound: a book, a university, a European, a one-rupee coin, a uniform, a useful tool\n\nSo \"hour\" and \"honest\" take *an* because the h is silent, while \"university\" and \"one\" take *a* because they begin with a \"yu\" or \"wa\" sound.\n\n**Use *the***\n\n- for something already mentioned or known: *I saw a dog. The dog was black.*\n- for unique things: the sun, the moon, the earth, the sky\n- with superlatives and ordinals: the best, the first, the last\n- with rivers, seas, oceans, mountain ranges, groups of islands and deserts: the Ganga, the Arabian Sea, the Himalayas, the Andamans, the Thar\n- with newspapers, holy books and famous buildings: The Hindu, the Bible, the Taj Mahal\n- with musical instruments: She plays the veena.\n- before an adjective used for a whole class: the rich, the poor, the blind\n- with names of countries that are plural or contain a common noun: the USA, the UK, the Netherlands\n\n**Omit the article**\n\n- before names of people, cities, most countries and single mountains: Mount Everest, India, Kochi\n- before meals, games, languages and subjects: We had lunch. He plays cricket. She speaks Malayalam.\n- before *school, church, hospital, prison, bed* when used for their main purpose: *He went to hospital* (as a patient) but *He went to the hospital to visit his friend*."
+    },
+    {
+     "heading": "Subject-verb agreement: the basic rules",
+     "body": "A verb must agree with its subject in **number** and **person**. A singular subject takes a singular verb (*He writes*), a plural subject takes a plural verb (*They write*).\n\nKey rules PSC tests:\n\n1. **Two subjects joined by *and*** take a plural verb: *Ram and Shyam are friends.* But if both refer to one person or idea, the verb is singular: *The poet and philosopher is dead.* *Bread and butter is my breakfast.*\n2. **Each, every, either, neither, everyone, somebody, nobody** take a singular verb: *Each of the boys has a book. Neither of them is ready.*\n3. **Either…or / neither…nor / not only…but also**: the verb agrees with the subject **nearer** to it: *Neither the teacher nor the students were present. Either the students or the teacher is to blame.*\n4. **As well as, along with, together with, with, besides** do not change the number of the first subject: *The captain, along with his players, was honoured.*\n5. **One of + plural noun** takes a singular verb: *One of my friends lives in Delhi.* But *one of those who* takes a plural verb: *He is one of those who always help.*\n6. **The number of** takes a singular verb; **a number of** takes a plural verb: *The number of students is small. A number of students are absent.*\n7. **Many a** takes a singular noun and singular verb: *Many a man has tried.*\n8. Words of distance, money and time considered as one amount take a singular verb: *Ten kilometres is a long walk. Five hundred rupees is enough.*"
+    },
+    {
+     "heading": "Tricky nouns and agreement",
+     "body": "Some nouns look plural but are singular, and some look singular but are plural.\n\n| Always singular verb | Always plural verb |\n|---|---|\n| news, mathematics, physics, economics (as a subject), politics (as a subject) | scissors, trousers, spectacles, tongs, pliers |\n| information, furniture, luggage, baggage, advice, machinery, scenery, poetry | cattle, people, police, poultry, clergy, gentry |\n\n- *The news **is** good.* *Mathematics **is** my favourite subject.*\n- *The police **have** arrested the thief.* *The cattle **are** grazing.*\n- *A pair of scissors **is** on the table* (the verb agrees with *pair*).\n- Uncountable nouns never take *a/an* or a plural: say *a piece of advice, an item of furniture, some information* – never \"advices\", \"furnitures\" or \"informations\".\n\n**Collective nouns** (team, jury, committee, family, audience) take a singular verb when the group acts as one unit and a plural verb when the members act separately: *The jury **has** given its verdict. The jury **are** divided in their opinions.*\n\n**Relative pronouns** take the number of the word they refer to: *I, who **am** your friend, will help you.* *These are the books that **were** lost.*\n\n**Titles and names** of books, films or countries take a singular verb even when plural in form: *\"Gulliver's Travels\" is a famous satire. The United States is a large country.*\n\n**Exam tip:** In error-spotting questions, find the real subject first. Ignore phrases between the subject and the verb, such as *of the students* in *The quality of the mangoes **is** poor.*"
+    }
+   ],
+   "keyPoints": [
+    "A/an depends on sound: an hour, an honest man, an MLA, but a university, a European, a one-rupee coin.",
+    "Use 'the' with rivers, oceans, mountain ranges, superlatives and unique things (the sun).",
+    "No article before names of single mountains, languages, meals and games: Mount Everest, Malayalam, lunch, cricket.",
+    "Each, every, either, neither, everyone take a singular verb.",
+    "Neither…nor / either…or: the verb agrees with the nearer subject.",
+    "As well as, along with, together with do not change the verb – it agrees with the first subject.",
+    "The number of + singular verb; a number of + plural verb.",
+    "News, mathematics, furniture, information, advice, luggage are singular and uncountable.",
+    "Cattle, police, people, poultry always take a plural verb.",
+    "One of + plural noun takes a singular verb: One of my friends is a doctor.",
+    "A complex sentence = main clause + subordinate clause; a compound sentence = two main clauses."
+   ],
+   "references": [
+    {
+     "title": "Wikibooks – English in Use/Subject-verb Agreement",
+     "url": "https://en.wikibooks.org/wiki/English_in_Use/Subject-verb_Agreement"
+    },
+    {
+     "title": "English grammar (Wikipedia selection) – English grammar",
+     "url": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/e/English_grammar.htm"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "Choose the correct article: He is ___ honest officer.",
+     "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+     ],
+     "answer": "A",
+     "explanation": "'Honest' begins with a silent h, so the first sound is the vowel sound 'o'. The article depends on sound, not spelling, so we say 'an honest officer', just as we say 'an hour'."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct article: She is studying in ___ university in Kerala.",
+     "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+     ],
+     "answer": "B",
+     "explanation": "'University' begins with the consonant sound 'yu', so it takes 'a'. Other examples: a European, a uniform, a one-day match."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: The Periyar is ___ longest river in Kerala.",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+     ],
+     "answer": "C",
+     "explanation": "Superlatives such as 'longest', 'best' and 'tallest' always take the definite article 'the'. Rivers also take 'the', e.g. the Periyar, the Ganga."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct verb: Neither the manager nor his assistants ___ present at the meeting.",
+     "options": [
+      "was",
+      "has been",
+      "is",
+      "were"
+     ],
+     "answer": "D",
+     "explanation": "With 'neither…nor', the verb agrees with the subject nearer to it. Here the nearer subject is 'assistants', which is plural, so 'were' is correct."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct verb: The Prime Minister, along with his ministers, ___ expected tomorrow.",
+     "options": [
+      "is",
+      "were",
+      "have been",
+      "are"
+     ],
+     "answer": "A",
+     "explanation": "Phrases like 'along with', 'as well as' and 'together with' do not change the number of the main subject. The subject is 'The Prime Minister', which is singular, so the verb is 'is'."
+    },
+    {
+     "type": "mcq",
+     "q": "Identify the correct sentence.",
+     "options": [
+      "The news are very encouraging.",
+      "The news is very encouraging.",
+      "The newses are very encouraging.",
+      "A news is very encouraging."
+     ],
+     "answer": "B",
+     "explanation": "'News' looks plural but is an uncountable singular noun, so it takes 'is' and never takes 'a'. Other such nouns are information, advice and furniture."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct verb: A number of students ___ absent today.",
+     "options": [
+      "is",
+      "has been",
+      "are",
+      "was"
+     ],
+     "answer": "C",
+     "explanation": "'A number of' means 'many', so it takes a plural verb. Compare: 'The number of students is small' takes a singular verb because the subject is 'number'."
+    },
+    {
+     "type": "mcq",
+     "q": "Which part of speech is the underlined word? He ran *fast* to catch the bus.",
+     "options": [
+      "Adjective",
+      "Verb",
+      "Noun",
+      "Adverb"
+     ],
+     "answer": "D",
+     "explanation": "Here 'fast' tells us how he ran, so it modifies the verb 'ran' and works as an adverb. In 'a fast train' the same word is an adjective: the job decides the part of speech."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the abstract noun formed from 'wise'.",
+     "options": [
+      "Wisdom",
+      "Wiseness",
+      "Wisely",
+      "Wiser"
+     ],
+     "answer": "A",
+     "explanation": "Abstract nouns name qualities or ideas. The abstract noun of 'wise' is 'wisdom'; similarly brave gives bravery and free gives freedom."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct verb: Each of the players ___ given a medal.",
+     "options": [
+      "were",
+      "was",
+      "have been",
+      "are"
+     ],
+     "answer": "B",
+     "explanation": "'Each' is singular even when followed by 'of the players', so the verb is singular: 'was'. The same applies to every, either and neither."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct sentence.",
+     "options": [
+      "The police has caught the thief.",
+      "The police is catching the thieves.",
+      "The police have caught the thief.",
+      "A police have caught the thief."
+     ],
+     "answer": "C",
+     "explanation": "'Police' is a collective noun that always takes a plural verb in standard English, so 'The police have caught the thief' is correct. 'Cattle' and 'people' behave the same way."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct article: He went to ___ Himalayas last summer.",
+     "options": [
+      "a",
+      "an",
+      "no article",
+      "the"
+     ],
+     "answer": "D",
+     "explanation": "Mountain ranges take 'the' (the Himalayas, the Western Ghats, the Alps), but single peaks do not (Mount Everest, Anamudi)."
+    }
+   ],
+   "pyqs": []
+  },
+  {
+   "id": "eng-tenses-modals-conditionals",
+   "title": "Tenses, Auxiliaries, Modals and Conditionals",
+   "summary": "How English verbs show time (the twelve tenses), how helping verbs and modals (can, may, must, should, would) add meaning, and how 'if' sentences work. PSC usually gives a sentence with a blank and asks for the right tense form, modal or conditional verb.",
+   "syllabusPoints": [
+    "Grammar: Tenses and their uses",
+    "Grammar: Auxiliary verbs and modals",
+    "Grammar: Conditionals (if clauses)"
+   ],
+   "sections": [
+    {
+     "heading": "The twelve tenses at a glance",
+     "body": "English has three main times – **present, past and future** – and each has four **aspects**: simple, continuous (progressive), perfect and perfect continuous. Using the verb *write*:\n\n| | Simple | Continuous | Perfect | Perfect continuous |\n|---|---|---|---|---|\n| Present | I write | I am writing | I have written | I have been writing |\n| Past | I wrote | I was writing | I had written | I had been writing |\n| Future | I will write | I will be writing | I will have written | I will have been writing |\n\n**Uses you must know**\n\n- **Simple present**: habits, general truths and timetables. *The sun rises in the east. The train leaves at 6 a.m.*\n- **Present continuous**: action happening now or a fixed plan. *She is reading. We are meeting him tomorrow.*\n- **Present perfect**: past action with a link to now; used with *just, already, yet, ever, never, since, for*. *I have just finished my work.* Never use it with a definite past time: say *I saw him yesterday*, not \"I have seen him yesterday\".\n- **Present perfect continuous**: action that began in the past and is still going on, with *since/for*. *It has been raining since morning. He has been working here for ten years.*\n- **Simple past**: completed action at a definite past time. *He came yesterday.*\n- **Past continuous**: action in progress at a past time, often interrupted. *I was sleeping when the phone rang.*\n- **Past perfect**: the earlier of two past actions. *The train had left before we reached the station.*\n- **Future continuous**: action that will be in progress over a future period. *I will be staying here till Sunday.*\n- **Future perfect**: action completed before a future time, often with *by*. *By next March, I will have finished the course.*"
+    },
+    {
+     "heading": "Time words and common tense errors",
+     "body": "Certain time expressions point clearly to a tense. Spotting them is the quickest way to answer fill-in-the-blank questions.\n\n| Signal words | Tense to use |\n|---|---|\n| always, usually, often, every day | simple present |\n| now, at present, look!, listen! | present continuous |\n| just, already, yet, ever, never, so far, recently | present perfect |\n| since (point of time), for (period) + still going on | present perfect continuous |\n| yesterday, last week, ago, in 2019 | simple past |\n| when/while + interrupted action | past continuous |\n| before/after joining two past actions | past perfect for the earlier one |\n| tomorrow, next year | simple future |\n| by + future time | future perfect |\n\n**Since or for?** *Since* is used with a point of time (since Monday, since 2010); *for* is used with a period (for two hours, for ten years).\n\n**No future after *when, if, before, after, until, as soon as* in time clauses.** Say *I will call you when he **comes***, not \"when he will come\".\n\n**Verbs not used in continuous form** (stative verbs): know, believe, understand, like, love, hate, want, belong, own, seem, contain. Say *I know him*, not \"I am knowing him\"; *This box contains books*, not \"is containing\".\n\n**Did + base form**: after *did* use the base verb. *Did he go?* (not \"Did he went?\") *He did not come.*\n\n**Sequence of tenses**: a past tense in the main clause is usually followed by a past tense in the subordinate clause: *He said that he was tired.* A universal truth stays in the present: *The teacher said that the earth moves round the sun.*"
+    },
+    {
+     "heading": "Auxiliary verbs: be, have, do",
+     "body": "**Auxiliary (helping) verbs** help the main verb to form tenses, questions, negatives and the passive voice. The three **primary auxiliaries** are *be, have* and *do*. They can also act as main verbs.\n\n| Auxiliary | Forms | Helps to form | Example |\n|---|---|---|---|\n| be | am, is, are, was, were, been, being | continuous tenses, passive voice | She **is** singing. The letter **was** posted. |\n| have | have, has, had | perfect tenses | They **have** finished. |\n| do | do, does, did | questions, negatives, emphasis in simple present and past | **Do** you agree? I **did** tell him. |\n\n**Agreement:** *has* goes with he, she, it and singular nouns; *have* goes with I, you, we, they and plurals. *Does* goes with third person singular: *Does she know?* but *Do they know?*\n\n**Contractions and negatives:** isn't, aren't, wasn't, weren't, hasn't, haven't, doesn't, didn't. Note *am not* has no standard contraction except in the tag *aren't I?* (*I am late, aren't I?*).\n\n**Main verb vs auxiliary:**\n- *He **has** a car* – \"has\" is the main verb (possession).\n- *He **has** bought a car* – \"has\" is the auxiliary, \"bought\" is the main verb.\n- *She **does** her homework daily* – main verb.\n- *She **does** not like tea* – auxiliary.\n\nQuestions in the simple present and simple past need *do/does/did* unless the main verb is *be*: *Where does he live?* *Where is he?*"
+    },
+    {
+     "heading": "Modal auxiliaries",
+     "body": "**Modals** are special helping verbs that show ability, permission, possibility, obligation or advice. They are always followed by the **base form** of the verb (no *to*, except *ought to*), and they never take *-s*: *She can swim* (not \"cans\", not \"can to swim\").\n\n| Modal | Main meanings | Example |\n|---|---|---|\n| can | ability, informal permission | I **can** walk ten miles. **Can** I come in? |\n| could | past ability, polite request | He **could** read at four. **Could** you help me? |\n| may | permission (formal), possibility | **May** I come in, sir? It **may** rain today. |\n| might | weaker possibility | He **might** come late. |\n| must | strong obligation, logical certainty | You **must** obey the law. He **must** be tired after the journey. |\n| should / ought to | duty, advice | You **should** respect your elders. We **ought to** help the poor. |\n| will | future, willingness | I **will** help you. |\n| shall | future with I/we (formal), offers | **Shall** we start? |\n| would | polite request, past habit, conditional | **Would** you mind waiting? He **would** walk every morning. |\n| need / dare | used as modals in negatives and questions | You **needn't** come. How **dare** he say that? |\n| used to | past habit no longer true | I **used to** live in Kollam. |\n\n**Must not vs need not:** *mustn't* means \"it is forbidden\" (*You mustn't smoke here*); *needn't* means \"it is not necessary\" (*You needn't bring an umbrella*).\n\n**Modal + have + past participle** talks about the past: *You **should have** told me* (but you didn't). *He **must have** missed the bus* (I am almost sure). *She **might have** forgotten.*"
+    },
+    {
+     "heading": "Conditional sentences (if clauses)",
+     "body": "A **conditional sentence** has two parts: the *if-clause* (condition) and the *main clause* (result). PSC tests the three standard types plus the zero conditional.\n\n| Type | Meaning | If-clause | Main clause | Example |\n|---|---|---|---|---|\n| Zero | general truth | simple present | simple present | If you heat ice, it melts. |\n| First | real/likely future | simple present | will + base verb | If it rains, we will stay at home. |\n| Second | unreal or unlikely present/future | simple past | would + base verb | If I had wings, I would fly. |\n| Third | unreal past (did not happen) | past perfect | would have + past participle | If you had worked hard, you would have passed. |\n\n**Points to remember**\n\n- Never put *will* in the if-clause of a first conditional: *If he **comes**, I will tell him* (not \"If he will come\").\n- In the second conditional, use **were** for all persons in formal English: *If I **were** you, I would accept the offer. If he **were** rich, he would buy a car.*\n- The third conditional describes regret about the past: *If she **had left** early, she **would have caught** the train* (she didn't leave early, so she missed it).\n- **Inversion without *if***: *Had I known* = If I had known; *Were I the PM* = If I were the PM; *Should you need help* = If you should need help.\n- **Unless** = if not: *Unless you hurry, you will miss the bus* = If you do not hurry… Do not add another *not* after unless.\n- **Wish** follows the same pattern as the second and third conditional: *I wish I **were** taller* (present); *I wish I **had studied** harder* (past)."
+    }
+   ],
+   "keyPoints": [
+    "Present perfect is never used with a definite past time (yesterday, last year, in 2015).",
+    "'Since' + point of time; 'for' + period of time.",
+    "No 'will' after when, if, before, until, as soon as in time and condition clauses.",
+    "Stative verbs (know, believe, belong, contain) are not used in continuous forms.",
+    "Past perfect shows the earlier of two past actions: The train had left before we arrived.",
+    "Modals take the base form: can go, must go – never 'can goes' or 'must to go'.",
+    "Mustn't = prohibited; needn't = not necessary.",
+    "Second conditional: If + past, would + base verb; use 'were' for all persons (If I were you…).",
+    "Third conditional: If + had + past participle, would have + past participle.",
+    "Unless = if not; never add another 'not' after unless.",
+    "A universal truth stays in the present even after a past reporting verb."
+   ],
+   "references": [
+    {
+     "title": "British Council LearnEnglish – Reported speech (sequence of tenses)",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech"
+    },
+    {
+     "title": "English grammar (Wikipedia selection) – English grammar",
+     "url": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/e/English_grammar.htm"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: I ___ him since 2015.",
+     "options": [
+      "have known",
+      "knew",
+      "know",
+      "am knowing"
+     ],
+     "answer": "A",
+     "explanation": "'Since 2015' shows a state that began in the past and continues now, so we use the present perfect 'have known'. 'Know' is a stative verb, so the continuous form 'am knowing' is wrong."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: The patient ___ before the doctor arrived.",
+     "options": [
+      "died",
+      "had died",
+      "has died",
+      "was dying"
+     ],
+     "answer": "B",
+     "explanation": "When two past actions are compared, the earlier one goes in the past perfect. The patient's death happened first, so 'had died' is correct."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct sentence.",
+     "options": [
+      "I have seen him yesterday.",
+      "I had seen him yesterday.",
+      "I saw him yesterday.",
+      "I have saw him yesterday."
+     ],
+     "answer": "C",
+     "explanation": "'Yesterday' is a definite past time, so the simple past 'saw' is needed. The present perfect cannot be used with a definite past time expression."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: I will inform you as soon as he ___ .",
+     "options": [
+      "will arrive",
+      "arrived",
+      "would arrive",
+      "arrives"
+     ],
+     "answer": "D",
+     "explanation": "In time clauses beginning with 'as soon as', 'when', 'before' or 'until', English uses the simple present for future meaning. So 'as soon as he arrives' is correct."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: If I ___ a bird, I would fly to you.",
+     "options": [
+      "were",
+      "am",
+      "will be",
+      "had been"
+     ],
+     "answer": "A",
+     "explanation": "This is a second conditional about an imaginary present. Formal English uses 'were' for all persons in the if-clause: 'If I were a bird…'."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: If you had told me earlier, I ___ you.",
+     "options": [
+      "will help",
+      "would have helped",
+      "would help",
+      "had helped"
+     ],
+     "answer": "B",
+     "explanation": "The if-clause uses the past perfect 'had told', so this is a third conditional about an unreal past. The main clause needs 'would have + past participle': 'would have helped'."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the right modal: You ___ smoke inside the hospital; it is strictly prohibited.",
+     "options": [
+      "needn't",
+      "may",
+      "mustn't",
+      "could"
+     ],
+     "answer": "C",
+     "explanation": "'Mustn't' expresses prohibition – something that is not allowed. 'Needn't' only means something is not necessary, which does not fit 'strictly prohibited'."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the right modal: ___ I come in, sir?",
+     "options": [
+      "Must",
+      "Should",
+      "Will",
+      "May"
+     ],
+     "answer": "D",
+     "explanation": "'May' is the formal modal for asking permission. 'Can I come in?' is also heard in informal speech, but 'May I…' is the polite, exam-correct form."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: It ___ raining since morning.",
+     "options": [
+      "has been",
+      "was",
+      "is",
+      "had"
+     ],
+     "answer": "A",
+     "explanation": "An action that began in the past and is still continuing, with 'since', takes the present perfect continuous: 'It has been raining since morning'."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: By the end of next month, she ___ her course.",
+     "options": [
+      "completes",
+      "will have completed",
+      "will complete",
+      "has completed"
+     ],
+     "answer": "B",
+     "explanation": "'By + a future time' signals an action that will be finished before that point, so the future perfect 'will have completed' is used."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: Unless you work hard, you ___ .",
+     "options": [
+      "would not have failed",
+      "will not fail",
+      "will fail",
+      "failed"
+     ],
+     "answer": "C",
+     "explanation": "'Unless' already means 'if not', so the sentence means 'If you do not work hard, you will fail'. It is a first conditional: simple present in the condition, 'will + base verb' in the result."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "I ________ (stay) here till Sunday.",
+     "options": [
+      "will stay",
+      "will have stayed",
+      "will be staying",
+      "stay"
+     ],
+     "answer": "C",
+     "explanation": "An action that will be in progress over a stretch of future time ('till Sunday') takes the future continuous: 'will be staying'. The future perfect 'will have stayed' would need a 'by' time point.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank using suitable preposition. I ________walk ten miles without getting tired.",
+     "options": [
+      "must",
+      "should",
+      "can",
+      "will"
+     ],
+     "answer": "C",
+     "explanation": "Although the question says 'preposition', every option is a modal. The sentence talks about physical ability, and the modal of ability is 'can': 'I can walk ten miles without getting tired'.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "eng-tags-verbals-prepositions-comparison",
+   "title": "Question Tags, Infinitives and Gerunds, Prepositions, Correlatives and Degrees of Comparison",
+   "summary": "Five short grammar areas that appear almost every year: adding the right question tag, choosing between 'to do' and 'doing', picking the correct preposition, using correlative conjunctions in pairs, and changing degrees of comparison. Each is usually a one-line fill-in-the-blank question.",
+   "syllabusPoints": [
+    "Grammar: Question tags",
+    "Grammar: Infinitive and gerund",
+    "Grammar: Use of prepositions",
+    "Grammar: Correlatives",
+    "Grammar: Degrees of comparison"
+   ],
+   "sections": [
+    {
+     "heading": "Question tags",
+     "body": "A **question tag** is a short question added at the end of a statement to ask for agreement: *You are tired, aren't you?*\n\n**Rule 1 – opposite polarity.** A positive statement takes a negative tag; a negative statement takes a positive tag.\n- *She is a doctor, **isn't she**?*\n- *It is not raining, **is it**?*\n\n**Rule 2 – repeat the auxiliary, use a pronoun.** The tag uses the same helping verb as the statement and a pronoun for the subject. If there is no helping verb, use *do/does/did*.\n- *They have finished, **haven't they**?*\n- *He plays chess, **doesn't he**?* *You met him, **didn't you**?*\n\n**Special cases (favourites in PSC papers)**\n\n| Statement | Tag |\n|---|---|\n| I am right | aren't I? |\n| Let's go for a walk | shall we? |\n| Let him go (request/permission) | will you? |\n| Open the door (imperative) | will you? / won't you? |\n| Don't be late (negative imperative) | will you? |\n| Nobody/no one/everyone came | did they? / didn't they? (pronoun *they*) |\n| Nothing/everything is ready | is it? / isn't it? (pronoun *it*) |\n| There is a book on the table | isn't there? |\n| This/that is your pen | isn't it? |\n| These/those are yours | aren't they? |\n| He hardly/seldom/never/scarcely works | does he? (these words are negative) |\n| He used to live here | didn't he? |\n| You had better go | hadn't you? |\n| I'd rather stay | wouldn't I? |\n\nWords like *never, hardly, scarcely, seldom, barely, nobody, nothing* make a statement negative, so the tag is positive: *She never complains, **does she**?*"
+    },
+    {
+     "heading": "Infinitives and gerunds",
+     "body": "An **infinitive** is *to* + base verb (*to swim*). A **gerund** is the *-ing* form used as a noun (*swimming*). Both can be subjects or objects: *To err is human. Swimming is good exercise.*\n\n**Verbs followed by a gerund:** avoid, enjoy, finish, mind, deny, admit, consider, practise, suggest, keep, risk, miss, postpone, can't help, give up, look forward to, be used to, object to.\n- *Do you mind **sharing** the pictures?* *I look forward to **meeting** you.* *He is used to **working** late.*\n\n**Verbs followed by an infinitive:** want, hope, decide, agree, refuse, promise, plan, expect, wish, offer, manage, learn, fail, pretend, afford.\n- *She decided **to resign**.* *They refused **to pay**.*\n\n**Look out for \"to\" as a preposition.** After *look forward to, object to, be used to, be accustomed to, with a view to, confess to*, the word *to* is a preposition, so a gerund follows – never a base verb.\n\n**Bare infinitive (without *to*)** after modals (*can go*), after *make, let, help* in the active voice (*They made him **wait***; *Let me **go***), and after *had better, would rather* (*You had better **leave***). In the passive, *to* returns: *He was made **to wait***.\n\n**Change of meaning with *stop, remember, forget, try*:**\n- *He stopped **smoking*** (gave up the habit) / *He stopped **to smoke*** (paused in order to smoke).\n- *I remember **posting** the letter* (I did it and recall it) / *Remember **to post** the letter* (don't forget the future task).\n\n**Gerund with a possessive:** *I don't like **his** coming late* (formal) is preferred to \"him coming late\"."
+    },
+    {
+     "heading": "Prepositions",
+     "body": "**Prepositions** show the relation between a noun or pronoun and other words. PSC tests time, place and fixed combinations.\n\n**Time:** *at* for a point (at 6 p.m., at noon, at night), *on* for days and dates (on Monday, on 15 August), *in* for months, years, seasons and parts of the day (in May, in 2024, in the morning). *Since* for a point of time, *for* for a period, *by* for \"not later than\", *within* for \"before the end of\".\n\n**Place:** *at* for a point (at the bus stop), *in* for an enclosed area or large place (in the room, in Kerala), *on* for a surface (on the table). *Between* for two, *among* for more than two. *Beside* = by the side of; *besides* = in addition to.\n\n**Movement:** *into* (movement inside: He jumped into the river), *in* (position), *onto*, *across* (from one side to the other), *through* (from one end to the other inside something).\n\n**Fixed prepositions (very frequent):**\n\n| Word + preposition | Example |\n|---|---|\n| afraid of, fond of, proud of, aware of, capable of | She is fond of music. |\n| good at, clever at, surprised at | He is good at maths. |\n| angry with (a person), angry at/about (a thing) | She was angry with me. |\n| interested in, believe in, succeed in, persist in | He succeeded in his attempt. |\n| depend on, insist on, congratulate on, comment on | I congratulate you on your success. |\n| prefer to, similar to, senior/junior to, superior/inferior to | This cloth is superior to that. |\n| deal with, comply with, agree with (a person), agree to (a proposal) | I agree with you. |\n| qualms about, anxious about, worried about | He had no qualms about borrowing. |\n| abstain from, refrain from, differ from, prevent from | Refrain from smoking. |\n| die of (a disease), die from (a wound/cause) | He died of malaria. |\n\nNote: *senior, junior, superior, inferior, prefer* take **to**, not \"than\".\n\n**No preposition** after *discuss, enter, reach, resemble, attack, marry, order, request* (as verbs): *We discussed the plan* (not \"discussed about\"). *He entered the room.*"
+    },
+    {
+     "heading": "Correlative conjunctions",
+     "body": "**Correlatives** are conjunctions used in pairs. Both parts must be used, and the words that follow each part should be of the same grammatical kind (parallel structure).\n\n| Pair | Meaning | Example |\n|---|---|---|\n| either…or | one of two | Either you or he must go. |\n| neither…nor | not this and not that | It is neither useful nor ornamental. |\n| both…and | the two together | She is both clever and hardworking. |\n| not only…but also | adds emphasis to the second | He is not only a poet but also a painter. |\n| whether…or | alternative possibilities | I don't know whether he will come or not. |\n| no sooner…than | one thing immediately after another | No sooner had he left than it began to rain. |\n| hardly/scarcely…when | immediately after | Hardly had I reached the station when the train left. |\n| though…yet | contrast | Though he is poor, yet he is honest. |\n| so…that | result | He was so tired that he fell asleep. |\n| such…that / such…as | result / example | He is such a liar that nobody trusts him. |\n| as…as / not so…as | comparison | She is as tall as her sister. |\n| rather…than | preference | I would rather die than beg. |\n\n**Common errors**\n- *No sooner* takes **than**, never \"when\": *No sooner did I reach than he left.*\n- *Hardly* and *scarcely* take **when** (or *before*), never \"than\".\n- *Neither* goes with **nor**, never \"or\".\n- When *No sooner, Hardly, Scarcely* begin a sentence, the auxiliary comes before the subject (inversion): *No sooner **had he** arrived…*\n- Parallel structure: *She is not only **intelligent** but also **kind*** (adjective + adjective) – not \"not only intelligent but also she is kind\".\n\n**Combining two negatives:** *It is not useful. It is not ornamental.* → *It is **neither** useful **nor** ornamental.*"
+    },
+    {
+     "heading": "Degrees of comparison",
+     "body": "Adjectives and adverbs have three **degrees**: **positive** (tall), **comparative** (taller) and **superlative** (tallest).\n\n| Type | Positive | Comparative | Superlative |\n|---|---|---|---|\n| short words | tall, big, happy | taller, bigger, happier | tallest, biggest, happiest |\n| long words | beautiful | more beautiful | most beautiful |\n| irregular | good / well | better | best |\n| irregular | bad / ill | worse | worst |\n| irregular | many / much | more | most |\n| irregular | little | less | least |\n| irregular | far | farther / further | farthest / furthest |\n| irregular | old | older / elder | oldest / eldest |\n| irregular | late | later / latter | latest / last |\n\n**Usage points**\n- *Elder/eldest* are used only for members of a family and only before nouns: *my elder brother*. *Older* is used for both people and things and can follow *than*: *He is older than me.*\n- *Farther* = more distant (physical distance); *further* = additional (*further information*).\n- *Later/latest* refer to time; *latter/last* refer to order.\n- Latin comparatives take **to**, not *than*: superior to, inferior to, senior to, junior to, prior to, preferable to.\n- Never use a **double comparative**: say *better*, not \"more better\"; *most beautiful*, not \"most beautifullest\".\n- Use the comparative when comparing two: *She is the taller of the two sisters.*\n\n**Changing degrees without changing meaning** (a classic PSC item):\n\n- Superlative: *Mount Everest is the highest peak in the world.*\n- Comparative: *Mount Everest is higher than any other peak in the world.*\n- Positive: *No other peak in the world is as high as Mount Everest.*\n\nWhen the superlative means \"one of the best\", the forms become: *Kochi is one of the busiest ports* → *Kochi is busier than most other ports* → *Very few ports are as busy as Kochi.*"
+    }
+   ],
+   "keyPoints": [
+    "Positive statement → negative tag; negative statement → positive tag.",
+    "I am… aren't I? Let's… shall we? Imperatives… will you?",
+    "Never, hardly, seldom, scarcely, nobody make a sentence negative, so the tag is positive.",
+    "Mind, enjoy, avoid, finish, look forward to, be used to are followed by a gerund (-ing).",
+    "Make and let take a bare infinitive in the active voice: They made him wait.",
+    "Superior, inferior, senior, junior, prefer take 'to', not 'than'.",
+    "Discuss, enter, reach, resemble take no preposition: We discussed the issue.",
+    "No sooner… than; hardly/scarcely… when; neither… nor.",
+    "Elder/eldest only for family members; farther = distance, further = additional.",
+    "Superlative → comparative: the highest = higher than any other.",
+    "Between for two; among for more than two."
+   ],
+   "references": [
+    {
+     "title": "Wiktionary – Appendix: English tag questions",
+     "url": "https://en.wiktionary.com/wiki/Appendix:English_tag_questions"
+    },
+    {
+     "title": "Wikiversity – TESOL/Question tags",
+     "url": "https://en.wikiversity.org/wiki/TESOL/Question_tags"
+    },
+    {
+     "title": "English grammar (Wikipedia selection) – English grammar",
+     "url": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/e/English_grammar.htm"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "Add the correct question tag: I am your friend, ___",
+     "options": [
+      "amn't I?",
+      "isn't I?",
+      "am I?",
+      "aren't I?"
+     ],
+     "answer": "D",
+     "explanation": "With 'I am' the standard negative tag is 'aren't I?'. 'Amn't I' and 'isn't I' are not standard English, and 'am I?' would be a positive tag after a positive statement."
+    },
+    {
+     "type": "mcq",
+     "q": "Add the correct question tag: Let's go to the beach, ___",
+     "options": [
+      "shall we?",
+      "will we?",
+      "don't we?",
+      "won't you?"
+     ],
+     "answer": "A",
+     "explanation": "A suggestion that begins with 'Let's' (let us) always takes the tag 'shall we?'. By contrast 'Let him go' (a request) takes 'will you?'."
+    },
+    {
+     "type": "mcq",
+     "q": "Add the correct question tag: He seldom visits his parents, ___",
+     "options": [
+      "doesn't he?",
+      "does he?",
+      "isn't he?",
+      "didn't he?"
+     ],
+     "answer": "B",
+     "explanation": "'Seldom' is a negative word, so the statement is negative and needs a positive tag. The verb 'visits' is simple present, so the tag uses 'does': 'does he?'."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: I am looking forward to ___ you soon.",
+     "options": [
+      "see",
+      "be seeing",
+      "seeing",
+      "have seen"
+     ],
+     "answer": "C",
+     "explanation": "In 'look forward to', the word 'to' is a preposition, not part of an infinitive. A preposition is followed by a gerund, so 'seeing' is correct."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: The teacher made the boy ___ the lesson again.",
+     "options": [
+      "to read",
+      "reading",
+      "reads",
+      "read"
+     ],
+     "answer": "D",
+     "explanation": "In the active voice, 'make' is followed by a bare infinitive (base form without 'to'): 'made the boy read'. In the passive it becomes 'The boy was made to read'."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: He is junior ___ me in service.",
+     "options": [
+      "to",
+      "from",
+      "than",
+      "of"
+     ],
+     "answer": "A",
+     "explanation": "Latin comparatives such as junior, senior, superior, inferior and prior take 'to', not 'than'. So: 'He is junior to me'."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: No sooner had the thief seen the police ___ he ran away.",
+     "options": [
+      "when",
+      "than",
+      "then",
+      "that"
+     ],
+     "answer": "B",
+     "explanation": "The correlative pair is 'no sooner… than'. 'Hardly' and 'scarcely' pair with 'when', but 'no sooner' always takes 'than'."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: The two brothers quarrelled ___ themselves.",
+     "options": [
+      "among",
+      "with",
+      "between",
+      "within"
+     ],
+     "answer": "C",
+     "explanation": "'Between' is used for two people or things, 'among' for more than two. Since there are two brothers, 'between themselves' is correct."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the comparative form: Kerala is ___ than many other Indian states in literacy.",
+     "options": [
+      "more advance",
+      "most advanced",
+      "advanceder",
+      "more advanced"
+     ],
+     "answer": "D",
+     "explanation": "Long adjectives form the comparative with 'more': 'more advanced'. The word 'than' tells us a comparative is needed, not a superlative."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into the positive degree: 'Anamudi is the highest peak in South India.'",
+     "options": [
+      "No other peak in South India is as high as Anamudi.",
+      "Anamudi is higher than any other peak in South India.",
+      "Anamudi is as high as other peaks in South India.",
+      "Very few peaks in South India are higher than Anamudi."
+     ],
+     "answer": "A",
+     "explanation": "The positive degree of a superlative statement is 'No other … is as … as …'. Option B is the comparative form of the same sentence."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct sentence.",
+     "options": [
+      "We discussed the problem.",
+      "We discussed on the problem.",
+      "We discussed about the problem.",
+      "We discussed over the problem."
+     ],
+     "answer": "A",
+     "explanation": "'Discuss' is a transitive verb and takes a direct object without a preposition. 'Discuss about' is a very common error that PSC often tests."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: Ravi is my ___ brother.",
+     "options": [
+      "older",
+      "elder",
+      "eldest of",
+      "oldest"
+     ],
+     "answer": "B",
+     "explanation": "'Elder' is used for family members and directly before a noun: 'my elder brother'. 'Older' is used with 'than' (He is older than me)."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "Complete the following sentence using appropriate question tag. It is not raining, _______",
+     "options": [
+      "is it ?",
+      "isn't it ?",
+      "will it ?",
+      "wont it ?"
+     ],
+     "answer": "A",
+     "explanation": "The statement is negative ('is not raining'), so the tag must be positive. It repeats the auxiliary 'is' with the pronoun 'it': 'is it?'.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Combine the two sentences using suitable correlative conjunction. It is not useful. It is not ornamental.",
+     "options": [
+      "not only...but also",
+      "both...and",
+      "neither...nor",
+      "either...or"
+     ],
+     "answer": "C",
+     "explanation": "Both sentences are negative, so they combine with 'neither…nor': 'It is neither useful nor ornamental.' 'Not only…but also' and 'both…and' would make the meaning positive.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank using appropriate gerund form of the word given in bracket. do you mind ________ (share) some pictures of your trip on Facebook ?",
+     "options": [
+      "to share",
+      "sharing",
+      "being shared",
+      "to sharing"
+     ],
+     "answer": "B",
+     "explanation": "The verb 'mind' is always followed by a gerund (-ing form): 'Do you mind sharing…?'. Other such verbs are enjoy, avoid, finish and suggest.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank using suitable preposition. He felt no qualms ________ borrowing money from his friends.",
+     "options": [
+      "to",
+      "about",
+      "for",
+      "no preposition needed"
+     ],
+     "answer": "B",
+     "explanation": "'Qualm' (a feeling of doubt or unease) is followed by 'about': 'to have no qualms about doing something'. The gerund 'borrowing' after it confirms a preposition is needed.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "eng-speech-voice-correction",
+   "title": "Direct and Indirect Speech, Active and Passive Voice, Sentence Correction",
+   "summary": "Transforming sentences: reporting someone's words in indirect speech, changing active sentences to the passive and back, and finding the error in a sentence. PSC gives one sentence and four transformed versions, or asks which part of a sentence has an error.",
+   "syllabusPoints": [
+    "Grammar: Direct and indirect speech",
+    "Grammar: Active and passive voice",
+    "Grammar: Correction of sentences"
+   ],
+   "sections": [
+    {
+     "heading": "Direct to indirect speech: the core rules",
+     "body": "In **direct speech** we quote the exact words: *He said, \"I am busy.\"* In **indirect (reported) speech** we report the meaning without quotation marks: *He said that he was busy.*\n\n**1. Tense change (when the reporting verb is past):**\n\n| Direct | Indirect |\n|---|---|\n| simple present (am/is, write) | simple past (was, wrote) |\n| present continuous (is writing) | past continuous (was writing) |\n| present perfect (has written) | past perfect (had written) |\n| simple past (wrote) | past perfect (had written) |\n| will / shall | would / should |\n| can / may | could / might |\n| must | had to (or must) |\n\nNo tense change if the reporting verb is in the present (*He says that he is busy*) or if the words are a universal truth or habitual fact (*The teacher said that water boils at 100°C*).\n\n**2. Pronoun change** follows the person: first person changes to the subject of the reporting verb, second person to the object of the reporting verb. *She said to me, \"You are late\"* → *She told me that I was late.*\n\n**3. Words of nearness change to words of distance:**\n\n| Direct | Indirect |\n|---|---|\n| now | then |\n| today / tonight | that day / that night |\n| yesterday | the previous day / the day before |\n| tomorrow | the next day / the following day |\n| ago | before |\n| this / these | that / those |\n| here | there |\n| last night | the previous night |\n\n**4. Reporting verb:** *said to* becomes *told* when followed by the listener: *He said to me* → *He told me*."
+    },
+    {
+     "heading": "Questions, commands and exclamations in indirect speech",
+     "body": "**Yes/no questions:** reporting verb becomes *asked* (*enquired, wanted to know*), joined by **if** or **whether**. The question becomes a statement (subject before verb) and the question mark goes.\n- *He said to me, \"Are you coming?\"* → *He asked me **if I was** coming.*\n\n**Wh-questions:** the question word itself joins the clauses.\n- *She said to him, \"Where do you live?\"* → *She asked him **where he lived**.* (not \"where did he live\")\n\n**Commands and requests:** reporting verb becomes *told, ordered, commanded, requested, advised, begged*; the imperative becomes a **to-infinitive**; a negative command takes **not to**.\n- *The teacher said to the boy, \"Sit down.\"* → *The teacher **told** the boy **to sit** down.*\n- *He said to me, \"Please help me.\"* → *He **requested** me **to help** him.*\n- *Mother said, \"Don't touch the fire.\"* → *Mother **told** me **not to touch** the fire.*\n\n**Suggestions with \"Let's\":** *He said, \"Let's go for a walk.\"* → *He **suggested that they should go** for a walk* (or *proposed going* for a walk).\n\n**Exclamations and wishes:** use *exclaimed with joy/sorrow/wonder*, *wished*, *prayed*, *cursed*, and turn the exclamation into a statement.\n- *She said, \"What a lovely garden!\"* → *She **exclaimed** that it was a very lovely garden.*\n- *He said, \"Alas! I am ruined.\"* → *He **exclaimed with sorrow** that he was ruined.*\n- *They said, \"May God bless you!\"* → *They **prayed that God might bless** me.*\n\n**Greetings:** *He said, \"Good morning, sir.\"* → *He **wished** his teacher good morning.*\n\n**Yes / No answers:** *He said, \"Yes.\"* → *He **replied in the affirmative**.*"
+    },
+    {
+     "heading": "Active and passive voice",
+     "body": "In the **active voice** the subject does the action: *Ravi wrote a letter.* In the **passive voice** the receiver of the action becomes the subject: *A letter was written by Ravi.*\n\n**How to change:** object → subject; use the correct form of **be** + **past participle**; the old subject goes after *by* (it may be dropped if unimportant). Only verbs with an object (transitive verbs) can be made passive.\n\n| Tense | Active | Passive |\n|---|---|---|\n| simple present | She writes a letter. | A letter is written by her. |\n| present continuous | She is writing a letter. | A letter is being written by her. |\n| present perfect | She has written a letter. | A letter has been written by her. |\n| simple past | She wrote a letter. | A letter was written by her. |\n| past continuous | She was writing a letter. | A letter was being written by her. |\n| past perfect | She had written a letter. | A letter had been written by her. |\n| simple future | She will write a letter. | A letter will be written by her. |\n| future perfect | She will have written a letter. | A letter will have been written by her. |\n| modals | She can/must write a letter. | A letter can/must be written by her. |\n\nPerfect continuous tenses and the future continuous are not normally changed to the passive.\n\n**Pronouns change case:** I → me, we → us, he → him, she → her, they → them, who → by whom.\n- *Who broke the glass?* → *By whom was the glass broken?*\n\n**Two objects:** *He gave me a book* → *I was given a book by him* or *A book was given to me by him.*\n\n**Verbs with prepositions** keep the preposition: *They laughed at him* → *He was laughed at.*\n\n**Agents other than *by*:** *known to, interested in, pleased with, surprised at, filled with, covered with*: *The hall was filled with people.*"
+    },
+    {
+     "heading": "Passive of imperatives, questions and special forms",
+     "body": "**Imperative sentences** take *let* or are recast with *requested/ordered/advised*:\n- *Shut the door.* → *Let the door be shut.*\n- *Please draw the figure.* → *You are requested to draw the figure.*\n- *Do not touch the wires.* → *Let the wires not be touched* / *You are warned not to touch the wires.*\n- *Obey your parents.* → *You are advised to obey your parents.*\n\nUse **requested** for *please* sentences, **ordered/commanded** for commands, **advised** for advice, **warned** for warnings, and **forbidden** for prohibitions.\n\n**Questions:**\n- *Did he write the letter?* → *Was the letter written by him?*\n- *Have you finished the work?* → *Has the work been finished by you?*\n- *Why did she call you?* → *Why were you called by her?*\n\n**Sentences with *people/they/someone* as subject** usually drop the agent:\n- *People speak English all over the world.* → *English is spoken all over the world.*\n- *Someone has stolen my bag.* → *My bag has been stolen.*\n- *They say that he is honest.* → *It is said that he is honest* / *He is said to be honest.*\n\n**Infinitive passive:** *There is a lot of work to do* → *There is a lot of work to be done.*\n\n**Passive to active:** reverse the steps. Find the doer (after *by*) and make it the subject; use the active form of the same tense. *The thief was caught by the police* → *The police caught the thief.* If there is no agent, use a suitable subject such as *someone* or *they*.\n\n**Checking your answer:** the tense must stay the same. If the active is simple past (*wrote*), the passive must use *was/were* + past participle – never *has been* or *is*."
+    },
+    {
+     "heading": "Sentence correction: common errors",
+     "body": "Error-spotting questions usually test a handful of rules. Check these in order: subject-verb agreement, tense, pronoun, preposition, article, word order, and redundancy.\n\n| Wrong | Correct | Rule |\n|---|---|---|\n| He is senior than me. | He is senior to me. | Latin comparatives take *to* |\n| One of my friend is a doctor. | One of my friends is a doctor. | *one of* + plural noun + singular verb |\n| He gave me many advices. | He gave me a lot of advice. | *advice* is uncountable |\n| I am knowing him well. | I know him well. | stative verb |\n| He did not came. | He did not come. | *did* + base form |\n| Return back the book. | Return the book. | redundancy (*return* already means back) |\n| Myself Ravi. | I am Ravi. / My name is Ravi. | reflexive pronoun misuse |\n| Each of the students have a book. | Each of the students has a book. | *each* is singular |\n| He as well as his friends were late. | He as well as his friends was late. | *as well as* does not change number |\n| Though he is poor but he is honest. | Though he is poor, he is honest. | *though* is not followed by *but* |\n| Unless you do not work hard, you will fail. | Unless you work hard, you will fail. | *unless* already means *if not* |\n| She is more cleverer than her sister. | She is cleverer than her sister. | double comparative |\n| He prefers tea than coffee. | He prefers tea to coffee. | *prefer… to* |\n| The cattle is grazing. | The cattle are grazing. | *cattle* is plural |\n| I have visited Delhi last year. | I visited Delhi last year. | present perfect with definite past time |\n| Let you and I go. | Let you and me go. | object form after *let* |\n\n**Redundant pairs to avoid:** *return back, repeat again, revert back, cousin brother/sister, each and every one* (use one), *the reason is because* (use *that*), *discuss about*, *ascend up*, *descend down*."
+    }
+   ],
+   "keyPoints": [
+    "In indirect speech a past reporting verb pulls the tense one step back: is → was, has → had, will → would.",
+    "Universal truths keep the present tense: He said that the earth is round.",
+    "Now → then, today → that day, tomorrow → the next day, yesterday → the previous day, here → there.",
+    "Yes/no questions are reported with if/whether; wh-questions keep the question word and statement order.",
+    "Commands become to-infinitives; negative commands become 'not to'.",
+    "Passive = be + past participle; the tense must stay the same.",
+    "Present continuous passive: is/are being + past participle.",
+    "Requests in the passive: 'You are requested to…'.",
+    "'Who' in the active becomes 'By whom' in the passive.",
+    "Prefer… to; senior/junior… to; unless never takes another 'not'.",
+    "Avoid redundancy: return back, repeat again, discuss about."
+   ],
+   "references": [
+    {
+     "title": "British Council LearnEnglish – Reported speech",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech"
+    },
+    {
+     "title": "British Council India – English reported speech rule",
+     "url": "https://www.britishcouncil.in/blog/English-reported-speech-rule"
+    },
+    {
+     "title": "Wikibooks – English in Use/Subject-verb Agreement",
+     "url": "https://en.wikibooks.org/wiki/English_in_Use/Subject-verb_Agreement"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "Change into indirect speech: He said, \"I am writing a letter.\"",
+     "options": [
+      "He said that he is writing a letter.",
+      "He said that I was writing a letter.",
+      "He said that he was writing a letter.",
+      "He told that he had been writing a letter."
+     ],
+     "answer": "C",
+     "explanation": "With a past reporting verb, the present continuous 'am writing' becomes the past continuous 'was writing', and 'I' becomes 'he'. The reporting verb 'said' stays because no listener is named."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into indirect speech: She said to me, \"Where do you live?\"",
+     "options": [
+      "She asked me where did I live.",
+      "She asked me where I live.",
+      "She told me where I lived.",
+      "She asked me where I lived."
+     ],
+     "answer": "D",
+     "explanation": "A wh-question is reported with 'asked' and the question word, and the word order becomes that of a statement: 'where I lived'. 'Do you live' moves back to 'lived'."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into indirect speech: The teacher said to the students, \"Do not make a noise.\"",
+     "options": [
+      "The teacher told the students not to make a noise.",
+      "The teacher told the students do not make a noise.",
+      "The teacher said the students not to make a noise.",
+      "The teacher asked the students that they did not make a noise."
+     ],
+     "answer": "A",
+     "explanation": "A negative command is reported with 'told/ordered' + object + 'not to' + base verb. 'Said to' becomes 'told' when the listener is named."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into indirect speech: He said, \"I will go tomorrow.\"",
+     "options": [
+      "He said that he will go tomorrow.",
+      "He said that he would go the next day.",
+      "He said that he would go tomorrow.",
+      "He said that I would go the next day."
+     ],
+     "answer": "B",
+     "explanation": "'Will' becomes 'would' and 'tomorrow' becomes 'the next day' (or 'the following day') in indirect speech."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into indirect speech: The teacher said, \"The sun rises in the east.\"",
+     "options": [
+      "The teacher said that the sun rose in the east.",
+      "The teacher said that the sun had risen in the east.",
+      "The teacher said that the sun rises in the east.",
+      "The teacher told that the sun was rising in the east."
+     ],
+     "answer": "C",
+     "explanation": "A universal truth keeps its present tense even after a past reporting verb. So 'rises' does not change."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into passive voice: The cat killed the rat.",
+     "options": [
+      "The rat is killed by the cat.",
+      "The rat was being killed by the cat.",
+      "The rat has been killed by the cat.",
+      "The rat was killed by the cat."
+     ],
+     "answer": "D",
+     "explanation": "The active verb 'killed' is simple past, so the passive uses 'was' + past participle: 'The rat was killed by the cat'. The tense must not change."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into passive voice: They are building a new bridge.",
+     "options": [
+      "A new bridge is being built by them.",
+      "A new bridge was being built by them.",
+      "A new bridge is built by them.",
+      "A new bridge has been built by them."
+     ],
+     "answer": "A",
+     "explanation": "The present continuous 'are building' becomes 'is/are being + past participle' in the passive: 'A new bridge is being built by them'."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into passive voice: Who wrote this novel?",
+     "options": [
+      "Who was this novel written by him?",
+      "By whom was this novel written?",
+      "By whom this novel was written?",
+      "Whom was this novel written?"
+     ],
+     "answer": "B",
+     "explanation": "'Who' as subject becomes 'By whom' in the passive, and the question keeps the auxiliary before the subject: 'By whom was this novel written?'."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into active voice: The letter has been posted by Meera.",
+     "options": [
+      "Meera posted the letter.",
+      "Meera had posted the letter.",
+      "Meera has posted the letter.",
+      "Meera is posting the letter."
+     ],
+     "answer": "C",
+     "explanation": "'Has been posted' is present perfect passive, so the active form is present perfect too: 'Meera has posted the letter'."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into passive voice: Open the window.",
+     "options": [
+      "The window is opened.",
+      "The window was opened by you.",
+      "Let the window is opened.",
+      "Let the window be opened."
+     ],
+     "answer": "D",
+     "explanation": "An imperative command becomes passive with 'Let + object + be + past participle': 'Let the window be opened'."
+    },
+    {
+     "type": "mcq",
+     "q": "Find the part with an error: He prefers (A) / coffee than (B) / tea in the (C) / morning. (D)",
+     "options": [
+      "He prefers",
+      "coffee than",
+      "tea in the",
+      "morning"
+     ],
+     "answer": "B",
+     "explanation": "'Prefer' is followed by 'to', not 'than': 'He prefers coffee to tea'. So the error is in part B."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct sentence.",
+     "options": [
+      "Please return the book.",
+      "Please return the book back.",
+      "Please return back the book.",
+      "Please return back."
+     ],
+     "answer": "A",
+     "explanation": "'Return' already means 'give back' or 'come back', so adding 'back' is redundant. The correct sentence is simply 'Please return the book'."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "Choose the right option that suggests change in voice of the sentence. Please draw the figure.",
+     "options": [
+      "You are instructed to draw the figure.",
+      "You are requested to draw the figure.",
+      "You are ordered to draw the figure.",
+      "You are implored to draw the figure."
+     ],
+     "answer": "B",
+     "explanation": "An imperative with 'please' is a request, so its passive form uses 'requested': 'You are requested to draw the figure.' 'Ordered' or 'instructed' would change a polite request into a command.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "eng-vocabulary-words",
+   "title": "Vocabulary 1: Plurals, Gender, Collective Nouns, Word Formation, Synonyms, Antonyms and Spelling",
+   "summary": "Word-level knowledge: irregular plurals, masculine and feminine forms, collective nouns, building words with prefixes and suffixes, compound words, synonyms, antonyms and correctly spelt words. PSC asks one-word answers such as 'the plural of crisis' or 'the correctly spelt word'.",
+   "syllabusPoints": [
+    "Vocabulary: Singular and plural",
+    "Vocabulary: Change of gender",
+    "Vocabulary: Collective nouns",
+    "Vocabulary: Word formation from other words, use of prefix and suffix",
+    "Vocabulary: Compound words",
+    "Vocabulary: Synonyms",
+    "Vocabulary: Antonyms",
+    "Vocabulary: Spelling test"
+   ],
+   "sections": [
+    {
+     "heading": "Singular and plural",
+     "body": "Most nouns add **-s** or **-es** (book → books, box → boxes, church → churches). The PSC questions are about the exceptions.\n\n| Rule | Examples |\n|---|---|\n| consonant + y → -ies | baby → babies, city → cities (but boy → boys, key → keys) |\n| -f/-fe → -ves | knife → knives, leaf → leaves, wife → wives, half → halves, thief → thieves |\n| -f that just add -s | roof → roofs, chief → chiefs, proof → proofs, belief → beliefs, cliff → cliffs |\n| -o → -oes | hero → heroes, potato → potatoes, tomato → tomatoes, echo → echoes |\n| -o → -os | photo → photos, piano → pianos, radio → radios, studio → studios |\n| vowel change | man → men, foot → feet, tooth → teeth, goose → geese, mouse → mice |\n| -en | ox → oxen, child → children |\n| Latin/Greek -is → -es | crisis → crises, analysis → analyses, basis → bases, thesis → theses, axis → axes |\n| -um → -a | datum → data, medium → media, memorandum → memoranda, bacterium → bacteria, curriculum → curricula |\n| -us → -i | stimulus → stimuli, radius → radii, nucleus → nuclei, fungus → fungi, cactus → cacti |\n| -on → -a | phenomenon → phenomena, criterion → criteria |\n| -a → -ae | formula → formulae (also formulas), larva → larvae, antenna → antennae |\n| same in both | sheep, deer, swine, fish (usually), series, species, aircraft |\n\n**Compound nouns** pluralise the main word: *son-in-law → sons-in-law, passer-by → passers-by, commander-in-chief → commanders-in-chief, step-son → step-sons*. When there is no clear main noun, the last word changes: *forget-me-not → forget-me-nots*. With *man/woman* both parts change: *manservant → menservants*.\n\n**Letters, figures and abbreviations:** *MLA → MLAs*, *mind your p's and q's*."
+    },
+    {
+     "heading": "Gender and collective nouns",
+     "body": "**Gender** – masculine and feminine pairs that PSC asks:\n\n| Masculine | Feminine | Masculine | Feminine |\n|---|---|---|---|\n| bachelor | spinster (maid) | lad | lass |\n| bridegroom | bride | lord | lady |\n| drake | duck | monk | nun |\n| gander | goose | nephew | niece |\n| hart / stag | hind / doe | ram | ewe |\n| horse / stallion | mare | sir | madam |\n| bull / ox | cow | wizard | witch |\n| dog | bitch | fox | vixen |\n| hero | heroine | widower | widow |\n| emperor | empress | tiger | tigress |\n| host | hostess | actor | actress |\n| peacock | peahen | cock | hen |\n| landlord | landlady | czar / tsar | czarina / tsarina |\n| sultan | sultana | testator | testatrix |\n\nCommon-gender nouns (used for both): *teacher, doctor, child, friend, parent, cousin, student*. Neuter: *table, book, river*.\n\n**Collective nouns** – a single word for a group:\n\n| Group | Collective noun |\n|---|---|\n| cattle | herd | \n| sheep, birds, goats | flock |\n| bees | swarm |\n| fish | shoal / school |\n| lions | pride |\n| wolves, hounds, cards | pack |\n| ships | fleet |\n| soldiers | army / troop / regiment |\n| singers | choir |\n| sailors | crew |\n| thieves, robbers | gang / band |\n| grapes, keys, flowers | bunch |\n| stars | galaxy / constellation |\n| judges (in court) | bench |\n| listeners | audience |\n| spectators | crowd |\n| islands | archipelago / group |\n| mountains | range |\n| books | library / pile |\n| puppies, kittens | litter |\n| elephants | herd |\n| angels | host |\n| arrows | quiver |"
+    },
+    {
+     "heading": "Word formation: prefixes, suffixes and compound words",
+     "body": "New words are made by adding a **prefix** (before the root) or a **suffix** (after the root), or by joining two words into a **compound**.\n\n**Negative prefixes – choose carefully**\n\n| Prefix | Words |\n|---|---|\n| un- | unhappy, unable, unkind, unusual |\n| in- | incorrect, inactive, incapable, inefficient |\n| im- (before b, m, p) | impossible, immoral, impatient, imbalance |\n| il- (before l) | illegal, illiterate, illogical, illegible |\n| ir- (before r) | irregular, irresponsible, irrelevant, irrational |\n| dis- | dishonest, disagree, disobey, dislike |\n| mis- (wrongly) | misuse, misunderstand, mislead, misprint |\n| non- | non-violence, nonsense, non-stop |\n\n**Other common prefixes:** *anti-* (against: antibiotic), *pre-* (before: prehistoric), *post-* (after: postwar), *sub-* (under: subway), *super-* (above: superpower), *inter-* (between: international), *trans-* (across: transport), *mono-* (one: monologue), *bi-* (two: bicycle), *tri-* (three: triangle), *re-* (again: rewrite), *over-* (too much: overload), *ex-* (former: ex-minister), *co-* (together: co-operate), *mal-* (bad: malnutrition), *auto-* (self: autobiography).\n\n**Suffixes change the part of speech**\n\n| Make | Suffixes | Examples |\n|---|---|---|\n| nouns | -ness, -ity, -ment, -tion, -ance/-ence, -hood, -ship, -dom | kindness, ability, development, education, importance, childhood, friendship, freedom |\n| adjectives | -ful, -less, -able/-ible, -ous, -ive, -al, -ic, -ish | careful, careless, readable, famous, active, natural, heroic, childish |\n| verbs | -ise/-ize, -en, -fy, -ate | modernise, strengthen, simplify, activate |\n| adverbs | -ly, -wise | quickly, clockwise |\n\n**Compound words** join two words: *blackboard, sunflower, toothpaste, bookshelf, railway, passer-by, mother-in-law, well-known, breakthrough*. They may be closed (notebook), hyphenated (twenty-one, up-to-date) or open (post office, high school)."
+    },
+    {
+     "heading": "Synonyms and antonyms",
+     "body": "A **synonym** has the same or nearly the same meaning; an **antonym** has the opposite meaning. PSC usually picks words from the formal end of the vocabulary. Learn these high-frequency sets.\n\n| Word | Synonym | Antonym |\n|---|---|---|\n| abundant | plentiful, ample | scarce |\n| affluent | wealthy, rich | poor, needy |\n| ancient | old, antique | modern |\n| arrogant | proud, haughty | humble, modest |\n| benevolent | kind, generous | malevolent, cruel |\n| brief | short, concise | lengthy |\n| candid | frank, open | secretive, guarded |\n| diligent | hardworking, industrious | lazy |\n| eminent | famous, distinguished | unknown, obscure |\n| enormous | huge, vast | tiny |\n| frugal | thrifty, economical | extravagant, lavish |\n| genuine | real, authentic | fake |\n| hostile | unfriendly | friendly |\n| obstinate | stubborn | flexible, docile |\n| optimistic | hopeful | pessimistic |\n| prudent | wise, careful | rash, imprudent |\n| slain | killed | – |\n| timid | shy, fearful | bold |\n| transparent | clear | opaque |\n| verbose | wordy | concise, terse |\n| vacant | empty | occupied |\n| zenith | peak, summit | nadir |\n\n**Antonyms often formed with prefixes:** legal – illegal, honest – dishonest, possible – impossible, regular – irregular, literate – illiterate.\n\n**Exam technique:** read the full sentence and decide the meaning in context first. Then eliminate options that are related but not equal (for example, for *killed*, \"defeated\" and \"outnumbered\" are battle words but do not mean killed; \"slain\" does). For antonyms, watch for traps where one option is a synonym of the given word."
+    },
+    {
+     "heading": "Spelling: commonly misspelt words",
+     "body": "Spelling questions give four versions of one word. Learn the correct forms of words that trip people up, and a few rules.\n\n**Rules that help**\n- *i before e except after c* (when the sound is \"ee\"): believe, achieve, field; but receive, ceiling, deceive. Exceptions: seize, weird, either, neither.\n- Doubling the final consonant: a short one-syllable word ending consonant-vowel-consonant doubles before a vowel suffix: run → running, stop → stopped. In two-syllable words, double only if the stress is on the last syllable: begin → beginning, occur → occurred, refer → referred; but visit → visited, travel → travelled (British spelling doubles l).\n- Drop the silent e before a vowel suffix: hope → hoping, write → writing; keep it before a consonant suffix: hope → hopeful, care → careful. Exceptions: argument, truly, ninth.\n\n**Correct spellings to memorise**\n\n| | | |\n|---|---|---|\n| accommodation | achievement | acquaintance |\n| bureaucracy | committee | conscientious |\n| conscience | definitely | embarrass |\n| entrepreneur | environment | exaggerate |\n| guarantee | harass | hierarchy |\n| independent | maintenance | millennium |\n| miniature | mischievous | necessary |\n| occasion | occurrence | parliament |\n| perseverance | privilege | pronunciation |\n| questionnaire | receive | recommend |\n| rhythm | separate | cemetery |\n| surveillance | threshold | tomorrow |\n\n**Confusing endings:** *-ance/-ence* (attendance, existence, independence, maintenance), *-able/-ible* (acceptable, responsible, permissible), *-ary/-ery* (dictionary, stationary = not moving; stationery = writing materials).\n\nNotice that **conscientious** (careful, taking great care) keeps the whole word *science* inside it: con-sci-en-tious."
+    }
+   ],
+   "keyPoints": [
+    "Crisis → crises, phenomenon → phenomena, criterion → criteria, datum → data, medium → media.",
+    "Radius → radii, nucleus → nuclei, fungus → fungi; formula → formulae.",
+    "Son-in-law → sons-in-law; passer-by → passers-by; commander-in-chief → commanders-in-chief.",
+    "Roof → roofs, chief → chiefs, but knife → knives, thief → thieves.",
+    "Fox – vixen, drake – duck, gander – goose, ram – ewe, stag – hind, bachelor – spinster.",
+    "Pride of lions, shoal of fish, swarm of bees, crew of sailors, bench of judges, quiver of arrows.",
+    "il- before l (illegal), ir- before r (irregular), im- before b/m/p (impossible).",
+    "Zenith ↔ nadir; frugal ↔ extravagant; verbose ↔ concise.",
+    "Correct spellings: accommodation, conscientious, millennium, embarrass, separate, questionnaire.",
+    "Stationary = not moving; stationery = paper and pens."
+   ],
+   "references": [
+    {
+     "title": "English grammar (Wikipedia selection) – English grammar",
+     "url": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/e/English_grammar.htm"
+    },
+    {
+     "title": "Wikibooks – English in Use/Subject-verb Agreement",
+     "url": "https://en.wikibooks.org/wiki/English_in_Use/Subject-verb_Agreement"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "What is the plural of 'crisis'?",
+     "options": [
+      "crisises",
+      "crises",
+      "crisis",
+      "crisii"
+     ],
+     "answer": "B",
+     "explanation": "Greek nouns ending in -is change to -es in the plural: crisis → crises, analysis → analyses, thesis → theses."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the plural of 'son-in-law'?",
+     "options": [
+      "son-in-laws",
+      "sons-in-laws",
+      "sons-in-law",
+      "son-ins-law"
+     ],
+     "answer": "C",
+     "explanation": "In compound nouns the main noun takes the plural ending. The main word here is 'son', so the plural is 'sons-in-law'."
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these is the correct plural?",
+     "options": [
+      "Knifes",
+      "Proves",
+      "Chieves",
+      "Roofs"
+     ],
+     "answer": "D",
+     "explanation": "'Roof' simply adds -s to become 'roofs', like chief → chiefs and proof → proofs. 'Knife' becomes 'knives', so 'knifes' is wrong."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the feminine of 'fox'.",
+     "options": [
+      "Vixen",
+      "Doe",
+      "Foxess",
+      "Hind"
+     ],
+     "answer": "A",
+     "explanation": "The female fox is called a 'vixen'. 'Doe' and 'hind' are female deer, the partners of 'buck' and 'stag/hart'."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the feminine of 'gander'.",
+     "options": [
+      "Duck",
+      "Goose",
+      "Pen",
+      "Hen"
+     ],
+     "answer": "B",
+     "explanation": "A 'gander' is a male goose and the female is a 'goose'. Don't confuse with 'drake', the male duck."
+    },
+    {
+     "type": "mcq",
+     "q": "A ___ of lions was resting under the tree.",
+     "options": [
+      "herd",
+      "pack",
+      "pride",
+      "swarm"
+     ],
+     "answer": "C",
+     "explanation": "The collective noun for lions is 'pride'. 'Pack' is used for wolves, 'herd' for cattle or elephants and 'swarm' for bees."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct collective noun: a ___ of arrows.",
+     "options": [
+      "bundle",
+      "bunch",
+      "sheaf",
+      "quiver"
+     ],
+     "answer": "D",
+     "explanation": "A 'quiver' is the case that holds arrows, and 'a quiver of arrows' is the standard collective phrase PSC asks."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct antonym of 'legal'.",
+     "options": [
+      "Illegal",
+      "Inlegal",
+      "Unlegal",
+      "Dislegal"
+     ],
+     "answer": "A",
+     "explanation": "Words beginning with 'l' take the negative prefix 'il-': legal → illegal, literate → illiterate, logical → illogical."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the antonym of 'zenith'.",
+     "options": [
+      "Summit",
+      "Nadir",
+      "Peak",
+      "Apex"
+     ],
+     "answer": "B",
+     "explanation": "'Zenith' means the highest point; its opposite is 'nadir', the lowest point. Summit, peak and apex are synonyms of zenith."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the synonym of 'frugal'.",
+     "options": [
+      "Wasteful",
+      "Lavish",
+      "Thrifty",
+      "Generous"
+     ],
+     "answer": "C",
+     "explanation": "'Frugal' means careful with money or food, i.e. 'thrifty' or economical. 'Wasteful' and 'lavish' are its antonyms."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correctly spelt word.",
+     "options": [
+      "Accomodation",
+      "Acommodation",
+      "Accommodasion",
+      "Accommodation"
+     ],
+     "answer": "D",
+     "explanation": "'Accommodation' has double c and double m. A memory hook: it is big enough to accommodate two c's and two m's."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word meaning 'a period of a thousand years' is spelt correctly?",
+     "options": [
+      "Millennium",
+      "Millenium",
+      "Milennium",
+      "Milenium"
+     ],
+     "answer": "A",
+     "explanation": "'Millennium' has double l and double n (from Latin mille = thousand and annus = year)."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "Choose the synonym of the word italicised in the sentence from the given options. He was killed in the battlefield.",
+     "options": [
+      "Confiscate",
+      "Slain",
+      "Outnumbered",
+      "defeated"
+     ],
+     "answer": "B",
+     "explanation": "'Slain' is the past participle of 'slay', meaning 'killed', usually in battle. 'Defeated' and 'outnumbered' are battle words but do not mean killed; 'confiscate' means to seize property.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Give the correct spelling of the adjective that means careful or taking great care.",
+     "options": [
+      "Conscientious",
+      "Conscintious",
+      "Conscientius",
+      "Concientious"
+     ],
+     "answer": "A",
+     "explanation": "'Conscientious' (con-sci-en-tious) keeps the word 'science' inside it and ends in -tious. It means doing one's work carefully and thoroughly.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "eng-phrasal-idioms-substitutes",
+   "title": "Vocabulary 2: Phrasal Verbs, Idioms, One-Word Substitutes, Foreign Phrases, Confused Words and Abbreviations",
+   "summary": "Expressions whose meaning is more than the sum of their words: phrasal verbs, idioms and phrases, one-word substitutes, Latin and French expressions used in English, pairs of words that are easily confused, and common abbreviations. PSC gives the expression and asks its meaning, or gives a meaning and asks for the expression.",
+   "syllabusPoints": [
+    "Vocabulary: Phrasal verbs",
+    "Vocabulary: Idioms and their meanings",
+    "Vocabulary: One word substitutes",
+    "Vocabulary: Foreign words and phrases",
+    "Vocabulary: Words often confused",
+    "Vocabulary: Expansion and meaning of abbreviations"
+   ],
+   "sections": [
+    {
+     "heading": "Phrasal verbs",
+     "body": "A **phrasal verb** is a verb + particle (adverb or preposition) with a new meaning. *Give* + *up* = stop doing something.\n\n| Phrasal verb | Meaning | Phrasal verb | Meaning |\n|---|---|---|---|\n| bring up | raise (a child); mention | look after | take care of |\n| break down | stop working; lose control of feelings | look into | investigate |\n| break out | start suddenly (war, fire, disease) | look down upon | regard as inferior |\n| call off | cancel | look up to | respect |\n| call on | visit briefly | make up | invent (a story); become friends again |\n| carry out | perform, execute | make out | understand |\n| come across | meet or find by chance | pass away | die |\n| do away with | abolish | put off | postpone |\n| fall out | quarrel | put up with | tolerate |\n| get along (with) | be friendly | run out of | have no more left |\n| give in | surrender | send for | summon, ask to come |\n| give up | stop, abandon | set off / set out | start a journey |\n| go through | examine; suffer | take after | resemble (a parent) |\n| hold on | wait | take off | (aircraft) rise; remove |\n| keep up with | stay level with | turn down | reject |\n| let down | disappoint | turn up | arrive, appear |\n| look for | search | wind up | close, bring to an end |\n\n**Particles change meaning completely.** Compare the *send* family: *send for* = summon (*The director sent for me*); *send in* = submit; *send off* = see somebody leave; *send down* = expel or sentence to prison. Similarly *put off* (postpone), *put on* (wear), *put out* (extinguish), *put up* (stay as a guest), *put up with* (tolerate).\n\nSome phrasal verbs can be separated by the object (*call the meeting off* / *call off the meeting*); others cannot (*look after the baby*, not \"look the baby after\"). When the object is a pronoun with a separable verb, it must go in the middle: *call it off*."
+    },
+    {
+     "heading": "Idioms and phrases",
+     "body": "An **idiom** is a fixed expression whose meaning cannot be guessed from the individual words.\n\n| Idiom | Meaning |\n|---|---|\n| a bolt from the blue | a sudden, unexpected event |\n| a red-letter day | a memorable, important day |\n| a white elephant | a costly but useless possession |\n| an apple of discord | cause of a quarrel |\n| apple of one's eye | a dearly loved person |\n| at sixes and sevens | in disorder, confused |\n| to beat about the bush | to avoid coming to the point |\n| to bell the cat | to take a big risk for the common good |\n| to burn the midnight oil | to work or study late into the night |\n| to call a spade a spade | to speak frankly |\n| crocodile tears | false sorrow |\n| to cry over spilt milk | to regret what cannot be undone |\n| a cock-and-bull story | an unbelievable, made-up story |\n| in black and white | in writing |\n| to hit the nail on the head | to say exactly the right thing |\n| to make both ends meet | to live within one's income |\n| a man of letters | a scholar or writer |\n| to nip in the bud | to stop something at its beginning |\n| once in a blue moon | very rarely |\n| to put the cart before the horse | to do things in the wrong order |\n| to read between the lines | to find the hidden meaning |\n| to smell a rat | to suspect something wrong |\n| to turn a deaf ear | to ignore |\n| a wild goose chase | a useless search |\n| to take to one's heels | to run away |\n| to be in hot water | to be in trouble |\n| to let the cat out of the bag | to reveal a secret |\n| to bury the hatchet | to end a quarrel |\n| a fish out of water | uncomfortable in a strange place |\n| by leaps and bounds | very rapidly |\n| Achilles' heel | a weak point |\n| a Herculean task | a very difficult task |\n\nMany idioms come from mythology or history: *Achilles' heel*, *Herculean task*, *Pandora's box* (a source of many troubles), *to meet one's Waterloo* (final defeat), *to cross the Rubicon* (take an irreversible step)."
+    },
+    {
+     "heading": "One-word substitutes",
+     "body": "**One-word substitution** replaces a phrase with a single word. These are among the most frequently asked vocabulary items.\n\n| Phrase | One word |\n|---|---|\n| one who believes in God | theist |\n| one who does not believe in God | atheist |\n| one who is not sure whether God exists | agnostic |\n| a person who loves mankind | philanthropist |\n| one who hates mankind | misanthrope |\n| one who hates women | misogynist |\n| one who eats human flesh | cannibal |\n| one who lives on vegetables | vegetarian |\n| one who cannot read or write | illiterate |\n| a life history written by oneself | autobiography |\n| a life history written by another | biography |\n| a speech made without preparation | extempore |\n| that which cannot be read | illegible |\n| that which cannot be corrected | incorrigible |\n| that which cannot be avoided | inevitable |\n| that which cannot be seen | invisible |\n| that which cannot be described | indescribable |\n| one who knows everything | omniscient |\n| one who is present everywhere | omnipresent |\n| all-powerful | omnipotent |\n| a place where birds are kept | aviary |\n| a place where bees are kept | apiary |\n| a place where fish are kept | aquarium |\n| a place where dead bodies are kept | mortuary |\n| a place where orphans live | orphanage |\n| a place for keeping arms | armoury |\n| a place where coins are made | mint |\n| government by the people | democracy |\n| rule by a few | oligarchy |\n| a person who leaves his country to settle in another | emigrant |\n| a person who comes into a country to settle | immigrant |\n| a medicine that kills germs | antiseptic |\n| a period of ten years / hundred years / thousand years | decade / century / millennium |\n| killing of a king / of a brother / of one's mother / of one's father | regicide / fratricide / matricide / patricide |\n| fear of water / of heights / of closed spaces | hydrophobia / acrophobia / claustrophobia |\n| one who walks in sleep | somnambulist |\n| a handwriting that cannot be read | illegible |\n| a word that is opposite in meaning | antonym |"
+    },
+    {
+     "heading": "Foreign words and phrases",
+     "body": "English borrows many Latin and French expressions. PSC asks their meanings.\n\n| Expression | Origin | Meaning |\n|---|---|---|\n| ad hoc | Latin | for a particular purpose only |\n| ad infinitum | Latin | endlessly, forever |\n| alma mater | Latin | one's old school or university |\n| alter ego | Latin | a second self; a close friend |\n| bona fide | Latin | genuine, in good faith |\n| de facto | Latin | in fact (though not by law) |\n| de jure | Latin | by law |\n| ex officio | Latin | by virtue of one's office |\n| in toto | Latin | completely |\n| per capita | Latin | per head |\n| prima facie | Latin | at first sight |\n| status quo | Latin | the existing state of affairs |\n| sine die | Latin | without fixing a day (adjourned indefinitely) |\n| suo motu | Latin | on its own motion (e.g. a court acting without a petition) |\n| vice versa | Latin | the other way round |\n| persona non grata | Latin | an unwelcome person |\n| modus operandi | Latin | method of working |\n| magnum opus | Latin | greatest work of an artist or writer |\n| et cetera (etc.) | Latin | and so on |\n| bon voyage | French | have a good journey |\n| coup d'état | French | sudden overthrow of a government |\n| fait accompli | French | a thing already done that cannot be changed |\n| tête-à-tête | French | a private conversation between two people |\n| rendezvous | French | a meeting place / an appointment |\n| en route | French | on the way |\n| faux pas | French | a social blunder |\n| carte blanche | French | full freedom to act |\n| déjà vu | French | feeling of having experienced something before |\n| esprit de corps | French | team spirit |\n| raison d'être | French | reason for existence |\n| table d'hôte | French | a fixed-price meal |\n\n**Habeas corpus** (Latin, \"you may have the body\") is a writ ordering that a detained person be produced before a court – also part of the Indian Constitution's writs."
+    },
+    {
+     "heading": "Words often confused and abbreviations",
+     "body": "**Confusable pairs**\n\n| Word | Meaning | Word | Meaning |\n|---|---|---|---|\n| accept | receive | except | leave out |\n| affect | influence (verb) | effect | result (noun) |\n| adapt | adjust | adopt | take up as one's own |\n| beside | by the side of | besides | in addition to |\n| complement | completes | compliment | praise |\n| council | an elected body | counsel | advice / a lawyer |\n| eligible | qualified | illegible | unreadable |\n| emigrant | one who leaves | immigrant | one who arrives |\n| eminent | famous | imminent | about to happen |\n| principal | head; main | principle | a rule or belief |\n| stationary | not moving | stationery | writing materials |\n| lose | to fail to keep | loose | not tight |\n| personal | private | personnel | staff |\n| canvas | cloth | canvass | seek votes |\n| allusion | indirect reference | illusion | false appearance |\n| ingenious | clever | ingenuous | innocent, frank |\n| continual | repeated often | continuous | without a break |\n| judicial | of a court | judicious | wise |\n\n**Abbreviations PSC asks**\n\n| Short form | Full form |\n|---|---|\n| a.m. / p.m. | ante meridiem / post meridiem |\n| e.g. | exempli gratia (for example) |\n| i.e. | id est (that is) |\n| etc. | et cetera |\n| viz. | videlicet (namely) |\n| P.S. | postscript |\n| RSVP | répondez s'il vous plaît (please reply) |\n| N.B. | nota bene (note well) |\n| A.D. | Anno Domini |\n| ISRO | Indian Space Research Organisation |\n| UNESCO | United Nations Educational, Scientific and Cultural Organization |\n| WHO | World Health Organization |\n| PIN | Postal Index Number |\n| GST | Goods and Services Tax |\n| NITI Aayog | National Institution for Transforming India |\n| PSC | Public Service Commission |\n| ATM | Automated Teller Machine |\n| UPI | Unified Payments Interface |"
+    }
+   ],
+   "keyPoints": [
+    "Send for = summon; put off = postpone; call off = cancel; put up with = tolerate.",
+    "Look after = take care of; look into = investigate; take after = resemble.",
+    "Break out = start suddenly (war, fire, epidemic); do away with = abolish.",
+    "A white elephant = costly but useless; crocodile tears = false sorrow.",
+    "To beat about the bush = avoid the main point; to bell the cat = take a risk for others.",
+    "Philanthropist loves mankind; misanthrope hates mankind; misogynist hates women.",
+    "Omniscient = all-knowing; omnipresent = everywhere; omnipotent = all-powerful.",
+    "Aviary – birds; apiary – bees; mortuary – dead bodies; mint – coins.",
+    "Bona fide = genuine; prima facie = at first sight; sine die = without fixing a date.",
+    "Stationary = not moving; stationery = writing materials; eminent = famous, imminent = about to happen.",
+    "e.g. = for example; i.e. = that is; viz. = namely; RSVP = please reply."
+   ],
+   "references": [
+    {
+     "title": "English grammar (Wikipedia selection) – English grammar",
+     "url": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/e/English_grammar.htm"
+    },
+    {
+     "title": "British Council LearnEnglish – Reported speech",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "Choose the meaning of the phrasal verb: The match was *called off* because of rain.",
+     "options": [
+      "postponed",
+      "cancelled",
+      "started",
+      "shortened"
+     ],
+     "answer": "B",
+     "explanation": "'Call off' means to cancel. 'Put off' would mean to postpone, which is a different idea."
+    },
+    {
+     "type": "mcq",
+     "q": "Replace the underlined words with a phrasal verb: We cannot *tolerate* such behaviour.",
+     "options": [
+      "put up",
+      "put off",
+      "put up with",
+      "put out"
+     ],
+     "answer": "C",
+     "explanation": "'Put up with' means to tolerate. 'Put off' means postpone, 'put out' means extinguish and 'put up' means stay or erect."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the meaning of the idiom 'a white elephant'.",
+     "options": [
+      "a rare animal",
+      "a royal gift",
+      "a symbol of peace",
+      "a costly but useless possession"
+     ],
+     "answer": "D",
+     "explanation": "A 'white elephant' is something expensive to own and maintain but of little use. The idea comes from the story of kings gifting sacred white elephants that ruined their owners."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the meaning of the idiom 'to burn the midnight oil'.",
+     "options": [
+      "to work or study late into the night",
+      "to waste money",
+      "to start a fire",
+      "to be very angry"
+     ],
+     "answer": "A",
+     "explanation": "'To burn the midnight oil' means to stay up late working or studying – from the days of oil lamps."
+    },
+    {
+     "type": "mcq",
+     "q": "'Once in a blue moon' means:",
+     "options": [
+      "every month",
+      "very rarely",
+      "at night",
+      "regularly"
+     ],
+     "answer": "B",
+     "explanation": "'Once in a blue moon' means very rarely. A 'blue moon' (a second full moon in a month) is an uncommon event."
+    },
+    {
+     "type": "mcq",
+     "q": "One word for 'a person who loves mankind':",
+     "options": [
+      "Misanthrope",
+      "Philatelist",
+      "Philanthropist",
+      "Misogynist"
+     ],
+     "answer": "C",
+     "explanation": "'Philanthropist' comes from Greek phil (love) + anthropos (man). A misanthrope hates mankind, and a philatelist collects stamps."
+    },
+    {
+     "type": "mcq",
+     "q": "One word for 'that which cannot be corrected':",
+     "options": [
+      "Indelible",
+      "Invincible",
+      "Inevitable",
+      "Incorrigible"
+     ],
+     "answer": "D",
+     "explanation": "'Incorrigible' describes a person or habit that cannot be corrected or reformed. 'Inevitable' means cannot be avoided and 'invincible' means cannot be defeated."
+    },
+    {
+     "type": "mcq",
+     "q": "One word for 'a place where bees are kept':",
+     "options": [
+      "Apiary",
+      "Aviary",
+      "Aquarium",
+      "Granary"
+     ],
+     "answer": "A",
+     "explanation": "An 'apiary' keeps bees (Latin apis = bee). An aviary keeps birds and a granary stores grain."
+    },
+    {
+     "type": "mcq",
+     "q": "What does the Latin phrase 'bona fide' mean?",
+     "options": [
+      "by law",
+      "genuine, in good faith",
+      "at first sight",
+      "without a date"
+     ],
+     "answer": "B",
+     "explanation": "'Bona fide' means genuine or in good faith, as in 'a bona fide resident'. 'De jure' means by law and 'prima facie' means at first sight."
+    },
+    {
+     "type": "mcq",
+     "q": "The meeting was adjourned *sine die*. This means it was adjourned:",
+     "options": [
+      "till the next day",
+      "for one week",
+      "without fixing a date",
+      "permanently cancelled"
+     ],
+     "answer": "C",
+     "explanation": "'Sine die' (Latin, 'without a day') means adjourned without naming a date for the next meeting. Legislatures are often adjourned sine die at the end of a session."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the right word: The ___ of the school addressed the students.",
+     "options": [
+      "principle",
+      "principality",
+      "principel",
+      "principal"
+     ],
+     "answer": "D",
+     "explanation": "'Principal' means the head of a school (or main). 'Principle' means a rule or belief – remember: a principle is a rule."
+    },
+    {
+     "type": "mcq",
+     "q": "What does 'i.e.' stand for?",
+     "options": [
+      "id est",
+      "exempli gratia",
+      "et cetera",
+      "videlicet"
+     ],
+     "answer": "A",
+     "explanation": "'i.e.' is short for the Latin 'id est', meaning 'that is'. 'e.g.' stands for exempli gratia, meaning 'for example'."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "Substitute the words underlined with a suitable phrasal verb. The director summoned me and asked for an explanation.",
+     "options": [
+      "send down",
+      "send for",
+      "send in",
+      "send on"
+     ],
+     "answer": "B",
+     "explanation": "'Send for' means to summon or ask someone to come: 'The director sent for me'. 'Send in' means to submit and 'send down' means to expel or send to prison.",
+     "year": 2024,
+     "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    }
+   ]
+  }
+ ]
+}

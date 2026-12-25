@@ -1,0 +1,185 @@
+{
+ "exams": [
+  {
+   "id": "LDC",
+   "title": "Kerala PSC LDC (Lower Division Clerk)",
+   "source": "https://www.keralapsc.gov.in/sites/default/files/inline-files/23.%20L%20D%20Clerks.pdf",
+   "sections": [
+    {
+     "title": "Part I · History (5 marks)",
+     "subjectId": "his",
+     "points": [
+      "Kerala: arrival of the Europeans; contributions of the Europeans",
+      "Kerala: Marthanda Varma to Sree Chithira Thirunal; history of Travancore",
+      "Kerala: social, religious and economic movements; the national movement in Kerala",
+      "Kerala: literary sources of history; Aikya Kerala movement; Kerala after 1956",
+      "India: British rule; the First War of Independence (1857); Indian National Congress",
+      "India: Swadeshi movement; social reform movements; newspapers, literature and art in the freedom struggle",
+      "India: Mahatma Gandhi and the freedom struggle; India after independence; reorganisation of states",
+      "India: progress in science, technology, education and health; foreign policy",
+      "World: Glorious Revolution, American Revolution, French Revolution, Russian Revolution, Chinese Revolution",
+      "World: politics after the Second World War; the UN and international organisations"
+     ]
+    },
+    {
+     "title": "Part I · Geography (5 marks)",
+     "subjectId": "geo",
+     "points": [
+      "Basics of geography: structure of the earth, atmosphere, rocks, pressure belts, winds, seasons",
+      "Global warming and pollution; maps, remote sensing and GIS",
+      "Oceans, ocean currents, tides; continents",
+      "India: physical features, states, the Himalaya, rivers, northern plains, plateau, coastal plains",
+      "India: climate, natural vegetation, agriculture, minerals, industries, energy sources, transport",
+      "Kerala: physical features, districts, rivers, climate, natural vegetation, wildlife",
+      "Kerala: agricultural research institutions, minerals, industries, energy sources, transport"
+     ]
+    },
+    {
+     "title": "Part I · Economics (5 marks)",
+     "subjectId": "eco",
+     "points": [
+      "Sectors of the economy",
+      "Five-Year Plans; Planning Commission; NITI Aayog",
+      "New economic reforms; financial institutions",
+      "Cash crops; minerals; the Green Revolution"
+     ]
+    },
+    {
+     "title": "Part I · Indian Constitution (5 marks)",
+     "subjectId": "con",
+     "points": [
+      "Constituent Assembly; Preamble; citizenship",
+      "Fundamental Rights; Directive Principles of State Policy; Fundamental Duties",
+      "Organs of government",
+      "Constitutional amendments: 42nd, 44th, 52nd, 73rd, 74th, 86th, 91st",
+      "Panchayati Raj; constitutional bodies",
+      "Union List, State List and Concurrent List"
+     ]
+    },
+    {
+     "title": "Part I · Kerala Administration and Governance (5 marks)",
+     "subjectId": "kad",
+     "points": [
+      "Kerala civil service; constitutional bodies and commissions in Kerala",
+      "Basic statistics of Kerala",
+      "Kerala State Disaster Management Authority; wetland conservation",
+      "Employment and labour; NREGS; housing schemes",
+      "Protection of women, children and senior citizens; social security; social inclusion"
+     ]
+    },
+    {
+     "title": "Part I · Biology and Public Health (6 marks)",
+     "subjectId": "bio",
+     "points": [
+      "The human body",
+      "Vitamins and minerals; deficiency diseases",
+      "Communicable diseases and their pathogens",
+      "Health activities in Kerala; lifestyle diseases",
+      "Basic health science; environment"
+     ]
+    },
+    {
+     "title": "Part I · Physics (3 marks)",
+     "subjectId": "phy",
+     "points": [
+      "Branches of physics; units; motion; Newton's laws; momentum; projectile motion",
+      "ISRO missions",
+      "Light: lenses, mirrors (r = 2f), rainbow, electromagnetic spectrum, photoelectric effect",
+      "Sound; resonance",
+      "Force; friction; fluid pressure; buoyancy; Archimedes' principle; Pascal's law; density",
+      "Cohesion and adhesion; capillarity; viscosity; surface tension",
+      "Gravitation; satellites; orbital velocity; variation of g",
+      "Heat; thermometers; humidity",
+      "Work, energy and power; simple machines"
+     ]
+    },
+    {
+     "title": "Part I · Chemistry (3 marks)",
+     "subjectId": "che",
+     "points": [
+      "Atoms and molecules; states of matter; gas laws; allotropy",
+      "Elements; the periodic table; metals and non-metals",
+      "Chemical and physical changes; chemical reactions; ions",
+      "Mixtures and compounds; alloys",
+      "Acids and bases; pH"
+     ]
+    },
+    {
+     "title": "Part I · Arts, Sports, Literature and Culture (5 marks)",
+     "subjectId": "art",
+     "points": [
+      "Arts, sports, literature and culture"
+     ]
+    },
+    {
+     "title": "Part I · Computer Basics (3 marks)",
+     "subjectId": "cmp",
+     "points": [
+      "Hardware; memory; software; operating systems; application packages",
+      "Networks (LAN, WAN, MAN) and network devices",
+      "Internet; email; search engines; social media; basics of HTML",
+      "E-governance; cybercrime and the IT Act"
+     ]
+    },
+    {
+     "title": "Part I · Important Laws (5 marks)",
+     "subjectId": "law",
+     "points": [
+      "Right to Information Act; consumer protection",
+      "Prevention of atrocities against Scheduled Castes and Scheduled Tribes",
+      "SC/ST commission, minority commission, human rights commission, women's commission",
+      "Protection of senior citizens",
+      "Protection of Women from Domestic Violence Act, 2005; POCSO Act, 2012"
+     ]
+    },
+    {
+     "title": "Part II · Current Affairs (20 marks)",
+     "subjectId": "cur",
+     "points": [
+      "Current affairs"
+     ]
+    },
+    {
+     "title": "Part III · Elementary Mathematics (5 marks)",
+     "subjectId": "mat",
+     "points": [
+      "Numbers; fractions; decimals; percentage",
+      "Profit and loss; simple and compound interest; ratio and proportion",
+      "Time and distance; time and work; average",
+      "Exponents; mensuration; progressions"
+     ]
+    },
+    {
+     "title": "Part III · Mental Ability (5 marks)",
+     "subjectId": "men",
+     "points": [
+      "Number series and letter series; mathematical signs",
+      "Direction sense; analogy; odd one out; ranking",
+      "Coding and decoding; family relations",
+      "Clock angles; mirror images of clocks; calendars",
+      "Clerical ability"
+     ]
+    },
+    {
+     "title": "Part IV · General English (10 marks)",
+     "subjectId": "eng",
+     "points": [
+      "Grammar (5 marks)",
+      "Vocabulary (5 marks)"
+     ]
+    },
+    {
+     "title": "Part V · Malayalam (10 marks)",
+     "subjectId": "mal",
+     "points": [
+      "പദശുദ്ധി, വാക്യശുദ്ധി, പരിഭാഷ",
+      "ഒറ്റപ്പദം, പര്യായം, വിപരീതം, സമാനപദം",
+      "ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ",
+      "ചേർത്തെഴുതൽ, പിരിച്ചെഴുതൽ, ഘടകപദം",
+      "സ്ത്രീലിംഗം / പുല്ലിംഗം, വചനം"
+     ]
+    }
+   ]
+  }
+ ]
+}
