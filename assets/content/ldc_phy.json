@@ -35,7 +35,7 @@
     },
     {
      "heading": "Major ISRO missions",
-     "body": "| Mission | Launch | Highlights |\n|---|---|---|\n| **Chandrayaan-1** | 22 Oct 2008, PSLV-C11 | India's first Moon mission; helped discover **water molecules** on the Moon |\n| **Mars Orbiter Mission (Mangalyaan)** | 5 Nov 2013, PSLV-C25 | Entered Mars orbit on 24 Sep 2014; India became the first Asian country to reach Mars orbit and the first in the world to do it on its first attempt |\n| **Chandrayaan-2** | 22 Jul 2019, GSLV Mk III-M1 | Orbiter works; the Vikram lander crashed |\n| **Chandrayaan-3** | 14 Jul 2023, LVM3-M4 | Vikram lander soft-landed near the Moon's **south pole** on **23 Aug 2023** with the rover **Pragyan**; India became the 4th country to soft-land on the Moon and the first near the south pole; landing site named **Shiv Shakti Point**; 23 August is **National Space Day** |\n| **Aditya-L1** | 2 Sep 2023, PSLV-C57 | India's first solar observatory; placed in a halo orbit around **Lagrange point L1**, about 15 lakh km from Earth, in January 2024 |\n| **SpaDeX** | 30 Dec 2024, PSLV-C60 | Space docking experiment; docking achieved on 16 Jan 2025, making India the 4th country to dock satellites in space |\n| **NISAR** | 30 Jul 2025, GSLV-F16 | NASA–ISRO Synthetic Aperture Radar Earth-observation satellite |\n\n**Gaganyaan** is India's human spaceflight programme. Its first uncrewed test flight, G1, will carry the humanoid robot **Vyommitra**; as of late 2026 it had been put back to 2027. The astronaut-designates include **Prasanth Balakrishnan Nair** from Palakkad, Kerala, and **Shubhanshu Shukla**, who in 2025 flew on the Axiom-4 mission and became the first Indian to visit the International Space Station."
+     "body": "| Mission | Launch | Highlights |\n|---|---|---|\n| **Chandrayaan-1** | 22 Oct 2008, PSLV-C11 | India's first Moon mission; helped discover **water molecules** on the Moon |\n| **Mars Orbiter Mission (Mangalyaan)** | 5 Nov 2013, PSLV-C25 | Entered Mars orbit on 24 Sep 2014; India became the first Asian country to reach Mars orbit and the first in the world to do it on its first attempt |\n| **Chandrayaan-2** | 22 Jul 2019, GSLV Mk III-M1 | Orbiter works; the Vikram lander crashed |\n| **Chandrayaan-3** | 14 Jul 2023, LVM3-M4 | Vikram lander soft-landed near the Moon's **south pole** on **23 Aug 2023** with the rover **Pragyan**; India became the 4th country to soft-land on the Moon and the first near the south pole; landing site named **Shiv Shakti Point**; 23 August is **National Space Day** |\n| **Aditya-L1** | 2 Sep 2023, PSLV-C57 | India's first solar observatory; placed in a halo orbit around **Lagrange point L1**, about 15 lakh km from Earth, in January 2024 |\n| **SpaDeX** | 30 Dec 2024, PSLV-C60 | Space docking experiment; docking achieved on 16 Jan 2025, making India the 4th country to dock satellites in space |\n| **NISAR** | 30 Jul 2025, GSLV-F16 | NASA–ISRO Synthetic Aperture Radar Earth-observation satellite |\n\n**Gaganyaan** is India's human spaceflight programme. Its first uncrewed test flight, G1, will carry the humanoid robot **Vyommitra**; as of late 2026 it had been put back to 2027. The astronaut-designates include **Prasanth Balakrishnan Nair** from Palakkad, Kerala, and **Shubhanshu Shukla**, who in 2025 flew on the Axiom-4 mission and became the first Indian to visit the International Space Station.\n\n**Aditya-L1 objectives**: it studies the dynamics of the solar atmosphere – the chromosphere and corona – along with solar flares, the solar wind and space weather. It does not study the Sun's interior or gravitational waves."
     }
    ],
    "keyPoints": [
@@ -214,6 +214,42 @@
      ],
      "answer": "D",
      "explanation": "VSSC at Thiruvananthapuram designs ISRO's launch vehicles. ISRO's headquarters is in Bengaluru, rockets are launched from Sriharikota, and the Space Applications Centre is in Ahmedabad."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ ബഹിരാകാശ ഗവേഷണ സംഘടന (ISRO) രൂപീകരിച്ചത് എന്ന്?\n\n*When was the Indian Space Research Organisation (ISRO) founded?*",
+     "options": [
+      "1962 ഫെബ്രുവരി 16 (16 February 1962)",
+      "1963 നവംബർ 21 (21 November 1963)",
+      "1969 ഓഗസ്റ്റ് 15 (15 August 1969)",
+      "1975 ഏപ്രിൽ 19 (19 April 1975)"
+     ],
+     "answer": "C",
+     "explanation": "ISRO (ഐ.എസ്.ആർ.ഒ) was founded on 15 August 1969, taking over from INCOSPAR. 21 November 1963 is the first rocket launch from Thumba and 19 April 1975 is the launch of Aryabhata."
+    },
+    {
+     "type": "mcq",
+     "q": "മംഗൾയാൻ (Mars Orbiter Mission) ചൊവ്വയുടെ ഭ്രമണപഥത്തിൽ പ്രവേശിച്ചത് എന്ന്?\n\n*On which date did Mangalyaan (Mars Orbiter Mission) enter Mars orbit?*",
+     "options": [
+      "2014 സെപ്റ്റംബർ 24 (24 September 2014)",
+      "2013 നവംബർ 5 (5 November 2013)",
+      "2008 ഒക്ടോബർ 22 (22 October 2008)",
+      "2019 ജൂലൈ 22 (22 July 2019)"
+     ],
+     "answer": "A",
+     "explanation": "Mangalyaan (മംഗൾയാൻ) was launched on 5 November 2013 by PSLV-C25 and entered Mars orbit on 24 September 2014. India became the first country to reach Mars orbit on its first attempt."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ സദിശ അളവ് (vector quantity) ഏത്?\n\n*Which of the following is a vector quantity?*",
+     "options": [
+      "ദൂരം (Distance)",
+      "പ്രവേഗം (Velocity)",
+      "വേഗത (Speed)",
+      "പിണ്ഡം (Mass)"
+     ],
+     "answer": "B",
+     "explanation": "A vector (സദിശ അളവ്) has both size and direction. Velocity, displacement, acceleration, force and momentum are vectors; distance, speed, mass, time and energy are scalars."
     }
    ],
    "pyqs": [
@@ -246,6 +282,21 @@
      "year": 2024,
      "paper": "Marketing Organizer (KCMMF) Main Exam – Q.P. 152/2024 (test 05-11-2024; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ISRO യുടെ ആദിത്യ – L1 ദൗത്യത്തിന്റെ ലക്ഷ്യങ്ങളിലൊന്ന് എന്താണ്?\n\n*What is one of the objectives of ISRO's Aditya-L1 mission?*",
+     "options": [
+      "സൂര്യനിൽ നിന്നുള്ള ഗുരുത്വാകർഷണ തരംഗങ്ങളെക്കുറിച്ച് പഠിക്കുക (To study gravitational waves from the Sun)",
+      "ഭൂമിയുടെ അന്തരീക്ഷത്തിന്റെ ചലനാത്മകത പഠിക്കാൻ (To study the dynamics of the Earth's atmosphere)",
+      "സൂര്യന്റെ ആന്തരിക ഭാഗത്തെക്കുറിച്ച് പഠിക്കുക (To study the interior of the Sun)",
+      "സൗരാന്തരീക്ഷത്തിന്റെ ചലനാത്മകത പഠിക്കാൻ (To study the dynamics of the solar atmosphere)"
+     ],
+     "answer": "D",
+     "explanation": "Aditya-L1 (ആദിത്യ-എൽ1), India's first solar observatory, watches the Sun from Lagrange point L1 to study the solar atmosphere – chromosphere and corona – solar wind and space weather. Its instruments see the Sun's outer layers, not its interior.",
+     "year": 2024,
+     "paper": "Secretary, Local Self Government Institutions – Q.P. 155/2024-M (test 09-11-2024; answer from provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/155-2024-M-A.pdf"
     }
    ]
   },
@@ -457,9 +508,61 @@
      ],
      "answer": "C",
      "explanation": "The ear keeps a sound for about 0.1 s. In that time sound covers about 34 m (340 × 0.1), which must be the round trip, so the wall must be at least about 17 m away for an echo (പ്രതിധ്വനി)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ലെൻസിന്റെ പവർ അളക്കുന്ന യൂണിറ്റ് ഏത്?\n\n*What is the unit of the power of a lens?*",
+     "options": [
+      "വാട്ട് (Watt)",
+      "ലക്സ് (Lux)",
+      "കാൻഡെല (Candela)",
+      "ഡയോപ്റ്റർ (Dioptre)"
+     ],
+     "answer": "D",
+     "explanation": "Power of a lens = 1/f, with f in metres, and its unit is the dioptre (ഡയോപ്റ്റർ). A convex lens has positive power and a concave lens negative power."
+    },
+    {
+     "type": "mcq",
+     "q": "ദീർഘദൃഷ്ടി (ഹൈപ്പർമെട്രോപ്പിയ) പരിഹരിക്കാൻ ഉപയോഗിക്കുന്ന ലെൻസ് ഏത്?\n\n*Which lens is used to correct hypermetropia (long-sightedness)?*",
+     "options": [
+      "കോൺവെക്സ് ലെൻസ് (Convex lens)",
+      "കോൺകേവ് ലെൻസ് (Concave lens)",
+      "സിലിൻഡ്രിക്കൽ ലെൻസ് (Cylindrical lens)",
+      "ബൈഫോക്കൽ ലെൻസ് (Bifocal lens)"
+     ],
+     "answer": "A",
+     "explanation": "In hypermetropia (ദീർഘദൃഷ്ടി) near objects look blurred because the image forms behind the retina; a convex lens corrects it. Myopia is corrected by a concave lens and astigmatism by a cylindrical lens."
+    },
+    {
+     "type": "mcq",
+     "q": "അപകടസൂചനകൾക്ക് ചുവപ്പ് നിറം ഉപയോഗിക്കുന്നതിന്റെ കാരണം എന്ത്?\n\n*Why is red colour used for danger signals?*",
+     "options": [
+      "ചുവപ്പിന് ഏറ്റവും കുറഞ്ഞ തരംഗദൈർഘ്യമാണ് (Red has the shortest wavelength)",
+      "ചുവപ്പ് പ്രകാശം ഏറ്റവും കൂടുതൽ വിസരണം ചെയ്യപ്പെടുന്നു (Red light scatters the most)",
+      "ചുവപ്പ് പ്രകാശം ഏറ്റവും കുറവ് വിസരണം ചെയ്യപ്പെടുന്നു (Red light scatters the least)",
+      "ചുവപ്പ് പ്രകാശത്തിന് ഊർജം കൂടുതലാണ് (Red light has the most energy)"
+     ],
+     "answer": "C",
+     "explanation": "Red has the longest wavelength in visible light, so it is scattered (വിസരണം) the least and can be seen from far away, even in fog. Blue scatters the most, which is why the sky looks blue."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "വായുവിലെ ശബ്ദത്തിന്റെ വേഗത സംബന്ധിച്ച് ശരിയായ പ്രസ്താവന(കൾ) തിരഞ്ഞെടുക്കുക :\n(i) താപനില വർദ്ധിക്കുന്നതിനനുസരിച്ച് വർദ്ധിക്കുന്നു.\n(ii) മർദ്ദം കൂടുന്നതിനനുസരിച്ച് കുറയുന്നു.\n(iii) മർദ്ദത്തിൽ നിന്ന് സ്വതന്ത്രമാണ്.\n(iv) സാന്ദ്രത കൂടുന്നതിനനുസരിച്ച് വർദ്ധിക്കുന്നു.\n\n*Choose the correct statement(s) about the speed of sound in air: (i) It increases with rise in temperature. (ii) It decreases with increase in pressure. (iii) It is independent of pressure. (iv) It increases with increase in density.*",
+     "options": [
+      "(i) ഉം (iii) ഉം ശരിയാണ് ((i) and (iii) are correct)",
+      "(i) ഉം (iv) ഉം ശരിയാണ് ((i) and (iv) are correct)",
+      "(i), (ii), (iii) എന്നിവ ശരിയാണ് ((i), (ii) and (iii) are correct)",
+      "(i), (ii), (iv) എന്നിവ ശരിയാണ് ((i), (ii) and (iv) are correct)"
+     ],
+     "answer": "A",
+     "explanation": "The speed of sound (ശബ്ദവേഗം) in air rises with temperature (about 0.6 m/s per °C) and does not change with pressure when temperature is constant, because pressure and density change together. So only (i) and (iii) are true.",
+     "year": 2024,
+     "paper": "Secretary, Local Self Government Institutions – Q.P. 155/2024-M (test 09-11-2024; answer from provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/155-2024-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "phy-force-fluids-matter",
@@ -660,6 +763,42 @@
      ],
      "answer": "C",
      "explanation": "Evangelista Torricelli, a student of Galileo, made the first mercury barometer in 1643. The unit 'torr' (1 mm of mercury) is named after him."
+    },
+    {
+     "type": "mcq",
+     "q": "ജലത്തിന് ഏറ്റവും കൂടുതൽ സാന്ദ്രത ഏത് താപനിലയിലാണ്?\n\n*At what temperature does water have its maximum density?*",
+     "options": [
+      "0 °C",
+      "4 °C",
+      "100 °C",
+      "−4 °C"
+     ],
+     "answer": "B",
+     "explanation": "Water is densest (സാന്ദ്രത) at 4 °C. Because ice is lighter than water at 4 °C, lakes freeze from the top and fish survive in the water below – an effect called the anomalous expansion of water."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഏറ്റവും കുറഞ്ഞ ഘർഷണം ഏത്?\n\n*Which of the following types of friction is the smallest?*",
+     "options": [
+      "സ്ഥിതഘർഷണം (Static friction)",
+      "തെന്നൽ ഘർഷണം (Sliding friction)",
+      "ഉരുളൽ ഘർഷണം (Rolling friction)",
+      "എല്ലാം തുല്യം (All are equal)"
+     ],
+     "answer": "C",
+     "explanation": "The order is static > sliding > rolling, so rolling friction (ഉരുളൽ ഘർഷണം) is the least. That is why wheels and ball bearings make movement easier."
+    },
+    {
+     "type": "mcq",
+     "q": "ദ്രാവകങ്ങളുടെ സാന്ദ്രത (ആപേക്ഷിക സാന്ദ്രത) അളക്കുന്ന ഉപകരണം ഏത്?\n\n*Which instrument measures the density (relative density) of liquids?*",
+     "options": [
+      "ബാരോമീറ്റർ (Barometer)",
+      "മാനോമീറ്റർ (Manometer)",
+      "ഹൈഗ്രോമീറ്റർ (Hygrometer)",
+      "ഹൈഡ്രോമീറ്റർ (Hydrometer)"
+     ],
+     "answer": "D",
+     "explanation": "A hydrometer (ഹൈഡ്രോമീറ്റർ) floats in a liquid and shows its density or relative density; it works on Archimedes' principle. The lactometer is a special hydrometer for milk."
     }
    ],
    "pyqs": [
@@ -875,6 +1014,42 @@
      ],
      "answer": "A",
      "explanation": "Newton stated the law of gravitation, but Henry Cavendish measured G in 1798 with a torsion balance; G = 6.67 × 10⁻¹¹ N m²/kg². Kepler gave the laws of planetary motion."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂസ്ഥിര ഉപഗ്രഹങ്ങൾ ഭൂമിയിൽ നിന്ന് ഏകദേശം എത്ര ഉയരത്തിലാണ്?\n\n*At about what height above the Earth do geostationary satellites orbit?*",
+     "options": [
+      "36,000 km",
+      "400 km",
+      "3,600 km",
+      "3,60,000 km"
+     ],
+     "answer": "A",
+     "explanation": "Geostationary satellites (ഭൂസ്ഥിര ഉപഗ്രഹങ്ങൾ) orbit about 36,000 km above the equator with a 24-hour period, so they seem fixed over one place; they are used for communication and weather. The ISS orbits only about 400 km high."
+    },
+    {
+     "type": "mcq",
+     "q": "27 °C എത്ര കെൽവിൻ ആണ്?\n\n*27 °C is equal to how many kelvin?*",
+     "options": [
+      "246 K",
+      "300 K",
+      "327 K",
+      "273 K"
+     ],
+     "answer": "B",
+     "explanation": "K = °C + 273, so 27 °C = 27 + 273 = 300 K. The kelvin (കെൽവിൻ) is the SI unit of temperature and 0 K (−273 °C) is absolute zero."
+    },
+    {
+     "type": "mcq",
+     "q": "ക്ലിനിക്കൽ തെർമോമീറ്ററിന്റെ അളവ് പരിധി എത്ര?\n\n*What is the range of a clinical thermometer?*",
+     "options": [
+      "0 °C – 100 °C",
+      "−10 °C – 110 °C",
+      "35 °C – 42 °C",
+      "30 °C – 50 °C"
+     ],
+     "answer": "C",
+     "explanation": "A clinical thermometer (ക്ലിനിക്കൽ തെർമോമീറ്റർ) reads only from 35 °C to 42 °C because human body temperature stays in this range. It has a kink so the reading does not fall until it is shaken."
     }
    ],
    "pyqs": [
@@ -921,7 +1096,7 @@
    "sections": [
     {
      "heading": "Work",
-     "body": "In physics, **work (പ്രവൃത്തി)** is done when a force moves a body in the direction of the force:\n\n**Work = force × displacement in the direction of the force (W = F s cos θ)**\n\nSI unit: **joule (J)**. One joule is the work done when a force of 1 newton moves a body 1 metre in its direction. Work is a scalar.\n\n**When is work zero?**\n\n- **No displacement**: pushing hard against a wall that does not move, or holding a heavy bag still, does no work in physics, however tiring it is.\n- **Force perpendicular to motion** (θ = 90°): a porter carrying a load on his head and walking on level ground does no work against gravity; the Earth's gravity does no work on a satellite in a circular orbit; the tension in a string whirling a stone in a circle does no work.\n\n**Positive and negative work**: work is positive when force and displacement are in the same direction (a falling body – gravity does positive work). It is **negative** when they are opposite: friction on a sliding box, or gravity on a ball thrown upward.\n\nLarger units: kilojoule (kJ) and megajoule (MJ). In CGS the unit is the **erg** (1 J = 10⁷ erg). The **electron volt (eV)** is a tiny energy unit used in atomic physics."
+     "body": "In physics, **work (പ്രവൃത്തി)** is done when a force moves a body in the direction of the force:\n\n**Work = force × displacement in the direction of the force (W = F s cos θ)**\n\nSI unit: **joule (J)**. One joule is the work done when a force of 1 newton moves a body 1 metre in its direction. Work is a scalar.\n\n**When is work zero?**\n\n- **No displacement**: pushing hard against a wall that does not move, or holding a heavy bag still, does no work in physics, however tiring it is.\n- **Force perpendicular to motion** (θ = 90°): a porter carrying a load on his head and walking on level ground does no work against gravity; the Earth's gravity does no work on a satellite in a circular orbit; the tension in a string whirling a stone in a circle does no work.\n\n**Positive and negative work**: work is positive when force and displacement are in the same direction (a falling body – gravity does positive work). It is **negative** when they are opposite: friction on a sliding box, or gravity on a ball thrown upward.\n\nLarger units: kilojoule (kJ) and megajoule (MJ). In CGS the unit is the **erg** (1 J = 10⁷ erg). The **electron volt (eV)** is a tiny energy unit used in atomic physics.\n\nA **magnetic field does no work** on a moving charged particle, because the magnetic force always acts at right angles to the particle's motion."
     },
     {
      "heading": "Energy and its conservation",
@@ -1100,6 +1275,266 @@
      ],
      "answer": "B",
      "explanation": "Archimedes, who explained the principle of the lever (ഉത്തോലകം), is said to have declared 'Give me a place to stand and I will move the Earth'. He also gave the principle of buoyancy."
+    },
+    {
+     "type": "mcq",
+     "q": "യാന്ത്രികോർജത്തെ വൈദ്യുതോർജമാക്കി മാറ്റുന്ന ഉപകരണം ഏത്?\n\n*Which device converts mechanical energy into electrical energy?*",
+     "options": [
+      "ഇലക്ട്രിക് മോട്ടോർ (Electric motor)",
+      "ട്രാൻസ്ഫോർമർ (Transformer)",
+      "ബാറ്ററി (Battery)",
+      "ജനറേറ്റർ / ഡൈനമോ (Generator / Dynamo)"
+     ],
+     "answer": "D",
+     "explanation": "A generator or dynamo (ജനറേറ്റർ) turns mechanical energy into electrical energy. An electric motor does the opposite, turning electrical energy into mechanical energy."
+    },
+    {
+     "type": "mcq",
+     "q": "പവറിന്റെ SI യൂണിറ്റ് ഏത്?\n\n*What is the SI unit of power?*",
+     "options": [
+      "വാട്ട് (Watt)",
+      "ജൂൾ (Joule)",
+      "ന്യൂട്ടൺ (Newton)",
+      "പാസ്കൽ (Pascal)"
+     ],
+     "answer": "A",
+     "explanation": "Power (പവർ) is the rate of doing work: power = work ÷ time, and its SI unit is the watt (1 W = 1 J/s). One horsepower is 746 W."
+    },
+    {
+     "type": "mcq",
+     "q": "m പിണ്ഡമുള്ള ഒരു വസ്തു h ഉയരത്തിലായിരിക്കുമ്പോഴുള്ള സ്ഥിതികോർജം കണക്കാക്കുന്ന സൂത്രവാക്യം ഏത്?\n\n*Which formula gives the potential energy of a body of mass m at height h?*",
+     "options": [
+      "½mv²",
+      "mgh",
+      "mv",
+      "F × s"
+     ],
+     "answer": "B",
+     "explanation": "Potential energy (സ്ഥിതികോർജം) = mgh, where g is the acceleration due to gravity. ½mv² is kinetic energy, mv is momentum and F × s is work."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "പട്ടികയിൽ നിന്ന് ശരിയായ കോമ്പിനേഷൻ തിരഞ്ഞെടുക്കുക :\nപ്രശ്നം – (i) ഒരു ചെരിഞ്ഞ തലത്തിലൂടെ താഴേക്ക് തെന്നുന്ന വസ്തുവിൽ ഘർഷണബലം ചെയ്യുന്ന ജോലി; (ii) പ്രയോഗിച്ച ബലത്തിന്റെ ദിശയിലേക്ക് ഒരു മേശ തള്ളിക്കൊണ്ട് ഒരാൾ ചെയ്യുന്ന ജോലി; (iii) ചലിക്കുന്ന ചാർജുള്ള കണികയിൽ കാന്തികക്ഷേത്രം നടത്തുന്ന പ്രവർത്തനം\nജോലി – (1) പൂജ്യം (2) പോസിറ്റീവ് (3) നെഗറ്റീവ്\n\n*Choose the correct combination. Problem – (i) work done by friction on a body sliding down an inclined plane; (ii) work done by a person pushing a table in the direction of the applied force; (iii) work done by a magnetic field on a moving charged particle. Work – (1) zero (2) positive (3) negative.*",
+     "options": [
+      "(i) – (1); (ii) – (2); (iii) – (3)",
+      "(i) – (3); (ii) – (2); (iii) – (1)",
+      "(i) – (2); (ii) – (3); (iii) – (1)",
+      "(i) – (2); (ii) – (1); (iii) – (3)"
+     ],
+     "answer": "B",
+     "explanation": "Friction acts opposite to motion, so its work is negative; pushing a table along the force gives positive work (പോസിറ്റീവ് പ്രവൃത്തി); a magnetic force is always perpendicular to the velocity, so it does zero work.",
+     "year": 2024,
+     "paper": "Secretary, Local Self Government Institutions – Q.P. 155/2024-M (test 09-11-2024; answer from provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/155-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "phy-scientists-instruments",
+   "title": "Physicists, Inventions and Measuring Instruments",
+   "summary": "The instruments used to measure physical quantities, the great inventions and their inventors, famous world physicists and Indian physicists and their institutions. PSC regularly asks 'which instrument measures…', 'who invented…' and 'who is known as the father of…' questions from this area.",
+   "syllabusPoints": [
+    "Branches of physics",
+    "Units",
+    "Thermometers",
+    "Humidity"
+   ],
+   "sections": [
+    {
+     "heading": "Instruments for weather, earth and sea",
+     "body": "Many PSC questions simply pair an **instrument (ഉപകരണം)** with what it measures. Learn these in groups.\n\n| Instrument | Measures / use |\n|---|---|\n| **Anemometer (അനിമോമീറ്റർ)** | Wind speed |\n| Wind vane | Wind direction |\n| Barometer | Atmospheric pressure (falling reading warns of storms) |\n| **Altimeter** | Altitude (height) of an aircraft |\n| Hygrometer | Humidity of air |\n| Rain gauge (udometer / pluviometer) | Rainfall |\n| **Seismograph** | Records earthquake waves |\n| **Fathometer** (echo sounder) | Depth of the sea, using echoes of sound |\n| Sextant | Angle (altitude) of the Sun or stars above the horizon, for navigation |\n| Hydrophone | Sound under water |\n\n**Scales to remember**\n\n- The **Richter scale** (Charles Richter, 1935) gives the **magnitude** (energy) of an earthquake; each step is about ten times larger shaking. The **Mercalli scale** describes the **intensity** of damage.\n- The **Beaufort scale** describes wind force from 0 (calm) to 12 (hurricane).\n\n**Memory hook**: *Anemos* is Greek for wind (anemometer); *alti* means height (altimeter); *seismos* means earthquake (seismograph); a fathom is an old unit of sea depth (fathometer)."
+    },
+    {
+     "heading": "Instruments in electricity, vehicles and daily life",
+     "body": "| Instrument | Measures / use |\n|---|---|\n| **Ammeter (ആമ്മീറ്റർ)** | Electric current; connected in **series** |\n| **Voltmeter** | Potential difference; connected in **parallel** |\n| Galvanometer | Detects and measures very small currents |\n| Ohmmeter | Resistance |\n| **Odometer** | Distance travelled by a vehicle |\n| Speedometer | Speed of a vehicle |\n| **Tachometer** | Speed of rotation (revolutions per minute) of an engine |\n| **Manometer** | Pressure of gases |\n| Audiometer | Hearing ability |\n| Periscope | Seeing over obstacles; used in submarines; works by reflection from two mirrors or prisms |\n| Spectroscope | Splits light into a spectrum |\n| Cardiograph (ECG) | Electrical activity of the heart |\n| Electroencephalograph (EEG) | Electrical activity of the brain |\n\n**Units named after scientists**\n\n| Unit | Quantity | Named after |\n|---|---|---|\n| Ampere | Electric current | André-Marie Ampère |\n| Volt | Potential difference | Alessandro Volta |\n| Ohm | Resistance | Georg Ohm |\n| Hertz | Frequency | Heinrich Hertz |\n| Tesla | Magnetic field | Nikola Tesla |\n| Decibel | Loudness of sound | Alexander Graham Bell |\n\n**Ohm's law**: at constant temperature, current through a conductor is proportional to the voltage (V = IR)."
+    },
+    {
+     "heading": "Great inventions and discoveries",
+     "body": "| Invention / discovery | Scientist | Year |\n|---|---|---|\n| Telescope used for astronomy | **Galileo Galilei** | 1609 |\n| Mercury thermometer, Fahrenheit scale | Daniel Fahrenheit | 1714 |\n| Steam engine (improved) | **James Watt** | 1769 |\n| Electric battery (voltaic pile) | Alessandro Volta | 1800 |\n| **Electromagnetic induction**, dynamo | **Michael Faraday** | 1831 |\n| **Telephone** | **Alexander Graham Bell** | 1876 |\n| Phonograph, practical **electric bulb** | **Thomas Edison** | 1877, 1879 |\n| **X-rays** | **Wilhelm Röntgen** | 1895 |\n| Radioactivity | Henri Becquerel | 1896 |\n| Radio (wireless telegraphy) | **Guglielmo Marconi** | 1890s |\n| Aeroplane (first powered flight) | **Wright brothers** | 1903 |\n| Television | **John Logie Baird** | 1926 |\n| Transistor | Bardeen, Brattain and Shockley | 1947 |\n| **Laser** | Theodore Maiman | 1960 |\n\nNotes:\n\n- Röntgen received the **first Nobel Prize in Physics (1901)** for X-rays.\n- Faraday's discovery of electromagnetic induction is the basis of the **generator, dynamo and transformer**.\n- Edison held more than a thousand patents and set up the first industrial research laboratory at Menlo Park.\n- Indian scientist **Jagadish Chandra Bose** showed wireless transmission using microwaves in the 1890s, around the time of Marconi's work.\n\n**Memory hook**: *Bell rang the telephone, Edison lit the bulb, Baird switched on the TV.*"
+    },
+    {
+     "heading": "Famous physicists of the world",
+     "body": "| Scientist | Known for |\n|---|---|\n| **Archimedes** | Principle of buoyancy, law of the lever |\n| **Galileo Galilei** | Father of modern science; laws of falling bodies, pendulum, telescope |\n| **Johannes Kepler** | Laws of planetary motion |\n| **Isaac Newton** | Laws of motion and universal gravitation; *Principia* (1687) |\n| Robert Hooke | Law of elasticity |\n| **Michael Faraday** | Electromagnetic induction, laws of electrolysis |\n| James Clerk Maxwell | Theory of electromagnetic waves |\n| **Max Planck** | Quantum theory (1900) – father of quantum physics |\n| **Albert Einstein** | Theory of relativity (1905), E = mc²; Nobel 1921 for the photoelectric effect |\n| **Marie Curie** | Radioactivity; discovered polonium and radium |\n| Ernest Rutherford | Atomic nucleus |\n| Niels Bohr | Model of the atom with electron shells |\n| Stephen Hawking | Black holes and Hawking radiation |\n\n**Marie Curie** was the **first woman to win a Nobel Prize** (Physics, 1903, shared with Pierre Curie and Henri Becquerel) and is the **only person to win Nobel Prizes in two different sciences** (Chemistry, 1911).\n\n**Einstein's E = mc²** shows that a small mass can turn into a huge amount of energy; it explains the energy of the Sun and of nuclear reactors.\n\n**Newton's** three laws of motion and law of gravitation together explain both falling apples and moving planets; the SI unit of force, the **newton**, is named after him."
+    },
+    {
+     "heading": "Indian physicists and institutions",
+     "body": "| Scientist | Known for |\n|---|---|\n| **C.V. Raman** | **Raman effect** (28 February 1928, National Science Day); Nobel Prize in Physics 1930 – first Asian to win a science Nobel; Bharat Ratna 1954 |\n| **S.N. Bose** | Bose–Einstein statistics; particles called **bosons** are named after him |\n| **Meghnad Saha** | Thermal ionisation equation (Saha equation) used in astrophysics; Saha Institute of Nuclear Physics, Kolkata |\n| **Homi J. Bhabha** | **Father of India's nuclear programme**; founded **TIFR** (Tata Institute of Fundamental Research, 1945); first chairman of the Atomic Energy Commission (1948); the Trombay atomic centre was renamed **Bhabha Atomic Research Centre (BARC)** after his death in 1966 |\n| **Vikram Sarabhai** | **Father of India's space programme**; founded the Physical Research Laboratory (PRL), Ahmedabad (1947); chose Thumba for the first rocket launch; died at Kovalam in 1971 |\n| **S. Chandrasekhar** | **Chandrasekhar limit** (about 1.44 times the Sun's mass) for white dwarf stars; Nobel 1983; nephew of C.V. Raman |\n| **Jagadish Chandra Bose** | Microwave research; invented the **crescograph** to measure plant growth; founded Bose Institute, Kolkata (1917) |\n| **A.P.J. Abdul Kalam** | 'Missile Man of India'; project director of SLV-3; President of India 2002–07 |\n\n**Kerala links**: the **Vikram Sarabhai Space Centre** at Thiruvananthapuram is named after Sarabhai, and the **Thumba Equatorial Rocket Launching Station** was chosen because the magnetic equator passes close to it.\n\n**Memory hook**: *Bhabha – Bomb (nuclear), Sarabhai – Satellite (space).*"
+    }
+   ],
+   "keyPoints": [
+    "Anemometer – wind speed; altimeter – altitude; seismograph – earthquakes; fathometer – sea depth.",
+    "Ammeter measures current (connected in series); voltmeter measures potential difference (in parallel).",
+    "Odometer – distance travelled by a vehicle; tachometer – rpm; manometer – gas pressure.",
+    "Richter scale – earthquake magnitude; Mercalli scale – intensity; decibel – loudness.",
+    "Telephone – Graham Bell (1876); electric bulb – Edison (1879); television – John Logie Baird.",
+    "X-rays – Röntgen (1895), first Nobel Prize in Physics (1901); radioactivity – Becquerel (1896).",
+    "Faraday discovered electromagnetic induction (1831) – basis of the generator and transformer.",
+    "Laser – Theodore Maiman (1960); transistor – Bardeen, Brattain and Shockley (1947).",
+    "Marie Curie: first woman Nobel laureate; only person with Nobel Prizes in two sciences.",
+    "Max Planck – father of quantum physics; Galileo – father of modern science.",
+    "Homi J. Bhabha – father of India's nuclear programme (TIFR 1945); Vikram Sarabhai – father of India's space programme.",
+    "Bosons are named after S.N. Bose; Chandrasekhar limit ≈ 1.44 solar masses."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – List of measuring instruments",
+     "url": "https://en.wikipedia.org/wiki/List_of_measuring_instruments"
+    },
+    {
+     "title": "Wikipedia – List of weather instruments",
+     "url": "https://en.wikipedia.org/wiki/List_of_weather_instruments"
+    },
+    {
+     "title": "Wikipedia – Homi J. Bhabha",
+     "url": "https://en.wikipedia.org/wiki/Homi_J._Bhabha"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "കാറ്റിന്റെ വേഗത അളക്കുന്ന ഉപകരണം ഏത്?\n\n*Which instrument measures wind speed?*",
+     "options": [
+      "ബാരോമീറ്റർ (Barometer)",
+      "ഹൈഗ്രോമീറ്റർ (Hygrometer)",
+      "അനിമോമീറ്റർ (Anemometer)",
+      "ആൾട്ടിമീറ്റർ (Altimeter)"
+     ],
+     "answer": "C",
+     "explanation": "An anemometer (അനിമോമീറ്റർ) measures wind speed; the word comes from the Greek anemos, wind. A wind vane shows wind direction and a barometer measures air pressure."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂകമ്പ തരംഗങ്ങൾ രേഖപ്പെടുത്തുന്ന ഉപകരണം ഏത്?\n\n*Which instrument records earthquake waves?*",
+     "options": [
+      "സീസ്മോഗ്രാഫ് (Seismograph)",
+      "ഫാത്തോമീറ്റർ (Fathometer)",
+      "ടാക്കോമീറ്റർ (Tachometer)",
+      "മാനോമീറ്റർ (Manometer)"
+     ],
+     "answer": "A",
+     "explanation": "A seismograph (സീസ്മോഗ്രാഫ്) records the waves of an earthquake. The earthquake's magnitude is then expressed on the Richter scale."
+    },
+    {
+     "type": "mcq",
+     "q": "വിമാനങ്ങളുടെ ഉയരം അളക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം ഏത്?\n\n*Which instrument is used to measure the altitude of an aircraft?*",
+     "options": [
+      "ഓഡോമീറ്റർ (Odometer)",
+      "ആൾട്ടിമീറ്റർ (Altimeter)",
+      "സെക്സ്റ്റന്റ് (Sextant)",
+      "അനിമോമീറ്റർ (Anemometer)"
+     ],
+     "answer": "B",
+     "explanation": "An altimeter (ആൾട്ടിമീറ്റർ) shows the height of an aircraft above sea level; most altimeters work by measuring the fall in air pressure with height."
+    },
+    {
+     "type": "mcq",
+     "q": "ആമ്മീറ്റർ ഉപയോഗിച്ച് അളക്കുന്നത് എന്ത്?\n\n*What does an ammeter measure?*",
+     "options": [
+      "പൊട്ടൻഷ്യൽ വ്യത്യാസം (Potential difference)",
+      "പ്രതിരോധം (Resistance)",
+      "വൈദ്യുത പവർ (Electric power)",
+      "വൈദ്യുത പ്രവാഹം (Electric current)"
+     ],
+     "answer": "D",
+     "explanation": "An ammeter (ആമ്മീറ്റർ) measures electric current in amperes and is connected in series. A voltmeter measures potential difference and is connected in parallel."
+    },
+    {
+     "type": "mcq",
+     "q": "സമുദ്രത്തിന്റെ ആഴം അളക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം ഏത്?\n\n*Which instrument is used to measure the depth of the sea?*",
+     "options": [
+      "ഹൈഡ്രോമീറ്റർ (Hydrometer)",
+      "ഫാത്തോമീറ്റർ (Fathometer)",
+      "സീസ്മോഗ്രാഫ് (Seismograph)",
+      "പെരിസ്കോപ്പ് (Periscope)"
+     ],
+     "answer": "B",
+     "explanation": "A fathometer (ഫാത്തോമീറ്റർ), or echo sounder, sends sound pulses to the sea floor and times the echo to find the depth. It uses the same idea as SONAR."
+    },
+    {
+     "type": "mcq",
+     "q": "ടെലിഫോൺ കണ്ടുപിടിച്ചത് ആര്?\n\n*Who invented the telephone?*",
+     "options": [
+      "അലക്സാണ്ടർ ഗ്രഹാം ബെൽ (Alexander Graham Bell)",
+      "തോമസ് എഡിസൺ (Thomas Edison)",
+      "ഗുഗ്ലിയെൽമോ മാർക്കോണി (Guglielmo Marconi)",
+      "ജോൺ ലോഗി ബേർഡ് (John Logie Baird)"
+     ],
+     "answer": "A",
+     "explanation": "Alexander Graham Bell patented the telephone (ടെലിഫോൺ) in 1876. The decibel, the unit of loudness, is named after him. Edison is linked to the electric bulb and Baird to television."
+    },
+    {
+     "type": "mcq",
+     "q": "എക്സ്-റേ കണ്ടുപിടിച്ച ശാസ്ത്രജ്ഞൻ ആര്?\n\n*Which scientist discovered X-rays?*",
+     "options": [
+      "ഹെൻറി ബെക്വറൽ (Henri Becquerel)",
+      "മേരി ക്യൂറി (Marie Curie)",
+      "വില്യം റോൺട്ജൻ (Wilhelm Röntgen)",
+      "ഏണസ്റ്റ് റഥർഫോർഡ് (Ernest Rutherford)"
+     ],
+     "answer": "C",
+     "explanation": "Wilhelm Röntgen discovered X-rays (എക്സ്-റേ) in 1895 and received the first Nobel Prize in Physics in 1901. Becquerel discovered radioactivity in 1896."
+    },
+    {
+     "type": "mcq",
+     "q": "വൈദ്യുതകാന്തിക പ്രേരണം (electromagnetic induction) കണ്ടെത്തിയത് ആര്?\n\n*Who discovered electromagnetic induction?*",
+     "options": [
+      "ജെയിംസ് വാട്ട് (James Watt)",
+      "അലസാൻഡ്രോ വോൾട്ട (Alessandro Volta)",
+      "ജോർജ് ഓം (Georg Ohm)",
+      "മൈക്കൽ ഫാരഡേ (Michael Faraday)"
+     ],
+     "answer": "D",
+     "explanation": "Michael Faraday discovered electromagnetic induction (വൈദ്യുതകാന്തിക പ്രേരണം) in 1831. It is the principle behind the generator, dynamo and transformer."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ ആണവ പദ്ധതിയുടെ പിതാവ് എന്നറിയപ്പെടുന്നത് ആര്?\n\n*Who is known as the father of India's nuclear programme?*",
+     "options": [
+      "വിക്രം സാരാഭായ് (Vikram Sarabhai)",
+      "ഹോമി ജെ. ഭാഭ (Homi J. Bhabha)",
+      "എ.പി.ജെ. അബ്ദുൽ കലാം (A.P.J. Abdul Kalam)",
+      "സി.വി. രാമൻ (C.V. Raman)"
+     ],
+     "answer": "B",
+     "explanation": "Homi J. Bhabha (ഹോമി ജെ. ഭാഭ) founded TIFR in 1945 and was the first chairman of the Atomic Energy Commission; BARC is named after him. Vikram Sarabhai is the father of India's space programme."
+    },
+    {
+     "type": "mcq",
+     "q": "'ബോസോൺ' എന്ന കണങ്ങൾക്ക് ആരുടെ പേരാണ് നൽകിയിരിക്കുന്നത്?\n\n*After whom are the particles called 'bosons' named?*",
+     "options": [
+      "സത്യേന്ദ്രനാഥ് ബോസ് (S.N. Bose)",
+      "ജഗദീഷ് ചന്ദ്രബോസ് (J.C. Bose)",
+      "മേഘനാദ് സാഹ (Meghnad Saha)",
+      "സുബ്രഹ്മണ്യൻ ചന്ദ്രശേഖർ (S. Chandrasekhar)"
+     ],
+     "answer": "A",
+     "explanation": "Bosons (ബോസോണുകൾ) are named after Satyendra Nath Bose, who worked out Bose–Einstein statistics with Einstein. J.C. Bose, a different scientist, invented the crescograph."
+    },
+    {
+     "type": "mcq",
+     "q": "രണ്ട് വ്യത്യസ്ത ശാസ്ത്രശാഖകളിൽ നൊബേൽ സമ്മാനം നേടിയ ഏക വ്യക്തി ആര്?\n\n*Who is the only person to have won Nobel Prizes in two different sciences?*",
+     "options": [
+      "ആൽബർട്ട് ഐൻസ്റ്റീൻ (Albert Einstein)",
+      "ലിനസ് പോളിങ് (Linus Pauling)",
+      "മേരി ക്യൂറി (Marie Curie)",
+      "നീൽസ് ബോർ (Niels Bohr)"
+     ],
+     "answer": "C",
+     "explanation": "Marie Curie (മേരി ക്യൂറി) won the Nobel Prize in Physics in 1903 and in Chemistry in 1911, and was also the first woman Nobel laureate. Linus Pauling won two Nobels, but one was the Peace Prize."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വാഹനം സഞ്ചരിച്ച ദൂരം രേഖപ്പെടുത്തുന്ന ഉപകരണം ഏത്?\n\n*Which instrument records the distance travelled by a vehicle?*",
+     "options": [
+      "സ്പീഡോമീറ്റർ (Speedometer)",
+      "ടാക്കോമീറ്റർ (Tachometer)",
+      "ആൾട്ടിമീറ്റർ (Altimeter)",
+      "ഓഡോമീറ്റർ (Odometer)"
+     ],
+     "answer": "D",
+     "explanation": "The odometer (ഓഡോമീറ്റർ) shows the total distance a vehicle has travelled. The speedometer shows speed and the tachometer shows engine revolutions per minute."
     }
    ],
    "pyqs": []

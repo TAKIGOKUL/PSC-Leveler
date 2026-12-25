@@ -75,6 +75,12 @@ class TtsService extends ChangeNotifier {
   AppState? _app;
 
   List<TtsVoice> voices = [];
+
+  /// True when [voices] holds only Indian English voices; false when the
+  /// device has none and other English voices are offered instead.
+  bool indianVoices = false;
+
+  static bool isIndianEnglish(String locale) => locale.toLowerCase().replaceAll('_', '-').startsWith('en-in');
   TtsVoice? voice;
   bool voicesLoaded = false;
 
@@ -244,7 +250,12 @@ class TtsService extends ChangeNotifier {
           malayalamVoices = ml;
           if (list.isNotEmpty) {
             list.sort(byScore);
-            voices = list;
+            // Only Indian English (en-IN) device voices are offered: they say
+            // Kerala names properly. Other English voices are kept only when
+            // the device has no en-IN voice, so reading never goes silent.
+            final indian = list.where((v) => isIndianEnglish(v.locale)).toList();
+            voices = indian.isNotEmpty ? indian : list;
+            indianVoices = indian.isNotEmpty;
             break;
           }
         }

@@ -201,6 +201,42 @@
      ],
      "answer": "D",
      "explanation": "The terms are n² + 1: 1+1, 4+1, 9+1, 16+1, 25+1. The next is 6² + 1 = 37. The differences 3, 5, 7, 9 (odd numbers) give the same answer: 26 + 11 = 37."
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏത്? 5, 11, 23, 47, ?\n\n*Which number comes next in the series? 5, 11, 23, 47, ?*",
+     "options": [
+      "94",
+      "95",
+      "93",
+      "96"
+     ],
+     "answer": "B",
+     "explanation": "1. Each term is double the previous term plus 1: 5 × 2 + 1 = 11, 11 × 2 + 1 = 23, 23 × 2 + 1 = 47.\n2. Next: 47 × 2 + 1 = 95.\nThe differences 6, 12, 24 also double, which confirms the rule."
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിലെ അടുത്ത അക്ഷരം ഏത്? B, E, H, K, ?\n\n*Which letter comes next in the series? B, E, H, K, ?*",
+     "options": [
+      "M",
+      "O",
+      "N",
+      "L"
+     ],
+     "answer": "C",
+     "explanation": "1. Positions: B = 2, E = 5, H = 8, K = 11 – each time +3.\n2. 11 + 3 = 14, which is N."
+    },
+    {
+     "type": "mcq",
+     "q": "കൂട്ടത്തിൽ പെടാത്തത് ഏത്?\n\n*Which is the odd one out?*",
+     "options": [
+      "കുരുമുളക് (Pepper)",
+      "ഏലം (Cardamom)",
+      "ഗ്രാമ്പൂ (Clove)",
+      "നെല്ല് (Paddy)"
+     ],
+     "answer": "D",
+     "explanation": "Pepper, cardamom and clove are spices (സുഗന്ധവ്യഞ്ജനങ്ങൾ); paddy is a food grain (cereal). In odd-one-out (ഒറ്റയാൻ) questions, find the common class first, then the item outside it."
     }
    ],
    "pyqs": [
@@ -405,6 +441,42 @@
      ],
      "answer": "D",
      "explanation": "First find the real answer: fish live in the sea. In this code the sea is called 'water', so the answer is വെള്ളം (water). In word substitution, always translate the real answer into the new name."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കോഡ് ഭാഷയിൽ CAT = 3120, DOG = 4157 ആയാൽ BAD = ?\n\n*In a code, CAT = 3120 and DOG = 4157. What is BAD?*",
+     "options": [
+      "214",
+      "2141",
+      "241",
+      "124"
+     ],
+     "answer": "A",
+     "explanation": "1. Each letter is replaced by its position in the alphabet: C = 3, A = 1, T = 20 → 3120; D = 4, O = 15, G = 7 → 4157.\n2. B = 2, A = 1, D = 4 → 214."
+    },
+    {
+     "type": "mcq",
+     "q": "× എന്നാൽ ÷, ÷ എന്നാൽ +, + എന്നാൽ −, − എന്നാൽ × ആയാൽ 36 × 6 ÷ 4 − 2 + 5 ന്റെ വില എത്ര?\n\n*If × means ÷, ÷ means +, + means − and − means ×, what is the value of 36 × 6 ÷ 4 − 2 + 5?*",
+     "options": [
+      "7",
+      "11",
+      "9",
+      "13"
+     ],
+     "answer": "C",
+     "explanation": "1. Replace the signs: 36 ÷ 6 + 4 × 2 − 5.\n2. Apply BODMAS: 36 ÷ 6 = 6 and 4 × 2 = 8.\n3. 6 + 8 − 5 = 9."
+    },
+    {
+     "type": "mcq",
+     "q": "TEACHER എന്നതിനെ SDZBGDQ എന്ന് കോഡ് ചെയ്താൽ CHILD എങ്ങനെ കോഡ് ചെയ്യാം?\n\n*If TEACHER is coded as SDZBGDQ, how is CHILD coded?*",
+     "options": [
+      "DIJME",
+      "BHGKC",
+      "BGHJC",
+      "BGHKC"
+     ],
+     "answer": "D",
+     "explanation": "1. Each letter is moved one step back: T → S, E → D, A → Z, C → B, H → G, E → D, R → Q.\n2. CHILD → C−1 = B, H−1 = G, I−1 = H, L−1 = K, D−1 = C → BGHKC."
     }
    ],
    "pyqs": [
@@ -437,6 +509,21 @@
      "year": 2024,
      "paper": "Woman Police Constable (Cat. 248/2023 and others), question code 078/2024, 29.06.2024",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'TRAIN' എന്നതിനെ 34567 എന്ന് കോഡ് ചെയ്താൽ 'RAIN' എങ്ങനെ കോഡ് ചെയ്യാം?\n\n*If 'TRAIN' is coded as 34567, how will you code 'RAIN'?*",
+     "options": [
+      "3456",
+      "4567",
+      "5467",
+      "4576"
+     ],
+     "answer": "B",
+     "explanation": "1. Match letter by letter: T = 3, R = 4, A = 5, I = 6, N = 7.\n2. RAIN = R A I N = 4 5 6 7, i.e. 4567.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
     }
    ]
   },
@@ -637,9 +724,61 @@
      ],
      "answer": "A",
      "explanation": "The only daughter of the man's mother is his sister. The woman's mother is therefore his sister, so the woman is his sister's daughter, his niece (അനന്തരവൾ)."
+    },
+    {
+     "type": "mcq",
+     "q": "കിഴക്കോട്ട് നോക്കി നിൽക്കുന്ന ഒരാൾ ഇടത്തോട്ട് തിരിഞ്ഞു, വീണ്ടും ഇടത്തോട്ട് തിരിഞ്ഞു. ഇപ്പോൾ അയാൾ ഏത് ദിശയിലേക്കാണ് നോക്കുന്നത്?\n\n*A man facing east turns left and then turns left again. Which direction is he facing now?*",
+     "options": [
+      "പടിഞ്ഞാറ് (West)",
+      "വടക്ക് (North)",
+      "തെക്ക് (South)",
+      "കിഴക്ക് (East)"
+     ],
+     "answer": "A",
+     "explanation": "1. Facing east, a left turn (90° anticlockwise) makes him face north.\n2. Another left turn makes him face west (പടിഞ്ഞാറ്). Two left turns always reverse the direction."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വരിയിൽ വിനു മുന്നിൽനിന്ന് 10-ാമതാണ്. അയാളുടെ പിന്നിൽ 25 പേരുണ്ട്. വരിയിൽ ആകെ എത്ര പേരുണ്ട്?\n\n*In a queue, Vinu is 10th from the front and there are 25 people behind him. How many people are in the queue?*",
+     "options": [
+      "34",
+      "35",
+      "36",
+      "26"
+     ],
+     "answer": "B",
+     "explanation": "1. 10th from the front means 9 people ahead of Vinu, plus Vinu himself = 10.\n2. Add the 25 behind him: 10 + 25 = 35."
+    },
+    {
+     "type": "mcq",
+     "q": "A, B യുടെ സഹോദരിയാണ്. C, B യുടെ അമ്മയാണ്. D, C യുടെ അച്ഛനാണ്. A യ്ക്ക് D യുമായുള്ള ബന്ധം എന്ത്?\n\n*A is B's sister. C is B's mother. D is C's father. How is A related to D?*",
+     "options": [
+      "മകൾ (Daughter)",
+      "അനന്തരവൾ (Niece)",
+      "പേരക്കുട്ടി (Granddaughter)",
+      "സഹോദരി (Sister)"
+     ],
+     "answer": "C",
+     "explanation": "1. A is B's sister, so C is also A's mother.\n2. D is C's father, so D is A's grandfather.\n3. A is a girl, so A is D's granddaughter (പേരക്കുട്ടി). Draw a family tree (കുടുംബബന്ധം) for such questions."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഗോപൻ വടക്കോട്ട് നോക്കി നിൽക്കുന്നു. അയാൾ ഘടികാരദിശയിൽ 45° തിരിഞ്ഞ്, അതേ ദിശയിൽ 180° കൂടി തിരിഞ്ഞു, തുടർന്ന് എതിർഘടികാരദിശയിൽ 45° തിരിഞ്ഞു. ഇപ്പോൾ അയാൾ ഏത് ദിശയിലേക്കാണ് നോക്കുന്നത്?\n\n*Gopan is facing North. He turns 45° clockwise, then turns 180° in the same direction, and then turns 45° anticlockwise. Find the direction he is facing now.*",
+     "options": [
+      "South",
+      "East",
+      "West",
+      "North"
+     ],
+     "answer": "A",
+     "explanation": "1. Net turn = 45° + 180° − 45° = 180° clockwise.\n2. Turning 180° from North makes him face South (തെക്ക്).",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "men-clocks-calendars",
@@ -842,6 +981,42 @@
      ],
      "answer": "A",
      "explanation": "1. 61 ÷ 7 = 8 weeks, remainder 5.\n2. Complete weeks do not change the day, so move 5 days forward from Monday.\n3. Tuesday, Wednesday, Thursday, Friday, Saturday → Saturday (ശനി)."
+    },
+    {
+     "type": "mcq",
+     "q": "ക്ലോക്കിലെ സമയം 6:30 ആകുമ്പോൾ സൂചികൾക്കിടയിലുള്ള കോണളവ് എത്ര?\n\n*What is the angle between the hands of a clock at 6:30?*",
+     "options": [
+      "0°",
+      "7.5°",
+      "30°",
+      "15°"
+     ],
+     "answer": "D",
+     "explanation": "1. Angle = |30H − 5.5M| = |30 × 6 − 5.5 × 30|.\n2. = |180 − 165| = 15°.\nThe hour hand has moved halfway from 6 to 7 by 6:30, so the hands are not together."
+    },
+    {
+     "type": "mcq",
+     "q": "ക്ലോക്കിലെ സമയം 10:10 ആണ്. കണ്ണാടിയിൽ അതിന്റെ പ്രതിബിംബം കാണിക്കുന്ന സമയം എത്ര?\n\n*A clock shows 10:10. What time does its mirror image show?*",
+     "options": [
+      "1:50",
+      "2:50",
+      "1:10",
+      "2:10"
+     ],
+     "answer": "A",
+     "explanation": "1. For a mirror image (ദർപ്പണപ്രതിബിംബം), subtract the time from 11:60 (i.e. 12:00).\n2. 11:60 − 10:10 = 1:50."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 മാർച്ച് 1 ഞായറാഴ്ച ആണെങ്കിൽ 2026 ഏപ്രിൽ 1 ഏത് ദിവസം?\n\n*If 1 March 2026 is a Sunday, what day of the week is 1 April 2026?*",
+     "options": [
+      "ചൊവ്വ (Tuesday)",
+      "ബുധൻ (Wednesday)",
+      "വ്യാഴം (Thursday)",
+      "തിങ്കൾ (Monday)"
+     ],
+     "answer": "B",
+     "explanation": "1. March has 31 days, which is 4 weeks + 3 odd days (ഒറ്റദിവസങ്ങൾ).\n2. Sunday + 3 days = Wednesday. So 1 April 2026 is a Wednesday."
     }
    ],
    "pyqs": [
@@ -859,6 +1034,21 @@
      "year": 2024,
      "paper": "Junior Assistant / LDC / Senior Superintendent (Cat. 010/2023, 270/2023, 480/2023), question code 041/2024, 18.04.2024",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "2030 ജനുവരി 20 ഞായറാഴ്ച ആണെങ്കിൽ 2028 ജനുവരി 4 ഏത് ദിവസമായിരിക്കും?\n\n*If January 20, 2030 is Sunday, which day will January 4, 2028 be?*",
+     "options": [
+      "Monday",
+      "Sunday",
+      "Tuesday",
+      "Saturday"
+     ],
+     "answer": "C",
+     "explanation": "1. From 4 Jan 2028 to 4 Jan 2030 is 2 years including the leap day of 29 Feb 2028: 366 + 365 = 731 days. Add 16 days to reach 20 Jan 2030: 747 days.\n2. 747 = 106 weeks + 5 odd days (ഒറ്റദിവസങ്ങൾ).\n3. Count 5 days back from Sunday: Tuesday.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
     }
    ]
   },
@@ -1045,6 +1235,42 @@
      ],
      "answer": "B",
      "explanation": "All begin with TH. At the third letter Thomas has o and the rest have a, so Thomas is last. At the fourth letter Thahir has h, Thampi m and Thankam n. The order is Thahir, Thampi, Thankam, Thomas, so Thampi is second."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്ന വാക്കുകൾ നിഘണ്ടുവിലെ ക്രമത്തിൽ എഴുതിയാൽ അവസാനം വരുന്ന വാക്ക് ഏത്? Station, Statue, Status, Stature\n\n*If the words are arranged in dictionary order, which word comes last? Station, Statue, Status, Stature*",
+     "options": [
+      "Station",
+      "Statue",
+      "Stature",
+      "Status"
+     ],
+     "answer": "D",
+     "explanation": "1. All begin with STAT; compare the fifth letter: Stati-on (i), Statu-e, Statu-re, Statu-s (u).\n2. 'i' comes before 'u', so Station is first.\n3. Among Statue, Stature, Status compare the sixth letter: e, r, s → Statue, Stature, Status. Status comes last."
+    },
+    {
+     "type": "mcq",
+     "q": "INDEPENDENCE എന്ന വാക്കിൽ E എന്ന അക്ഷരം എത്ര തവണ വരുന്നു?\n\n*How many times does the letter E occur in the word INDEPENDENCE?*",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+     ],
+     "answer": "B",
+     "explanation": "Write it out: I-N-D-E-P-E-N-D-E-N-C-E. E comes in the 4th, 6th, 9th and 12th places, so 4 times. Mark each letter as you count so that none is missed."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇംഗ്ലീഷ് അക്ഷരമാല തിരിച്ചെഴുതിയാൽ (Z മുതൽ A വരെ) ഇടത്തുനിന്ന് 8-ാമത്തെ അക്ഷരം ഏത്?\n\n*If the English alphabet is written in reverse order (Z to A), which letter is 8th from the left?*",
+     "options": [
+      "R",
+      "T",
+      "S",
+      "U"
+     ],
+     "answer": "C",
+     "explanation": "1. In reverse order, the nth letter from the left = (27 − n)th letter of the normal alphabet.\n2. 27 − 8 = 19, which is S. (Z Y X W V U T S.)"
     }
    ],
    "pyqs": [
@@ -1064,6 +1290,204 @@
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
     }
    ]
+  },
+  {
+   "id": "men-puzzles-venn-seating",
+   "title": "Wrong Terms, Missing Numbers, Venn Diagrams and Seating Arrangement",
+   "summary": "Mixed reasoning questions that appear alongside the core LDC topics: finding the wrong term in a series, missing numbers in rows and figures, simple Venn diagram counting and relationships, and linear or circular seating arrangements. They build directly on series, analogy, odd one out and ranking, and PSC papers often include one or two of them.",
+   "syllabusPoints": [
+    "Number series",
+    "Odd one out",
+    "Analogy",
+    "Ranking"
+   ],
+   "sections": [
+    {
+     "heading": "Wrong term in a series (തെറ്റായ പദം)",
+     "body": "Here the series is complete but one term breaks the rule. The method is the same as for number series: find the pattern from most of the terms, then test each term.\n\n**Step 1 – check differences.** 2, 5, 10, 17, 26, 37, 50, **64**: differences are 3, 5, 7, 9, 11, 13, 14. The odd differences should continue with 15, so the last term should be 65 (= 8² + 1). The wrong term is 64.\n\n**Step 2 – check ratios.** 3, 6, 12, 24, **46**, 96: each term doubles, so 24 should be followed by 48. The wrong term is 46.\n\n**Step 3 – check squares and cubes.** 1, 8, 27, 64, **124**, 216: these are cubes 1³ to 6³, so 124 should be 125.\n\n| Common patterns | Example |\n|---|---|\n| n² + 1 | 2, 5, 10, 17, 26 |\n| n² − 1 | 0, 3, 8, 15, 24 |\n| n³ | 1, 8, 27, 64, 125 |\n| × 2 + 1 | 5, 11, 23, 47, 95 |\n| primes | 2, 3, 5, 7, 11, 13 |\n| alternate series | 1, 10, 3, 20, 5, 30 (two series mixed) |\n\n**Tip:** a wrong term usually spoils *two* differences (the one before it and the one after it). If two neighbouring differences look odd, the term between them is the wrong one."
+    },
+    {
+     "heading": "Missing numbers in rows, grids and figures",
+     "body": "In these questions numbers are arranged in a table, a triangle or around a circle, and one is replaced by '?'. The same rule works across every row (or column, or segment).\n\n**Rows:** look for +, −, × or ÷ between the first two numbers giving the third.\n\n| | | |\n|---|---|---|\n| 4 | 5 | 20 |\n| 6 | 7 | 42 |\n| 8 | 9 | **72** |\n\nRule: third = first × second.\n\n**Sum rule:** 7, 3, 4 / 9, 5, 4 / 12, 7, ? → in each row the first number is the sum of the other two, so ? = 12 − 7 = **5**.\n\n**Number pairs:** 3 → 10, 5 → 26, 7 → ? . Here 3² + 1 = 10 and 5² + 1 = 26, so 7² + 1 = **50**.\n\n**Order of testing (saves time)**\n1. Sum or difference of the other numbers.\n2. Product or quotient.\n3. Squares or cubes of one number, ± a constant.\n4. Sum of the digits.\n5. A pattern down the columns instead of across the rows.\n\n**Figures:** in a circle split into parts, the number in the centre is often the sum or product of the outer numbers, or the opposite segments add up to the same total. Always test your rule on *two* rows or segments before using it to find the missing number."
+    },
+    {
+     "heading": "Venn diagrams (വെൻ ചിത്രങ്ങൾ)",
+     "body": "A Venn diagram uses circles to show how groups are related. PSC asks two kinds of question.\n\n**1. Choosing the right diagram (relationships)**\n\n| Relationship | Diagram | Example |\n|---|---|---|\n| One group fully inside another | small circle inside a big circle | Dog, Animal; Kerala, India |\n| Groups partly common | two overlapping circles | Doctors, Women |\n| No common members | two separate circles | Pens, Books |\n| Three groups, one inside, one overlapping | Women ⊃ Mothers, both overlapping Doctors | Doctors, Women, Mothers |\n\nThink: *can a member of A also be a member of B?* All dogs are animals (inside); some doctors are women (overlap); no pen is a book (separate).\n\n**2. Counting with two sets**\n\nn(A or B) = n(A) + n(B) − n(both)\n\n- In a class of 50, 30 like tea, 25 like coffee and 10 like both. Students who like at least one = 30 + 25 − 10 = 45, so 50 − 45 = **5** like neither.\n- 'Only A' = n(A) − n(both). If 22 play football and 7 play both, 15 play only football.\n\nDraw the overlap first, write the 'both' number in the middle, then fill in the 'only' parts. This avoids counting the common members twice – the most common mistake."
+    },
+    {
+     "heading": "Seating arrangement (ഇരിപ്പിട ക്രമീകരണം)",
+     "body": "**Linear arrangement (in a row).** First fix which way the people face.\n- Facing **north** (towards you, as in a photo): their right is your right.\n- Facing **south**: their right is your left.\n\nPlace the fixed clues first (ends, middle), then 'immediate left/right' clues, and draw a line of blanks. Example: five people sit in a row facing north; R is in the middle, P at the extreme left, T to the immediate right of R and Q to the immediate left of R. The row is P, Q, R, T, S – so S is at the extreme right.\n\n**Circular arrangement (round table, facing the centre).**\n- Left of a person = clockwise direction; right = anticlockwise (as seen from above).\n- With 4 people, the person opposite you is not next to you; the two others are on your left and right.\n- With 6 people, each person has one person exactly opposite.\n\n**Interchange problems (ranking with a swap).** If Rita is 9th from the left and Meena 12th from the right, and after they swap places Rita is 15th from the left, then Meena's old place was 15th from the left and 12th from the right. Total = 15 + 12 − 1 = **26**.\n\n**Tips**\n- Write every clue as a small symbol before drawing.\n- Use a definite clue ('at the end', 'in the middle', 'opposite') as the starting point.\n- Re-read each clue once the drawing is complete; one wrong placement changes the answer."
+    }
+   ],
+   "keyPoints": [
+    "A wrong term usually spoils two neighbouring differences in a series.",
+    "2, 5, 10, 17, 26 = n² + 1; 1, 8, 27, 64, 125 = n³.",
+    "In a missing-number grid, test the same rule on at least two rows.",
+    "Order of testing: sum/difference → product → squares/cubes → digit sum → columns.",
+    "Venn: one set inside another (Dog, Animal); overlapping (Doctors, Women); separate (Pens, Books).",
+    "n(A or B) = n(A) + n(B) − n(both).",
+    "Neither = total − n(A or B); only A = n(A) − n(both).",
+    "Facing north in a row: their right is your right; facing south: reversed.",
+    "Round table facing the centre: left is clockwise.",
+    "Total in a row = position from left + position from right − 1."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Venn diagram",
+     "url": "https://en.wikipedia.org/wiki/Venn_diagram"
+    },
+    {
+     "title": "Wikipedia – Inclusion–exclusion principle",
+     "url": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിലെ തെറ്റായ പദം ഏത്? 2, 5, 10, 17, 26, 37, 50, 64\n\n*Find the wrong term in the series: 2, 5, 10, 17, 26, 37, 50, 64*",
+     "options": [
+      "37",
+      "50",
+      "64",
+      "26"
+     ],
+     "answer": "C",
+     "explanation": "1. The terms are n² + 1: 1+1, 4+1, 9+1, 16+1, 25+1, 36+1, 49+1.\n2. The next should be 64 + 1 = 65. So 64 is the wrong term (തെറ്റായ പദം)."
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിലെ തെറ്റായ പദം ഏത്? 3, 6, 12, 24, 46, 96\n\n*Find the wrong term in the series: 3, 6, 12, 24, 46, 96*",
+     "options": [
+      "46",
+      "24",
+      "12",
+      "96"
+     ],
+     "answer": "A",
+     "explanation": "1. Each term is double the previous one: 3, 6, 12, 24, 48, 96.\n2. 46 should be 48, so 46 is the wrong term."
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിലെ തെറ്റായ പദം ഏത്? 1, 8, 27, 64, 124, 216\n\n*Find the wrong term in the series: 1, 8, 27, 64, 124, 216*",
+     "options": [
+      "27",
+      "64",
+      "216",
+      "124"
+     ],
+     "answer": "D",
+     "explanation": "1. The series is the cubes 1³, 2³, 3³, 4³, 5³, 6³.\n2. 5³ = 125, so 124 is the wrong term."
+    },
+    {
+     "type": "mcq",
+     "q": "വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: (4, 5, 20), (6, 7, 42), (8, 9, ?)\n\n*Find the missing number: (4, 5, 20), (6, 7, 42), (8, 9, ?)*",
+     "options": [
+      "17",
+      "72",
+      "64",
+      "81"
+     ],
+     "answer": "B",
+     "explanation": "1. In each group the third number is the product of the first two: 4 × 5 = 20, 6 × 7 = 42.\n2. So ? = 8 × 9 = 72."
+    },
+    {
+     "type": "mcq",
+     "q": "വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: (7, 3, 4), (9, 5, 4), (12, 7, ?)\n\n*Find the missing number: (7, 3, 4), (9, 5, 4), (12, 7, ?)*",
+     "options": [
+      "4",
+      "6",
+      "5",
+      "19"
+     ],
+     "answer": "C",
+     "explanation": "1. In each group the first number is the sum of the other two: 7 = 3 + 4, 9 = 5 + 4.\n2. So 12 = 7 + ?, giving ? = 5."
+    },
+    {
+     "type": "mcq",
+     "q": "3 → 10, 5 → 26 ആണെങ്കിൽ 7 → ?\n\n*If 3 → 10 and 5 → 26, then 7 → ?*",
+     "options": [
+      "50",
+      "48",
+      "49",
+      "56"
+     ],
+     "answer": "A",
+     "explanation": "1. 3² + 1 = 10 and 5² + 1 = 26, so the rule is n² + 1.\n2. 7² + 1 = 49 + 1 = 50."
+    },
+    {
+     "type": "mcq",
+     "q": "50 കുട്ടികളുള്ള ഒരു ക്ലാസിൽ 30 പേർക്ക് ചായയും 25 പേർക്ക് കാപ്പിയും 10 പേർക്ക് രണ്ടും ഇഷ്ടമാണ്. രണ്ടും ഇഷ്ടമില്ലാത്തവർ എത്ര?\n\n*In a class of 50, 30 like tea, 25 like coffee and 10 like both. How many like neither?*",
+     "options": [
+      "15",
+      "10",
+      "0",
+      "5"
+     ],
+     "answer": "D",
+     "explanation": "1. Students who like at least one = 30 + 25 − 10 = 45 (the 10 'both' were counted twice).\n2. Neither = 50 − 45 = 5. This is the two-set Venn diagram (വെൻ ചിത്രം) formula."
+    },
+    {
+     "type": "mcq",
+     "q": "40 കുട്ടികളിൽ 22 പേർ ഫുട്ബോളും 18 പേർ ക്രിക്കറ്റും കളിക്കുന്നു. 7 പേർ രണ്ടും കളിക്കുന്നു. ഫുട്ബോൾ മാത്രം കളിക്കുന്നവർ എത്ര?\n\n*Of 40 students, 22 play football, 18 play cricket and 7 play both. How many play only football?*",
+     "options": [
+      "22",
+      "15",
+      "11",
+      "29"
+     ],
+     "answer": "B",
+     "explanation": "1. 'Only football' = all football players − those who play both.\n2. 22 − 7 = 15. (Only cricket = 18 − 7 = 11; neither = 40 − 33 = 7.)"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ഗണം മറ്റൊന്നിനുള്ളിൽ പൂർണമായും ഉൾപ്പെടുന്ന ജോടി ഏത്?\n\n*In which pair is one group completely contained in the other?*",
+     "options": [
+      "ഡോക്ടർ, സ്ത്രീ (Doctor, Woman)",
+      "പേന, പുസ്തകം (Pen, Book)",
+      "നായ, മൃഗം (Dog, Animal)",
+      "അധ്യാപകൻ, കായികതാരം (Teacher, Sportsperson)"
+     ],
+     "answer": "C",
+     "explanation": "Every dog is an animal, so the circle for dogs lies fully inside the circle for animals. Doctors and women overlap, teachers and sportspersons overlap, and pens and books have nothing in common (separate circles)."
+    },
+    {
+     "type": "mcq",
+     "q": "വടക്കോട്ട് നോക്കി ഒരു വരിയിൽ ഇരിക്കുന്ന P, Q, R, S, T എന്നിവരിൽ R നടുവിലും P ഇടത്തേ അറ്റത്തുമാണ്. T, R ന്റെ തൊട്ടു വലത്തും Q, R ന്റെ തൊട്ടു ഇടത്തുമാണ്. വലത്തേ അറ്റത്ത് ഇരിക്കുന്നത് ആര്?\n\n*P, Q, R, S and T sit in a row facing north. R is in the middle and P is at the extreme left. T is to the immediate right of R and Q to the immediate left of R. Who sits at the extreme right?*",
+     "options": [
+      "T",
+      "Q",
+      "P",
+      "S"
+     ],
+     "answer": "D",
+     "explanation": "1. Five seats: R takes seat 3 and P seat 1.\n2. Q is at seat 2 (immediate left of R) and T at seat 4 (immediate right).\n3. The only person left, S, takes seat 5 – the extreme right. Order: P, Q, R, T, S."
+    },
+    {
+     "type": "mcq",
+     "q": "നടുവിലേക്ക് നോക്കി ഒരു വട്ടമേശയ്ക്ക് ചുറ്റും A, B, C, D എന്നിവർ ഇരിക്കുന്നു. A യുടെ എതിർവശത്ത് C ആണ്. B, A യുടെ തൊട്ടു വലത്താണ്. A യുടെ തൊട്ടു ഇടത്ത് ആര്?\n\n*A, B, C and D sit around a round table facing the centre. C is opposite A. B is to the immediate right of A. Who is to the immediate left of A?*",
+     "options": [
+      "D",
+      "B",
+      "C",
+      "ആരുമില്ല (No one)"
+     ],
+     "answer": "A",
+     "explanation": "1. With four people, A has one neighbour on each side and one person opposite.\n2. C is opposite and B is on the right, so the remaining person, D, must be on A's left."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വരിയിൽ റീത്ത ഇടത്തുനിന്ന് 9-ാമതും മീന വലത്തുനിന്ന് 12-ാമതുമാണ്. ഇരുവരും സ്ഥാനം പരസ്പരം മാറിയപ്പോൾ റീത്ത ഇടത്തുനിന്ന് 15-ാമതായി. വരിയിൽ ആകെ എത്ര പേരുണ്ട്?\n\n*In a row, Rita is 9th from the left and Meena is 12th from the right. When they interchange places, Rita becomes 15th from the left. How many people are in the row?*",
+     "options": [
+      "27",
+      "26",
+      "24",
+      "36"
+     ],
+     "answer": "B",
+     "explanation": "1. After the swap Rita is in Meena's old seat, which is 15th from the left and 12th from the right.\n2. Total = 15 + 12 − 1 = 26."
+    }
+   ],
+   "pyqs": []
   }
  ]
 }

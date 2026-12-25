@@ -204,6 +204,42 @@
      ],
      "answer": "D",
      "explanation": "Kerala Kalamandalam (കേരള കലാമണ്ഡലം) is at Cheruthuruthy in Thrissur district, on the bank of the Bharathapuzha. Vallathol and Mukunda Raja founded it in 1930 at Kunnamkulam; it moved to Cheruthuruthy in 1936."
+    },
+    {
+     "type": "mcq",
+     "q": "കൃഷ്ണനാട്ടം രചിച്ചത് ആര്?\n\n*Who created Krishnanattam?*",
+     "options": [
+      "കൊട്ടാരക്കര തമ്പുരാൻ (Kottarakkara Thampuran)",
+      "മാനവേദൻ (Manavedan)",
+      "ഉണ്ണായിവാര്യർ (Unnayi Warrier)",
+      "കുഞ്ചൻ നമ്പ്യാർ (Kunchan Nambiar)"
+     ],
+     "answer": "B",
+     "explanation": "Krishnanattam (കൃഷ്ണനാട്ടം) was created by Manavedan, the Zamorin of Kozhikode, and is still performed at Guruvayur. Kottarakkara Thampuran created Ramanattam, the forerunner of Kathakali."
+    },
+    {
+     "type": "mcq",
+     "q": "കഥകളിയിൽ അഹങ്കാരികളായ പ്രതിനായകർക്ക് ഉപയോഗിക്കുന്ന വേഷം ഏത്?\n\n*In Kathakali, which make-up (vesham) is used for proud villains?*",
+     "options": [
+      "പച്ച (Pacha)",
+      "മിനുക്ക് (Minukku)",
+      "കത്തി (Kathi)",
+      "കരി (Kari)"
+     ],
+     "answer": "C",
+     "explanation": "Kathi (കത്തി) vesham, with a red knife-shaped mark on a green face, is for proud and evil characters such as Ravana and Duryodhana. Pacha is for noble heroes and Minukku for women and sages."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള കലാമണ്ഡലം സ്ഥാപിച്ചത് ആരെല്ലാം?\n\n*Who founded Kerala Kalamandalam?*",
+     "options": [
+      "വള്ളത്തോൾ നാരായണമേനോനും മുകുന്ദരാജയും (Vallathol Narayana Menon and Mukunda Raja)",
+      "കുമാരനാശാനും ഉള്ളൂരും (Kumaran Asan and Ulloor)",
+      "ജി.വി. രാജയും വള്ളത്തോളും (G.V. Raja and Vallathol)",
+      "കലാമണ്ഡലം കല്യാണിക്കുട്ടിയമ്മയും ഗുരു ഗോപിനാഥും (Kalamandalam Kalyanikutty Amma and Guru Gopinath)"
+     ],
+     "answer": "A",
+     "explanation": "Poet Vallathol Narayana Menon and Manakkulam Mukunda Raja founded Kerala Kalamandalam (കേരള കലാമണ്ഡലം) in 1930 to revive Kathakali; it moved to Cheruthuruthy in 1936 and became a deemed university in 2006."
     }
    ],
    "pyqs": [
@@ -253,6 +289,210 @@
      "source": "https://keralapsc.gov.in/sites/default/files/2025-06/60-25%20M%20%28A%29.pdf"
     }
    ]
+  },
+  {
+   "id": "art-indian-dance-music",
+   "title": "Indian Classical Dance, Music and Cultural Heritage",
+   "summary": "India's classical dance forms and their states, the Hindustani and Carnatic music traditions, famous musicians and their instruments, national cultural academies, and India's elements on UNESCO's intangible heritage list. PSC asks 'which state does this dance belong to', 'who plays which instrument', 'father of Carnatic music' and UNESCO questions.",
+   "syllabusPoints": [
+    "Arts, sports, literature and culture: Indian classical dances, music traditions, musicians and instruments, national cultural academies and UNESCO intangible heritage of India"
+   ],
+   "sections": [
+    {
+     "heading": "Classical dances of India",
+     "body": "The rules of Indian classical dance and drama come from the **Natya Shastra (നാട്യശാസ്ത്രം)**, attributed to **Bharata Muni**. It describes rasa (emotions), mudra (hand gestures) and abhinaya (expression).\n\nThe **Sangeet Natak Akademi** recognises **eight** classical dances:\n\n| Dance | State | Fact |\n|---|---|---|\n| **Bharatanatyam** | Tamil Nadu | Earlier called Sadir / Dasiyattam; revived by **Rukmini Devi Arundale**, who founded **Kalakshetra** (Chennai, 1936) |\n| **Kathak** | Uttar Pradesh (North India) | Story-telling dance; grew in Mughal courts; famous for fast spins and footwork |\n| **Kathakali** | Kerala | Dance-drama with elaborate make-up |\n| **Kuchipudi** | Andhra Pradesh | Named after a village in Krishna district; dancing on the rim of a brass plate |\n| **Manipuri** | Manipur | Graceful Ras Lila themes of Krishna |\n| **Mohiniyattam** | Kerala | 'Dance of the enchantress', performed by women |\n| **Odissi** | Odisha | Earliest sculptural evidence at Udayagiri caves; 'tribhangi' pose |\n| **Sattriya** | Assam | Started by **Srimanta Sankaradeva** in the monasteries (sattras); recognised in **2000** |\n\nThe Ministry of Culture also includes **Chhau** (Odisha, West Bengal, Jharkhand) among classical forms.\n\n**Kerala has two** of the eight: Kathakali and Mohiniyattam.\n\n**Famous dancers**: **Birju Maharaj** (Kathak), **Kelucharan Mohapatra** (Odissi), **Sonal Mansingh** (Odissi and Bharatanatyam), **Yamini Krishnamurthy** (Bharatanatyam and Kuchipudi), **Mallika Sarabhai** (Bharatanatyam and Kuchipudi).\n\n**Hook – 'B-K3-M2-O-S'**: Bharatanatyam, Kathak, Kathakali, Kuchipudi, Manipuri, Mohiniyattam, Odissi, Sattriya."
+    },
+    {
+     "heading": "Hindustani and Carnatic music",
+     "body": "Indian classical music has two main streams. Both are built on **raga (രാഗം)** – a melodic framework – and **tala (താളം)** – a rhythmic cycle – and both trace their roots to the **Sama Veda**.\n\n| | **Hindustani** | **Carnatic** |\n|---|---|---|\n| Region | North India | South India |\n| Influences | Persian and Mughal courts | Temple and devotional tradition |\n| Forms | Dhrupad, khayal, thumri, ghazal | Kriti, varnam, keertanam |\n| Typical instruments | Sitar, sarod, tabla, shehnai | Veena, mridangam, violin, ghatam |\n\n**Hindustani figures**\n\n- **Amir Khusrau** (13th–14th century) – poet-musician of the Delhi Sultanate; credited with developing qawwali and called the 'Parrot of India' (Tuti-e-Hind).\n- **Tansen** – singer in Akbar's court, one of the 'nine gems' (navaratnas).\n\n**Carnatic figures**\n\n- **Purandara Dasa (പുരന്ദരദാസൻ)** – the **father of Carnatic music**; he framed the basic lessons still taught to beginners.\n- The **Trinity of Carnatic music** (18th–19th century, all born in Thiruvarur, Tamil Nadu): **Tyagaraja** (Telugu kritis; the Tyagaraja Aradhana is held at **Thiruvaiyaru**), **Muthuswami Dikshitar** (mostly Sanskrit kritis) and **Syama Sastri**.\n- **Swathi Thirunal** of Travancore composed in both Carnatic and Hindustani styles.\n- **Venkatamakhin** classified the **72 melakarta** (parent) ragas.\n\n**Memory hook**: the Trinity are '**T**-**D**-**S**' – Tyagaraja, Dikshitar, Syama Sastri – just as a raga needs Tune, Drone and Sruti."
+    },
+    {
+     "heading": "Instruments and maestros",
+     "body": "The Natya Shastra groups instruments into four classes: **tata** (string – veena, sitar, violin), **sushira** (wind – flute, shehnai, nadaswaram), **avanaddha** (membrane drums – tabla, mridangam, chenda) and **ghana** (solid – cymbals, ghatam, ilathalam).\n\n| Instrument | Maestro |\n|---|---|\n| **Shehnai** | **Bismillah Khan** (Bharat Ratna 2001) |\n| **Sitar** | **Ravi Shankar** (Bharat Ratna 1999); his daughter Anoushka Shankar |\n| Sarod | **Amjad Ali Khan**, Ali Akbar Khan |\n| **Tabla** | **Zakir Hussain** (died December 2024), Alla Rakha |\n| **Santoor** | **Shivkumar Sharma** |\n| Flute (bansuri) | **Hariprasad Chaurasia** |\n| Violin | Lalgudi Jayaraman, L. Subramaniam |\n| Veena | S. Balachander |\n| Mridangam | Palghat Mani Iyer, Umayalpuram Sivaraman |\n| Ghatam | Vikku Vinayakram |\n\n**Musicians who received the Bharat Ratna**\n\n| Year | Musician |\n|---|---|\n| **1998** | **M.S. Subbulakshmi** – the first musician to receive it |\n| 1999 | Ravi Shankar |\n| 2001 | Lata Mangeshkar and Bismillah Khan |\n| 2009 | Bhimsen Joshi |\n| 2019 | Bhupen Hazarika (posthumous) |\n\n**M.S. Subbulakshmi** was also the first Indian musician to sing at the **UN General Assembly (1966)** and the first musician to receive the **Ramon Magsaysay Award (1974)**.\n\n**Memory hook**: *Bismillah – Blows (shehnai); Ravi – Strings (sitar); Zakir – Beats (tabla); Shivkumar – Santoor (both start with S).*"
+    },
+    {
+     "heading": "National cultural academies and institutions",
+     "body": "After independence, the Government of India set up three national academies (**Akademis**) to promote the arts.\n\n| Institution | Set up | Field |\n|---|---|---|\n| **Sangeet Natak Akademi** | 1952 (inaugurated January 1953) | Music, dance and drama; first chairman Dr P.V. Rajamannar |\n| **Sahitya Akademi** | **1954** | Literature in 24 languages; gives the Sahitya Akademi Award (from 1955) |\n| **Lalit Kala Akademi** | 1954 | Visual arts – painting, sculpture |\n| National Gallery of Modern Art | 1954 | Modern art museum, New Delhi |\n| **National School of Drama** | 1959 | Theatre training, New Delhi |\n| Indira Gandhi National Centre for the Arts | 1987 | Research and documentation of the arts |\n\nAll three Akademis are in **New Delhi**. Kerala's own **Sahitya, Sangeetha Nataka** and **Lalithakala** Akademis are in **Thrissur**.\n\n**Zonal Cultural Centres**: seven centres promote folk and tribal arts across states. Kerala belongs to the **South Zone Cultural Centre** at **Thanjavur**.\n\n**Kalakshetra Foundation** (Chennai), founded by **Rukmini Devi Arundale** in **1936**, trains students in Bharatanatyam and Carnatic music; it is an institute of national importance.\n\n**Honours to know**\n\n- The **Sangeet Natak Akademi Fellowship (Akademi Ratna)** is its highest honour.\n- The **Jnanpith Award** is India's highest literary award; the first (1965) went to Malayalam poet **G. Sankara Kurup**.\n- **Kalidas Samman** (Madhya Pradesh) honours classical music, dance, theatre and visual arts.\n\n**Hook**: 'Sangeet 52, Sahitya and Lalit 54, Drama 59'."
+    },
+    {
+     "heading": "India's intangible cultural heritage (UNESCO)",
+     "body": "UNESCO keeps a **Representative List of the Intangible Cultural Heritage of Humanity (അദൃശ്യ സാംസ്കാരിക പൈതൃകം)** – living traditions such as performing arts, rituals and festivals. India has **16 elements** on the list (as of 2026):\n\n| Year | Element |\n|---|---|\n| 2008 | **Koodiyattam** (Kerala; first proclaimed in 2001), Vedic chanting, Ramlila |\n| 2009 | Ramman (Garhwal, Uttarakhand) |\n| 2010 | **Mudiyettu** (Kerala), Kalbelia (Rajasthan), Chhau |\n| 2012 | Buddhist chanting of Ladakh |\n| 2013 | Sankirtana of Manipur |\n| 2014 | Brass and copper craft of the Thatheras of Jandiala Guru (Punjab) |\n| 2016 | **Yoga**, Navroz (shared with other countries) |\n| 2017 | **Kumbh Mela** |\n| 2021 | **Durga Puja in Kolkata** |\n| 2023 | **Garba** of Gujarat |\n| 2025 | **Deepavali** – the 16th element |\n\n**Deepavali** was inscribed on **10 December 2025**, during the 20th session of UNESCO's Intergovernmental Committee, which India hosted at the **Red Fort, New Delhi** (8–13 December 2025).\n\n**Kerala's two elements**: **Koodiyattam**, the Sanskrit theatre performed by Chakyars, and **Mudiyettu**, the ritual dance-drama of Bhadrakali temples in central Kerala.\n\nDo not confuse this list with the **World Heritage Sites** list, which covers monuments and natural sites such as the Western Ghats (2012).\n\n**Memory hook**: Kerala's are the two with 'K' and 'M' – **K**oodiyattam first (2001/2008), **M**udiyettu next (2010)."
+    }
+   ],
+   "keyPoints": [
+    "Natya Shastra, the basic text of dance and drama, is attributed to Bharata Muni.",
+    "Sangeet Natak Akademi recognises 8 classical dances; Kerala has two – Kathakali and Mohiniyattam.",
+    "Sattriya (Assam) was founded by Sankaradeva and recognised in 2000; Kuchipudi is from Andhra Pradesh.",
+    "Rukmini Devi Arundale revived Bharatanatyam and founded Kalakshetra (1936).",
+    "Purandara Dasa is the father of Carnatic music; the Trinity are Tyagaraja, Muthuswami Dikshitar and Syama Sastri.",
+    "Amir Khusrau is called the 'Parrot of India'; Tansen was in Akbar's court.",
+    "Bismillah Khan – shehnai; Ravi Shankar – sitar; Zakir Hussain – tabla; Shivkumar Sharma – santoor; Hariprasad Chaurasia – flute.",
+    "M.S. Subbulakshmi (1998) was the first musician to receive the Bharat Ratna.",
+    "Sangeet Natak Akademi 1952–53; Sahitya Akademi and Lalit Kala Akademi 1954; National School of Drama 1959.",
+    "India has 16 UNESCO intangible heritage elements; Deepavali (December 2025) is the latest.",
+    "Kerala's UNESCO intangible heritage: Koodiyattam and Mudiyettu."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Indian classical dance",
+     "url": "https://en.wikipedia.org/wiki/Indian_classical_dance"
+    },
+    {
+     "title": "Wikipedia – Trinity of Carnatic music",
+     "url": "https://en.wikipedia.org/wiki/Trinity_of_Carnatic_music"
+    },
+    {
+     "title": "PIB – Deepavali on UNESCO's Intangible Cultural Heritage list",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2201375"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "നാട്യശാസ്ത്രം രചിച്ചത് ആര്?\n\n*Who wrote the Natya Shastra?*",
+     "options": [
+      "ഭരതമുനി (Bharata Muni)",
+      "കാളിദാസൻ (Kalidasa)",
+      "വാല്മീകി (Valmiki)",
+      "ജയദേവൻ (Jayadeva)"
+     ],
+     "answer": "A",
+     "explanation": "The Natya Shastra (നാട്യശാസ്ത്രം), the ancient text on dance, drama and music, is attributed to Bharata Muni. Bharatanatyam is sometimes linked to his name."
+    },
+    {
+     "type": "mcq",
+     "q": "സംഗീത നാടക അക്കാദമി എത്ര ക്ലാസിക്കൽ നൃത്തരൂപങ്ങളെ അംഗീകരിച്ചിട്ടുണ്ട്?\n\n*How many classical dance forms are recognised by the Sangeet Natak Akademi?*",
+     "options": [
+      "6",
+      "10",
+      "8",
+      "9"
+     ],
+     "answer": "C",
+     "explanation": "The Sangeet Natak Akademi (സംഗീത നാടക അക്കാദമി) recognises eight classical dances: Bharatanatyam, Kathak, Kathakali, Kuchipudi, Manipuri, Mohiniyattam, Odissi and Sattriya. The Ministry of Culture also lists Chhau."
+    },
+    {
+     "type": "mcq",
+     "q": "സത്രിയ നൃത്തം ഏത് സംസ്ഥാനത്തിന്റേതാണ്?\n\n*Sattriya dance belongs to which state?*",
+     "options": [
+      "ഒഡീഷ (Odisha)",
+      "അസം (Assam)",
+      "മണിപ്പൂർ (Manipur)",
+      "പശ്ചിമ ബംഗാൾ (West Bengal)"
+     ],
+     "answer": "B",
+     "explanation": "Sattriya (സത്രിയ) was started by the saint Srimanta Sankaradeva in the monasteries (sattras) of Assam and was recognised as a classical dance in 2000."
+    },
+    {
+     "type": "mcq",
+     "q": "കുച്ചിപ്പുടി ഏത് സംസ്ഥാനത്തിന്റെ നൃത്തരൂപമാണ്?\n\n*Kuchipudi is the dance form of which state?*",
+     "options": [
+      "തമിഴ്നാട് (Tamil Nadu)",
+      "കർണാടക (Karnataka)",
+      "ഒഡീഷ (Odisha)",
+      "ആന്ധ്രാപ്രദേശ് (Andhra Pradesh)"
+     ],
+     "answer": "D",
+     "explanation": "Kuchipudi (കുച്ചിപ്പുടി) is named after a village in the Krishna district of Andhra Pradesh. Dancing on the rim of a brass plate is one of its well-known features."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭരതനാട്യത്തെ പുനരുജ്ജീവിപ്പിക്കുകയും കലാക്ഷേത്ര സ്ഥാപിക്കുകയും ചെയ്തത് ആര്?\n\n*Who revived Bharatanatyam and founded Kalakshetra?*",
+     "options": [
+      "രുക്മിണി ദേവി അരുണ്ഡേൽ (Rukmini Devi Arundale)",
+      "യാമിനി കൃഷ്ണമൂർത്തി (Yamini Krishnamurthy)",
+      "സോണൽ മാൻസിങ് (Sonal Mansingh)",
+      "മല്ലിക സാരാഭായ് (Mallika Sarabhai)"
+     ],
+     "answer": "A",
+     "explanation": "Rukmini Devi Arundale brought Bharatanatyam (ഭരതനാട്യം) back to respectability and founded Kalakshetra in Chennai in 1936, which trains students in dance and Carnatic music."
+    },
+    {
+     "type": "mcq",
+     "q": "കർണാടക സംഗീതത്തിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നത് ആര്?\n\n*Who is known as the father of Carnatic music?*",
+     "options": [
+      "ത്യാഗരാജൻ (Tyagaraja)",
+      "സ്വാതി തിരുനാൾ (Swathi Thirunal)",
+      "പുരന്ദരദാസൻ (Purandara Dasa)",
+      "മുത്തുസ്വാമി ദീക്ഷിതർ (Muthuswami Dikshitar)"
+     ],
+     "answer": "C",
+     "explanation": "Purandara Dasa (പുരന്ദരദാസൻ) is the father of Carnatic music; he framed the graded lessons still used to teach beginners. Tyagaraja belongs to the later Trinity."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവരിൽ കർണാടക സംഗീത ത്രിമൂർത്തികളിൽ ഉൾപ്പെടാത്തത് ആര്?\n\n*Who among the following is NOT one of the Trinity of Carnatic music?*",
+     "options": [
+      "ത്യാഗരാജൻ (Tyagaraja)",
+      "മുത്തുസ്വാമി ദീക്ഷിതർ (Muthuswami Dikshitar)",
+      "ശ്യാമ ശാസ്ത്രി (Syama Sastri)",
+      "സ്വാതി തിരുനാൾ (Swathi Thirunal)"
+     ],
+     "answer": "D",
+     "explanation": "The Trinity (ത്രിമൂർത്തികൾ) of Carnatic music are Tyagaraja, Muthuswami Dikshitar and Syama Sastri. Swathi Thirunal was a great composer-king of Travancore but is not part of the Trinity."
+    },
+    {
+     "type": "mcq",
+     "q": "ഉസ്താദ് ബിസ്മില്ലാ ഖാൻ ഏത് സംഗീതോപകരണവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?\n\n*Ustad Bismillah Khan is associated with which musical instrument?*",
+     "options": [
+      "സിത്താർ (Sitar)",
+      "ഷെഹ്നായി (Shehnai)",
+      "സരോദ് (Sarod)",
+      "തബല (Tabla)"
+     ],
+     "answer": "B",
+     "explanation": "Bismillah Khan made the shehnai (ഷെഹ്നായി), a wind instrument, famous on the concert stage and received the Bharat Ratna in 2001. Ravi Shankar played the sitar and Zakir Hussain the tabla."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭാരതരത്ന ലഭിച്ച ആദ്യത്തെ സംഗീതജ്ഞ ആര്?\n\n*Who was the first musician to receive the Bharat Ratna?*",
+     "options": [
+      "എം.എസ്. സുബ്ബുലക്ഷ്മി (M.S. Subbulakshmi)",
+      "ലതാ മങ്കേഷ്കർ (Lata Mangeshkar)",
+      "രവിശങ്കർ (Ravi Shankar)",
+      "ഭീംസെൻ ജോഷി (Bhimsen Joshi)"
+     ],
+     "answer": "A",
+     "explanation": "Carnatic singer M.S. Subbulakshmi received the Bharat Ratna (ഭാരതരത്ന) in 1998, the first musician to do so. Ravi Shankar followed in 1999, and Lata Mangeshkar and Bismillah Khan in 2001."
+    },
+    {
+     "type": "mcq",
+     "q": "സന്തൂർ വാദനത്തിൽ പ്രശസ്തനായ സംഗീതജ്ഞൻ ആര്?\n\n*Which musician is famous for playing the santoor?*",
+     "options": [
+      "ഹരിപ്രസാദ് ചൗരസ്യ (Hariprasad Chaurasia)",
+      "അംജദ് അലി ഖാൻ (Amjad Ali Khan)",
+      "ശിവകുമാർ ശർമ്മ (Shivkumar Sharma)",
+      "സാക്കിർ ഹുസൈൻ (Zakir Hussain)"
+     ],
+     "answer": "C",
+     "explanation": "Pandit Shivkumar Sharma made the santoor (സന്തൂർ), a hammered string instrument from Kashmir, a concert instrument. Hariprasad Chaurasia plays the flute and Amjad Ali Khan the sarod."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര സാഹിത്യ അക്കാദമി സ്ഥാപിതമായ വർഷം ഏത്?\n\n*In which year was the (Central) Sahitya Akademi established?*",
+     "options": [
+      "1952",
+      "1954",
+      "1956",
+      "1959"
+     ],
+     "answer": "B",
+     "explanation": "The Sahitya Akademi (സാഹിത്യ അക്കാദമി), India's national academy of letters, was set up in 1954 in New Delhi; the Lalit Kala Akademi also came in 1954. The Kerala Sahitya Akademi was set up in 1956."
+    },
+    {
+     "type": "mcq",
+     "q": "2025 ഡിസംബറിൽ യുനെസ്കോയുടെ അദൃശ്യ സാംസ്കാരിക പൈതൃക പട്ടികയിൽ ഉൾപ്പെടുത്തിയ ഇന്ത്യൻ ഉത്സവം ഏത്?\n\n*Which Indian festival was added to UNESCO's Intangible Cultural Heritage list in December 2025?*",
+     "options": [
+      "ഹോളി (Holi)",
+      "ഓണം (Onam)",
+      "ഗർബ (Garba)",
+      "ദീപാവലി (Deepavali)"
+     ],
+     "answer": "D",
+     "explanation": "Deepavali (ദീപാവലി) was inscribed on 10 December 2025 during the UNESCO committee meeting held at the Red Fort, New Delhi, becoming India's 16th intangible heritage element. Garba was added in 2023."
+    }
+   ],
+   "pyqs": []
   },
   {
    "id": "art-sportspersons-awards",
@@ -459,6 +699,42 @@
      ],
      "answer": "D",
      "explanation": "Services beat Kerala 1–0 in extra time in the 2025–26 Santosh Trophy final played in Assam, winning their eighth title. Kerala has won the Santosh Trophy seven times, the first in 1973 under Captain Mani."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള കായിക ദിനം ആചരിക്കുന്നത് എന്ന്?\n\n*When is Kerala Sports Day observed?*",
+     "options": [
+      "ഓഗസ്റ്റ് 29 (29 August)",
+      "നവംബർ 1 (1 November)",
+      "ജനുവരി 26 (26 January)",
+      "ഒക്ടോബർ 13 (13 October)"
+     ],
+     "answer": "D",
+     "explanation": "Kerala Sports Day (കേരള കായിക ദിനം) is 13 October, the birthday of G.V. Raja, the father of Kerala sports. 29 August is India's National Sports Day, Dhyan Chand's birthday."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ ഒളിമ്പിക് അസോസിയേഷന്റെ (IOA) ആദ്യ വനിതാ പ്രസിഡന്റ് ആര്?\n\n*Who is the first woman president of the Indian Olympic Association (IOA)?*",
+     "options": [
+      "അഞ്ജു ബോബി ജോർജ് (Anju Bobby George)",
+      "പി.ടി. ഉഷ (P.T. Usha)",
+      "മേരി കോം (Mary Kom)",
+      "ഷൈനി വിൽസൺ (Shiny Wilson)"
+     ],
+     "answer": "B",
+     "explanation": "P.T. Usha (പി.ടി. ഉഷ), the \"Payyoli Express\", became the first woman president of the Indian Olympic Association in 2022."
+    },
+    {
+     "type": "mcq",
+     "q": "ഊബർ കപ്പ് ഏത് കായിക ഇനവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?\n\n*The Uber Cup is associated with which sport?*",
+     "options": [
+      "വനിതാ ബാഡ്മിന്റൺ (Women's badminton)",
+      "വനിതാ ടെന്നീസ് (Women's tennis)",
+      "പുരുഷ ബാഡ്മിന്റൺ (Men's badminton)",
+      "ടേബിൾ ടെന്നീസ് (Table tennis)"
+     ],
+     "answer": "A",
+     "explanation": "The Uber Cup (ഊബർ കപ്പ്) is the world women's team badminton championship; the Thomas Cup is the men's version. The Davis Cup is for men's team tennis."
     }
    ],
    "pyqs": [
@@ -683,6 +959,42 @@
      ],
      "answer": "D",
      "explanation": "India beat Pakistan (പാകിസ്ഥാൻ) 2–1 in the November 2026 final in Bangladesh to win a record 10th SAFF Championship. India's 9th title came in 2023 at Bengaluru against Kuwait."
+    },
+    {
+     "type": "mcq",
+     "q": "അന്താരാഷ്ട്ര ഒളിമ്പിക് കമ്മിറ്റിയുടെ (IOC) ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of the International Olympic Committee (IOC)?*",
+     "options": [
+      "ജനീവ (Geneva)",
+      "പാരീസ് (Paris)",
+      "ലോസാൻ (Lausanne)",
+      "ഏഥൻസ് (Athens)"
+     ],
+     "answer": "C",
+     "explanation": "The IOC (അന്താരാഷ്ട്ര ഒളിമ്പിക് കമ്മിറ്റി), founded in 1894 by Pierre de Coubertin, has its headquarters at Lausanne, Switzerland. Athens hosted the first modern Olympics in 1896."
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യത്തെ കോമൺവെൽത്ത് ഗെയിംസ് (1930) നടന്നത് എവിടെ?\n\n*Where were the first Commonwealth Games (1930) held?*",
+     "options": [
+      "ലണ്ടൻ (London)",
+      "സിഡ്നി (Sydney)",
+      "ഗ്ലാസ്ഗോ (Glasgow)",
+      "ഹാമിൽട്ടൺ (Hamilton)"
+     ],
+     "answer": "D",
+     "explanation": "The first Commonwealth Games (കോമൺവെൽത്ത് ഗെയിംസ്), then called the British Empire Games, were held at Hamilton, Canada, in 1930. India will host the 2030 Games in Ahmedabad."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ഖോ-ഖോ ടീമിൽ കളിക്കളത്തിൽ എത്ര കളിക്കാർ ഉണ്ടാകും?\n\n*How many players of a kho-kho team are on the field?*",
+     "options": [
+      "9",
+      "7",
+      "11",
+      "6"
+     ],
+     "answer": "A",
+     "explanation": "A kho-kho (ഖോ-ഖോ) team has 9 players on the field. Kabaddi has 7, volleyball 6 and basketball 5."
     }
    ],
    "pyqs": [
@@ -938,6 +1250,42 @@
      ],
      "answer": "B",
      "explanation": "Hermann Gundert (ഹെർമൻ ഗുണ്ടർട്ട്) started Rajyasamacharam in 1847 from Illikkunnu near Thalassery. Paremmakkal Thoma Kathanar wrote Varthamanappusthakam (1785), the first travelogue in an Indian language."
+    },
+    {
+     "type": "mcq",
+     "q": "മലയാളത്തിലെ ആദ്യത്തെ നോവൽ ഏത്?\n\n*Which was the first novel in Malayalam?*",
+     "options": [
+      "ഇന്ദുലേഖ (Indulekha)",
+      "മാർത്താണ്ഡവർമ്മ (Marthandavarma)",
+      "കുന്ദലത (Kundalatha)",
+      "ശാരദ (Sarada)"
+     ],
+     "answer": "C",
+     "explanation": "Kundalatha (കുന്ദലത, 1887) by Appu Nedungadi is the first Malayalam novel. Indulekha (1889) by O. Chandu Menon is the first major social novel and Marthandavarma (1891) by C.V. Raman Pillai the first historical novel."
+    },
+    {
+     "type": "mcq",
+     "q": "മലയാളത്തിലെ ആദ്യത്തെ ചെറുകഥയായി കണക്കാക്കുന്നത് ഏത്?\n\n*Which is regarded as the first short story in Malayalam?*",
+     "options": [
+      "വാസനാവികൃതി (Vasanavikriti)",
+      "ജന്മദിനം (Janmadinam)",
+      "പൂവമ്പഴം (Poovanpazham)",
+      "ഭാസ്കരമേനോൻ (Bhaskara Menon)"
+     ],
+     "answer": "A",
+     "explanation": "Vasanavikriti (വാസനാവികൃതി) by Vengayil Kunhiraman Nayanar, published in 1891, is regarded as the first Malayalam short story."
+    },
+    {
+     "type": "mcq",
+     "q": "മലയാളത്തിന് ശ്രേഷ്ഠഭാഷാ പദവി ലഭിച്ച വർഷം ഏത്?\n\n*In which year did Malayalam get classical language status?*",
+     "options": [
+      "2008",
+      "2011",
+      "2015",
+      "2013"
+     ],
+     "answer": "D",
+     "explanation": "Malayalam was declared a classical language (ശ്രേഷ്ഠഭാഷ) by the Government of India in 2013, after Tamil, Sanskrit, Telugu and Kannada."
     }
    ],
    "pyqs": [
@@ -1185,6 +1533,42 @@
      ],
      "answer": "D",
      "explanation": "Udaya Studio (ഉദയ) was set up at Alappuzha by Kunchacko in 1947 and was Kerala's first film studio. Merryland in Thiruvananthapuram came later, and Chitranjali is the KSFDC's studio."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ചലച്ചിത്ര പുരസ്കാരം നേടിയ ആദ്യ മലയാള ചിത്രം ഏത്?\n\n*Which was the first Malayalam film to win a national film award?*",
+     "options": [
+      "ചെമ്മീൻ (Chemmeen)",
+      "നീലക്കുയിൽ (Neelakuyil)",
+      "ബാലൻ (Balan)",
+      "ന്യൂസ്പേപ്പർ ബോയ് (Newspaper Boy)"
+     ],
+     "answer": "B",
+     "explanation": "Neelakuyil (നീലക്കുയിൽ, 1954), directed by P. Bhaskaran and Ramu Kariat, was the first Malayalam film to win a national award. Chemmeen (1965) won the President's Gold Medal."
+    },
+    {
+     "type": "mcq",
+     "q": "മലയാളത്തിലെ ആദ്യത്തെ 70 എം.എം. ചിത്രം ഏത്?\n\n*Which was the first 70 mm film in Malayalam?*",
+     "options": [
+      "മൈ ഡിയർ കുട്ടിച്ചാത്തൻ (My Dear Kuttichathan)",
+      "കണ്ടംബെച്ച കോട്ട് (Kandam Becha Kottu)",
+      "പടയോട്ടം (Padayottam)",
+      "ചെമ്മീൻ (Chemmeen)"
+     ],
+     "answer": "C",
+     "explanation": "Padayottam (പടയോട്ടം, 1982) was Malayalam's first 70 mm film. My Dear Kuttichathan (1984) was India's first 3D film and Kandam Becha Kottu (1961) the first Malayalam colour film."
+    },
+    {
+     "type": "mcq",
+     "q": "മലയാളത്തിലെ ആദ്യ ചലച്ചിത്രമായ വിഗതകുമാരൻ പുറത്തിറങ്ങിയ വർഷം ഏത്?\n\n*In which year was Vigathakumaran, the first Malayalam film, released?*",
+     "options": [
+      "1938",
+      "1947",
+      "1954",
+      "1928"
+     ],
+     "answer": "D",
+     "explanation": "Vigathakumaran (വിഗതകുമാരൻ), made by J.C. Daniel with P.K. Rosy as heroine, came out in 1928. Balan (1938) was the first Malayalam talkie."
     }
    ],
    "pyqs": [
@@ -1402,6 +1786,42 @@
      ],
      "answer": "D",
      "explanation": "Kannur (കണ്ണൂർ) won the gold cup at the 64th Kerala School Kalolsavam (14–18 January 2026) with 1,028 points, narrowly ahead of host Thrissur (1,023) and Kozhikode (1,017). Thrissur had won the previous edition in 2025."
+    },
+    {
+     "type": "mcq",
+     "q": "വിഷു ഏത് മലയാള മാസത്തിലെ ഒന്നാം തീയതിയാണ് ആഘോഷിക്കുന്നത്?\n\n*Vishu is celebrated on the first day of which Malayalam month?*",
+     "options": [
+      "മേടം (Medam)",
+      "ചിങ്ങം (Chingam)",
+      "കർക്കിടകം (Karkidakam)",
+      "മകരം (Makaram)"
+     ],
+     "answer": "A",
+     "explanation": "Vishu (വിഷു) falls on Medam 1 and begins with the Vishukkani, arranged with kanikkonna flowers. Onam falls in Chingam."
+    },
+    {
+     "type": "mcq",
+     "q": "തൃശ്ശൂർ പൂരം നടക്കുന്ന ക്ഷേത്രം ഏത്?\n\n*At which temple is the Thrissur Pooram held?*",
+     "options": [
+      "ഗുരുവായൂർ ക്ഷേത്രം (Guruvayur temple)",
+      "വടക്കുന്നാഥൻ ക്ഷേത്രം (Vadakkunnathan temple)",
+      "കൂടൽമാണിക്യം ക്ഷേത്രം (Koodalmanikyam temple)",
+      "ആറ്റുകാൽ ക്ഷേത്രം (Attukal temple)"
+     ],
+     "answer": "B",
+     "explanation": "Thrissur Pooram (തൃശ്ശൂർ പൂരം) is held at the Vadakkunnathan temple grounds (Thekkinkadu Maidan); Thiruvambady and Paramekkavu are the two main participating groups. It was started by Sakthan Thampuran."
+    },
+    {
+     "type": "mcq",
+     "q": "സ്വാതി സംഗീതോത്സവം നടക്കുന്നത് എവിടെ?\n\n*Where is the Swathi Sangeetholsavam held?*",
+     "options": [
+      "ഗുരുവായൂർ (Guruvayur)",
+      "കൃഷ്ണപുരം കൊട്ടാരം (Krishnapuram Palace)",
+      "കുതിരമാളിക (Kuthiramalika)",
+      "പത്മനാഭപുരം കൊട്ടാരം (Padmanabhapuram Palace)"
+     ],
+     "answer": "C",
+     "explanation": "The Swathi Sangeetholsavam (സ്വാതി സംഗീതോത്സവം), in memory of composer-king Swathi Thirunal, is held at Kuthiramalika palace in Thiruvananthapuram. The Chembai Sangeetholsavam is held at Guruvayur."
     }
    ],
    "pyqs": [

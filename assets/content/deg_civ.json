@@ -205,6 +205,42 @@
      ],
      "answer": "A",
      "explanation": "The Kerala State Right to Services Act, 2012 (സേവനാവകാശ നിയമം) makes officials deliver notified services within fixed time limits, with fines for delay. Madhya Pradesh had passed India's first such law in 2010."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹോതോൺ പരീക്ഷണങ്ങളിലൂടെ മാനുഷിക ബന്ധ സിദ്ധാന്തത്തിന് അടിത്തറയിട്ടത് ആര്?\n\n*Whose Hawthorne experiments laid the foundation of the Human Relations theory?*",
+     "options": [
+      "മാക്സ് വെബർ (Max Weber)",
+      "ലൂഥർ ഗുലിക് (Luther Gulick)",
+      "ഹെൻറി ഫയോൾ (Henri Fayol)",
+      "എൽട്ടൺ മേയോ (Elton Mayo)"
+     ],
+     "answer": "D",
+     "explanation": "Elton Mayo (എൽട്ടൺ മേയോ) led the Hawthorne experiments, which showed that social and human factors shape workers' output; this founded the Human Relations school. Weber gave the ideal type of bureaucracy and Gulick coined POSDCORB."
+    },
+    {
+     "type": "mcq",
+     "q": "സിവിൽ സർവീസുകാർ രാഷ്ട്രപതിയുടെയോ ഗവർണറുടെയോ 'ഇഷ്ടമുള്ളിടത്തോളം' പദവി വഹിക്കുന്നു എന്ന് പറയുന്ന അനുച്ഛേദം ഏത്?\n\n*Which Article lays down that civil servants hold office during the pleasure of the President or Governor?*",
+     "options": [
+      "അനുച്ഛേദം 310 (Article 310)",
+      "അനുച്ഛേദം 311 (Article 311)",
+      "അനുച്ഛേദം 312 (Article 312)",
+      "അനുച്ഛേദം 315 (Article 315)"
+     ],
+     "answer": "A",
+     "explanation": "Article 310 states the doctrine of pleasure (പ്രസാദ സിദ്ധാന്തം), borrowed from British practice. Article 311 then limits it with safeguards against arbitrary dismissal, and Article 312 deals with All India Services."
+    },
+    {
+     "type": "mcq",
+     "q": "1966-ലെ ഒന്നാം ഭരണപരിഷ്കാര കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷൻ ആര്?\n\n*Who was the first chairman of the First Administrative Reforms Commission (1966)?*",
+     "options": [
+      "കെ. ഹനുമന്തയ്യ (K. Hanumanthaiya)",
+      "മൊറാർജി ദേശായി (Morarji Desai)",
+      "എം. വീരപ്പ മൊയ്‌ലി (M. Veerappa Moily)",
+      "ഇ.എം.എസ്. നമ്പൂതിരിപ്പാട് (E.M.S. Namboodiripad)"
+     ],
+     "answer": "B",
+     "explanation": "The First Administrative Reforms Commission (ഭരണപരിഷ്കാര കമ്മീഷൻ) of 1966 was headed first by Morarji Desai and, after he joined the government, by K. Hanumanthaiya. Veerappa Moily chaired the Second ARC of 2005."
     }
    ],
    "pyqs": [
@@ -511,6 +547,42 @@
      ],
      "answer": "D",
      "explanation": "When Praveen Kumar Srivastava's term as CVC ended on 3 August 2026, Vigilance Commissioner A.S. Rajeev, a former Bank of Maharashtra chief, was authorised to act as CVC until a regular appointment. This can change, so check before the exam."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ അക്ഷയ പദ്ധതി ആദ്യം ആരംഭിച്ച ജില്ല ഏത്?\n\n*In which district was Kerala's Akshaya project first launched?*",
+     "options": [
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "പാലക്കാട് (Palakkad)",
+      "മലപ്പുറം (Malappuram)",
+      "കണ്ണൂർ (Kannur)"
+     ],
+     "answer": "C",
+     "explanation": "Akshaya (അക്ഷയ), Kerala's network of citizen service centres for e-literacy and e-services, began in Malappuram on 18 November 2002. FRIENDS was an earlier single-window bill-payment project."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക്പാൽ ചെയർപേഴ്സന്റെയും അംഗങ്ങളുടെയും കാലാവധി എത്ര?\n\n*What is the term of the Chairperson and members of the Lokpal?*",
+     "options": [
+      "6 വർഷം അല്ലെങ്കിൽ 65 വയസ്സ് (6 years or 65)",
+      "4 വർഷം അല്ലെങ്കിൽ 65 വയസ്സ് (4 years or 65)",
+      "3 വർഷം (3 years)",
+      "5 വർഷം അല്ലെങ്കിൽ 70 വയസ്സ് (5 years or 70 years of age)"
+     ],
+     "answer": "D",
+     "explanation": "Lokpal (ലോക്പാൽ) members serve 5 years or until 70, whichever is earlier. 6 years or 65 applies to UPSC members, 4 years or 65 to the CVC, and the Information Commissioners now get 3 years."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര വിജിലൻസ് കമ്മീഷന് നിയമപരമായ (statutory) പദവി ലഭിച്ച വർഷം?\n\n*In which year did the Central Vigilance Commission get statutory status?*",
+     "options": [
+      "2003",
+      "1964",
+      "1993",
+      "2013"
+     ],
+     "answer": "A",
+     "explanation": "The CVC (കേന്ദ്ര വിജിലൻസ് കമ്മീഷൻ) was set up in 1964 on the Santhanam Committee's advice by an executive resolution, and became statutory through the CVC Act of 2003. 2013 is the year of the Lokpal and Lokayuktas Act."
     }
    ],
    "pyqs": [
@@ -793,6 +865,42 @@
      ],
      "answer": "B",
      "explanation": "T.N. Seshan, born at Thirunellai in Palakkad, was the 10th Chief Election Commissioner (മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണർ), from 1990 to 1996. He introduced voter ID cards in 1993 and strictly enforced the Model Code. Sukumar Sen was the first CEC."
+    },
+    {
+     "type": "mcq",
+     "q": "തിരഞ്ഞെടുപ്പ് കമ്മീഷനെക്കുറിച്ച് പ്രതിപാദിക്കുന്ന ഭരണഘടനാ അനുച്ഛേദം ഏത്?\n\n*Which Article of the Constitution deals with the Election Commission?*",
+     "options": [
+      "അനുച്ഛേദം 315 (Article 315)",
+      "അനുച്ഛേദം 324 (Article 324)",
+      "അനുച്ഛേദം 280 (Article 280)",
+      "അനുച്ഛേദം 243K (Article 243K)"
+     ],
+     "answer": "B",
+     "explanation": "Article 324 vests the superintendence of elections to Parliament, state legislatures and the offices of President and Vice President in the Election Commission (തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ). Article 243K covers State Election Commissions for local bodies."
+    },
+    {
+     "type": "mcq",
+     "q": "കൂറുമാറ്റ കേസുകളിലെ സ്പീക്കറുടെ തീരുമാനം ജുഡീഷ്യൽ പുനരവലോകനത്തിന് വിധേയമാണെന്ന് വിധിച്ച കേസ് ഏത്?\n\n*Which case held that the Speaker's decision on defection is subject to judicial review?*",
+     "options": [
+      "കേശവാനന്ദ ഭാരതി കേസ് (Kesavananda Bharati case)",
+      "മിനർവ മിൽസ് കേസ് (Minerva Mills case)",
+      "കിഹോട്ടോ ഹൊള്ളോഹാൻ കേസ് (Kihoto Hollohan case)",
+      "എസ്.ആർ. ബൊമ്മൈ കേസ് (S.R. Bommai case)"
+     ],
+     "answer": "C",
+     "explanation": "In Kihoto Hollohan v. Zachillhu (1992), the Supreme Court upheld the anti-defection law (കൂറുമാറ്റ നിരോധന നിയമം) but held that the Speaker's decision can be reviewed by courts. Kesavananda Bharati (1973) gave the basic structure doctrine."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ പാർട്ടി പദവി നേടിയ വടക്കുകിഴക്കൻ ഇന്ത്യയിൽ നിന്നുള്ള ആദ്യ പാർട്ടി ഏത്?\n\n*Which was the first party from North-East India to become a national party?*",
+     "options": [
+      "ആം ആദ്മി പാർട്ടി (Aam Aadmi Party)",
+      "അസം ഗണ പരിഷത്ത് (Asom Gana Parishad)",
+      "മിസോ നാഷണൽ ഫ്രണ്ട് (Mizo National Front)",
+      "നാഷണൽ പീപ്പിൾസ് പാർട്ടി (National People's Party)"
+     ],
+     "answer": "D",
+     "explanation": "The National People's Party (NPP) of Meghalaya became a national party in 2019, the first from the North-East. AAP gained national status in April 2023."
     }
    ],
    "pyqs": [
@@ -842,6 +950,216 @@
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/038-2024-M-A.pdf"
     }
    ]
+  },
+  {
+   "id": "civ-union-state-institutions",
+   "title": "Parliament, the Executive and the Judiciary: Union and Kerala",
+   "summary": "A detailed look at the three branches of government: Parliament and its working, the President, Prime Minister and Council of Ministers, the Governor, Chief Minister and Kerala Legislative Assembly, and the Supreme Court, High Court, writs, PIL and Lok Adalats. PSC asks Article numbers, strengths, ages, firsts and Kerala-specific facts.",
+   "syllabusPoints": [
+    "The three branches of government: legislature, executive and judiciary (Degree Level Civics)",
+    "Union and state government institutions (Degree Level Civics / Constitution)"
+   ],
+   "sections": [
+    {
+     "heading": "Parliament: Lok Sabha and Rajya Sabha",
+     "body": "**Parliament (പാർലമെന്റ്)** – Article 79 – consists of the **President**, the **Lok Sabha (ലോക്‌സഭ)** and the **Rajya Sabha (രാജ്യസഭ)**.\n\n| Point | Lok Sabha (House of the People) | Rajya Sabha (Council of States) |\n|---|---|---|\n| Article | 81 | 80 |\n| Present strength | **543** elected | **245** (233 elected + **12 nominated**) |\n| Maximum strength | 550 elected (552 before the **104th Amendment, 2020** ended the two nominated Anglo-Indian seats) | **250** (238 + 12) |\n| Election | Direct, by adult voters | Indirect, by elected MLAs (single transferable vote) |\n| Term | **5 years**; can be dissolved | **Permanent** house; members serve **6 years**; **one-third retire every two years** |\n| Minimum age | **25** | **30** |\n| Presiding officer | **Speaker** (Art. 93) | **Vice President** as ex-officio **Chairman** (Art. 89) |\n| Kerala's seats | **20** | **9** |\n\nThe 12 nominated Rajya Sabha members are chosen by the President for knowledge of **literature, science, art and social service**.\n\n**Presiding officers**\n- First Lok Sabha Speaker: **G.V. Mavalankar**. **Om Birla** has been Speaker since 2019 and was re-elected in June 2024.\n- The Speaker decides whether a bill is a **Money Bill** and presides over a **joint sitting**.\n\n**How Parliament works**\n- **Money Bill (Art. 110)**: can be introduced **only in the Lok Sabha**; the Rajya Sabha can only delay it for **14 days**.\n- **Joint sitting (Art. 108)**: called by the President to settle a deadlock on an ordinary bill; held only three times (1961 Dowry Prohibition, 1978 Banking Service Commission repeal, 2002 POTA).\n- **Budget** = 'Annual Financial Statement' under **Article 112**.\n- **Question Hour** is the first hour of a sitting; **Zero Hour**, which follows it, is an **Indian innovation** (from 1962).\n- **Quorum** is **one-tenth** of the total members of a House."
+    },
+    {
+     "heading": "The Union executive: President, PM and Council of Ministers",
+     "body": "**The President (രാഷ്ട്രപതി)**\n- **Article 52**: there shall be a President; **Article 53**: the executive power of the Union is vested in the President.\n- **Election (Art. 54)**: by an **electoral college** of the **elected** members of both Houses of Parliament and the **elected** members of the state Legislative Assemblies, including **Delhi and Puducherry**. Nominated members do not vote.\n- Term **5 years** (Art. 56); minimum age **35**.\n- **Impeachment (Art. 61)** only for **violation of the Constitution**; the charge can start in either House and needs a two-thirds majority of the total membership.\n- Powers: **ordinances (Art. 123)**, **pardon (Art. 72)**, and emergencies under **Articles 352** (national), **356** (President's Rule in a state) and **360** (financial – never used).\n\n**The Prime Minister and Council of Ministers (പ്രധാനമന്ത്രിയും മന്ത്രിസഭയും)**\n- **Article 74**: a Council of Ministers headed by the PM to **aid and advise** the President; the advice is binding (42nd and 44th Amendments).\n- **Article 75**: the President appoints the PM and, on the PM's advice, other ministers. The Council is **collectively responsible to the Lok Sabha** (Art. 75(3)).\n- **91st Amendment (2003)**: the total number of ministers, including the PM, cannot exceed **15% of the strength of the Lok Sabha**. In a state it cannot exceed 15% of the Assembly, but must be **at least 12**.\n- A person who is not an MP can become a minister but must become a member within **six months**.\n\n**Other Union executive offices**\n- **Vice President (Art. 63)** – elected by **all** members of both Houses (nominated members included); Chairman of the Rajya Sabha.\n- **Attorney General (Art. 76)** – the highest law officer of the Union; can speak in Parliament but cannot vote.\n- **Comptroller and Auditor General (Art. 148)** – audits government accounts; called the 'guardian of the public purse'."
+    },
+    {
+     "heading": "The state: Governor, Chief Minister and Kerala Assembly",
+     "body": "**The Governor (ഗവർണർ)**\n- **Article 153**: a Governor for each state (one person can be Governor of two or more states).\n- Appointed by the **President (Art. 155)**; holds office during the **pleasure of the President**, normally for 5 years (Art. 156); minimum age **35**.\n- Powers: appoints the Chief Minister, summons and prorogues the Assembly, gives assent to bills or **reserves** them for the President, issues **ordinances (Art. 213)** and grants **pardon (Art. 161)**.\n- Kerala's first Governor was **Burgula Ramakrishna Rao** (from 22 November 1956). As of December 2026 the Governor is **Om Prakash Mathur**, who took office on **23 October 2026**, succeeding Rajendra Vishwanath Arlekar.\n\n**The Chief Minister and the state Council of Ministers**\n- **Article 163**: Council of Ministers headed by the CM to aid and advise the Governor; **Article 164**: the Governor appoints the CM and other ministers, who are collectively responsible to the Assembly.\n- Kerala's first Chief Minister was **E.M.S. Namboodiripad**, sworn in on **5 April 1957**.\n\n**The Kerala Legislative Assembly (കേരള നിയമസഭ)**\n- Kerala has a **unicameral** legislature – no Legislative Council (Art. 169 lets Parliament create or abolish a council at a state's request).\n- **140** elected members. Until the **104th Amendment (2020)** one Anglo-Indian member was also nominated, making 141.\n- Term **5 years**; minimum age **25**.\n- The first Assembly met in **1957**; its first Speaker was **R. Sankaranarayanan Thampi**.\n- The Assembly meets at the **Niyamasabha Mandiram**, Thiruvananthapuram, commissioned on **22 May 1998**.\n- After the 2026 election, **V.D. Satheesan** became Chief Minister on **18 May 2026** and **Thiruvanchoor Radhakrishnan** Speaker on **22 May 2026** (as of December 2026).\n\nMemory hook: **Union 52–74–79, State 153–163–168** – President, Council of Ministers, legislature."
+    },
+    {
+     "heading": "The Supreme Court, High Courts and writs",
+     "body": "**The Supreme Court (സുപ്രീം കോടതി)**\n- **Article 124**; inaugurated on **28 January 1950**, two days after the Constitution came into force. It replaced the Federal Court (1937).\n- Started with **8 judges** (CJI + 7); the present sanctioned strength is **34** (CJI + 33), fixed in 2019.\n- Judges retire at **65**; removed only by Parliament for **proved misbehaviour or incapacity** (Art. 124(4)).\n- First Chief Justice: **H.J. Kania**. **Justice Surya Kant** became the **53rd Chief Justice of India** on **24 November 2025** (as of December 2026).\n- **M. Fathima Beevi** (from Pathanamthitta) became the **first woman judge** of the Supreme Court in **1989**.\n- **K.G. Balakrishnan** (from Kottayam) became the **first Malayali** and **first Dalit Chief Justice of India** in **2007**.\n\n**High Courts (ഹൈക്കോടതി)**\n- **Article 214**: a High Court for each state; judges retire at **62**.\n- The **High Court of Kerala** is at **Ernakulam (Kochi)**; it was set up when the state was formed in **1956**, and its jurisdiction covers **Kerala and the Union Territory of Lakshadweep**.\n\n**Writs (റിട്ടുകൾ)**\nThe Supreme Court issues writs under **Article 32** and High Courts under **Article 226** (High Courts can issue them for other legal rights too, so their writ power is wider).\n\n| Writ | Meaning | Use |\n|---|---|---|\n| **Habeas corpus** | 'to have the body' | Against illegal detention |\n| **Mandamus** | 'we command' | Orders a public official to do a duty |\n| **Prohibition** | 'to forbid' | Stops a lower court from exceeding its powers |\n| **Certiorari** | 'to be certified' | Quashes an order already passed by a lower court |\n| **Quo warranto** | 'by what authority' | Questions a person's right to hold a public office |"
+    },
+    {
+     "heading": "Judicial review, PIL, Lok Adalats and checks and balances",
+     "body": "**Judicial review and activism**\n- **Judicial review (ജുഡീഷ്യൽ റിവ്യൂ)**: courts can strike down laws and orders that go against the Constitution (Articles 13, 32, 226). The idea comes from the **USA**.\n- **Public Interest Litigation (PIL, പൊതുതാൽപര്യ ഹർജി)**: anyone can approach the court for people who cannot do so themselves. Justices **P.N. Bhagwati** and **V.R. Krishna Iyer** (a Keralite, once a minister in the first E.M.S. ministry) pioneered it in the late 1970s and early 1980s; even letters and postcards were treated as petitions.\n- The **basic structure doctrine** (Kesavananda Bharati, 1973) limits Parliament's power to amend the Constitution.\n\n**Subordinate courts and justice for all**\n- Below the High Court are district courts (district judge), sub-courts and munsiff courts on the civil side, and sessions courts and magistrates' courts on the criminal side.\n- **Lok Adalat (ലോക് അദാലത്ത്)** – 'people's court' – settles disputes by compromise; it got statutory status under the **Legal Services Authorities Act, 1987**; the first Lok Adalat was held in **Gujarat in 1982**. Its award is final and no appeal lies against it.\n- **Free legal aid** is a Directive Principle (**Article 39A**, added by the 42nd Amendment); it is given through NALSA and the State Legal Services Authorities.\n- **Gram Nyayalayas Act, 2008** provides village-level courts.\n\n**How the three branches check each other**\n\n| Check | By whom | On whom |\n|---|---|---|\n| No-confidence motion | Lok Sabha | Council of Ministers |\n| Impeachment | Parliament | President |\n| Removal of judges | Parliament | Supreme Court and High Court judges |\n| Judicial review | Courts | Laws and executive orders |\n| Appointment of judges | President (on the collegium's recommendation) | Judiciary |\n\nMemory hook: **PIL – 'P' for P.N. Bhagwati, 'I' for (Krishna) Iyer.**"
+    }
+   ],
+   "keyPoints": [
+    "Parliament = President + Lok Sabha + Rajya Sabha (Art. 79); Lok Sabha 543 elected, Rajya Sabha 245 (12 nominated).",
+    "Rajya Sabha is permanent; one-third of members retire every two years; minimum age 30 (Lok Sabha 25).",
+    "Kerala sends 20 members to the Lok Sabha and 9 to the Rajya Sabha.",
+    "First Speaker G.V. Mavalankar; Om Birla Speaker since 2019 (re-elected 2024).",
+    "Money Bill: Art. 110, only in the Lok Sabha; joint sitting Art. 108; budget Art. 112; Zero Hour began 1962.",
+    "President elected by elected MPs and MLAs (Art. 54); impeachment Art. 61; pardon Art. 72.",
+    "Council of Ministers collectively responsible to the Lok Sabha (Art. 75(3)); 91st Amendment caps it at 15%.",
+    "Governor: Art. 153, appointed by the President (Art. 155); Kerala's first Governor Burgula Ramakrishna Rao; Om Prakash Mathur since 23 October 2026.",
+    "Kerala Assembly: unicameral, 140 elected members; first Speaker R. Sankaranarayanan Thampi (1957).",
+    "Supreme Court inaugurated 28 January 1950; 34 judges; CJI Surya Kant (53rd) since 24 November 2025.",
+    "Fathima Beevi – first woman SC judge (1989); K.G. Balakrishnan – first Malayali CJI (2007).",
+    "Writs: SC Art. 32, HC Art. 226; Lok Adalats under the Legal Services Authorities Act, 1987."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Parliament of India",
+     "url": "https://en.wikipedia.org/wiki/Parliament_of_India"
+    },
+    {
+     "title": "Wikipedia – Supreme Court of India",
+     "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_India"
+    },
+    {
+     "title": "Wikipedia – List of governors of Kerala",
+     "url": "https://en.wikipedia.org/wiki/List_of_governors_of_Kerala"
+    },
+    {
+     "title": "Wikipedia – Kerala Legislative Assembly",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Legislative_Assembly"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "രാജ്യസഭയിലേക്ക് രാഷ്ട്രപതിക്ക് നാമനിർദ്ദേശം ചെയ്യാവുന്ന അംഗങ്ങളുടെ എണ്ണം?\n\n*How many members can the President nominate to the Rajya Sabha?*",
+     "options": [
+      "2",
+      "10",
+      "12",
+      "14"
+     ],
+     "answer": "C",
+     "explanation": "The President nominates 12 members to the Rajya Sabha (രാജ്യസഭ) for their knowledge of literature, science, art and social service (Art. 80). The two nominated Anglo-Indian seats in the Lok Sabha ended with the 104th Amendment."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക്‌സഭയുടെ ആദ്യ സ്പീക്കർ ആര്?\n\n*Who was the first Speaker of the Lok Sabha?*",
+     "options": [
+      "എം.എ. അയ്യങ്കാർ (M.A. Ayyangar)",
+      "ഹുക്കം സിംഗ് (Hukam Singh)",
+      "ഓം ബിർള (Om Birla)",
+      "ജി.വി. മാവ്‌ലങ്കർ (G.V. Mavalankar)"
+     ],
+     "answer": "D",
+     "explanation": "G.V. Mavalankar (ജി.വി. മാവ്‌ലങ്കർ) was the first Speaker of the Lok Sabha (1952). Om Birla has been Speaker since 2019 and was re-elected in June 2024."
+    },
+    {
+     "type": "mcq",
+     "q": "മണി ബില്ലിനെക്കുറിച്ച് പ്രതിപാദിക്കുന്ന ഭരണഘടനാ അനുച്ഛേദം ഏത്?\n\n*Which Article of the Constitution defines a Money Bill?*",
+     "options": [
+      "അനുച്ഛേദം 110 (Article 110)",
+      "അനുച്ഛേദം 108 (Article 108)",
+      "അനുച്ഛേദം 112 (Article 112)",
+      "അനുച്ഛേദം 123 (Article 123)"
+     ],
+     "answer": "A",
+     "explanation": "Article 110 defines a Money Bill (മണി ബിൽ); it can be introduced only in the Lok Sabha and the Rajya Sabha can delay it for just 14 days. Article 108 is the joint sitting and Article 112 the annual budget."
+    },
+    {
+     "type": "mcq",
+     "q": "ഏത് സഭയോടാണ് കേന്ദ്രമന്ത്രിസഭ കൂട്ടുത്തരവാദിത്വം വഹിക്കുന്നത്?\n\n*To which House is the Union Council of Ministers collectively responsible?*",
+     "options": [
+      "രാജ്യസഭ (Rajya Sabha)",
+      "ലോക്‌സഭ (Lok Sabha)",
+      "പാർലമെന്റിന്റെ ഇരുസഭകളും (Both Houses of Parliament)",
+      "രാഷ്ട്രപതി (President)"
+     ],
+     "answer": "B",
+     "explanation": "Under Article 75(3) the Council of Ministers is collectively responsible (കൂട്ടുത്തരവാദിത്വം) to the Lok Sabha, which alone can remove it by a no-confidence motion. The Rajya Sabha cannot vote a government out."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്രമന്ത്രിസഭയുടെ വലിപ്പം ലോക്‌സഭാംഗസംഖ്യയുടെ 15% ആയി പരിമിതപ്പെടുത്തിയ ഭേദഗതി ഏത്?\n\n*Which amendment limited the size of the Union Council of Ministers to 15% of the Lok Sabha's strength?*",
+     "options": [
+      "61-ാം ഭേദഗതി (61st Amendment)",
+      "73-ാം ഭേദഗതി (73rd Amendment)",
+      "91-ാം ഭേദഗതി (91st Amendment)",
+      "104-ാം ഭേദഗതി (104th Amendment)"
+     ],
+     "answer": "C",
+     "explanation": "The 91st Amendment (2003) capped the number of ministers at 15% of the Lok Sabha (and, in states, 15% of the Assembly with a minimum of 12); it also tightened the anti-defection law. The 61st lowered the voting age to 18."
+    },
+    {
+     "type": "mcq",
+     "q": "രാഷ്ട്രപതിയെ ഇംപീച്ച് ചെയ്യുന്നതിനുള്ള നടപടിക്രമം പ്രതിപാദിക്കുന്ന അനുച്ഛേദം ഏത്?\n\n*Which Article lays down the procedure for impeaching the President?*",
+     "options": [
+      "അനുച്ഛേദം 52 (Article 52)",
+      "അനുച്ഛേദം 72 (Article 72)",
+      "അനുച്ഛേദം 356 (Article 356)",
+      "അനുച്ഛേദം 61 (Article 61)"
+     ],
+     "answer": "D",
+     "explanation": "Article 61 provides for impeachment (ഇംപീച്ച്മെന്റ്) of the President, only for violation of the Constitution, by a two-thirds majority in each House. Article 72 is the pardoning power and Article 356 President's Rule."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള നിയമസഭയിലെ തിരഞ്ഞെടുക്കപ്പെട്ട അംഗങ്ങളുടെ എണ്ണം?\n\n*How many elected members does the Kerala Legislative Assembly have?*",
+     "options": [
+      "140",
+      "141",
+      "20",
+      "9"
+     ],
+     "answer": "A",
+     "explanation": "The Kerala Legislative Assembly (കേരള നിയമസഭ) has 140 elected members; a nominated Anglo-Indian member made it 141 until the 104th Amendment (2020). 20 and 9 are Kerala's Lok Sabha and Rajya Sabha seats."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിന്റെ ആദ്യ ഗവർണർ ആര്?\n\n*Who was the first Governor of Kerala?*",
+     "options": [
+      "വി.വി. ഗിരി (V.V. Giri)",
+      "ബി. രാമകൃഷ്ണ റാവു (Burgula Ramakrishna Rao)",
+      "പി. സദാശിവം (P. Sathasivam)",
+      "ആരിഫ് മുഹമ്മദ് ഖാൻ (Arif Mohammed Khan)"
+     ],
+     "answer": "B",
+     "explanation": "Burgula Ramakrishna Rao (ബി. രാമകൃഷ്ണ റാവു) became Kerala's first Governor in November 1956. The Governor (ഗവർണർ) is appointed by the President under Article 155."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ സുപ്രീം കോടതി ഉദ്ഘാടനം ചെയ്യപ്പെട്ടത് എന്ന്?\n\n*When was the Supreme Court of India inaugurated?*",
+     "options": [
+      "1950 ജനുവരി 26 (26 January 1950)",
+      "1949 നവംബർ 26 (26 November 1949)",
+      "1950 ജനുവരി 28 (28 January 1950)",
+      "1937 ഒക്ടോബർ 1 (1 October 1937)"
+     ],
+     "answer": "C",
+     "explanation": "The Supreme Court (സുപ്രീം കോടതി) was inaugurated on 28 January 1950, two days after the Constitution came into force; H.J. Kania was the first Chief Justice. The Federal Court it replaced had begun in 1937."
+    },
+    {
+     "type": "mcq",
+     "q": "സുപ്രീം കോടതിയിലെ ആദ്യ വനിതാ ജഡ്ജി ആര്?\n\n*Who was the first woman judge of the Supreme Court of India?*",
+     "options": [
+      "അന്നാ ചാണ്ടി (Anna Chandy)",
+      "ലീല സേഥ് (Leila Seth)",
+      "ഇന്ദു മൽഹോത്ര (Indu Malhotra)",
+      "എം. ഫാത്തിമ ബീവി (M. Fathima Beevi)"
+     ],
+     "answer": "D",
+     "explanation": "Justice M. Fathima Beevi (ഫാത്തിമ ബീവി) from Pathanamthitta became the first woman Supreme Court judge in 1989 and later Governor of Tamil Nadu. Anna Chandy, also a Keralite, was India's first woman High Court judge."
+    },
+    {
+     "type": "mcq",
+     "q": "'നിയമവിരുദ്ധമായ തടങ്കലിൽ നിന്നുള്ള മോചനം' ഉറപ്പാക്കുന്ന റിട്ട് ഏത്?\n\n*Which writ is used to secure release from illegal detention?*",
+     "options": [
+      "ഹേബിയസ് കോർപ്പസ് (Habeas corpus)",
+      "മൻഡാമസ് (Mandamus)",
+      "ക്വോ വാറന്റോ (Quo warranto)",
+      "സെർഷ്യോററി (Certiorari)"
+     ],
+     "answer": "A",
+     "explanation": "Habeas corpus (ഹേബിയസ് കോർപ്പസ്) means 'to have the body': the court orders a detained person to be produced and freed if the detention is illegal. Quo warranto asks 'by what authority' a person holds a public office."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക് അദാലത്തുകൾക്ക് നിയമപരമായ പദവി നൽകിയ നിയമം ഏത്?\n\n*Which law gave statutory status to Lok Adalats?*",
+     "options": [
+      "ഗ്രാമ ന്യായാലയ നിയമം, 2008 (Gram Nyayalayas Act, 2008)",
+      "ലീഗൽ സർവീസസ് അതോറിറ്റീസ് ആക്ട്, 1987 (Legal Services Authorities Act, 1987)",
+      "കുടുംബ കോടതി നിയമം, 1984 (Family Courts Act, 1984)",
+      "ഉപഭോക്തൃ സംരക്ഷണ നിയമം, 1986 (Consumer Protection Act, 1986)"
+     ],
+     "answer": "B",
+     "explanation": "Lok Adalats (ലോക് അദാലത്ത്) got statutory status under the Legal Services Authorities Act, 1987; the first was held in Gujarat in 1982. Their awards are final, and no appeal lies against them."
+    }
+   ],
+   "pyqs": []
   },
   {
    "id": "civ-rights-labour-land",
@@ -1054,6 +1372,42 @@
      ],
      "answer": "C",
      "explanation": "Kudikidappukar (കുടികിടപ്പുകാർ) were landless families, mostly agricultural labourers, living in huts on land owned by others. The 1969 amendment gave them ownership of their homestead plots, usually 3 to 10 cents."
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യാവകാശങ്ങളുടെ സാർവത്രിക പ്രഖ്യാപനം തയ്യാറാക്കിയ കമ്മീഷന്റെ അധ്യക്ഷ ആരായിരുന്നു?\n\n*Who chaired the commission that drafted the Universal Declaration of Human Rights?*",
+     "options": [
+      "എലീനർ റൂസ്‌വെൽറ്റ് (Eleanor Roosevelt)",
+      "ഹൻസ മേത്ത (Hansa Mehta)",
+      "വിജയലക്ഷ്മി പണ്ഡിറ്റ് (Vijaya Lakshmi Pandit)",
+      "മേരി റോബിൻസൺ (Mary Robinson)"
+     ],
+     "answer": "A",
+     "explanation": "Eleanor Roosevelt (എലീനർ റൂസ്‌വെൽറ്റ്) chaired the UN Commission on Human Rights that drafted the UDHR, adopted in Paris on 10 December 1948. India's Hansa Mehta got Article 1 changed to 'all human beings'."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ (NHRC) രൂപീകരിച്ചത് എന്ന്?\n\n*When was the National Human Rights Commission (NHRC) set up?*",
+     "options": [
+      "1948 ഡിസംബർ 10 (10 December 1948)",
+      "1993 ഒക്ടോബർ 12 (12 October 1993)",
+      "1992 ജനുവരി 31 (31 January 1992)",
+      "2007 മാർച്ച് (March 2007)"
+     ],
+     "answer": "B",
+     "explanation": "The NHRC (ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ) was set up on 12 October 1993 under the Protection of Human Rights Act, 1993, as a statutory body. 31 January 1992 is the date the National Commission for Women was set up."
+    },
+    {
+     "type": "mcq",
+     "q": "കുടിയാന്മാരുടെ (ബർഗദാർ) പേര് രേഖപ്പെടുത്താൻ 'ഓപ്പറേഷൻ ബർഗ' നടപ്പാക്കിയ സംസ്ഥാനം ഏത്?\n\n*Which state carried out 'Operation Barga' to record the names of sharecroppers?*",
+     "options": [
+      "കേരളം (Kerala)",
+      "ബീഹാർ (Bihar)",
+      "പശ്ചിമ ബംഗാൾ (West Bengal)",
+      "ത്രിപുര (Tripura)"
+     ],
+     "answer": "C",
+     "explanation": "Operation Barga (ഓപ്പറേഷൻ ബർഗ), launched in West Bengal in 1978, recorded sharecroppers (bargadars) so that they could not be evicted. Kerala's own landmark was the Land Reforms (Amendment) Act, in force from 1 January 1970."
     }
    ],
    "pyqs": [
@@ -1320,6 +1674,42 @@
      ],
      "answer": "A",
      "explanation": "Vayomithram (വയോമിത്രം), begun in 2010-11, is run by the Kerala Social Security Mission. Its mobile clinics give free treatment, medicines and palliative care to people aged 65+ in municipal and corporation areas."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ബാലാവകാശ സംരക്ഷണ കമ്മീഷന്റെ (NCPCR) ആദ്യ അധ്യക്ഷ ആര്?\n\n*Who was the first chairperson of the National Commission for Protection of Child Rights (NCPCR)?*",
+     "options": [
+      "ജയന്തി പട്നായിക് (Jayanti Patnaik)",
+      "രേഖ ശർമ്മ (Rekha Sharma)",
+      "വിജയ രഹാത്കർ (Vijaya Rahatkar)",
+      "ശാന്താ സിൻഹ (Shantha Sinha)"
+     ],
+     "answer": "D",
+     "explanation": "Shantha Sinha (ശാന്താ സിൻഹ) headed the NCPCR when it was set up in March 2007 under the Commissions for Protection of Child Rights Act, 2005. Jayanti Patnaik was the first head of the National Commission for Women."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രധാനമന്ത്രി ഉജ്ജ്വല യോജന ഉദ്ഘാടനം ചെയ്ത സ്ഥലം ഏത്?\n\n*Where was the Pradhan Mantri Ujjwala Yojana launched?*",
+     "options": [
+      "ബല്ലിയ, ഉത്തർപ്രദേശ് (Ballia, Uttar Pradesh)",
+      "പാനിപ്പത്ത്, ഹരിയാന (Panipat, Haryana)",
+      "ജുൻജുനു, രാജസ്ഥാൻ (Jhunjhunu, Rajasthan)",
+      "വാരാണസി, ഉത്തർപ്രദേശ് (Varanasi, Uttar Pradesh)"
+     ],
+     "answer": "A",
+     "explanation": "Ujjwala (ഉജ്ജ്വല), which gives free LPG connections to women of poor households, was launched at Ballia on 1 May 2016. Beti Bachao Beti Padhao began at Panipat and POSHAN Abhiyaan at Jhunjhunu."
+    },
+    {
+     "type": "mcq",
+     "q": "മുതിർന്ന പൗരന്മാർക്ക് സൗജന്യമായി കൃത്രിമ പല്ലുകൾ നൽകുന്ന കേരളത്തിലെ പദ്ധതി ഏത്?\n\n*Which Kerala scheme gives free dentures to older people?*",
+     "options": [
+      "വയോമിത്രം (Vayomithram)",
+      "മന്ദഹാസം (Mandahasam)",
+      "വയോമധുരം (Vayomadhuram)",
+      "വയോഅമൃതം (Vayoamritham)"
+     ],
+     "answer": "B",
+     "explanation": "Mandahasam (മന്ദഹാസം, 'gentle smile') provides free dentures to poor senior citizens in Kerala. Vayomadhuram gives glucometers to elderly diabetics, and Vayomithram offers urban health care for people over 65."
     }
    ],
    "pyqs": [

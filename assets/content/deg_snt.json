@@ -201,6 +201,42 @@
      ],
      "answer": "B",
      "explanation": "National Nutrition Week (ദേശീയ പോഷകാഹാര വാരം) runs from 1 to 7 September, and the whole of September is Poshan Maah. World Food Day falls on 16 October."
+    },
+    {
+     "type": "mcq",
+     "q": "മാംസ്യത്തിന്റെയും ഊർജ്ജത്തിന്റെയും ഒരുമിച്ചുള്ള കുറവുമൂലം ഉണ്ടാകുന്ന രോഗം ഏത്?\n\n*Which disease is caused by a combined deficiency of protein and energy (calories)?*",
+     "options": [
+      "മരാസ്മസ് (Marasmus)",
+      "ക്വാഷിയോർക്കർ (Kwashiorkor)",
+      "സ്കർവി (Scurvy)",
+      "റിക്കറ്റ്സ് (Rickets)"
+     ],
+     "answer": "A",
+     "explanation": "Marasmus (മരാസ്മസ്) results when a child lacks both protein and energy, leaving the body badly wasted. Kwashiorkor is mainly protein deficiency with a swollen belly; scurvy and rickets are vitamin C and D deficiencies."
+    },
+    {
+     "type": "mcq",
+     "q": "കേസരി പരിപ്പ് (Lathyrus) അമിതമായി കഴിക്കുന്നതുമൂലം ഉണ്ടാകുന്ന രോഗം?\n\n*Eating too much kesari dal (Lathyrus) causes which disease?*",
+     "options": [
+      "എപ്പിഡെമിക് ഡ്രോപ്സി (Epidemic dropsy)",
+      "ലാത്തിറിസം (Lathyrism)",
+      "ബെറിബെറി (Beriberi)",
+      "ഫ്ലൂറോസിസ് (Fluorosis)"
+     ],
+     "answer": "B",
+     "explanation": "Kesari dal causes lathyrism (ലാത്തിറിസം), a paralysis of the legs, and it is also used to adulterate other pulses. Argemone oil in mustard oil causes epidemic dropsy."
+    },
+    {
+     "type": "mcq",
+     "q": "ഐ.സി.എം.ആർ.-ദേശീയ പോഷകാഹാര ഗവേഷണ കേന്ദ്രം (NIN) എവിടെയാണ്?\n\n*Where is the ICMR-National Institute of Nutrition (NIN) located?*",
+     "options": [
+      "മൈസൂരു (Mysuru)",
+      "ന്യൂഡൽഹി (New Delhi)",
+      "ഹൈദരാബാദ് (Hyderabad)",
+      "പുണെ (Pune)"
+     ],
+     "answer": "C",
+     "explanation": "The ICMR-National Institute of Nutrition (ദേശീയ പോഷകാഹാര ഗവേഷണ കേന്ദ്രം) is in Hyderabad and sets India's dietary guidelines. Mysuru, by contrast, hosts the CSIR food technology institute (CFTRI)."
     }
    ],
    "pyqs": [
@@ -235,6 +271,216 @@
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
     }
    ]
+  },
+  {
+   "id": "snt-diseases-public-health",
+   "title": "Diseases, Pathogens and Public Health",
+   "summary": "Communicable diseases by type of pathogen, vectors and water-borne diseases, zoonoses and Kerala's outbreaks (Nipah, Covid-19, Zika), lifestyle diseases, Kerala's health model and institutions, national disease programmes, the WHO and health days. PSC asks which germ or vector causes which disease, discoverers, Kerala firsts and dates.",
+   "syllabusPoints": [
+    "Health and nutrition (Degree Level Science and Technology)",
+    "Everyday science: diseases and public health (also LDC Biology and public health)"
+   ],
+   "sections": [
+    {
+     "heading": "Pathogens and the diseases they cause",
+     "body": "Diseases that spread from one person or animal to another are **communicable diseases (സാംക്രമിക രോഗങ്ങൾ)**. They are caused by **pathogens (രോഗകാരികൾ)** – germs of five main kinds.\n\n| Pathogen | Malayalam | Diseases |\n|---|---|---|\n| **Virus** | **വൈറസ്** | Covid-19, influenza, measles, mumps, chickenpox, polio, rabies, dengue, chikungunya, hepatitis, AIDS, Nipah, Zika |\n| **Bacteria** | **ബാക്ടീരിയ** | Tuberculosis, cholera, typhoid, diphtheria, tetanus, whooping cough, leprosy, plague, leptospirosis |\n| **Protozoa** | **പ്രോട്ടോസോവ** | Malaria (*Plasmodium*), amoebic dysentery (*Entamoeba*), kala-azar (*Leishmania*), sleeping sickness |\n| **Fungi** | **ഫംഗസ്** | Ringworm, athlete's foot, candidiasis |\n| **Worms (helminths)** | **വിരകൾ** | Filariasis (*Wuchereria bancrofti*), roundworm, hookworm |\n\n**Bacteria and the scientists who found them**\n\n| Disease | Pathogen | Discovered by |\n|---|---|---|\n| **Tuberculosis (ക്ഷയം)** | *Mycobacterium tuberculosis* | **Robert Koch**, announced **24 March 1882** – now **World TB Day** |\n| **Leprosy (കുഷ്ഠം)** | *Mycobacterium leprae* | **Gerhard Hansen** – leprosy is also called **Hansen's disease** |\n| **Cholera** | *Vibrio cholerae* | Robert Koch (1883) |\n| **Typhoid** | *Salmonella typhi* | – (diagnosed by the **Widal test**) |\n| **Plague** | *Yersinia pestis* | – (spread by the **rat flea**) |\n\n**Treatment milestones**\n- **Alexander Fleming** discovered **penicillin**, the first antibiotic, in **1928**. **Streptomycin** (Selman Waksman, 1943) was the first drug against tuberculosis.\n- Antibiotics act on **bacteria**, not on viruses; using them wrongly breeds **antimicrobial resistance (AMR)**, one of the biggest health threats today.\n- **Louis Pasteur** made the **rabies vaccine** in **1885**; **6 July**, the day it was first used, is **World Zoonoses Day**.\n\nMemory hook: **\"Koch – TB and cholera; Hansen – leprosy; Fleming – penicillin.\"**"
+    },
+    {
+     "heading": "Vector-borne and water-borne diseases",
+     "body": "**Vector-borne diseases (രോഗവാഹകർ വഴി പകരുന്ന രോഗങ്ങൾ)**\nA **vector (രോഗവാഹി)** carries the pathogen from one host to another.\n\n| Vector | Diseases |\n|---|---|\n| **Female Anopheles mosquito** | **Malaria** |\n| **Aedes aegypti mosquito** ('tiger mosquito', bites by day) | **Dengue, chikungunya, Zika, yellow fever** |\n| **Culex mosquito** | **Filariasis (elephantiasis, മന്ത്), Japanese encephalitis** |\n| **Sandfly** | **Kala-azar** |\n| **Rat flea** | **Plague** |\n| **Tsetse fly** | Sleeping sickness |\n| **Mite (chigger)** | Scrub typhus |\n\n- **Ronald Ross** proved in **1897**, at **Secunderabad**, that the Anopheles mosquito spreads malaria; he won the **Nobel Prize in 1902**. **20 August**, the day of his discovery, is **World Mosquito Day**.\n- Malaria parasites attack the **liver and red blood cells**; quinine, from the bark of the **cinchona** tree, was the first remedy.\n- Dengue lowers the **platelet** count; there is no specific drug, so clearing stagnant water where Aedes breeds is the main defence.\n\n**Water-borne and food-borne diseases (ജലജന്യ രോഗങ്ങൾ)**\n- **Cholera, typhoid, hepatitis A, amoebic dysentery** and **diarrhoea** spread through contaminated water and food.\n- **Oral Rehydration Solution (ORS)** – salt, sugar and water – saves lives in cholera and diarrhoea.\n- **Leptospirosis (എലിപ്പനി, 'rat fever')** spreads through water or soil contaminated with the **urine of rats** and other animals; it rises in Kerala after floods.\n- **Hepatitis B** and **HIV**, by contrast, spread through **blood** and body fluids, not water.\n\nMemory hook: **\"Anopheles – malaria; Aedes – dengue, chikungunya, Zika; Culex – filaria, JE.\"**"
+    },
+    {
+     "heading": "Zoonoses and Kerala's outbreaks",
+     "body": "**Zoonoses (ജന്തുജന്യ രോഗങ്ങൾ)** are diseases that pass from animals to humans – rabies, Nipah, bird flu, leptospirosis, **Kyasanur Forest Disease ('monkey fever', seen in Wayanad)** and Covid-19 are examples.\n\n**Kerala's outbreaks**\n\n| Disease | Kerala fact |\n|---|---|\n| **Nipah (നിപ)** | First outbreak in Kerala: **May 2018**, at **Perambra, Kozhikode**; India's first outbreak was at **Siliguri (West Bengal) in 2001**. Its natural host is the **fruit bat** (*Pteropus*). It has returned to Kozhikode and Malappuram several times since. |\n| **Covid-19** | India's **first case** was reported in **Thrissur, Kerala, on 30 January 2020** – a student back from **Wuhan**. |\n| **Zika** | Kerala's first cases were found in **Thiruvananthapuram in July 2021**. |\n| **Amoebic meningoencephalitis** | A rare, often fatal brain infection by the free-living amoeba ***Naegleria fowleri*** ('brain-eating amoeba'), caught when contaminated water from ponds or wells enters the nose while bathing; Kerala has reported cases since 2016, with a sharp rise from 2024. |\n| **Leptospirosis** | A leading cause of fever deaths in Kerala, especially after the 2018 floods. |\n\n**Kerala's response institutions**\n- **Institute of Advanced Virology (IAV)**, **Thonnakkal, Thiruvananthapuram**, set up in **2019**, studies viruses such as Nipah.\n- The **NIV Kerala unit at Alappuzha** (of the ICMR-National Institute of Virology, Pune) tests samples.\n- Contact tracing, isolation and route maps used against Nipah in 2018 became a model for Covid-19 control.\n\n**One Health (ഏകാരോഗ്യം)** – the idea that human, animal and environmental health are linked – is now part of India's and Kerala's plans against zoonoses."
+    },
+    {
+     "heading": "Lifestyle diseases and Kerala's health system",
+     "body": "**Lifestyle (non-communicable) diseases (ജീവിതശൈലീ രോഗങ്ങൾ)**\n- **Diabetes, high blood pressure (hypertension), heart disease, stroke, cancer, obesity** and **chronic lung disease** are linked to diet, lack of exercise, smoking and alcohol.\n- **Diabetes mellitus** is caused by a lack of, or resistance to, the hormone **insulin** made by the **pancreas**. **Insulin** was discovered by **Banting and Best** (1921).\n- **Hypertension** is called the 'silent killer' because it often shows no symptoms.\n- Kerala, with an ageing population, has some of the highest rates of diabetes and hypertension in India.\n\n**Kerala's health system (കേരള ആരോഗ്യ മാതൃക)**\n- Kerala has the best health indicators among Indian states: high life expectancy and the **lowest infant mortality rate**. It has topped **NITI Aayog's State Health Index** in several rounds.\n- **Aardram Mission (ആർദ്രം മിഷൻ)**, launched in **2016** as part of the **Nava Kerala Mission**, upgraded Primary Health Centres into **Family Health Centres** and made government hospitals patient-friendly.\n- **Karunya Arogya Suraksha Padhathi (KASP)** provides health insurance, linked with **Ayushman Bharat – PMJAY**.\n\n**Major health institutions in Kerala**\n\n| Institution | Place | Note |\n|---|---|---|\n| **Regional Cancer Centre (RCC)** | Thiruvananthapuram | Set up in **1981** |\n| **Sree Chitra Tirunal Institute for Medical Sciences and Technology (SCTIMST)** | Thiruvananthapuram | **Institute of National Importance**; known for medical devices such as heart valves |\n| **Malabar Cancer Centre** | **Thalassery**, Kannur | Cancer care for north Kerala |\n| **Institute of Advanced Virology** | Thonnakkal | Virus research (2019) |\n\nMemory hook: **\"RCC 1981, Aardram 2016, IAV 2019.\"**"
+    },
+    {
+     "heading": "National programmes, the WHO and health days",
+     "body": "**National disease programmes**\n\n| Programme | Facts |\n|---|---|\n| **National Tuberculosis Elimination Programme (NTEP)** | Renamed from RNTCP in **2020**; uses **DOTS** (Directly Observed Treatment, Short-course); India aimed to end TB ahead of the global 2030 target; **Ni-kshay** is the online TB patient portal |\n| **National AIDS Control Programme** | Run by **NACO**, set up in **1992**; India's first HIV case was found in **Chennai in 1986** |\n| **National Leprosy Eradication Programme** | **Anti-Leprosy Day** is **30 January**, Gandhi's death anniversary |\n| **Vector-borne disease control** | Covers malaria, filaria, kala-azar, Japanese encephalitis, dengue and chikungunya; India targets **malaria elimination by 2030** |\n| **Pulse Polio** | Began **1995**; India certified **polio-free** on **27 March 2014** |\n\n**The World Health Organization (ലോകാരോഗ്യ സംഘടന)**\n- Founded on **7 April 1948**; headquarters **Geneva**. Its founding day is **World Health Day**.\n- It declared the world free of **smallpox** in **1980**, the only human disease eradicated so far.\n\n**Health days PSC asks**\n\n| Day | Date |\n|---|---|\n| World Cancer Day | **4 February** |\n| World TB Day | **24 March** |\n| World Health Day | **7 April** |\n| World Malaria Day | **25 April** |\n| World No Tobacco Day | **31 May** |\n| World Zoonoses Day | **6 July** |\n| World Hepatitis Day | **28 July** |\n| World Mosquito Day | **20 August** |\n| World Rabies Day | **28 September** (death anniversary of Louis Pasteur) |\n| World Heart Day | **29 September** |\n| World Diabetes Day | **14 November** (birthday of Frederick Banting) |\n| World AIDS Day | **1 December** |\n\nMemory hook: **\"TB in March (Koch), AIDS in December, Diabetes on Banting's birthday.\"**"
+    }
+   ],
+   "keyPoints": [
+    "Robert Koch discovered the TB bacterium (24 March 1882 – World TB Day); leprosy is Hansen's disease.",
+    "Fleming discovered penicillin (1928); Pasteur made the rabies vaccine (1885).",
+    "Ronald Ross proved mosquito transmission of malaria (1897, Secunderabad; Nobel 1902).",
+    "Anopheles – malaria; Aedes – dengue, chikungunya, Zika; Culex – filariasis, Japanese encephalitis; sandfly – kala-azar.",
+    "Leptospirosis (rat fever) is bacterial and spreads through water contaminated by rat urine.",
+    "Nipah: first Kerala outbreak May 2018, Perambra (Kozhikode); host – fruit bats; India's first – Siliguri 2001.",
+    "India's first Covid-19 case: Thrissur, 30 January 2020.",
+    "Institute of Advanced Virology: Thonnakkal, Thiruvananthapuram (2019).",
+    "Aardram Mission (2016) turned PHCs into Family Health Centres; RCC Thiruvananthapuram dates from 1981.",
+    "NTEP (renamed 2020) uses DOTS; NACO set up 1992; first Indian HIV case Chennai 1986.",
+    "WHO: founded 7 April 1948, Geneva; smallpox declared eradicated in 1980.",
+    "World AIDS Day 1 December; World Diabetes Day 14 November; World Malaria Day 25 April."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Nipah virus outbreaks in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Nipah_virus_outbreaks_in_Kerala"
+    },
+    {
+     "title": "Wikipedia – COVID-19 pandemic in India",
+     "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India"
+    },
+    {
+     "title": "Wikipedia – Ronald Ross",
+     "url": "https://en.wikipedia.org/wiki/Ronald_Ross"
+    },
+    {
+     "title": "Wikipedia – World Health Organization",
+     "url": "https://en.wikipedia.org/wiki/World_Health_Organization"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ക്ഷയരോഗത്തിന് കാരണമായ ബാക്ടീരിയയെ കണ്ടെത്തിയത് ആര്?\n\n*Who discovered the bacterium that causes tuberculosis?*",
+     "options": [
+      "ലൂയി പാസ്ചർ (Louis Pasteur)",
+      "അലക്സാണ്ടർ ഫ്ലെമിംഗ് (Alexander Fleming)",
+      "റോബർട്ട് കോക്ക് (Robert Koch)",
+      "ജെറാർഡ് ഹാൻസൻ (Gerhard Hansen)"
+     ],
+     "answer": "C",
+     "explanation": "Robert Koch (റോബർട്ട് കോക്ക്) announced the discovery of *Mycobacterium tuberculosis* on 24 March 1882, which is why 24 March is World TB Day. Hansen found the leprosy bacterium."
+    },
+    {
+     "type": "mcq",
+     "q": "കുഷ്ഠരോഗം ഏത് ശാസ്ത്രജ്ഞന്റെ പേരിലും അറിയപ്പെടുന്നു?\n\n*Leprosy is also known by the name of which scientist?*",
+     "options": [
+      "കോക്ക് (Koch)",
+      "റോസ് (Ross)",
+      "ജെന്നർ (Jenner)",
+      "ഹാൻസൻ (Hansen)"
+     ],
+     "answer": "D",
+     "explanation": "Leprosy (കുഷ്ഠം) is called Hansen's disease after Gerhard Hansen, who identified *Mycobacterium leprae*. India observes Anti-Leprosy Day on 30 January, Gandhi's death anniversary."
+    },
+    {
+     "type": "mcq",
+     "q": "മലമ്പനി പരത്തുന്നത് കൊതുകാണെന്ന് തെളിയിച്ചത് ആര്?\n\n*Who proved that mosquitoes transmit malaria?*",
+     "options": [
+      "റൊണാൾഡ് റോസ് (Ronald Ross)",
+      "റോബർട്ട് കോക്ക് (Robert Koch)",
+      "എഡ്വേർഡ് ജെന്നർ (Edward Jenner)",
+      "ലൂയി പാസ്ചർ (Louis Pasteur)"
+     ],
+     "answer": "A",
+     "explanation": "Ronald Ross (റൊണാൾഡ് റോസ്) showed at Secunderabad in 1897 that the Anopheles mosquito spreads malaria and won the 1902 Nobel Prize. 20 August, the day of his discovery, is World Mosquito Day."
+    },
+    {
+     "type": "mcq",
+     "q": "ഡെങ്കിപ്പനി, ചിക്കുൻഗുനിയ, സിക്ക എന്നിവ പരത്തുന്ന കൊതുക് ഏത്?\n\n*Which mosquito spreads dengue, chikungunya and Zika?*",
+     "options": [
+      "അനോഫിലിസ് (Anopheles)",
+      "ഈഡിസ് ഈജിപ്റ്റി (Aedes aegypti)",
+      "ക്യൂലക്സ് (Culex)",
+      "മാൻസോണിയ (Mansonia)"
+     ],
+     "answer": "B",
+     "explanation": "Aedes aegypti (ഈഡിസ് ഈജിപ്റ്റി), the day-biting 'tiger mosquito', spreads dengue, chikungunya, Zika and yellow fever. Anopheles spreads malaria and Culex spreads filariasis and Japanese encephalitis."
+    },
+    {
+     "type": "mcq",
+     "q": "മന്ത് രോഗം (ഫൈലേറിയാസിസ്) പരത്തുന്ന കൊതുക് ഏത്?\n\n*Which mosquito transmits filariasis (elephantiasis)?*",
+     "options": [
+      "ഈഡിസ് (Aedes)",
+      "അനോഫിലിസ് (Anopheles)",
+      "ക്യൂലക്സ് (Culex)",
+      "സാൻഡ്‌ഫ്ലൈ (Sandfly)"
+     ],
+     "answer": "C",
+     "explanation": "Filariasis (മന്ത്), caused by the worm *Wuchereria bancrofti*, is spread by the Culex mosquito, which also spreads Japanese encephalitis. The sandfly spreads kala-azar."
+    },
+    {
+     "type": "mcq",
+     "q": "എലിപ്പനി (ലെപ്റ്റോസ്പൈറോസിസ്) ഏത് തരം രോഗകാരി മൂലമാണ്?\n\n*Leptospirosis (rat fever) is caused by which type of pathogen?*",
+     "options": [
+      "വൈറസ് (Virus)",
+      "പ്രോട്ടോസോവ (Protozoan)",
+      "ഫംഗസ് (Fungus)",
+      "ബാക്ടീരിയ (Bacterium)"
+     ],
+     "answer": "D",
+     "explanation": "Leptospirosis (എലിപ്പനി) is caused by *Leptospira* bacteria and spreads through water or soil contaminated with rat urine, so cases rise after floods. Being bacterial, it is treated with antibiotics."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ നിപ വൈറസ് ബാധ ആദ്യമായി റിപ്പോർട്ട് ചെയ്ത ജില്ല ഏത്?\n\n*In which district of Kerala was the Nipah virus first reported?*",
+     "options": [
+      "കോഴിക്കോട് (Kozhikode)",
+      "മലപ്പുറം (Malappuram)",
+      "തൃശ്ശൂർ (Thrissur)",
+      "എറണാകുളം (Ernakulam)"
+     ],
+     "answer": "A",
+     "explanation": "Kerala's first Nipah (നിപ) outbreak struck Perambra in Kozhikode district in May 2018; India's first outbreak had been at Siliguri in 2001. Fruit bats are the natural host of the virus."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യ കോവിഡ്-19 കേസ് റിപ്പോർട്ട് ചെയ്തത് എവിടെ?\n\n*Where was India's first Covid-19 case reported?*",
+     "options": [
+      "ആലപ്പുഴ (Alappuzha)",
+      "തൃശ്ശൂർ (Thrissur)",
+      "മുംബൈ (Mumbai)",
+      "ന്യൂഡൽഹി (New Delhi)"
+     ],
+     "answer": "B",
+     "explanation": "India's first Covid-19 case was a student back from Wuhan, reported in Thrissur (തൃശ്ശൂർ), Kerala, on 30 January 2020. Kerala's experience with Nipah in 2018 helped its early tracing and isolation."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് അഡ്വാൻസ്ഡ് വൈറോളജി (IAV) കേരളത്തിൽ എവിടെയാണ്?\n\n*Where is the Institute of Advanced Virology (IAV) in Kerala?*",
+     "options": [
+      "പൂജപ്പുര, തിരുവനന്തപുരം (Poojappura, Thiruvananthapuram)",
+      "മെഡിക്കൽ കോളേജ്, കോഴിക്കോട് (Medical College, Kozhikode)",
+      "തോന്നയ്ക്കൽ, തിരുവനന്തപുരം (Thonnakkal, Thiruvananthapuram)",
+      "കളമശ്ശേരി, എറണാകുളം (Kalamassery, Ernakulam)"
+     ],
+     "answer": "C",
+     "explanation": "The Institute of Advanced Virology (വൈറോളജി) at Thonnakkal, Thiruvananthapuram, began in 2019 to study viruses such as Nipah. Poojappura hosts the Rajiv Gandhi Centre for Biotechnology."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രാഥമികാരോഗ്യ കേന്ദ്രങ്ങളെ കുടുംബാരോഗ്യ കേന്ദ്രങ്ങളാക്കി ഉയർത്തിയ കേരള സർക്കാരിന്റെ ദൗത്യം ഏത്?\n\n*Which Kerala government mission upgraded Primary Health Centres into Family Health Centres?*",
+     "options": [
+      "ഹരിതകേരളം മിഷൻ (Haritha Keralam Mission)",
+      "ലൈഫ് മിഷൻ (LIFE Mission)",
+      "പൊതുവിദ്യാഭ്യാസ സംരക്ഷണ യജ്ഞം (Public Education Rejuvenation Mission)",
+      "ആർദ്രം മിഷൻ (Aardram Mission)"
+     ],
+     "answer": "D",
+     "explanation": "Aardram Mission (ആർദ്രം മിഷൻ), launched in 2016 under the Nava Kerala Mission, turned PHCs into Family Health Centres and improved hospital services. LIFE Mission is for housing and Haritha Keralam for sanitation and greenery."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകാരോഗ്യ സംഘടനയുടെ (WHO) ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of the World Health Organization (WHO)?*",
+     "options": [
+      "ജനീവ (Geneva)",
+      "ന്യൂയോർക്ക് (New York)",
+      "പാരിസ് (Paris)",
+      "റോം (Rome)"
+     ],
+     "answer": "A",
+     "explanation": "The WHO (ലോകാരോഗ്യ സംഘടന) was founded on 7 April 1948 – now World Health Day – and is headquartered in Geneva. Rome hosts the FAO and Paris UNESCO."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക എയ്ഡ്സ് ദിനം എന്ന്?\n\n*When is World AIDS Day observed?*",
+     "options": [
+      "മാർച്ച് 24 (24 March)",
+      "ഡിസംബർ 1 (1 December)",
+      "നവംബർ 14 (14 November)",
+      "ഏപ്രിൽ 7 (7 April)"
+     ],
+     "answer": "B",
+     "explanation": "World AIDS Day (ലോക എയ്ഡ്സ് ദിനം) is 1 December. 24 March is World TB Day, 14 November World Diabetes Day and 7 April World Health Day."
+    }
+   ],
+   "pyqs": []
   },
   {
    "id": "snt-scientists-institutions",
@@ -438,6 +684,42 @@
      ],
      "answer": "C",
      "explanation": "IIST, set up in 2007 under the Department of Space, is at Valiamala in Thiruvananthapuram district, where LPSC also has a campus. IISU is at Vattiyoorkavu and VSSC began at Thumba."
+    },
+    {
+     "type": "mcq",
+     "q": "ഫിസിക്കൽ റിസർച്ച് ലബോറട്ടറി (PRL) സ്ഥാപിച്ചത് ആര്?\n\n*Who founded the Physical Research Laboratory (PRL)?*",
+     "options": [
+      "ഹോമി ഭാഭ (Homi Bhabha)",
+      "സി.വി. രാമൻ (C.V. Raman)",
+      "എസ്.എൻ. ബോസ് (S.N. Bose)",
+      "വിക്രം സാരാഭായ് (Vikram Sarabhai)"
+     ],
+     "answer": "D",
+     "explanation": "Vikram Sarabhai (വിക്രം സാരാഭായ്) founded the Physical Research Laboratory at Ahmedabad and later ISRO (1969). Homi Bhabha founded TIFR (1945)."
+    },
+    {
+     "type": "mcq",
+     "q": "സി.വി. രാമന് ഭൗതികശാസ്ത്ര നോബൽ സമ്മാനം ലഭിച്ച വർഷം?\n\n*In which year did C.V. Raman receive the Nobel Prize in Physics?*",
+     "options": [
+      "1930",
+      "1928",
+      "1913",
+      "1954"
+     ],
+     "answer": "A",
+     "explanation": "C.V. Raman (സി.വി. രാമൻ) won the 1930 Nobel Prize in Physics for the Raman effect, announced on 28 February 1928 – now National Science Day. 1913 was Tagore's literature Nobel."
+    },
+    {
+     "type": "mcq",
+     "q": "'ബോസോൺ' എന്ന കണത്തിന് പേര് ലഭിച്ചത് ഏത് ശാസ്ത്രജ്ഞന്റെ പേരിൽ നിന്നാണ്?\n\n*The particle 'boson' is named after which scientist?*",
+     "options": [
+      "ജഗദീഷ് ചന്ദ്രബോസ് (J.C. Bose)",
+      "സത്യേന്ദ്രനാഥ് ബോസ് (Satyendra Nath Bose)",
+      "സുഭാഷ് ചന്ദ്രബോസ് (Subhas Chandra Bose)",
+      "ആനന്ദമോഹൻ ബോസ് (Ananda Mohan Bose)"
+     ],
+     "answer": "B",
+     "explanation": "Bosons (ബോസോൺ) are named after S.N. Bose, whose statistics with Einstein (Bose–Einstein statistics) describe them. J.C. Bose, a different scientist, invented the crescograph."
     }
    ],
    "pyqs": [
@@ -668,6 +950,42 @@
      ],
      "answer": "D",
      "explanation": "SpaDeX (Space Docking Experiment) docked two satellites on 16 January 2025, making India the fourth country after the USA, Russia and China. Docking is needed for the planned Bharatiya Antariksh Station."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ ആദ്യ കൃത്രിമ ഉപഗ്രഹം ഏത്?\n\n*Which was India's first artificial satellite?*",
+     "options": [
+      "രോഹിണി (Rohini)",
+      "ഭാസ്കര (Bhaskara)",
+      "ആര്യഭട്ട (Aryabhata)",
+      "ആപ്പിൾ (APPLE)"
+     ],
+     "answer": "C",
+     "explanation": "Aryabhata (ആര്യഭട്ട), India's first satellite, was launched in 1975 on a Soviet rocket. Rohini was the first satellite placed in orbit by an Indian rocket, SLV-3, on 18 July 1980."
+    },
+    {
+     "type": "mcq",
+     "q": "നാസയും ഐ.എസ്.ആർ.ഒ.യും ചേർന്ന് വികസിപ്പിച്ച റഡാർ ഉപഗ്രഹം ഏത്?\n\n*Which radar satellite was developed jointly by NASA and ISRO?*",
+     "options": [
+      "നാവിക് (NavIC)",
+      "ആസ്ട്രോസാറ്റ് (AstroSat)",
+      "ഓഷ്യൻസാറ്റ് (Oceansat)",
+      "നിസാർ (NISAR)"
+     ],
+     "answer": "D",
+     "explanation": "NISAR (നിസാർ), the NASA-ISRO Synthetic Aperture Radar satellite launched in 2025, maps changes in land and ice. NavIC is India's own regional navigation system."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രതിരോധ ഗവേഷണ വികസന സംഘടന (DRDO) സ്ഥാപിതമായ വർഷം?\n\n*In which year was the Defence Research and Development Organisation (DRDO) set up?*",
+     "options": [
+      "1958",
+      "1969",
+      "1962",
+      "1972"
+     ],
+     "answer": "A",
+     "explanation": "DRDO (പ്രതിരോധ ഗവേഷണ വികസന സംഘടന) was formed in 1958 and develops missiles such as Agni and, with Russia, BrahMos. ISRO was founded in 1969."
     }
    ],
    "pyqs": [
@@ -919,6 +1237,42 @@
      ],
      "answer": "D",
      "explanation": "The black sands of Chavara (ചവറ) in Kollam contain monazite, the ore of thorium, along with ilmenite and rutile. Thorium is the fuel for the third stage of Bhabha's nuclear programme."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ സൗരോർജ്ജ ദൗത്യം (National Solar Mission) ആരംഭിച്ചത് എന്ന്?\n\n*When was the National Solar Mission launched?*",
+     "options": [
+      "2015 നവംബർ (November 2015)",
+      "2010 ജനുവരി (January 2010)",
+      "2023 ജനുവരി (January 2023)",
+      "2008 ജൂൺ (June 2008)"
+     ],
+     "answer": "B",
+     "explanation": "The Jawaharlal Nehru National Solar Mission (ദേശീയ സൗരോർജ്ജ ദൗത്യം) was launched in January 2010. The International Solar Alliance came at COP21 in 2015, and the Green Hydrogen Mission in January 2023."
+    },
+    {
+     "type": "mcq",
+     "q": "2030-ഓടെ ഇന്ത്യ ലക്ഷ്യമിടുന്ന ഫോസിൽ ഇതര ഊർജ്ജ സ്ഥാപിതശേഷി എത്ര?\n\n*What non-fossil power capacity does India target by 2030?*",
+     "options": [
+      "175 ജിഗാവാട്ട് (175 GW)",
+      "100 ജിഗാവാട്ട് (100 GW)",
+      "500 ജിഗാവാട്ട് (500 GW)",
+      "1000 ജിഗാവാട്ട് (1000 GW)"
+     ],
+     "answer": "C",
+     "explanation": "India's target is 500 GW of non-fossil (ഫോസിൽ ഇതര) capacity by 2030; by mid-2026 more than half of its installed capacity was already non-fossil. 175 GW was the older renewable target for 2022."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളം കാർബൺ ന്യൂട്രാലിറ്റി കൈവരിക്കാൻ ലക്ഷ്യമിടുന്ന വർഷം?\n\n*By which year does Kerala aim to become carbon neutral?*",
+     "options": [
+      "2040",
+      "2070",
+      "2030",
+      "2050"
+     ],
+     "answer": "D",
+     "explanation": "Kerala aims for 100% renewable power by 2040 and carbon neutrality (കാർബൺ ന്യൂട്രാലിറ്റി) by 2050. India's national net-zero target is 2070."
     }
    ],
    "pyqs": [
@@ -1155,6 +1509,42 @@
      ],
      "answer": "D",
      "explanation": "Aerial spraying of the pesticide endosulfan (എൻഡോസൾഫാൻ) on government cashew plantations in Kasaragod caused severe health problems for years. Endosulfan was later listed under the Stockholm Convention and banned in India in 2011."
+    },
+    {
+     "type": "mcq",
+     "q": "'ജൈവവൈവിധ്യ ഹോട്ട്സ്പോട്ട്' എന്ന ആശയം അവതരിപ്പിച്ചത് ആര്?\n\n*Who introduced the concept of 'biodiversity hotspots'?*",
+     "options": [
+      "നോർമൻ മയേഴ്സ് (Norman Myers)",
+      "ഇ.ഒ. വിൽസൺ (E.O. Wilson)",
+      "മാധവ് ഗാഡ്ഗിൽ (Madhav Gadgil)",
+      "റേച്ചൽ കാഴ്സൺ (Rachel Carson)"
+     ],
+     "answer": "A",
+     "explanation": "British ecologist Norman Myers (നോർമൻ മയേഴ്സ്) proposed biodiversity hotspots in 1988. Of the world's 36 hotspots, India has four: the Himalaya, Indo-Burma, the Western Ghats–Sri Lanka and Sundaland."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ജൈവവൈവിധ്യ അതോറിറ്റിയുടെ ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of the National Biodiversity Authority?*",
+     "options": [
+      "ന്യൂഡൽഹി (New Delhi)",
+      "ചെന്നൈ (Chennai)",
+      "ഡെറാഡൂൺ (Dehradun)",
+      "ബെംഗളൂരു (Bengaluru)"
+     ],
+     "answer": "B",
+     "explanation": "The National Biodiversity Authority (ദേശീയ ജൈവവൈവിധ്യ അതോറിറ്റി), set up under the Biological Diversity Act 2002, is headquartered in Chennai. Dehradun hosts the Wildlife Institute of India and the Forest Research Institute."
+    },
+    {
+     "type": "mcq",
+     "q": "മോൺട്രിയൽ പ്രോട്ടോക്കോളിലെ കിഗാലി ഭേദഗതി (2016) ഏത് വാതകങ്ങളുടെ നിയന്ത്രണവുമായി ബന്ധപ്പെട്ടതാണ്?\n\n*The Kigali Amendment (2016) to the Montreal Protocol deals with phasing down which gases?*",
+     "options": [
+      "കാർബൺ ഡയോക്സൈഡ് (Carbon dioxide)",
+      "മീഥേൻ (Methane)",
+      "ഹൈഡ്രോഫ്ലൂറോകാർബണുകൾ (HFCs)",
+      "സൾഫർ ഡയോക്സൈഡ് (Sulphur dioxide)"
+     ],
+     "answer": "C",
+     "explanation": "The Kigali Amendment (കിഗാലി ഭേദഗതി) added hydrofluorocarbons (HFCs) – ozone-safe but powerful greenhouse gases – to the Montreal Protocol. The protocol itself (1987) phases out ozone-depleting CFCs."
     }
    ],
    "pyqs": [
@@ -1457,6 +1847,42 @@
      ],
      "answer": "A",
      "explanation": "The summit at Bharat Mandapam ended on 20 February 2026 with the New Delhi Declaration on AI Impact (ന്യൂഡൽഹി പ്രഖ്യാപനം), endorsed by 88 countries and organisations, built on the sutras People, Planet and Progress. Bletchley (2023) and Seoul (2024) hosted earlier AI summits."
+    },
+    {
+     "type": "mcq",
+     "q": "CRISPR-Cas9 ജീൻ എഡിറ്റിംഗ് സാങ്കേതികവിദ്യയ്ക്ക് 2020-ലെ രസതന്ത്ര നോബൽ നേടിയവർ ആര്?\n\n*Who won the 2020 Nobel Prize in Chemistry for CRISPR-Cas9 gene editing?*",
+     "options": [
+      "വാട്സണും ക്രിക്കും (Watson and Crick)",
+      "കാരി മുള്ളിസും മൈക്കൽ സ്മിത്തും (Kary Mullis and Michael Smith)",
+      "ഇയാൻ വിൽമുട്ടും കീത്ത് കാംബെല്ലും (Ian Wilmut and Keith Campbell)",
+      "ജെന്നിഫർ ഡൗഡ്നയും ഇമ്മാനുവേൽ ഷാർപന്റിയറും (Jennifer Doudna and Emmanuelle Charpentier)"
+     ],
+     "answer": "D",
+     "explanation": "Jennifer Doudna and Emmanuelle Charpentier shared the 2020 Chemistry Nobel for CRISPR-Cas9, the 'genetic scissors' (ജീൻ എഡിറ്റിംഗ്). Watson and Crick gave the DNA double helix, and Wilmut's team cloned Dolly."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഡി.എൻ.എ. ഫിംഗർപ്രിന്റിംഗിന്റെ പിതാവ് ആര്?\n\n*Who is known as the father of DNA fingerprinting in India?*",
+     "options": [
+      "ലാൽജി സിംഗ് (Lalji Singh)",
+      "ഹർ ഗോവിന്ദ് ഖുറാന (Har Gobind Khorana)",
+      "എം.എസ്. സ്വാമിനാഥൻ (M.S. Swaminathan)",
+      "ആനന്ദ ചക്രബർത്തി (Ananda Chakrabarty)"
+     ],
+     "answer": "A",
+     "explanation": "Lalji Singh (ലാൽജി സിംഗ്) of CCMB, Hyderabad, developed DNA fingerprinting (ഡി.എൻ.എ. ഫിംഗർപ്രിന്റിംഗ്) for use in India. Har Gobind Khorana won a Nobel for work on the genetic code."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ജനിതകമാറ്റം വരുത്തിയ (GM) വിളകൾക്ക് അനുമതി നൽകുന്ന സമിതി ഏത്?\n\n*Which body approves genetically modified (GM) crops in India?*",
+     "options": [
+      "എഫ്.എസ്.എസ്.എ.ഐ. (FSSAI)",
+      "ജി.ഇ.എ.സി. (GEAC)",
+      "ഐ.സി.എ.ആർ. (ICAR)",
+      "എൻ.ബി.എ. (NBA)"
+     ],
+     "answer": "B",
+     "explanation": "The Genetic Engineering Appraisal Committee (ജനിതക എഞ്ചിനീയറിംഗ് മൂല്യനിർണ്ണയ സമിതി, GEAC), under the environment ministry, approves GM crops such as Bt cotton and GM mustard DMH-11."
     }
    ],
    "pyqs": [

@@ -210,6 +210,42 @@
      ],
      "answer": "C",
      "explanation": "PARAM 8000, built by C-DAC Pune in 1991 under Vijay Bhatkar, was India's first supercomputer. Pratyush and Mihir came later for weather forecasting, and AIRAWAT is the AI supercomputer."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ആദ്യത്തെ കമ്പ്യൂട്ടർ പ്രോഗ്രാമർ എന്നറിയപ്പെടുന്നത് ആര്?\n\n*Who is known as the world's first computer programmer?*",
+     "options": [
+      "ഗ്രേസ് ഹോപ്പർ (Grace Hopper)",
+      "അഡ ലവ്‌ലേസ് (Ada Lovelace)",
+      "ചാൾസ് ബാബേജ് (Charles Babbage)",
+      "അലൻ ട്യൂറിംഗ് (Alan Turing)"
+     ],
+     "answer": "B",
+     "explanation": "Ada Lovelace wrote a method for Charles Babbage's Analytical Engine to calculate numbers, so she is called the first programmer (പ്രോഗ്രാമർ). The programming language Ada is named after her."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ആദ്യത്തെ മൈക്രോപ്രോസസർ ഏത്?\n\n*Which was the world's first microprocessor?*",
+     "options": [
+      "ഇന്റൽ 8086 (Intel 8086)",
+      "പെന്റിയം (Pentium)",
+      "ഇന്റൽ 4004 (Intel 4004)",
+      "ENIAC"
+     ],
+     "answer": "C",
+     "explanation": "The Intel 4004, released in 1971, was the first microprocessor (മൈക്രോപ്രോസസർ) – a whole CPU on a single chip. Microprocessors mark the fourth generation of computers."
+    },
+    {
+     "type": "mcq",
+     "q": "അച്ചടിച്ചതോ എഴുതിയതോ ആയ അക്ഷരങ്ങളെ എഡിറ്റ് ചെയ്യാവുന്ന ടെക്സ്റ്റാക്കി മാറ്റുന്ന സാങ്കേതികവിദ്യ ഏത്?\n\n*Which technology converts printed or written characters into editable text?*",
+     "options": [
+      "OMR",
+      "MICR",
+      "ബാർകോഡ് റീഡർ (Barcode reader)",
+      "OCR"
+     ],
+     "answer": "D",
+     "explanation": "OCR, Optical Character Recognition (ഒപ്റ്റിക്കൽ ക്യാരക്ടർ റെക്കഗ്നിഷൻ), reads printed text from a scanned image and turns it into editable text. OMR reads marked bubbles and MICR reads cheque numbers."
     }
    ],
    "pyqs": [
@@ -439,6 +475,42 @@
      ],
      "answer": "D",
      "explanation": "A diamond shows a decision with yes/no branches, where control transfer happens. The oval marks start and stop, the parallelogram shows input or output, and the rectangle shows a process."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരേ കത്ത് നിരവധി വിലാസങ്ങളിലേക്ക് തയ്യാറാക്കാൻ വേഡ് പ്രോസസറിൽ ഉപയോഗിക്കുന്ന സൗകര്യം ഏത്?\n\n*Which word-processor feature is used to prepare the same letter for many addresses?*",
+     "options": [
+      "മെയിൽ മെർജ് (Mail merge)",
+      "സ്പെൽ ചെക്ക് (Spell check)",
+      "മാക്രോ (Macro)",
+      "ഹൈപ്പർലിങ്ക് (Hyperlink)"
+     ],
+     "answer": "A",
+     "explanation": "Mail merge (മെയിൽ മെർജ്) combines one main letter with a list of names and addresses to produce a personalised copy for each person. It is found in MS Word and LibreOffice Writer."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ആദ്യത്തെ സ്പ്രെഡ്ഷീറ്റ് സോഫ്റ്റ്‌വെയർ ഏത്?\n\n*Which was the world's first spreadsheet software?*",
+     "options": [
+      "ലോട്ടസ് 1-2-3 (Lotus 1-2-3)",
+      "എം.എസ്. എക്സൽ (MS Excel)",
+      "വിസികാൽക് (VisiCalc)",
+      "ലിബർഓഫീസ് കാൽക് (LibreOffice Calc)"
+     ],
+     "answer": "C",
+     "explanation": "VisiCalc (വിസികാൽക്), released in 1979, was the first spreadsheet program for personal computers. Lotus 1-2-3 and Excel came later."
+    },
+    {
+     "type": "mcq",
+     "q": "ഫ്ലോചാർട്ടിൽ ഇൻപുട്ട്/ഔട്ട്പുട്ട് സൂചിപ്പിക്കുന്ന ചിഹ്നം ഏത്?\n\n*Which flowchart symbol represents input/output?*",
+     "options": [
+      "ഓവൽ (Oval)",
+      "ഡയമണ്ട് (Diamond)",
+      "ദീർഘചതുരം (Rectangle)",
+      "സമാന്തരികം (Parallelogram)"
+     ],
+     "answer": "D",
+     "explanation": "In a flowchart (ഫ്ലോചാർട്ട്), a parallelogram shows input or output, an oval shows start or stop, a rectangle shows a process step and a diamond shows a decision."
     }
    ],
    "pyqs": [
@@ -662,6 +734,42 @@
      ],
      "answer": "C",
      "explanation": "In half duplex, data flows both ways but only one way at a time, as with a walkie-talkie. A telephone is full duplex (both at once) and a TV broadcast is simplex (one way)."
+    },
+    {
+     "type": "mcq",
+     "q": "IPv6 വിലാസത്തിന്റെ വലുപ്പം എത്ര ബിറ്റ് ആണ്?\n\n*How many bits long is an IPv6 address?*",
+     "options": [
+      "32",
+      "48",
+      "64",
+      "128"
+     ],
+     "answer": "D",
+     "explanation": "An IPv6 address (ഐ.പി. വിലാസം) is 128 bits long, which allows a huge number of addresses. IPv4 addresses are 32 bits and MAC addresses are 48 bits."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇതർനെറ്റ് കേബിളിൽ (twisted pair) ഉപയോഗിക്കുന്ന കണക്ടർ ഏത്?\n\n*Which connector is used with Ethernet twisted-pair cables?*",
+     "options": [
+      "RJ-45",
+      "RJ-11",
+      "BNC",
+      "USB"
+     ],
+     "answer": "A",
+     "explanation": "Ethernet twisted-pair cables (ട്വിസ്റ്റഡ് പെയർ) use the RJ-45 connector. RJ-11 is the smaller telephone-line connector and BNC is used with coaxial cable."
+    },
+    {
+     "type": "mcq",
+     "q": "ബ്ലൂടൂത്ത് പോലെ ഏകദേശം 10 മീറ്റർ പരിധിയിലുള്ള നെറ്റ്‌വർക്ക് ഏത്?\n\n*Which type of network, such as Bluetooth, has a range of about 10 metres?*",
+     "options": [
+      "LAN",
+      "PAN",
+      "MAN",
+      "WAN"
+     ],
+     "answer": "B",
+     "explanation": "A Personal Area Network (പേഴ്സണൽ ഏരിയ നെറ്റ്‌വർക്ക്) connects devices around one person, about 10 m, for example a phone and earbuds over Bluetooth. A LAN covers a building or campus."
     }
    ],
    "pyqs": [
@@ -716,11 +824,11 @@
     },
     {
      "heading": "E-governance in India",
-     "body": "**E-governance (ഇ-ഗവേണൻസ്)** means using information technology to deliver government services, exchange information and make administration transparent, quick and citizen-friendly.\n\n**Types of e-governance:**\n\n| Type | Meaning | Example |\n|---|---|---|\n| **G2C** | Government to Citizen | Online certificates, bill payment |\n| **G2B** | Government to Business | GST filing, e-tenders |\n| **G2G** | Government to Government | Data sharing between departments |\n| **G2E** | Government to Employee | Online salary and service records (SPARK in Kerala) |\n\n**Major national milestones:**\n\n| Programme | Year | Key point |\n|---|---|---|\n| **NIC (National Informatics Centre)** | 1976 | Builds IT systems and websites for government |\n| **IT Act** | 2000 | Legal recognition of electronic records and signatures |\n| **National e-Governance Plan (NeGP)** | **2006** | Mission Mode Projects and **Common Service Centres (CSCs)** for villages |\n| **Aadhaar** (UIDAI) | 2009; first number issued 2010 | 12-digit unique identity number |\n| **Digital India** | **1 July 2015** | Digital infrastructure, services on demand, digital empowerment |\n| **DigiLocker** | 2015 | Cloud storage for official documents such as certificates and licences |\n| **UMANG** | 2017 | One mobile app for many central and state services |\n| **BHIM / UPI** | 2016 | Digital payments by NPCI |\n| **e-Daakhil**, **CPGRAMS** | – | Online consumer complaints; public grievance portal |\n\n**Benefits:** transparency, less corruption, speed, 24 × 7 service, less paperwork, reach to remote areas. **Challenges:** the digital divide, low digital literacy, cyber security and privacy."
+     "body": "**E-governance (ഇ-ഗവേണൻസ്)** means using information technology to deliver government services, exchange information and make administration transparent, quick and citizen-friendly.\n\n**Types of e-governance:**\n\n| Type | Meaning | Example |\n|---|---|---|\n| **G2C** | Government to Citizen | Online certificates, bill payment |\n| **G2B** | Government to Business | GST filing, e-tenders |\n| **G2G** | Government to Government | Data sharing between departments |\n| **G2E** | Government to Employee | Online salary and service records (SPARK in Kerala) |\n\n**Major national milestones:**\n\n| Programme | Year | Key point |\n|---|---|---|\n| **NIC (National Informatics Centre)** | 1976 | Builds IT systems and websites for government |\n| **IT Act** | 2000 | Legal recognition of electronic records and signatures |\n| **National e-Governance Plan (NeGP)** | **2006** | Mission Mode Projects and **Common Service Centres (CSCs)** for villages |\n| **Aadhaar** (UIDAI) | 2009; first number issued 2010 | 12-digit unique identity number |\n| **Digital India** | **1 July 2015** | Digital infrastructure, services on demand, digital empowerment |\n| **DigiLocker** | 2015 | Cloud storage for official documents such as certificates and licences |\n| **UMANG** | 2017 | One mobile app for many central and state services |\n| **BHIM / UPI** | 2016 | Digital payments by NPCI |\n| **e-Daakhil**, **CPGRAMS** | – | Online consumer complaints; public grievance portal |\n\n**Benefits:** transparency, less corruption, speed, 24 × 7 service, less paperwork, reach to remote areas. **Challenges:** the digital divide, low digital literacy, cyber security and privacy.\n\n**More schemes PSC asks about**: **eGramSwaraj** (2020) is the Ministry of Panchayati Raj's web portal that brings transparency to panchayat planning, progress reporting and work-based accounting. **Digi Saksham** (2021) is a digital-skills programme of the Ministry of Labour and Employment with Microsoft India to improve the employability of young job seekers."
     },
     {
      "heading": "E-governance in Kerala",
-     "body": "Kerala is a pioneer in e-governance and digital literacy.\n\n| Project / fact | Key point |\n|---|---|\n| **Technopark**, Thiruvananthapuram | Started **1990**; India's **first technology (IT) park** |\n| **Kerala State IT Mission (KSITM)** | Set up in **1999**; the nodal agency for e-governance in Kerala |\n| **FRIENDS** | Launched in **2000**: **F**ast, **R**eliable, **I**nstant, **E**fficient **N**etwork for **D**isbursement of **S**ervices – single-window centres to pay utility bills and taxes |\n| **Akshaya** | Launched on **18 November 2002** in **Malappuram**, to give **e-literacy** to one member of every family; now a network of centres delivering online services; Malappuram became India's first **e-literate district** |\n| **Information Kerala Mission (IKM)** | Computerises local bodies; software such as **Sevana** (civil registration and pensions) |\n| **K-SMART** | Integrated online platform for local self-government services, launched in 2024 |\n| **SPARK** | **S**ervice and **P**ayroll **A**dministrative **R**epository for **K**erala – salary and service records of state employees |\n| **e-District** | Online certificates (income, caste, nativity) through Akshaya centres |\n| **M-Sevanam** | Kerala government's mobile app bringing many online services to citizens |\n| **KSWAN** | Kerala State Wide Area Network linking government offices |\n| **KFON** | Kerala Fibre Optic Network, inaugurated 5 June 2023 |\n| **KITE** (formerly IT@School) | ICT in schools using free software; runs the **Victers** educational TV channel |\n| **Kerala Startup Mission** | Supports technology start-ups |\n\n**Kerala firsts:**\n\n- India's **first digital state** – declared in **2016**.\n- India's **first fully digitally literate state** – declared on **21 August 2025** after the **Digi Keralam** campaign. **Pullampara** panchayat in Thiruvananthapuram was the first panchayat to become fully digitally literate.\n\n**Hook for FRIENDS:** the friendly counter where you pay your electricity and water bills."
+     "body": "Kerala is a pioneer in e-governance and digital literacy.\n\n| Project / fact | Key point |\n|---|---|\n| **Technopark**, Thiruvananthapuram | Started **1990**; India's **first technology (IT) park** |\n| **Kerala State IT Mission (KSITM)** | Set up in **1999**; the nodal agency for e-governance in Kerala |\n| **FRIENDS** | Launched in **2000**: **F**ast, **R**eliable, **I**nstant, **E**fficient **N**etwork for **D**isbursement of **S**ervices – single-window centres to pay utility bills and taxes |\n| **Akshaya** | Launched on **18 November 2002** in **Malappuram**, to give **e-literacy** to one member of every family; now a network of centres delivering online services; Malappuram became India's first **e-literate district** |\n| **Information Kerala Mission (IKM)** | Computerises local bodies; software such as **Sevana** (civil registration and pensions) |\n| **K-SMART** | Integrated online platform for local self-government services, launched in 2024 |\n| **SPARK** | **S**ervice and **P**ayroll **A**dministrative **R**epository for **K**erala – salary and service records of state employees |\n| **e-District** | Online certificates (income, caste, nativity) through Akshaya centres |\n| **M-Sevanam** | Kerala government's mobile app bringing many online services to citizens |\n| **KSWAN** | Kerala State Wide Area Network linking government offices |\n| **KFON** | Kerala Fibre Optic Network, inaugurated 5 June 2023 |\n| **KITE** (formerly IT@School) | ICT in schools using free software; runs the **Victers** educational TV channel |\n| **Kerala Startup Mission** | Supports technology start-ups |\n\n**Kerala firsts:**\n\n- India's **first digital state** – declared in **2016**.\n- India's **first fully digitally literate state** – declared on **21 August 2025** after the **Digi Keralam** campaign. **Pullampara** panchayat in Thiruvananthapuram was the first panchayat to become fully digitally literate.\n\n**Hook for FRIENDS:** the friendly counter where you pay your electricity and water bills.\n\n**More local-body software**: besides K-SMART, the Information Kerala Mission built **Sanketham** (building permits from local bodies) and the **Citizen Portal** for grama panchayat services. **e-Sevanam** is the state's web portal for online services, while **M-Sevanam** is the mobile app."
     }
    ],
    "keyPoints": [
@@ -895,6 +1003,42 @@
      ],
      "answer": "B",
      "explanation": "Technopark (ടെക്നോപാർക്ക്) in Thiruvananthapuram, started in 1990, is India's first technology park. Infopark Kochi and Cyberpark Kozhikode came later."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്റർനെറ്റിന്റെ മുൻഗാമിയായി 1969-ൽ ആരംഭിച്ച നെറ്റ്‌വർക്ക് ഏത്?\n\n*Which network, started in 1969, was the forerunner of the internet?*",
+     "options": [
+      "NSFNET",
+      "ARPANET",
+      "ETHERNET",
+      "ERNET"
+     ],
+     "answer": "B",
+     "explanation": "ARPANET (അർപാനെറ്റ്), set up in 1969 by the US Department of Defense, was the first network to use packet switching and grew into the internet."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹോട്ട്മെയിലിന്റെ സഹസ്ഥാപകനായ ഇന്ത്യൻ വംശജൻ ആര്?\n\n*Which person of Indian origin co-founded Hotmail?*",
+     "options": [
+      "സുന്ദർ പിച്ചൈ (Sundar Pichai)",
+      "സത്യ നദെല്ല (Satya Nadella)",
+      "സബീർ ഭാട്ടിയ (Sabeer Bhatia)",
+      "വിനോദ് ഖോസ്‌ല (Vinod Khosla)"
+     ],
+     "answer": "C",
+     "explanation": "Sabeer Bhatia co-founded Hotmail (ഹോട്ട്മെയിൽ), one of the first free web-based e-mail services, with Jack Smith in 1996; Microsoft bought it in 1997."
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യത്തെ ജനപ്രിയ ഗ്രാഫിക്കൽ വെബ് ബ്രൗസർ ഏത്?\n\n*Which was the first popular graphical web browser?*",
+     "options": [
+      "മൊസൈക് (Mosaic)",
+      "ക്രോം (Chrome)",
+      "ഫയർഫോക്സ് (Firefox)",
+      "സഫാരി (Safari)"
+     ],
+     "answer": "A",
+     "explanation": "Mosaic (മൊസൈക്), released in 1993, was the first popular browser to show images along with text, which made the web easy to use. Chrome, Firefox and Safari came much later."
     }
    ],
    "pyqs": [
@@ -929,6 +1073,51 @@
      "paper": "Sub Inspector of Police / Armed Police SI Main Exam, Q.P. 127/2024, 26-09-2024, booklet A (provisional key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/127-24M%20%28A%29.pdf",
      "answerKey": "https://www.keralapsc.gov.in/sites/default/files/2024-09/127-24m.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാനത്തിലെ ഇ-ഗവേണൻസ് സംരംഭങ്ങളെ സംബന്ധിച്ച്, ഏത് പ്രസ്താവനയാണ് ശരി?\n(i) മൊബൈൽ ആപ്ലിക്കേഷൻ വഴി കേരള സർക്കാരിന്റെ എല്ലാ ഓൺലൈൻ സേവനങ്ങളും ലഭ്യമാക്കുന്നതിനുള്ള ഒരൊറ്റ പ്ലാറ്റ്ഫോമാണ് ഇ-സേവനം\n(ii) നല്ല ഭരണം ഉറപ്പാക്കുന്ന കേരളത്തിലെ LSGI-കൾക്കുള്ള ഒരു ഡാറ്റാ സെൻട്രിക് സൊല്യൂഷനാണ് കെ സ്മാർട്ട്\n(iii) സിറ്റിസൺ ഓൺലൈൻ പോർട്ടൽ ഗ്രാമ പഞ്ചായത്തുകളുമായി ബന്ധപ്പെട്ട സേവനങ്ങൾ നൽകുന്നു\n(iv) തദ്ദേശസ്വയംഭരണ സ്ഥാപനങ്ങൾ ബിൽഡിംഗ് പെർമിറ്റുകൾ അനുവദിക്കുന്നതിനുള്ള ഒരു സോഫ്റ്റ്‌വെയർ ആണ് സങ്കേതം\n\n*With respect to the e-governance initiatives in the state of Kerala, which statement is/are correct? (i) E-Sevanam is a single platform to provide all online services by the government of Kerala through mobile application (ii) K Smart is a data centric solution for LSGIs in Kerala which ensures good governance (iii) Citizen Online portal provides services related to Grama panchayats (iv) Sanketham is a software for granting building permits by local governments*",
+     "options": [
+      "(i), (ii), (iii) മാത്രം (Only (i), (ii) and (iii))",
+      "(i), (ii), (iv) മാത്രം (Only (i), (ii) and (iv))",
+      "(ii), (iii), (iv) മാത്രം (Only (ii), (iii) and (iv))",
+      "(i), (iii), (iv) മാത്രം (Only (i), (iii) and (iv))"
+     ],
+     "answer": "C",
+     "explanation": "K-SMART, the Citizen Portal and Sanketham (സങ്കേതം) are all local-body software from the Information Kerala Mission, so (ii), (iii) and (iv) are correct. Statement (i) is wrong because e-Sevanam is a web portal; the mobile app is M-Sevanam.",
+     "year": 2024,
+     "paper": "Secretary, Local Self Government Institutions – Q.P. 156/2024-M (test 09-11-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/156-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വികേന്ദ്രീകൃത ആസൂത്രണം, പുരോഗതി റിപ്പോർട്ടിംഗ്, ജോലി അടിസ്ഥാനമാക്കിയുള്ള അക്കൗണ്ടിംഗ് ഇവയിൽ മികച്ച സുതാര്യത കൊണ്ടുവന്ന് രാജ്യത്തുടനീളമുള്ള പഞ്ചായത്തിരാജ് സ്ഥാപനങ്ങളിൽ (പിആർഐ) ഇ-ഗവേണൻസ് ശക്തിപ്പെടുത്തുകയെന്ന ലക്ഷ്യത്തോടെ ഇന്ത്യാ ഗവൺമെന്റ് പഞ്ചായത്തീരാജ് മന്ത്രാലയം ആരംഭിച്ച വെബ് പോർട്ടൽ ആണ് ––––––––.\n\n*–––––––– web portal launched by the Ministry of Panchayati Raj, Government of India has the objective to strengthen e-Governance in Panchayati Raj Institutions (PRIs) across the country by bringing in better transparency in the decentralised planning, progress reporting and work-based accounting.*",
+     "options": [
+      "e-Taal",
+      "eGramSahaay",
+      "eGramSeva",
+      "eGramSwaraj"
+     ],
+     "answer": "D",
+     "explanation": "eGramSwaraj (ഇ-ഗ്രാംസ്വരാജ്), launched by the Ministry of Panchayati Raj in 2020, is a single portal for panchayat planning, progress reports and accounts. e-Taal is a dashboard that counts e-transactions of government services.",
+     "year": 2024,
+     "paper": "Secretary, Local Self Government Institutions – Q.P. 156/2024-M (test 09-11-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/156-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഡിജി സക്ഷമിനെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക :\n(i) തൊഴിൽ മന്ത്രാലയത്തിന്റെയും മൈക്രോസോഫ്റ്റ് ഇന്ത്യയുടെയും സംയുക്ത സംരംഭമാണിത്\n(ii) യുവാക്കളുടെ തൊഴിലവസരം വർധിപ്പിക്കാൻ ഇത് ലക്ഷ്യമിടുന്നു\n(iii) പദ്ധതി പ്രത്യേകിച്ച് ഗ്രാമീണ മേഖലകളിൽ ശ്രദ്ധ കേന്ദ്രീകരിക്കുന്നു\n\n*Consider the following statements about Digi Saksham: (i) It is a joint initiative by Labour Ministry and Microsoft India (ii) It aims to enhance the employability of youth (iii) The scheme particularly focuses on rural areas*",
+     "options": [
+      "(i), (ii) മാത്രം ((i) and (ii) only)",
+      "(i) മാത്രം ((i) only)",
+      "(ii), (iii) മാത്രം ((ii) and (iii) only)",
+      "(i), (ii), (iii)"
+     ],
+     "answer": "A",
+     "explanation": "Digi Saksham (ഡിജി സക്ഷം), launched in 2021, is a digital-skills programme of the Ministry of Labour and Employment and Microsoft India to make young job seekers more employable. The answer key treats the rural-focus statement as incorrect.",
+     "year": 2024,
+     "paper": "Secretary, Local Self Government Institutions – Q.P. 156/2024-M (test 09-11-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/156-2024-M-A.pdf"
     }
    ]
   },
@@ -1134,6 +1323,42 @@
      ],
      "answer": "D",
      "explanation": "Cyberdome (സൈബർഡോം), Kerala Police's cyber security centre run with private and academic partners, opened at Technopark in Thiruvananthapuram in 2016."
+    },
+    {
+     "type": "mcq",
+     "q": "SMS സന്ദേശങ്ങൾ വഴി നടത്തുന്ന ഫിഷിംഗ് ഏത് പേരിൽ അറിയപ്പെടുന്നു?\n\n*Phishing carried out through SMS messages is called:*",
+     "options": [
+      "വിഷിംഗ് (Vishing)",
+      "സ്പൂഫിംഗ് (Spoofing)",
+      "ഫാർമിംഗ് (Pharming)",
+      "സ്മിഷിംഗ് (Smishing)"
+     ],
+     "answer": "D",
+     "explanation": "Smishing (സ്മിഷിംഗ്) is phishing by SMS, usually with a fake link or offer. Vishing uses voice calls, and phishing in general uses fake e-mails or websites."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ആദ്യത്തെ കമ്പ്യൂട്ടർ വൈറസ് (1971) ഏത്?\n\n*Which was the world's first computer virus (1971)?*",
+     "options": [
+      "ക്രീപ്പർ (Creeper)",
+      "ബ്രെയിൻ (Brain)",
+      "ഐ ലവ് യു (ILOVEYOU)",
+      "മെലിസ (Melissa)"
+     ],
+     "answer": "A",
+     "explanation": "Creeper (ക്രീപ്പർ), written in 1971, was the first computer virus; it displayed \"I'm the creeper, catch me if you can!\". Brain (1986) was the first virus for IBM PCs."
+    },
+    {
+     "type": "mcq",
+     "q": "ഐ.ടി. നിയമത്തിൽ 66A മുതൽ 66F വരെയുള്ള വകുപ്പുകൾ കൂട്ടിച്ചേർത്ത ഭേദഗതി ഏത് വർഷത്തേതാണ്?\n\n*In which year was the amendment that added Sections 66A to 66F to the IT Act passed?*",
+     "options": [
+      "2000",
+      "2015",
+      "2008",
+      "2013"
+     ],
+     "answer": "C",
+     "explanation": "The Information Technology (Amendment) Act, 2008 (ഐ.ടി. ഭേദഗതി നിയമം) added Sections 66A–66F, 67A and 67B and came into force on 27 October 2009. Section 66A was later struck down in 2015."
     }
    ],
    "pyqs": [
@@ -1186,6 +1411,208 @@
      "answerKey": "https://www.keralapsc.gov.in/sites/default/files/2024-09/127-24m.pdf"
     }
    ]
+  },
+  {
+   "id": "cmp-numbers-shortcuts-emerging",
+   "title": "Number Systems, Abbreviations, Shortcuts and Emerging Technologies",
+   "summary": "Quick-scoring computer facts: binary and other number systems, logic gates and data units, common abbreviations, file extensions and keyboard shortcuts, and new technologies such as artificial intelligence, cloud computing, IoT and blockchain. PSC asks 'full form of…', 'shortcut key for…', 'binary of…' and 'who coined…' questions.",
+   "syllabusPoints": [
+    "Memory devices – Primary and Secondary (Examples, Features)",
+    "Popular Application software packages – Word processors, Spreadsheets, Database packages, Presentation, Image editors (Uses, features and fundamental concepts of each)",
+    "Internet – Services – WWW, E-mail, Search engines (Examples and purposes)"
+   ],
+   "sections": [
+    {
+     "heading": "Number systems, logic gates and data units",
+     "body": "A computer stores everything as **0 and 1** – the **binary number system (ദ്വയാങ്ക സംഖ്യാ സമ്പ്രദായം)**. A **bit** (binary digit) is a single 0 or 1.\n\n| Number system | Base | Digits used |\n|---|---|---|\n| **Binary** | 2 | 0, 1 |\n| Octal | 8 | 0–7 |\n| **Decimal** | 10 | 0–9 |\n| **Hexadecimal** | 16 | 0–9 and A–F (A = 10 … F = 15) |\n\n**Converting decimal to binary**: divide by 2 repeatedly and read the remainders from bottom to top. Example: 13 → 13/2 = 6 r **1**, 6/2 = 3 r **0**, 3/2 = 1 r **1**, 1/2 = 0 r **1** → **1101**. Check: 8 + 4 + 0 + 1 = 13. Binary 1010 = 8 + 2 = **10**.\n\n**Logic gates (ലോജിക് ഗേറ്റുകൾ)** follow **Boolean algebra**, developed by **George Boole**.\n\n| Gate | Output is 1 when |\n|---|---|\n| AND | All inputs are 1 |\n| OR | At least one input is 1 |\n| NOT | Input is 0 (it inverts) |\n| NAND, NOR | Opposite of AND, OR |\n\n**NAND and NOR are called universal gates** because any other gate can be built from them alone.\n\n**Larger data units**: 1 MB = 1024 KB; 1 **GB** = 1024 MB; 1 **TB** (terabyte) = 1024 GB; 1 **PB** (petabyte) = 1024 TB. Order to remember: **K–M–G–T–P** (Kilo, Mega, Giga, Tera, Peta).\n\n**Character codes**: ASCII uses 7 bits (128 characters); **EBCDIC** is an 8-bit code developed by IBM."
+    },
+    {
+     "heading": "Common computer abbreviations",
+     "body": "| Abbreviation | Full form |\n|---|---|\n| **URL** | Uniform Resource Locator |\n| HTTP / HTTPS | HyperText Transfer Protocol / … Secure |\n| **PDF** | Portable Document Format |\n| JPEG | Joint Photographic Experts Group |\n| GIF | Graphics Interchange Format |\n| PNG | Portable Network Graphics |\n| MP3 | MPEG Audio Layer 3 |\n| **USB** | Universal Serial Bus |\n| GUI | Graphical User Interface |\n| BIOS | Basic Input Output System |\n| ISP | Internet Service Provider |\n| Wi-Fi | Popularly expanded as Wireless Fidelity |\n| SIM | Subscriber Identity Module |\n| OTP | One Time Password |\n| DPI | Dots Per Inch (printer and scanner resolution) |\n| LCD / LED | Liquid Crystal Display / Light Emitting Diode |\n| VIRUS | Popularly expanded as Vital Information Resources Under Siege |\n| IoT | Internet of Things |\n| AI | Artificial Intelligence |\n\n**Tips for PSC**\n\n- **HTTPS** (with a padlock in the address bar) means the connection is encrypted; always check for it before entering passwords or bank details.\n- **PDF** was created by **Adobe** so that a document looks the same on every computer.\n- **JPEG** suits photographs; **PNG** and **GIF** suit logos and simple graphics; GIF also allows short animations.\n\n**Memory hook**: in URL, think '**U R L**ocating a page' – Uniform Resource Locator."
+    },
+    {
+     "heading": "File extensions and keyboard shortcuts",
+     "body": "**File extensions (ഫയൽ എക്സ്റ്റൻഷൻ)** tell the computer which program opens a file.\n\n| Extension | File type |\n|---|---|\n| .docx / .doc | MS Word document |\n| .xlsx | MS Excel workbook |\n| .pptx | MS PowerPoint presentation |\n| .txt | Plain text |\n| .html / .htm | Web page |\n| .exe | Executable program (Windows) |\n| **.zip** | **Compressed archive** |\n| .jpg, .png, .gif | Images |\n| .mp3 / .mp4 | Audio / video |\n| .pdf | Portable document |\n\n**Common keyboard shortcuts (Windows and most office programs)**\n\n| Shortcut | Action |\n|---|---|\n| Ctrl + C / X / V | Copy / Cut / Paste |\n| **Ctrl + Z** | **Undo** |\n| Ctrl + Y | Redo |\n| Ctrl + A | Select all |\n| Ctrl + S | Save |\n| Ctrl + P | Print |\n| Ctrl + F | Find |\n| Ctrl + B / I / U | Bold / Italic / Underline |\n| Ctrl + N / O | New / Open |\n| **F1** | **Help** |\n| F2 | Rename a selected file |\n| F7 | Spelling and grammar check (MS Word) |\n| Alt + F4 | Close the active window |\n| Ctrl + Alt + Delete | Security options / Task Manager |\n| Windows + L | Lock the computer |\n\n**Memory hook**: Z looks like a step back – **Ctrl + Z goes back** (undo); Y comes after Z – **Ctrl + Y goes forward again** (redo)."
+    },
+    {
+     "heading": "Emerging technologies",
+     "body": "**Artificial Intelligence (നിർമ്മിത ബുദ്ധി – AI)** is the ability of machines to do tasks that need human intelligence, such as understanding language and recognising images. The term was coined by **John McCarthy** for the **Dartmouth conference (1956)**; he is also called a father of AI. **Alan Turing** proposed the **Turing test** (1950) to judge whether a machine can think. **Machine learning** lets computers learn from data; **generative AI** tools such as **ChatGPT** (released by OpenAI in November 2022) create text and images.\n\n**Cloud computing (ക്ലൗഡ് കമ്പ്യൂട്ടിംഗ്)** delivers computing resources over the internet on demand:\n\n| Model | Provides | Example |\n|---|---|---|\n| **SaaS** – Software as a Service | Ready-to-use software online | Gmail, Google Docs |\n| PaaS – Platform as a Service | Platform to build apps | Google App Engine |\n| IaaS – Infrastructure as a Service | Virtual servers and storage | Amazon Web Services (EC2) |\n\n**Internet of Things (IoT)** links everyday objects – meters, cameras, home appliances – to the internet; the term was coined by **Kevin Ashton** in **1999**.\n\n**Blockchain** is a shared, tamper-proof digital ledger. The first cryptocurrency, **Bitcoin**, was introduced in 2008–09 by a person or group using the name **Satoshi Nakamoto**.\n\nOther terms: **Big data** (very large data sets), **robotics** (the word *robot* comes from Karel Čapek's 1920 play *R.U.R.*), **virtual reality (VR)** and **augmented reality (AR)**, and **quantum computing**.\n\n**Kerala link**: the **Kerala University of Digital Sciences, Innovation and Technology (Digital University Kerala)** at Technocity, Thiruvananthapuram, set up in 2020 by upgrading IIITM-K, is **India's first digital university**."
+    }
+   ],
+   "keyPoints": [
+    "Bases: binary 2, octal 8, decimal 10, hexadecimal 16 (A = 10 … F = 15).",
+    "Decimal 13 = binary 1101; binary 1010 = decimal 10.",
+    "NAND and NOR are universal gates; Boolean algebra was developed by George Boole.",
+    "1 TB = 1024 GB; order: kilo, mega, giga, tera, peta.",
+    "URL = Uniform Resource Locator; PDF = Portable Document Format (Adobe); USB = Universal Serial Bus.",
+    "JPEG = Joint Photographic Experts Group; GIF = Graphics Interchange Format.",
+    "Ctrl + Z undo, Ctrl + Y redo, Ctrl + A select all, F1 help, F2 rename, Alt + F4 close window.",
+    ".zip is a compressed archive; .exe is an executable program.",
+    "John McCarthy coined 'artificial intelligence' (Dartmouth, 1956); Turing test 1950.",
+    "SaaS example: Gmail; IoT term: Kevin Ashton (1999); Bitcoin: Satoshi Nakamoto.",
+    "Digital University Kerala (2020, Technocity, Thiruvananthapuram) is India's first digital university."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – John McCarthy (computer scientist)",
+     "url": "https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)"
+    },
+    {
+     "title": "History of Information – Kevin Ashton invents the term 'The Internet of Things'",
+     "url": "https://www.historyofinformation.com/detail.php?id=3411"
+    },
+    {
+     "title": "Wikipedia – Kerala University of Digital Sciences, Innovation and Technology",
+     "url": "https://en.wikipedia.org/wiki/Kerala_University_of_Digital_Sciences,_Innovation_and_Technology"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഹെക്സാഡെസിമൽ സംഖ്യാ സമ്പ്രദായത്തിന്റെ ബേസ് എത്ര?\n\n*What is the base of the hexadecimal number system?*",
+     "options": [
+      "2",
+      "8",
+      "16",
+      "10"
+     ],
+     "answer": "C",
+     "explanation": "The hexadecimal (ഹെക്സാഡെസിമൽ) system has base 16 and uses 0–9 and A–F, where A = 10 and F = 15. Binary has base 2, octal 8 and decimal 10."
+    },
+    {
+     "type": "mcq",
+     "q": "ദശാംശ സംഖ്യ 13-ന്റെ ദ്വയാങ്ക (binary) രൂപം ഏത്?\n\n*What is the binary form of the decimal number 13?*",
+     "options": [
+      "1101",
+      "1011",
+      "1110",
+      "1001"
+     ],
+     "answer": "A",
+     "explanation": "Dividing 13 by 2 repeatedly gives remainders 1, 0, 1, 1; read from bottom to top this is 1101 (ദ്വയാങ്ക രൂപം). Check: 8 + 4 + 0 + 1 = 13."
+    },
+    {
+     "type": "mcq",
+     "q": "യൂണിവേഴ്സൽ ഗേറ്റുകൾ എന്നറിയപ്പെടുന്നവ ഏവ?\n\n*Which are known as universal gates?*",
+     "options": [
+      "AND, OR",
+      "NAND, NOR",
+      "NOT, AND",
+      "OR, XOR"
+     ],
+     "answer": "B",
+     "explanation": "NAND and NOR are universal gates (യൂണിവേഴ്സൽ ഗേറ്റുകൾ) because any other logic gate – AND, OR or NOT – can be built using only one of them."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്റർനെറ്റ് വഴി ലഭിക്കുന്ന SaaS (Software as a Service) സേവനത്തിന് ഉദാഹരണം ഏത്?\n\n*Which of the following is an example of SaaS (Software as a Service)?*",
+     "options": [
+      "വിൻഡോസ് ഓപ്പറേറ്റിംഗ് സിസ്റ്റം (Windows operating system)",
+      "പെൻഡ്രൈവ് (Pen drive)",
+      "ബയോസ് (BIOS)",
+      "ജിമെയിൽ (Gmail)"
+     ],
+     "answer": "D",
+     "explanation": "Gmail (ജിമെയിൽ) is software used directly over the internet without installing it, which is SaaS – a cloud computing model. PaaS gives a platform to build apps and IaaS gives virtual servers and storage."
+    },
+    {
+     "type": "mcq",
+     "q": "URL-ന്റെ പൂർണ്ണരൂപം എന്ത്?\n\n*What is the full form of URL?*",
+     "options": [
+      "Universal Resource Link",
+      "Uniform Resource Locator",
+      "Unique Reference Locator",
+      "Uniform Routing Link"
+     ],
+     "answer": "B",
+     "explanation": "URL stands for Uniform Resource Locator – the address of a page or file on the web (വെബ് വിലാസം), such as https://www.keralapsc.gov.in."
+    },
+    {
+     "type": "mcq",
+     "q": "PDF-ന്റെ പൂർണ്ണരൂപം എന്ത്?\n\n*What is the full form of PDF?*",
+     "options": [
+      "Portable Document Format",
+      "Printed Document File",
+      "Public Data Format",
+      "Personal Document Folder"
+     ],
+     "answer": "A",
+     "explanation": "PDF means Portable Document Format, created by Adobe so that a document (പ്രമാണം) looks the same on every device and printer."
+    },
+    {
+     "type": "mcq",
+     "q": "അവസാനം ചെയ്ത പ്രവർത്തനം റദ്ദാക്കാൻ (Undo) ഉപയോഗിക്കുന്ന കീബോർഡ് ഷോർട്ട്കട്ട് ഏത്?\n\n*Which keyboard shortcut is used to undo the last action?*",
+     "options": [
+      "Ctrl + Y",
+      "Ctrl + U",
+      "Ctrl + Z",
+      "Ctrl + X"
+     ],
+     "answer": "C",
+     "explanation": "Ctrl + Z undoes (റദ്ദാക്കുക) the last action and Ctrl + Y redoes it. Ctrl + U underlines and Ctrl + X cuts."
+    },
+    {
+     "type": "mcq",
+     "q": "മിക്ക പ്രോഗ്രാമുകളിലും ഹെൽപ്പ് (Help) തുറക്കാൻ ഉപയോഗിക്കുന്ന കീ ഏത്?\n\n*Which key opens Help in most programs?*",
+     "options": [
+      "F5",
+      "F2",
+      "F7",
+      "F1"
+     ],
+     "answer": "D",
+     "explanation": "F1 opens Help (സഹായം) in most programs. F2 renames a selected file, F5 refreshes a page or starts a slide show, and F7 runs the spelling check in MS Word."
+    },
+    {
+     "type": "mcq",
+     "q": "കംപ്രസ് ചെയ്ത ആർക്കൈവ് ഫയലിന്റെ എക്സ്റ്റൻഷൻ ഏത്?\n\n*Which file extension is used for a compressed archive?*",
+     "options": [
+      ".zip",
+      ".exe",
+      ".txt",
+      ".html"
+     ],
+     "answer": "A",
+     "explanation": "A .zip file is a compressed archive (കംപ്രസ് ചെയ്ത ഫയൽ) that packs one or more files into a smaller size. .exe is a program, .txt plain text and .html a web page."
+    },
+    {
+     "type": "mcq",
+     "q": "'ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ്' എന്ന പദം ആദ്യമായി ഉപയോഗിച്ചത് ആര്?\n\n*Who coined the term 'artificial intelligence'?*",
+     "options": [
+      "അലൻ ട്യൂറിംഗ് (Alan Turing)",
+      "ജോൺ മക്കാർത്തി (John McCarthy)",
+      "ചാൾസ് ബാബേജ് (Charles Babbage)",
+      "ടിം ബെർണേഴ്സ് ലീ (Tim Berners-Lee)"
+     ],
+     "answer": "B",
+     "explanation": "John McCarthy coined the term artificial intelligence (നിർമ്മിത ബുദ്ധി) for the 1956 Dartmouth conference. Alan Turing earlier proposed the Turing test (1950) to judge machine intelligence."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഇന്റർനെറ്റ് ഓഫ് തിംഗ്സ്' (IoT) എന്ന പദം രൂപപ്പെടുത്തിയത് ആര്?\n\n*Who coined the term 'Internet of Things' (IoT)?*",
+     "options": [
+      "വിന്റ് സെർഫ് (Vint Cerf)",
+      "സതോഷി നകാമോട്ടോ (Satoshi Nakamoto)",
+      "കെവിൻ ആഷ്ടൺ (Kevin Ashton)",
+      "ലാറി പേജ് (Larry Page)"
+     ],
+     "answer": "C",
+     "explanation": "Kevin Ashton coined the term Internet of Things (ഇന്റർനെറ്റ് ഓഫ് തിംഗ്സ്) in 1999. Satoshi Nakamoto is the name behind Bitcoin and Vint Cerf is a father of the internet."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ ഡിജിറ്റൽ സർവകലാശാല സ്ഥാപിതമായത് എവിടെ?\n\n*Where was India's first digital university set up?*",
+     "options": [
+      "ബെംഗളൂരു (Bengaluru)",
+      "ഹൈദരാബാദ് (Hyderabad)",
+      "പൂനെ (Pune)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)"
+     ],
+     "answer": "D",
+     "explanation": "Digital University Kerala (ഡിജിറ്റൽ സർവകലാശാല), set up in 2020 at Technocity, Thiruvananthapuram, by upgrading IIITM-K, is India's first digital university."
+    }
+   ],
+   "pyqs": []
   }
  ]
 }

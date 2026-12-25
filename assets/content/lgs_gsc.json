@@ -205,6 +205,42 @@
      ],
      "answer": "D",
      "explanation": "Light covers the 15 crore km between the Sun (സൂര്യൻ) and Earth in about 500 seconds, roughly 8 minutes 20 seconds. Moonlight takes about 1.3 seconds and light from Proxima Centauri about 4.2 years."
+    },
+    {
+     "type": "mcq",
+     "q": "സൗരയൂഥത്തിലെ ഏറ്റവും ചെറിയ ഗ്രഹം ഏത്?\n\n*Which is the smallest planet in the solar system?*",
+     "options": [
+      "ചൊവ്വ (Mars)",
+      "ശുക്രൻ (Venus)",
+      "ബുധൻ (Mercury)",
+      "യുറാനസ് (Uranus)"
+     ],
+     "answer": "C",
+     "explanation": "Mercury (ബുധൻ) is both the smallest planet and the one closest to the Sun. Jupiter is the largest; Pluto, once counted as the smallest, has been a dwarf planet since 2006."
+    },
+    {
+     "type": "mcq",
+     "q": "ശനിയുടെ ഏറ്റവും വലിയ ഉപഗ്രഹം ഏത്?\n\n*Which is the largest moon of Saturn?*",
+     "options": [
+      "ഫോബോസ് (Phobos)",
+      "ഗാനിമീഡ് (Ganymede)",
+      "ഡീമോസ് (Deimos)",
+      "ടൈറ്റൻ (Titan)"
+     ],
+     "answer": "D",
+     "explanation": "Titan (ടൈറ്റൻ) is Saturn's largest moon. Saturn also has the most known moons and is the least dense planet. Phobos and Deimos are the moons of Mars."
+    },
+    {
+     "type": "mcq",
+     "q": "ചൊവ്വയുടെ ഉപഗ്രഹങ്ങൾ ഏവ?\n\n*What are the moons of Mars?*",
+     "options": [
+      "ഫോബോസ്, ഡീമോസ് (Phobos and Deimos)",
+      "ടൈറ്റൻ, റിയ (Titan and Rhea)",
+      "അയോ, യൂറോപ്പ (Io and Europa)",
+      "ട്രൈറ്റൺ, നെറീഡ് (Triton and Nereid)"
+     ],
+     "answer": "A",
+     "explanation": "Mars (ചൊവ്വ), the red planet, has two small moons, Phobos and Deimos. Io and Europa orbit Jupiter, Titan and Rhea orbit Saturn, and Triton orbits Neptune."
     }
    ],
    "pyqs": [
@@ -239,6 +275,212 @@
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
     }
    ]
+  },
+  {
+   "id": "gsc-atom-periodic-table",
+   "title": "Atom, Atomic Structure and Classification of Elements",
+   "summary": "The story of the atom from Dalton to Chadwick, the sub-atomic particles, atomic number, mass number, isotopes and electron arrangement, and the classification of elements from Döbereiner's triads to the modern periodic table, with element records and symbols. PSC asks who discovered what, shell capacities, groups and 'which element' records.",
+   "syllabusPoints": [
+    "Atom and atomic structure (LGS Part III Physics/Chemistry)",
+    "Elements and their classification (LGS Part III Physics/Chemistry)"
+   ],
+   "sections": [
+    {
+     "heading": "Discovering the atom",
+     "body": "All matter is made of tiny particles called **atoms (ആറ്റങ്ങൾ)**. The idea grew step by step:\n\n| Scientist | Year | Contribution |\n|---|---|---|\n| **Kanada (കണാദൻ)** | ancient India | Called the smallest particle *paramanu* |\n| **John Dalton (ജോൺ ഡാൾട്ടൺ)** | **1808** | **Atomic theory**: atoms are indivisible and cannot be created or destroyed |\n| **J.J. Thomson** | **1897** | Discovered the **electron** using **cathode rays**; proposed the **plum pudding model** |\n| **E. Goldstein** | 1886 | Found **canal rays (anode rays)** – positive rays that led to the proton |\n| **Ernest Rutherford** | **1911** | **Gold foil experiment** – discovered the **nucleus**; also credited with the **proton** |\n| **Niels Bohr** | **1913** | Electrons move in fixed **orbits (shells)** with fixed energy |\n| **James Chadwick** | **1932** | Discovered the **neutron** |\n\n**The three sub-atomic particles (ഉപ ആറ്റോമിക കണങ്ങൾ)**\n\n| Particle | Charge | Where | Discovered by |\n|---|---|---|---|\n| **Proton (പ്രോട്ടോൺ)** | positive (+1) | nucleus | Rutherford |\n| **Neutron (ന്യൂട്രോൺ)** | no charge | nucleus | **Chadwick** |\n| **Electron (ഇലക്ട്രോൺ)** | negative (−1) | shells around the nucleus | **J.J. Thomson** |\n\n- The nucleus holds almost all the mass of an atom, but it is very small; most of the atom is empty space – this is what Rutherford's alpha particles showed when most passed straight through the gold foil.\n- An electron's mass is about **1/1836** of a proton's.\n- The word **'electron'** was coined by **G.J. Stoney**.\n- Ordinary hydrogen (**protium**) is the only atom with **no neutron**.\n\nMemory hook: **\"Thomson – electron, Rutherford – nucleus, Chadwick – neutron\"** (T-E, R-N, C-N)."
+    },
+    {
+     "heading": "Atomic number, isotopes and electron arrangement",
+     "body": "**Atomic number and mass number**\n- **Atomic number (Z, അറ്റോമിക നമ്പർ)** = number of **protons** (= number of electrons in a neutral atom). It decides which element an atom is. **Henry Moseley** showed its importance in 1913.\n- **Mass number (A, മാസ് നമ്പർ)** = **protons + neutrons** (together called **nucleons**).\n- Number of neutrons = A − Z. Example: sodium, Z = 11, A = 23, so it has 12 neutrons.\n\n**Isotopes, isobars and isotones**\n\n| Term | Same | Different | Example |\n|---|---|---|---|\n| **Isotopes (ഐസോടോപ്പുകൾ)** | atomic number | mass number | Protium, deuterium, tritium; C-12 and C-14 |\n| **Isobars (ഐസോബാറുകൾ)** | mass number | atomic number | Argon-40 and calcium-40 |\n| **Isotones** | number of neutrons | protons | C-14 and N-15 |\n\nUses of isotopes: **C-14** for dating fossils (carbon dating), **Co-60** for treating cancer, **I-131** for thyroid disease, **U-235** as nuclear fuel.\n\n**Electron arrangement (ഇലക്ട്രോൺ വിന്യാസം)**\n- Shells are named **K, L, M, N** from the nucleus outward.\n- The maximum number of electrons in a shell is **2n²**: K = 2, L = 8, M = 18, N = 32.\n- The outermost shell cannot hold more than **8** electrons.\n- Examples: sodium (11) = 2, 8, 1; chlorine (17) = 2, 8, 7; argon (18) = 2, 8, 8.\n- Electrons in the outermost shell are **valence electrons**; they decide how an element reacts. An atom with 8 outer electrons (2 for helium) is stable – this is the **octet**. Noble gases have it already, which is why they hardly react.\n- **Valency (സംയോജകത)** is the combining capacity: sodium 1, magnesium 2, aluminium 3, carbon 4."
+    },
+    {
+     "heading": "From triads to the modern periodic table",
+     "body": "Chemists tried for a century to arrange the elements in a pattern.\n\n| Scientist | Year | Idea |\n|---|---|---|\n| **J.W. Döbereiner** | 1817–1829 | **Triads**: groups of three with similar properties, e.g. lithium, sodium, potassium |\n| **John Newlands** | 1865 | **Law of Octaves**: every eighth element repeats properties, like notes in music |\n| **Dmitri Mendeleev (മെൻഡലിയേഫ്)** | **1869** | Arranged the **63 known elements** by **atomic mass**; left **gaps** for undiscovered elements; **father of the periodic table** |\n| **Henry Moseley** | 1913 | **Modern periodic law**: properties are a periodic function of **atomic number** |\n\n**Mendeleev's success:** he predicted elements he called *eka-aluminium* and *eka-silicon*; they were later found as **gallium** and **germanium**, with the properties he had forecast. Element **101** is named **mendelevium** in his honour.\n\n**The modern periodic table (ആധുനിക ആവർത്തനപ്പട്ടിക)**\n- It has **18 vertical columns called groups** and **7 horizontal rows called periods**.\n- It now has **118 elements**. The last four were named by **IUPAC** in **2016**: **nihonium (113), moscovium (115), tennessine (117) and oganesson (118)**.\n- The two rows at the bottom are the **lanthanides** and **actinides** (the **f-block**).\n- Elements are also grouped into **s, p, d and f blocks**; the **d-block** elements in the middle are the **transition elements**.\n- Across a period from left to right, atoms get smaller and more non-metallic; down a group, atoms get bigger and more metallic.\n\nMemory hook: **\"Döbereiner 3, Newlands 8, Mendeleev mass, Moseley number.\"**"
+    },
+    {
+     "heading": "Groups and element records",
+     "body": "**Important groups**\n\n| Group | Name | Members | Features |\n|---|---|---|---|\n| **1** | **Alkali metals (ആൽക്കലി ലോഹങ്ങൾ)** | Li, Na, K, Rb, Cs, Fr | Very reactive; soft; kept in **kerosene**; 1 valence electron |\n| **2** | **Alkaline earth metals** | Be, Mg, Ca, Sr, Ba, Ra | 2 valence electrons |\n| **17** | **Halogens (ഹാലൊജനുകൾ)** | F, Cl, Br, I, At | 'Salt formers'; 7 valence electrons |\n| **18** | **Noble gases (ഉൽകൃഷ്ട വാതകങ്ങൾ)** | He, Ne, Ar, Kr, Xe, Rn | Very unreactive; full outer shell |\n\nHydrogen is placed in group 1 but is a non-metal; its position is often called **anomalous**.\n\n**Element records PSC asks**\n\n| Record | Element |\n|---|---|\n| Lightest element | **Hydrogen** |\n| Most abundant element in the Earth's crust | **Oxygen** |\n| Most abundant **metal** in the Earth's crust | **Aluminium** |\n| Most abundant gas in the air | **Nitrogen** (about 78%) |\n| Metal that is liquid at room temperature | **Mercury** |\n| Non-metal that is liquid at room temperature | **Bromine** |\n| Lightest metal | **Lithium** |\n| Most electronegative / most reactive non-metal | **Fluorine** |\n| Hardest natural substance | **Diamond** (a form of carbon) |\n| Best conductor of electricity | **Silver** |\n| Metal that melts in the hand | **Gallium** |\n| Gas used in advertisement lamps | **Neon** |\n| Gas used in balloons and by deep-sea divers | **Helium** |\n| Radioactive noble gas | **Radon** |\n\nMemory hook: **\"Two liquids at room temperature: Mercury the metal, Bromine the non-metal.\"**"
+    },
+    {
+     "heading": "Symbols, metals, non-metals and metalloids",
+     "body": "**Chemical symbols (പ്രതീകങ്ങൾ)**\nThe Swedish chemist **J.J. Berzelius** introduced the modern system of one- or two-letter symbols. Most come from the English name (H, O, C, N), but several come from **Latin** names:\n\n| Element | Symbol | Latin name |\n|---|---|---|\n| Sodium | **Na** | Natrium |\n| Potassium | **K** | Kalium |\n| Iron | **Fe** | Ferrum |\n| Copper | **Cu** | Cuprum |\n| Silver | **Ag** | Argentum |\n| Gold | **Au** | Aurum |\n| Lead | **Pb** | Plumbum |\n| Mercury | **Hg** | Hydrargyrum |\n| Tin | **Sn** | Stannum |\n| Antimony | **Sb** | Stibium |\n| Tungsten | **W** | Wolfram (German) |\n\n**Metals, non-metals and metalloids**\n- **Metals (ലോഹങ്ങൾ)** are shiny, conduct heat and electricity, and can be beaten into sheets (**malleable**) and drawn into wires (**ductile**). **Gold** is the most malleable and ductile metal.\n- **Non-metals (അലോഹങ്ങൾ)** are dull and brittle and do not conduct, except **graphite**, a form of carbon that conducts electricity.\n- **Metalloids (ഉപലോഹങ്ങൾ)** have properties of both: **boron, silicon, germanium, arsenic, antimony**. Silicon is used in computer chips and solar cells.\n\n**Elements named after people and places**\n- Named after scientists: **einsteinium**, **fermium**, **curium** (Marie and Pierre Curie), **mendelevium**, **nobelium**.\n- Named after places: **polonium** (Poland, named by Marie Curie), **francium** (France), **germanium** (Germany), **americium** (America), **nihonium** (Japan).\n- The element named after the Sun is **helium** (Greek *helios*); it was found in the Sun's spectrum before it was found on Earth."
+    }
+   ],
+   "keyPoints": [
+    "Dalton gave the atomic theory (1808); J.J. Thomson discovered the electron (1897) with cathode rays.",
+    "Rutherford's gold foil experiment (1911) revealed the nucleus; Chadwick discovered the neutron (1932).",
+    "Atomic number = protons; mass number = protons + neutrons.",
+    "Isotopes: same atomic number, different mass number; isobars: same mass number.",
+    "Maximum electrons in a shell = 2n²: K 2, L 8, M 18, N 32.",
+    "Döbereiner – triads; Newlands – law of octaves; Mendeleev (1869) – atomic mass; Moseley – atomic number.",
+    "Modern periodic table: 18 groups, 7 periods, 118 elements; last four named in 2016.",
+    "Group 1 alkali metals, group 17 halogens, group 18 noble gases.",
+    "Lightest element hydrogen; most abundant element in the crust oxygen; most abundant metal aluminium.",
+    "Liquid metal: mercury; liquid non-metal: bromine; lightest metal: lithium.",
+    "Latin symbols: Na (natrium), K (kalium), Fe (ferrum), Au (aurum), Ag (argentum), Pb (plumbum), Hg, Sn.",
+    "Metalloids: boron, silicon, germanium, arsenic, antimony."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Atom",
+     "url": "https://en.wikipedia.org/wiki/Atom"
+    },
+    {
+     "title": "Wikipedia – Periodic table",
+     "url": "https://en.wikipedia.org/wiki/Periodic_table"
+    },
+    {
+     "title": "Wikipedia – History of the periodic table",
+     "url": "https://en.wikipedia.org/wiki/History_of_the_periodic_table"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ഇലക്ട്രോൺ കണ്ടുപിടിച്ചത് ആര്?\n\n*Who discovered the electron?*",
+     "options": [
+      "ഏണസ്റ്റ് റഥർഫോർഡ് (Ernest Rutherford)",
+      "ജെ.ജെ. തോംസൺ (J.J. Thomson)",
+      "ജെയിംസ് ചാഡ്‌വിക്ക് (James Chadwick)",
+      "ജോൺ ഡാൾട്ടൺ (John Dalton)"
+     ],
+     "answer": "B",
+     "explanation": "J.J. Thomson discovered the electron (ഇലക്ട്രോൺ) in 1897 while studying cathode rays and proposed the plum pudding model. Hook: Thomson – electron, Rutherford – nucleus, Chadwick – neutron."
+    },
+    {
+     "type": "mcq",
+     "q": "ന്യൂട്രോൺ കണ്ടുപിടിച്ച ശാസ്ത്രജ്ഞൻ ആര്?\n\n*Which scientist discovered the neutron?*",
+     "options": [
+      "നീൽസ് ബോർ (Niels Bohr)",
+      "ഇ. ഗോൾഡ്സ്റ്റീൻ (E. Goldstein)",
+      "ജെയിംസ് ചാഡ്‌വിക്ക് (James Chadwick)",
+      "ജെ.ജെ. തോംസൺ (J.J. Thomson)"
+     ],
+     "answer": "C",
+     "explanation": "James Chadwick discovered the neutron (ന്യൂട്രോൺ), the uncharged particle in the nucleus, in 1932. Goldstein's canal rays led to the proton, and Bohr gave the shell model of 1913."
+    },
+    {
+     "type": "mcq",
+     "q": "ആറ്റത്തിന്റെ ന്യൂക്ലിയസ് കണ്ടെത്താൻ സഹായിച്ച പരീക്ഷണം ഏത്?\n\n*Which experiment led to the discovery of the atomic nucleus?*",
+     "options": [
+      "കാഥോഡ് കിരണ പരീക്ഷണം (Cathode ray experiment)",
+      "എണ്ണത്തുള്ളി പരീക്ഷണം (Oil drop experiment)",
+      "ഫോട്ടോഇലക്ട്രിക് പരീക്ഷണം (Photoelectric experiment)",
+      "സ്വർണ്ണത്തകിട് പരീക്ഷണം (Gold foil experiment)"
+     ],
+     "answer": "D",
+     "explanation": "In Rutherford's gold foil experiment (1911), most alpha particles passed straight through but a few bounced back, showing a tiny, dense, positive nucleus (ന്യൂക്ലിയസ്) and a mostly empty atom. The cathode ray experiment gave Thomson the electron."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ആറ്റത്തിന്റെ അറ്റോമിക നമ്പർ എന്തിനെ സൂചിപ്പിക്കുന്നു?\n\n*What does the atomic number of an atom represent?*",
+     "options": [
+      "പ്രോട്ടോണുകളുടെ എണ്ണം (Number of protons)",
+      "ന്യൂട്രോണുകളുടെ എണ്ണം (Number of neutrons)",
+      "പ്രോട്ടോണുകളുടെയും ന്യൂട്രോണുകളുടെയും ആകെ എണ്ണം (Protons plus neutrons)",
+      "ബാഹ്യതമ ഇലക്ട്രോണുകളുടെ എണ്ണം (Number of outer electrons)"
+     ],
+     "answer": "A",
+     "explanation": "The atomic number (അറ്റോമിക നമ്പർ, Z) is the number of protons, which fixes the identity of the element. Protons plus neutrons give the mass number (A)."
+    },
+    {
+     "type": "mcq",
+     "q": "അറ്റോമിക നമ്പർ തുല്യവും മാസ് നമ്പർ വ്യത്യസ്തവുമായ ആറ്റങ്ങൾ അറിയപ്പെടുന്നത്?\n\n*Atoms with the same atomic number but different mass numbers are called:*",
+     "options": [
+      "ഐസോബാറുകൾ (Isobars)",
+      "ഐസോടോപ്പുകൾ (Isotopes)",
+      "ഐസോടോണുകൾ (Isotones)",
+      "രൂപാന്തരങ്ങൾ (Allotropes)"
+     ],
+     "answer": "B",
+     "explanation": "Isotopes (ഐസോടോപ്പുകൾ) are atoms of the same element with different numbers of neutrons, such as C-12 and C-14. Isobars share the mass number, as with argon-40 and calcium-40."
+    },
+    {
+     "type": "mcq",
+     "q": "M ഷെല്ലിൽ ഉൾക്കൊള്ളാവുന്ന പരമാവധി ഇലക്ട്രോണുകളുടെ എണ്ണം എത്ര?\n\n*What is the maximum number of electrons the M shell can hold?*",
+     "options": [
+      "8",
+      "2",
+      "18",
+      "32"
+     ],
+     "answer": "C",
+     "explanation": "The maximum number of electrons in a shell is 2n² (ഇലക്ട്രോൺ വിന്യാസം). M is the third shell (n = 3), so it can hold 2 × 9 = 18; K holds 2, L holds 8 and N holds 32."
+    },
+    {
+     "type": "mcq",
+     "q": "ആവർത്തനപ്പട്ടികയുടെ പിതാവ് എന്നറിയപ്പെടുന്നത് ആര്?\n\n*Who is known as the father of the periodic table?*",
+     "options": [
+      "ജോൺ ന്യൂലാൻഡ്സ് (John Newlands)",
+      "ഹെൻറി മോസ്‌ലി (Henry Moseley)",
+      "ജെ.ഡബ്ല്യു. ഡോബറൈനർ (J.W. Döbereiner)",
+      "ദിമിത്രി മെൻഡലിയേഫ് (Dmitri Mendeleev)"
+     ],
+     "answer": "D",
+     "explanation": "Dmitri Mendeleev (മെൻഡലിയേഫ്) arranged 63 elements by atomic mass in 1869 and left gaps for elements yet to be found, earning the title father of the periodic table. Element 101, mendelevium, is named after him."
+    },
+    {
+     "type": "mcq",
+     "q": "ആധുനിക ആവർത്തന നിയമത്തിന്റെ അടിസ്ഥാനം എന്ത്?\n\n*On what is the modern periodic law based?*",
+     "options": [
+      "അറ്റോമിക നമ്പർ (Atomic number)",
+      "അറ്റോമിക മാസ് (Atomic mass)",
+      "സംയോജകത (Valency)",
+      "സാന്ദ്രത (Density)"
+     ],
+     "answer": "A",
+     "explanation": "Henry Moseley showed in 1913 that the properties of elements depend on their atomic number (അറ്റോമിക നമ്പർ), which became the modern periodic law. Mendeleev's table had used atomic mass."
+    },
+    {
+     "type": "mcq",
+     "q": "ആധുനിക ആവർത്തനപ്പട്ടികയിൽ എത്ര ഗ്രൂപ്പുകളുണ്ട്?\n\n*How many groups are there in the modern periodic table?*",
+     "options": [
+      "7",
+      "18",
+      "8",
+      "118"
+     ],
+     "answer": "B",
+     "explanation": "The modern periodic table (ആവർത്തനപ്പട്ടിക) has 18 vertical groups and 7 horizontal periods, and holds 118 elements. Hook: 18 columns stand up, 7 rows lie down."
+    },
+    {
+     "type": "mcq",
+     "q": "സാധാരണ താപനിലയിൽ ദ്രാവകാവസ്ഥയിലുള്ള അലോഹം ഏത്?\n\n*Which non-metal is a liquid at room temperature?*",
+     "options": [
+      "മെർക്കുറി (Mercury)",
+      "ക്ലോറിൻ (Chlorine)",
+      "ബ്രോമിൻ (Bromine)",
+      "അയഡിൻ (Iodine)"
+     ],
+     "answer": "C",
+     "explanation": "Bromine (ബ്രോമിൻ) is the only non-metal that is liquid at room temperature; mercury is the liquid metal. Chlorine is a gas and iodine a solid at room temperature."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂവൽക്കത്തിൽ ഏറ്റവും കൂടുതൽ കാണപ്പെടുന്ന ലോഹം ഏത്?\n\n*Which is the most abundant metal in the Earth's crust?*",
+     "options": [
+      "ഇരുമ്പ് (Iron)",
+      "കാൽസ്യം (Calcium)",
+      "സോഡിയം (Sodium)",
+      "അലൂമിനിയം (Aluminium)"
+     ],
+     "answer": "D",
+     "explanation": "Aluminium (അലൂമിനിയം) is the most abundant metal in the Earth's crust; oxygen is the most abundant element overall. Iron comes second among the metals."
+    },
+    {
+     "type": "mcq",
+     "q": "ലെഡിന്റെ (കറുത്തീയം) രാസപ്രതീകം എന്ത്?\n\n*What is the chemical symbol of lead?*",
+     "options": [
+      "Pb",
+      "Ld",
+      "Sn",
+      "Hg"
+     ],
+     "answer": "A",
+     "explanation": "Lead's symbol Pb comes from its Latin name plumbum (പ്രതീകം). Sn is tin (stannum) and Hg is mercury (hydrargyrum)."
+    }
+   ],
+   "pyqs": []
   },
   {
    "id": "gsc-hydrogen-oxygen-daily-chem",
@@ -446,6 +688,42 @@
      ],
      "answer": "D",
      "explanation": "Bakelite (ബേക്കലൈറ്റ്) was made by Leo Baekeland in 1907. It is a thermosetting plastic, so it does not soften on heating, and is used for electrical switches and handles. Nylon was the first synthetic fibre."
+    },
+    {
+     "type": "mcq",
+     "q": "ആണവ റിയാക്ടറുകളിൽ ഘനജലം (D₂O) ഉപയോഗിക്കുന്നത് എന്തായിട്ടാണ്?\n\n*In nuclear reactors, heavy water (D₂O) is used as a:*",
+     "options": [
+      "ഇന്ധനം (Fuel)",
+      "മോഡറേറ്റർ (Moderator)",
+      "നിയന്ത്രണ ദണ്ഡ് (Control rod)",
+      "കവചം (Shield)"
+     ],
+     "answer": "B",
+     "explanation": "Heavy water (ഘനജലം, D₂O), made with deuterium, slows down fast neutrons so that fission can continue; this job is called moderation. Control rods of cadmium or boron absorb neutrons instead."
+    },
+    {
+     "type": "mcq",
+     "q": "വാഷിംഗ് സോഡയുടെ രാസനാമം എന്ത്?\n\n*What is the chemical name of washing soda?*",
+     "options": [
+      "സോഡിയം ബൈകാർബണേറ്റ് (Sodium bicarbonate)",
+      "സോഡിയം ക്ലോറൈഡ് (Sodium chloride)",
+      "സോഡിയം കാർബണേറ്റ് (Sodium carbonate)",
+      "കാൽസ്യം ഓക്സിക്ലോറൈഡ് (Calcium oxychloride)"
+     ],
+     "answer": "C",
+     "explanation": "Washing soda (അലക്കുകാരം) is sodium carbonate, Na₂CO₃·10H₂O, used to remove permanent hardness and in cleaning. Baking soda is sodium bicarbonate; bleaching powder is calcium oxychloride."
+    },
+    {
+     "type": "mcq",
+     "q": "ജലത്തിന് ഏറ്റവും കൂടുതൽ സാന്ദ്രതയുള്ള താപനില ഏത്?\n\n*At what temperature does water have its maximum density?*",
+     "options": [
+      "0 °C",
+      "100 °C",
+      "−4 °C",
+      "4 °C"
+     ],
+     "answer": "D",
+     "explanation": "Water is densest at 4 °C (സാന്ദ്രത). Because ice is lighter than water, lakes freeze from the top down and fish survive in the water below – a result of this anomalous expansion."
     }
    ],
    "pyqs": [
@@ -679,6 +957,42 @@
      ],
      "answer": "D",
      "explanation": "Pitchblende (പിച്ച്ബ്ലെൻഡ്), or uraninite, is the main ore of uranium; India mines it at Jaduguda in Jharkhand. Monazite is the thorium ore that PSC often uses as a distractor."
+    },
+    {
+     "type": "mcq",
+     "q": "ലെഡിന്റെ (കറുത്തീയം) അയിര് ഏത്?\n\n*Which is the ore of lead?*",
+     "options": [
+      "ഗലീന (Galena)",
+      "സിന്നബാർ (Cinnabar)",
+      "ബോക്സൈറ്റ് (Bauxite)",
+      "ഹേമറ്റൈറ്റ് (Haematite)"
+     ],
+     "answer": "A",
+     "explanation": "Galena (ഗലീന, lead sulphide) is the main ore of lead. Cinnabar is the ore of mercury, bauxite of aluminium and haematite of iron."
+    },
+    {
+     "type": "mcq",
+     "q": "ബ്ലാസ്റ്റ് ഫർണസിൽ ഫ്ലക്സായി ഉപയോഗിക്കുന്നത്?\n\n*What is used as the flux in the blast furnace for iron?*",
+     "options": [
+      "കോക്ക് (Coke)",
+      "ചുണ്ണാമ്പുകല്ല് (Limestone)",
+      "സിലിക്ക (Silica)",
+      "ബോക്സൈറ്റ് (Bauxite)"
+     ],
+     "answer": "B",
+     "explanation": "In the blast furnace, limestone (ചുണ്ണാമ്പുകല്ല്) acts as the flux: it combines with sandy impurities to form slag. Coke is the fuel and the reducing agent."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ ചൈനാക്ലേ (കയോലിൻ) നിക്ഷേപത്തിന് പ്രസിദ്ധമായ സ്ഥലം?\n\n*Which place in Kerala is known for china clay (kaolin) deposits?*",
+     "options": [
+      "ചേർത്തല (Cherthala)",
+      "നിലമ്പൂർ (Nilambur)",
+      "കുണ്ടറ (Kundara)",
+      "വർക്കല (Varkala)"
+     ],
+     "answer": "C",
+     "explanation": "Kundara (കുണ്ടറ) in Kollam is known for china clay, used for ceramics. Cherthala has silica sand, Nilambur gold and Varkala lignite."
     }
    ],
    "pyqs": [
@@ -950,6 +1264,42 @@
      ],
      "answer": "D",
      "explanation": "Cochin International Airport (CIAL) became fully solar-powered (സൗരോർജ്ജം) in 2015 and received the UN Champions of the Earth award in 2018. It is also India's first airport built under public–private participation."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കുതിരശക്തി (1 HP) എത്ര വാട്ട്?\n\n*One horsepower (1 HP) is about how many watts?*",
+     "options": [
+      "1000 W",
+      "476 W",
+      "3600 W",
+      "746 W"
+     ],
+     "answer": "D",
+     "explanation": "One horsepower (കുതിരശക്തി) is about 746 watts. Do not confuse it with 1 kWh = 3.6 × 10⁶ J, which is a unit of energy, not power."
+    },
+    {
+     "type": "mcq",
+     "q": "തെർമോസ് ഫ്ലാസ്ക് കണ്ടുപിടിച്ചത് ആര്?\n\n*Who invented the thermos (vacuum) flask?*",
+     "options": [
+      "ജെയിംസ് ഡ്യൂവാർ (James Dewar)",
+      "ജെയിംസ് വാട്ട് (James Watt)",
+      "മൈക്കൽ ഫാരഡെ (Michael Faraday)",
+      "ജെയിംസ് ജൂൾ (James Joule)"
+     ],
+     "answer": "A",
+     "explanation": "Sir James Dewar (ജെയിംസ് ഡ്യൂവാർ) invented the vacuum flask. Its vacuum stops conduction and convection, and its silvered walls cut down radiation, so contents stay hot or cold."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രകൃതിയിലെ അടിസ്ഥാന ബലങ്ങളിൽ ഏറ്റവും ദുർബലമായത് ഏത്?\n\n*Which is the weakest of the fundamental forces of nature?*",
+     "options": [
+      "വൈദ്യുതകാന്തിക ബലം (Electromagnetic force)",
+      "ഗുരുത്വാകർഷണ ബലം (Gravitational force)",
+      "ശക്ത ന്യൂക്ലിയർ ബലം (Strong nuclear force)",
+      "ദുർബല ന്യൂക്ലിയർ ബലം (Weak nuclear force)"
+     ],
+     "answer": "B",
+     "explanation": "Gravity (ഗുരുത്വാകർഷണം) is the weakest of the four fundamental forces, though it acts over the largest distances; the strong nuclear force is the strongest. Hook: strong holds the nucleus, gravity holds the planets."
     }
    ],
    "pyqs": []
@@ -1164,6 +1514,42 @@
      ],
      "answer": "D",
      "explanation": "The Paris Agreement (പാരിസ് ഉടമ്പടി) was adopted at COP21 in December 2015. The Kyoto Protocol was signed in 1997, and the Earth Summit at Rio de Janeiro was held in 1992."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര തോട്ടവിള ഗവേഷണ സ്ഥാപനം (CPCRI) എവിടെയാണ്?\n\n*Where is the Central Plantation Crops Research Institute (CPCRI)?*",
+     "options": [
+      "ശ്രീകാര്യം (Sreekariyam)",
+      "പീച്ചി (Peechi)",
+      "കാസർകോട് (Kasaragod)",
+      "കോട്ടയം (Kottayam)"
+     ],
+     "answer": "C",
+     "explanation": "CPCRI (കേന്ദ്ര തോട്ടവിള ഗവേഷണ സ്ഥാപനം), which works on coconut and arecanut, is at Kasaragod. CTCRI at Sreekariyam works on tuber crops, and KFRI at Peechi on forests."
+    },
+    {
+     "type": "mcq",
+     "q": "'വനമഹോത്സവം' ആരംഭിച്ചത് ആര്?\n\n*Who started Van Mahotsav (the festival of trees) in 1950?*",
+     "options": [
+      "സുന്ദർലാൽ ബഹുഗുണ (Sunderlal Bahuguna)",
+      "ജവഹർലാൽ നെഹ്റു (Jawaharlal Nehru)",
+      "എം.എസ്. സ്വാമിനാഥൻ (M.S. Swaminathan)",
+      "കെ.എം. മുൻഷി (K.M. Munshi)"
+     ],
+     "answer": "D",
+     "explanation": "Van Mahotsav (വനമഹോത്സവം), a week of tree planting in July, was started in 1950 by K.M. Munshi, then Union Minister for Agriculture. Sunderlal Bahuguna is linked with the Chipko movement."
+    },
+    {
+     "type": "mcq",
+     "q": "അപ്പിക്കോ പ്രസ്ഥാനം നടന്ന സംസ്ഥാനം ഏത്?\n\n*In which state did the Appiko movement take place?*",
+     "options": [
+      "കർണാടക (Karnataka)",
+      "ഉത്തരാഖണ്ഡ് (Uttarakhand)",
+      "കേരളം (Kerala)",
+      "രാജസ്ഥാൻ (Rajasthan)"
+     ],
+     "answer": "A",
+     "explanation": "The Appiko movement (അപ്പിക്കോ പ്രസ്ഥാനം) of 1983 in Karnataka copied Chipko's tree-hugging protest; 'appiko' means 'to hug' in Kannada. Chipko (1973) began in the hills of present-day Uttarakhand."
     }
    ],
    "pyqs": [

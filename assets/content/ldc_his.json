@@ -206,6 +206,42 @@
      ],
      "answer": "D",
      "explanation": "Sree Chithira Thirunal Balarama Varma (ശ്രീചിത്തിര തിരുനാൾ) ruled until 1949 and then became Rajpramukh of Travancore–Cochin. He issued the Temple Entry Proclamation in 1936."
+    },
+    {
+     "type": "mcq",
+     "q": "പോർച്ചുഗീസുകാരുടെ ആദ്യത്തെ വൈസ്രോയി ആരായിരുന്നു?\n\n*Who was the first Portuguese Viceroy in India?*",
+     "options": [
+      "അൽബുക്കർക്ക് (Afonso de Albuquerque)",
+      "ഫ്രാൻസിസ്കോ ഡി അൽമേഡ (Francisco de Almeida)",
+      "പെഡ്രോ അൽവാരിസ് കബ്രാൾ (Pedro Alvares Cabral)",
+      "വാസ്കോ ഡ ഗാമ (Vasco da Gama)"
+     ],
+     "answer": "B",
+     "explanation": "Francisco de Almeida was the first Portuguese Viceroy (വൈസ്രോയി) and followed the 'Blue Water Policy' of controlling the sea rather than land. His successor Albuquerque captured Goa in 1510. Hook: Almeida = first, Albuquerque = Goa."
+    },
+    {
+     "type": "mcq",
+     "q": "കുളച്ചൽ യുദ്ധത്തിൽ പിടിക്കപ്പെട്ട് പിന്നീട് തിരുവിതാംകൂർ സൈന്യത്തിന്റെ മേധാവിയായ ഡച്ച് സേനാനായകൻ ആര്?\n\n*Which Dutch commander, captured at Kulachal, later became the chief of the Travancore army?*",
+     "options": [
+      "ഹെൻഡ്രിക് വാൻ റീഡ് (Hendrik van Rheede)",
+      "ജോൺ മൺറോ (John Munro)",
+      "യൂസ്റ്റാക്കിയസ് ഡി ലനോയ് (Eustachius De Lannoy)",
+      "മെക്കാളെ (Macaulay)"
+     ],
+     "answer": "C",
+     "explanation": "After the Battle of Kulachal (കുളച്ചൽ യുദ്ധം, 1741), Marthanda Varma took the Dutch commander Eustachius De Lannoy into his service. De Lannoy modernised the Travancore army and was called the 'Valiya Kappithan'. Van Rheede was the Dutch governor behind Hortus Malabaricus."
+    },
+    {
+     "type": "mcq",
+     "q": "ധർമ്മരാജാവിന്റെ കാലത്ത് ആലപ്പുഴയെ ഒരു തുറമുഖ പട്ടണമായി വികസിപ്പിച്ച ദിവാൻ ആര്?\n\n*Which Dewan of Dharma Raja developed Alappuzha as a port town?*",
+     "options": [
+      "രാജാ കേശവദാസ് (Raja Kesavadas)",
+      "രാമയ്യൻ ദളവ (Ramayyan Dalawa)",
+      "വേലുത്തമ്പി ദളവ (Velu Thampi Dalawa)",
+      "ടി. മാധവറാവു (T. Madhava Rao)"
+     ],
+     "answer": "A",
+     "explanation": "Raja Kesavadas (രാജാ കേശവദാസ്) was the famous Dewan of Dharma Raja (Karthika Thirunal Rama Varma) and built up Alappuzha as a trading port. Ramayyan Dalawa served Marthanda Varma, and T. Madhava Rao served Ayilyam Thirunal."
     }
    ],
    "pyqs": [
@@ -253,6 +289,233 @@
      "year": 2024,
      "paper": "Seaman (Port), Qn. 104/2024-M, 07-08-2024 (provisional key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    }
+   ]
+  },
+  {
+   "id": "his-kochi-malabar-mysore",
+   "title": "Kozhikode, Kochi and Malabar: Zamorins, Kochi Rajas and the Mysorean Invasions",
+   "summary": "The other kingdoms of Kerala beside Travancore: the Zamorins of Kozhikode, the Kochi Rajas and their Paliath Achans, the Kolathiris and the Arakkal family of north Malabar, the invasions of Hyder Ali and Tipu Sultan, and how Malabar came under British rule. PSC asks festivals, titles, treaties, rulers and 'who wrote/built what' facts.",
+   "syllabusPoints": [
+    "Kerala: Arrival of Europeans and contributions of Europeans (Kozhikode and Kochi)",
+    "India: Political history, establishment of British supremacy (in Malabar and Kochi)",
+    "Literary sources of Kerala history (Malabar Manual)"
+   ],
+   "sections": [
+    {
+     "heading": "The Zamorins of Kozhikode",
+     "body": "The rulers of Kozhikode were called the **Zamorin (സാമൂതിരി)**. Their kingdom (Nediyiruppu Swaroopam) grew rich on the spice trade with Arab merchants, and Kozhikode became the main port of the Malabar coast. It was the Zamorin who received **Vasco da Gama** in 1498.\n\n**Mamankam (മാമാങ്കം)** was a great festival and trade fair held **once every 12 years** at **Thirunavaya (തിരുനാവായ)** on the banks of the **Bharathapuzha (Nila)**. After the Zamorin took Thirunavaya, he presided over it as the *Rakshapurusha*. The ruler of **Valluvanad** had lost this right, so Valluvanad sent **Chavers (ചാവേറുകൾ)**, warriors sworn to die, to try to kill the Zamorin at the festival.\n\n**Revathi Pattathanam (രേവതി പട്ടത്താനം)** was a yearly assembly of Sanskrit scholars held by the Zamorins at the **Tali temple, Kozhikode**, where scholars were honoured with the title *Bhattasthanam*.\n\nThe Zamorin's navy was led by the **Kunjali Marakkars (കുഞ്ഞാലി മരയ്ക്കാർ)**, who organised the first naval defence of the Indian coast against the Portuguese. Kunjali Marakkar IV was executed by the Portuguese at Goa in 1600.\n\nThe power of the Zamorins ended with the Mysorean invasion. When **Hyder Ali** attacked Kozhikode in **1766**, the Zamorin sent his family to safety, set fire to his palace and died in it rather than surrender.\n\n| Fact | Answer |\n|---|---|\n| Title of the Kozhikode ruler | Zamorin (Samoothiri) |\n| Mamankam venue | Thirunavaya, Bharathapuzha |\n| Mamankam interval | 12 years |\n| Chavers came from | Valluvanad |\n| Scholars' assembly | Revathi Pattathanam, Tali temple |"
+    },
+    {
+     "heading": "The Kingdom of Kochi",
+     "body": "The ruling family of Kochi was called the **Perumpadappu Swaroopam (പെരുമ്പടപ്പ് സ്വരൂപം)**. It was a rival of the Zamorin, which is why Kochi became the ally of the **Portuguese** in 1500 and later of the **Dutch**.\n\n- The **Paliath Achan (പാലിയത്തച്ചൻ)** of the Paliam family, **Chendamangalam**, held the hereditary post of **prime minister of Kochi** from the 17th century and was often as powerful as the king. **Paliath Achan** joined **Velu Thampi** against the British in 1808–09.\n- The **Mattancherry Palace**, built by the Portuguese and given to the Kochi Raja, is known as the **Dutch Palace** because the Dutch repaired it.\n- The **Paradesi Synagogue (പരദേശി സിനഗോഗ്)** at **Mattancherry** (Jew Town), built in **1568**, is the oldest working synagogue in the Commonwealth.\n- The royal seat later moved to **Thrippunithura**.\n\n**Sakthan Thampuran (ശക്തൻ തമ്പുരാൻ)**, Raja **Rama Varma IX** (ruled **1790–1805**), is the best-known Kochi ruler.\n\n- 'Sakthan' means 'the powerful', a name earned by his strict rule against crime and the feudal chiefs.\n- He moved his capital to **Thrissur** and is called the **maker of modern Thrissur**.\n- He is credited with starting the **Thrissur Pooram (തൃശ്ശൂർ പൂരം)**, grouping the temples into the Paramekkavu and Thiruvambadi sides.\n- His palace at Thrissur (Vadakkechira palace) is now the **Sakthan Thampuran Palace** museum.\n\nThe last ruler of Kochi, **Rama Varma XVIII (Parikshith Thampuran)**, signed the merger by which Kochi joined Travancore to form **Travancore–Cochin** on **1 July 1949**."
+    },
+    {
+     "heading": "North Malabar: the Kolathiris and the Arakkal family",
+     "body": "North of Kozhikode lay **Kolathunadu**, ruled by the **Kolathiri (കോലത്തിരി)** family from the Kannur region (its later seat was at **Chirakkal**). The Kolathiris were among the oldest royal houses of Kerala and traded with the Portuguese at Kannur, where the Portuguese built **St. Angelo Fort (1505)**.\n\nThe **Arakkal kingdom (അറയ്ക്കൽ രാജവംശം)** of **Kannur** was **the only Muslim royal family in Kerala**.\n\n- Its male rulers were called **Ali Raja (അലി രാജ)** and its female rulers **Arakkal Beevi (അറയ്ക്കൽ ബീവി)**.\n- The family followed **matrilineal** succession: the eldest member, man or woman, became the ruler.\n- The Arakkal rulers controlled sea trade and held the **Lakshadweep** islands (part of them) for a long period.\n- The Durbar Hall of the **Arakkal Kettu** palace in Kannur became the **Arakkal Museum** in 2005.\n\n| Royal house | Region | Remember |\n|---|---|---|\n| Zamorin | Kozhikode | Mamankam, Kunjali Marakkars |\n| Perumpadappu Swaroopam | Kochi | Paliath Achan, Sakthan Thampuran |\n| Kolathiri | Kannur (Chirakkal) | Oldest house of north Malabar |\n| Arakkal | Kannur | Only Muslim royal family; Ali Raja, Arakkal Beevi |\n| Venad (Travancore) | South Kerala | Grew into Travancore under Marthanda Varma |\n\nThe small chiefdoms of Malabar (Valluvanad, Palakkad, Kadathanad, Kottayam and others) were often at war with each other. This disunity made it easy for Mysore and then the English East India Company to take control."
+    },
+    {
+     "heading": "The Mysorean invasions (1766–1792)",
+     "body": "**Hyder Ali (ഹൈദരലി)** of Mysore first entered Malabar in **1757**, invited by the ruler of **Palakkad** to help against the Zamorin. In **1766** he invaded Malabar in full force and captured **Kozhikode**; the Zamorin burned himself in his palace. The Malabar chiefs fled to Travancore, which gave them shelter.\n\n- **Palakkad Fort (പാലക്കാട് കോട്ട)**, also called **Tipu's Fort**, took its present form in the time of Hyder Ali (about 1766). It is now protected by the Archaeological Survey of India.\n- Under Mysore, **Feroke (Farookabad)** near Kozhikode was the local capital of the Mysorean-ruled area.\n- Mysore built roads in Malabar and introduced a new land-revenue survey, but its rule also caused great hardship and many local revolts.\n\n**Tipu Sultan (ടിപ്പു സുൽത്താൻ)**, Hyder's son, invaded again in **1788–89**. In late **1789** he attacked the **Nedumkotta (നെടുംകോട്ട, Travancore Lines)**, the wall built by **Dharma Raja** to protect Travancore. The monsoon and the defence of Travancore stopped him. Because Travancore was an ally of the English, this attack started the **Third Anglo-Mysore War (1790–92)**.\n\n**Treaty of Srirangapatnam (ശ്രീരംഗപട്ടണം ഉടമ്പടി), 1792**: Tipu was defeated and had to give up half his kingdom. **Malabar was handed over to the English East India Company.** Tipu was killed in the Fourth Anglo-Mysore War in 1799.\n\n| Year | Event |\n|---|---|\n| 1757 | Hyder Ali first enters Malabar (Palakkad) |\n| 1766 | Hyder Ali captures Kozhikode; end of Zamorin power |\n| 1789 | Tipu attacks Nedumkotta |\n| 1792 | Treaty of Srirangapatnam – Malabar to the British |"
+    },
+    {
+     "heading": "British Malabar and modern Kochi",
+     "body": "After 1792 Malabar was ruled directly by the British. It was first managed from Bombay and, from **1800–01**, became the **Malabar district of the Madras Presidency**, with Kozhikode as its headquarters. Travancore and Kochi stayed as princely states under British protection (Kochi's paramountcy treaty was confirmed in **1809**).\n\n- Resistance came from **Pazhassi Raja** (1793–1805), the **Kurichya Revolt** (1812) and later the **Malabar Rebellion** (1921).\n- **William Logan (വില്യം ലോഗൻ)**, Collector of Malabar, wrote the **Malabar Manual (മലബാർ മാന്വൽ), 1887**, still a major source of Kerala history.\n- **Hermann Gundert**, working from **Illikkunnu, Thalassery**, published *Rajyasamacharam* (1847) and a Malayalam–English dictionary.\n\n**Modern Kochi:**\n\n| Fact | Detail |\n|---|---|\n| Colonel John Munro | British Resident, also Dewan of Travancore and of Kochi (1812–1818) |\n| Kochi Legislative Council | Set up in **1925** |\n| Cochin Port | Built into a modern harbour by engineer **Sir Robert Bristow** from 1920, with help from Lord Willingdon, Governor of Madras |\n| Willingdon Island | Man-made island formed from dredged material during the harbour work, named after Lord Willingdon |\n| R.K. Shanmukham Chetty | Dewan of Kochi (1935–1941); later free India's first Finance Minister |\n| Kochi Rajya Praja Mandal | Formed in 1941 to demand responsible government |\n\nIn **1949** Kochi merged with Travancore, and in **1956** Travancore–Cochin joined with Malabar district and Kasaragod taluk to form **Kerala**. Malabar was split into several districts after 1956, starting with **Kozhikode, Palakkad and Kannur** in 1957."
+    }
+   ],
+   "keyPoints": [
+    "The ruler of Kozhikode was called the Zamorin (Samoothiri).",
+    "Mamankam was held every 12 years at Thirunavaya on the Bharathapuzha; the Chavers came from Valluvanad.",
+    "Revathi Pattathanam was the Zamorins' scholars' assembly at the Tali temple, Kozhikode.",
+    "The Paliath Achan (Chendamangalam) was the hereditary prime minister of Kochi.",
+    "Sakthan Thampuran (Rama Varma IX, 1790–1805) made Thrissur his capital and started the Thrissur Pooram.",
+    "The Paradesi Synagogue at Mattancherry was built in 1568.",
+    "Arakkal of Kannur was the only Muslim royal family in Kerala; rulers were Ali Raja (male) and Arakkal Beevi (female).",
+    "Hyder Ali captured Kozhikode in 1766; the Zamorin died in his burning palace.",
+    "Tipu Sultan attacked the Nedumkotta (Travancore Lines) in 1789.",
+    "Treaty of Srirangapatnam (1792): Malabar passed to the English East India Company.",
+    "William Logan wrote the Malabar Manual (1887).",
+    "Robert Bristow built the modern Cochin Port; Willingdon Island is named after Lord Willingdon."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Kingdom of Cochin",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Cochin"
+    },
+    {
+     "title": "Wikipedia – Mysorean invasion of Malabar",
+     "url": "https://en.wikipedia.org/wiki/Mysorean_invasion_of_Malabar"
+    },
+    {
+     "title": "Wikipedia – Zamorin",
+     "url": "https://en.wikipedia.org/wiki/Zamorin"
+    },
+    {
+     "title": "Wikipedia – Arakkal kingdom",
+     "url": "https://en.wikipedia.org/wiki/Arakkal_kingdom"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "മാമാങ്കം നടന്നിരുന്നത് എവിടെയാണ്?\n\n*Where was the Mamankam festival held?*",
+     "options": [
+      "തിരുനാവായ (Thirunavaya)",
+      "തൃശ്ശൂർ (Thrissur)",
+      "കൊടുങ്ങല്ലൂർ (Kodungallur)",
+      "പൊന്നാനി (Ponnani)"
+     ],
+     "answer": "A",
+     "explanation": "Mamankam (മാമാങ്കം) was held at Thirunavaya on the banks of the Bharathapuzha (Nila), in present-day Malappuram district. The Zamorin of Kozhikode presided over it after capturing Thirunavaya."
+    },
+    {
+     "type": "mcq",
+     "q": "എത്ര വർഷത്തിലൊരിക്കലാണ് മാമാങ്കം നടന്നിരുന്നത്?\n\n*Once in how many years was the Mamankam held?*",
+     "options": [
+      "5",
+      "10",
+      "12",
+      "6"
+     ],
+     "answer": "C",
+     "explanation": "Mamankam was held once every 12 years, like the Kumbh Mela of north India. Hook: Mamankam = 12-year fair at Thirunavaya."
+    },
+    {
+     "type": "mcq",
+     "q": "മാമാങ്കത്തിൽ സാമൂതിരിയെ വധിക്കാൻ ചാവേറുകളെ അയച്ചിരുന്ന നാട്ടുരാജ്യം ഏത്?\n\n*From which kingdom were the Chavers sent to kill the Zamorin at the Mamankam?*",
+     "options": [
+      "കോലത്തുനാട് (Kolathunadu)",
+      "പാലക്കാട് (Palakkad)",
+      "വേണാട് (Venad)",
+      "വള്ളുവനാട് (Valluvanad)"
+     ],
+     "answer": "D",
+     "explanation": "The ruler of Valluvanad (വള്ളുവനാട്) had lost the right to preside over the Mamankam to the Zamorin. In revenge, Valluvanad sent Chavers (ചാവേറുകൾ), warriors sworn to die, to attack the Zamorin during the festival."
+    },
+    {
+     "type": "mcq",
+     "q": "സാമൂതിരിമാർ പണ്ഡിതന്മാരെ ആദരിക്കാൻ നടത്തിയിരുന്ന വാർഷിക സദസ്സ് ഏത്?\n\n*What was the yearly assembly of scholars held by the Zamorins called?*",
+     "options": [
+      "മാമാങ്കം (Mamankam)",
+      "രേവതി പട്ടത്താനം (Revathi Pattathanam)",
+      "മുറജപം (Murajapam)",
+      "തൃപ്പടിദാനം (Thrippadidanam)"
+     ],
+     "answer": "B",
+     "explanation": "Revathi Pattathanam (രേവതി പട്ടത്താനം) was held at the Tali temple in Kozhikode, where Sanskrit scholars were honoured with the title Bhattasthanam. Murajapam and Thrippadidanam belong to Travancore under Marthanda Varma."
+    },
+    {
+     "type": "mcq",
+     "q": "കൊച്ചി രാജ്യത്തെ പരമ്പരാഗത പ്രധാനമന്ത്രിമാർ അറിയപ്പെട്ടിരുന്നത്?\n\n*By what title were the hereditary prime ministers of Kochi known?*",
+     "options": [
+      "ദളവ (Dalawa)",
+      "പാലിയത്തച്ചൻ (Paliath Achan)",
+      "കാര്യക്കാർ (Karyakkar)",
+      "വലിയ കപ്പിത്താൻ (Valiya Kappithan)"
+     ],
+     "answer": "B",
+     "explanation": "The Paliath Achan (പാലിയത്തച്ചൻ) of the Paliam family, Chendamangalam, was the hereditary chief minister of Kochi and was often as powerful as the king. Paliath Achan joined Velu Thampi against the British in 1808–09."
+    },
+    {
+     "type": "mcq",
+     "q": "തൃശ്ശൂർ പൂരത്തിന് തുടക്കം കുറിച്ച കൊച്ചി രാജാവ് ആര്?\n\n*Which Kochi ruler is credited with starting the Thrissur Pooram?*",
+     "options": [
+      "ശക്തൻ തമ്പുരാൻ (Sakthan Thampuran)",
+      "പരീക്ഷിത്ത് തമ്പുരാൻ (Parikshith Thampuran)",
+      "വീരകേരളവർമ്മ (Veera Kerala Varma)",
+      "ധർമ്മരാജ (Dharma Raja)"
+     ],
+     "answer": "A",
+     "explanation": "Sakthan Thampuran (ശക്തൻ തമ്പുരാൻ), Rama Varma IX (1790–1805), made Thrissur his capital and organised the temples into the Thrissur Pooram. Dharma Raja was a Travancore ruler, and Parikshith Thampuran was the last ruler of Kochi."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ഏക മുസ്ലിം രാജവംശം ഏത്?\n\n*Which was the only Muslim royal family in Kerala?*",
+     "options": [
+      "കോലത്തിരി (Kolathiri)",
+      "സാമൂതിരി (Zamorin)",
+      "അറയ്ക്കൽ (Arakkal)",
+      "പെരുമ്പടപ്പ് സ്വരൂപം (Perumpadappu Swaroopam)"
+     ],
+     "answer": "C",
+     "explanation": "The Arakkal (അറയ്ക്കൽ) family of Kannur was the only Muslim royal family in Kerala. It followed matrilineal succession, so women could also rule."
+    },
+    {
+     "type": "mcq",
+     "q": "അറയ്ക്കൽ രാജവംശത്തിലെ വനിതാ ഭരണാധികാരികൾ അറിയപ്പെട്ടിരുന്നത്?\n\n*What were the female rulers of the Arakkal family called?*",
+     "options": [
+      "അലി രാജ (Ali Raja)",
+      "റാണി (Rani)",
+      "തമ്പുരാട്ടി (Thampuratti)",
+      "അറയ്ക്കൽ ബീവി (Arakkal Beevi)"
+     ],
+     "answer": "D",
+     "explanation": "Female rulers of Arakkal were called Arakkal Beevi (അറയ്ക്കൽ ബീവി) and male rulers Ali Raja. The Arakkal palace (Arakkal Kettu) in Kannur now houses the Arakkal Museum."
+    },
+    {
+     "type": "mcq",
+     "q": "മലബാർ ബ്രിട്ടീഷ് ഈസ്റ്റ് ഇന്ത്യാ കമ്പനിക്ക് ലഭിച്ചത് ഏതു ഉടമ്പടി പ്രകാരമാണ്?\n\n*By which treaty did Malabar pass to the English East India Company?*",
+     "options": [
+      "മാവേലിക്കര ഉടമ്പടി (Treaty of Mavelikkara)",
+      "ശ്രീരംഗപട്ടണം ഉടമ്പടി (Treaty of Srirangapatnam)",
+      "മംഗലാപുരം ഉടമ്പടി (Treaty of Mangalore)",
+      "പാരീസ് ഉടമ്പടി (Treaty of Paris)"
+     ],
+     "answer": "B",
+     "explanation": "The Treaty of Srirangapatnam (ശ്രീരംഗപട്ടണം ഉടമ്പടി), 1792, ended the Third Anglo-Mysore War; Tipu Sultan gave up Malabar to the British. The Treaty of Mavelikkara (1753) was between Travancore and the Dutch."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹൈദരലി കോഴിക്കോട് പിടിച്ചടക്കിയതിനെ തുടർന്ന് സാമൂതിരി കൊട്ടാരത്തിന് തീയിട്ട് ആത്മാഹുതി ചെയ്ത വർഷം?\n\n*In which year did the Zamorin set fire to his palace and die in it when Hyder Ali captured Kozhikode?*",
+     "options": [
+      "1757",
+      "1766",
+      "1789",
+      "1792"
+     ],
+     "answer": "B",
+     "explanation": "Hyder Ali (ഹൈദരലി) invaded Malabar in full force in 1766 and took Kozhikode; the Zamorin chose death in his burning palace over surrender. 1757 was Hyder's first entry into Malabar at Palakkad's request."
+    },
+    {
+     "type": "mcq",
+     "q": "'മലബാർ മാന്വൽ' രചിച്ചതാര്?\n\n*Who wrote the 'Malabar Manual'?*",
+     "options": [
+      "ഹെർമൻ ഗുണ്ടർട്ട് (Hermann Gundert)",
+      "ഫ്രാൻസിസ് ബുക്കാനൻ (Francis Buchanan)",
+      "വില്യം ലോഗൻ (William Logan)",
+      "ജോൺ മൺറോ (John Munro)"
+     ],
+     "answer": "C",
+     "explanation": "William Logan (വില്യം ലോഗൻ), Collector of Malabar, wrote the Malabar Manual (മലബാർ മാന്വൽ) in 1887; it remains a key source of Kerala history. Hermann Gundert is known for Rajyasamacharam and his Malayalam dictionary."
+    },
+    {
+     "type": "mcq",
+     "q": "കൊച്ചി രാജ്യത്തിന്റെ ദിവാനായിരിക്കുകയും പിന്നീട് സ്വതന്ത്ര ഇന്ത്യയുടെ ആദ്യ ധനമന്ത്രിയാവുകയും ചെയ്തതാര്?\n\n*Who served as Dewan of Kochi and later became the first Finance Minister of independent India?*",
+     "options": [
+      "ജോൺ മത്തായി (John Mathai)",
+      "പനമ്പിള്ളി ഗോവിന്ദമേനോൻ (Panampilly Govinda Menon)",
+      "സി.പി. രാമസ്വാമി അയ്യർ (C.P. Ramaswami Iyer)",
+      "ആർ.കെ. ഷൺമുഖം ചെട്ടി (R.K. Shanmukham Chetty)"
+     ],
+     "answer": "D",
+     "explanation": "R.K. Shanmukham Chetty (ആർ.കെ. ഷൺമുഖം ചെട്ടി) was Dewan of Kochi from 1935 to 1941 and became free India's first Finance Minister in 1947. John Mathai was the first Railway Minister, and C.P. Ramaswami Iyer was Dewan of Travancore."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ലിസ്റ്റ് I-നെ ലിസ്റ്റ് II-മായി ചേരുംപടി ചേർത്ത് ശരിയുത്തരം തിരഞ്ഞെടുക്കുക.\nലിസ്റ്റ് I: a. മൂഷകവംശ കാവ്യം, b. ഹോർത്തൂസ് മലബാറിക്കൂസ്, c. തുഹ്ഫത്തുൽ മുജാഹിദീൻ, d. ലൂസിയാഡ്സ്, e. മലബാർ മാന്വൽ\nലിസ്റ്റ് II: i. ഹെൻഡ്രിക് വാൻ റീഡ്, ii. ലൂയിസ് ഡി കമോയിൻസ്, iii. അതുലൻ, iv. വില്യം ലോഗൻ, v. ഷെയ്ഖ് സൈനുദ്ദീൻ\n\n*Match List I with List II and select the correct answer. List I: a. Mooshakavamsa Kavya, b. Hortus Malabaricus, c. Tuhafat ul Mujahiddin, d. The Lusiads, e. Malabar Manual. List II: i. Hendrik Van Rheede, ii. Luis de Camoes, iii. Athula, iv. William Logan, v. Shaikh Zainuddin*",
+     "options": [
+      "a – ii, b – iv, c – v, d – i, e – iii",
+      "a – iii, b – iv, c – ii, d – v, e – i",
+      "a – iii, b – i, c – v, d – ii, e – iv",
+      "a – iii, b – ii, c – v, d – i, e – iv"
+     ],
+     "answer": "C",
+     "explanation": "Mooshakavamsa Kavya, a Sanskrit history of the Kolathiris (Mooshaka kings), was written by Athula; Hortus Malabaricus was compiled under the Dutch governor Hendrik Van Rheede; Tuhafat ul Mujahiddin, on the struggle against the Portuguese, is by Shaikh Zainuddin; The Lusiads, the Portuguese epic of Vasco da Gama's voyage, is by Luis de Camoes; and the Malabar Manual (മലബാർ മാന്വൽ) is by William Logan.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
     }
    ]
   },
@@ -457,6 +720,42 @@
      ],
      "answer": "D",
      "explanation": "The Guruvayur Satyagraha (1931–32) was led by K. Kelappan, and A.K. Gopalan (എ.കെ. ഗോപാലൻ) was its volunteer captain. P. Krishna Pillai was beaten for ringing the temple bell."
+    },
+    {
+     "type": "mcq",
+     "q": "'ജാതിക്കുമ്മി' എന്ന കൃതി രചിച്ചതാര്?\n\n*Who wrote 'Jathikkummi'?*",
+     "options": [
+      "സഹോദരൻ അയ്യപ്പൻ (Sahodaran Ayyappan)",
+      "കുമാരനാശാൻ (Kumaranasan)",
+      "വാഗ്ഭടാനന്ദൻ (Vagbhatananda)",
+      "പണ്ഡിറ്റ് കെ.പി. കറുപ്പൻ (Pandit K.P. Karuppan)"
+     ],
+     "answer": "D",
+     "explanation": "Pandit K.P. Karuppan (പണ്ഡിറ്റ് കെ.പി. കറുപ്പൻ) wrote Jathikkummi, a poem attacking caste. He also organised the Kayal Sammelanam (1913), a meeting held on boats in the Kochi backwaters because the depressed classes were not allowed to meet on land."
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്രീനാരായണഗുരു വിഗ്രഹത്തിനു പകരം കണ്ണാടി പ്രതിഷ്ഠിച്ചത് എവിടെ?\n\n*Where did Sree Narayana Guru install a mirror instead of an idol?*",
+     "options": [
+      "അരുവിപ്പുറം (Aruvippuram)",
+      "കളവങ്കോട് (Kalavancode)",
+      "ശിവഗിരി (Sivagiri)",
+      "ആലുവ (Aluva)"
+     ],
+     "answer": "B",
+     "explanation": "In 1927 Sree Narayana Guru installed a mirror (കണ്ണാടി പ്രതിഷ്ഠ) at Kalavancode, teaching that God is to be found within oneself. Contrast this with the Aruvippuram Pratishta of 1888, where he consecrated a Shiva idol."
+    },
+    {
+     "type": "mcq",
+     "q": "ജി.പി. പിള്ളയുടെ നേതൃത്വത്തിൽ മലയാളി മെമ്മോറിയൽ സമർപ്പിച്ച വർഷം?\n\n*In which year was the Malayali Memorial, led by G.P. Pillai, submitted?*",
+     "options": [
+      "1896",
+      "1888",
+      "1891",
+      "1903"
+     ],
+     "answer": "C",
+     "explanation": "The Malayali Memorial (മലയാളി മെമ്മോറിയൽ) was submitted to Sree Moolam Thirunal in 1891 against outsiders holding most government jobs in Travancore. The Ezhava Memorial led by Dr. Palpu followed in 1896. Hook: Malayali first (1891), Ezhava five years later (1896)."
     }
    ],
    "pyqs": []
@@ -669,6 +968,42 @@
      ],
      "answer": "D",
      "explanation": "After the Vimochana Samaram (വിമോചന സമരം), the EMS ministry was dismissed on 31 July 1959 using Article 356. It had taken office on 5 April 1957."
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യത്തെ കേരള സംസ്ഥാന (പ്രൊവിൻഷ്യൽ) കോൺഗ്രസ് സമ്മേളനം നടന്നത് എവിടെ?\n\n*Where was the first Kerala Provincial Congress conference held?*",
+     "options": [
+      "ഒറ്റപ്പാലം (Ottapalam)",
+      "പയ്യന്നൂർ (Payyannur)",
+      "കോഴിക്കോട് (Kozhikode)",
+      "തൃശ്ശൂർ (Thrissur)"
+     ],
+     "answer": "A",
+     "explanation": "The first Kerala Provincial Congress conference was held at Ottapalam (ഒറ്റപ്പാലം) in 1921, the year the KPCC was formed. The Payyannur conference of 1928 was presided over by Jawaharlal Nehru."
+    },
+    {
+     "type": "mcq",
+     "q": "കയ്യൂർ സമരം (1941) നടന്നത് ഇന്നത്തെ ഏതു ജില്ലയിലാണ്?\n\n*The Kayyur revolt (1941) took place in which present-day district?*",
+     "options": [
+      "കണ്ണൂർ (Kannur)",
+      "കോഴിക്കോട് (Kozhikode)",
+      "വയനാട് (Wayanad)",
+      "കാസർകോട് (Kasaragod)"
+     ],
+     "answer": "D",
+     "explanation": "The Kayyur revolt (കയ്യൂർ സമരം) of 1941 was a peasant struggle in Kasaragod district; four peasants were hanged in 1943. Do not confuse it with Morazha (1940) and Karivellur (1946), both in Kannur."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിന്റെ ആദ്യത്തെ ഗവർണർ ആര്?\n\n*Who was the first Governor of Kerala?*",
+     "options": [
+      "വി.വി. ഗിരി (V.V. Giri)",
+      "ബി. രാമകൃഷ്ണറാവു (B. Ramakrishna Rao)",
+      "പി.എസ്. റാവു (P.S. Rao)",
+      "ആർ. ശങ്കരനാരായണൻ തമ്പി (R. Sankaranarayanan Thampi)"
+     ],
+     "answer": "B",
+     "explanation": "B. Ramakrishna Rao (ബി. രാമകൃഷ്ണറാവു) became the first Governor of Kerala when the state was formed on 1 November 1956; Kerala was under President's rule until the first ministry took office in April 1957. R. Sankaranarayanan Thampi was the first Speaker."
     }
    ],
    "pyqs": [
@@ -686,6 +1021,21 @@
      "year": 2024,
      "paper": "Seaman (Port), Qn. 104/2024-M, 07-08-2024 (provisional key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മലബാറിലെ സ്വാതന്ത്ര്യസമരവുമായി ബന്ധപ്പെട്ട താഴെ പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക. ഇവയിൽ ശരിയായവ ഏവ?\ni. ഖിലാഫത്ത് പ്രസ്ഥാനവുമായി ബന്ധപ്പെട്ട് 1920-ൽ ഗാന്ധിജി കോഴിക്കോട് സന്ദർശിച്ചു.\nii. 1921-ൽ ഒറ്റപ്പാലത്ത് അഖില കേരള രാഷ്ട്രീയ സമ്മേളനം നടന്നു.\niii. 1924-ൽ എം.പി. നാരായണമേനോൻ കേരള പ്രദേശ് കോൺഗ്രസ് കമ്മിറ്റിയുടെ ആദ്യ പ്രസിഡന്റായി നിയമിതനായി.\niv. 1928-ൽ പയ്യന്നൂരിൽ നടന്ന അഖില കേരള രാഷ്ട്രീയ സമ്മേളനത്തിൽ ജവഹർലാൽ നെഹ്റു പങ്കെടുത്തു.\n\n*Consider the following statements about the freedom movement in Malabar. Which of them is correct? i. Gandhiji visited Calicut in 1920, related to the Khilafat movement. ii. The All Kerala Political Conference was held at Ottapalam in 1921. iii. M.P. Narayana Menon was appointed the first President of the Kerala Pradesh Congress Committee in 1924. iv. Jawaharlal Nehru participated in the All Kerala Political Conference held at Payyannur in 1928.*",
+     "options": [
+      "i, ii എന്നിവ മാത്രം (Only i and ii)",
+      "i, ii, iv എന്നിവ മാത്രം (Only i, ii and iv)",
+      "ii, iii എന്നിവ മാത്രം (Only ii and iii)",
+      "i, iii, iv എന്നിവ മാത്രം (Only i, iii and iv)"
+     ],
+     "answer": "B",
+     "explanation": "Gandhi first visited Kozhikode (Calicut) on 18 August 1920 during the Khilafat–Non-Cooperation campaign; the first Kerala political conference was held at Ottapalam (ഒറ്റപ്പാലം) in 1921, when the KPCC was formed; and Nehru presided over the Payyannur conference of 1928. Statement iii is wrong, since the KPCC was formed in 1921, not 1924.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
     }
    ]
   },
@@ -891,6 +1241,42 @@
      ],
      "answer": "A",
      "explanation": "Vande Mataram is a song in the Bengali novel Anandamath (ആനന്ദമഠം, 1882) by Bankim Chandra Chatterjee. It became the battle cry of the Swadeshi movement and is India's national song."
+    },
+    {
+     "type": "mcq",
+     "q": "ബംഗാളിൽ ശാശ്വത ഭൂനികുതി വ്യവസ്ഥ (1793) നടപ്പാക്കിയ ഗവർണർ ജനറൽ ആര്?\n\n*Which Governor-General introduced the Permanent Settlement (1793)?*",
+     "options": [
+      "വാറൻ ഹേസ്റ്റിംഗ്സ് (Warren Hastings)",
+      "വെല്ലസ്ലി പ്രഭു (Lord Wellesley)",
+      "കോൺവാലിസ് പ്രഭു (Lord Cornwallis)",
+      "ഡൽഹൗസി പ്രഭു (Lord Dalhousie)"
+     ],
+     "answer": "C",
+     "explanation": "Lord Cornwallis introduced the Permanent Settlement (ശാശ്വത ഭൂനികുതി വ്യവസ്ഥ) in 1793, fixing land revenue permanently with the zamindars. Wellesley is linked with the Subsidiary Alliance and Dalhousie with the Doctrine of Lapse."
+    },
+    {
+     "type": "mcq",
+     "q": "നീലം കർഷകരുടെ ദുരിതം ചിത്രീകരിച്ച 'നീൽ ദർപ്പൺ' എന്ന നാടകം രചിച്ചതാര്?\n\n*Who wrote the drama 'Neel Darpan', which exposed the cruelty of indigo planters?*",
+     "options": [
+      "ദീനബന്ധു മിത്ര (Dinabandhu Mitra)",
+      "ബങ്കിം ചന്ദ്ര ചാറ്റർജി (Bankim Chandra Chatterjee)",
+      "രവീന്ദ്രനാഥ ടാഗോർ (Rabindranath Tagore)",
+      "ഈശ്വരചന്ദ്ര വിദ്യാസാഗർ (Ishwar Chandra Vidyasagar)"
+     ],
+     "answer": "A",
+     "explanation": "Neel Darpan (നീൽ ദർപ്പൺ, 1860) by Dinabandhu Mitra showed how indigo (നീലം) planters oppressed Bengal's farmers. Bankim Chandra wrote Anandamath, the source of Vande Mataram."
+    },
+    {
+     "type": "mcq",
+     "q": "1906-ൽ അഖിലേന്ത്യാ മുസ്ലിം ലീഗ് രൂപംകൊണ്ടത് എവിടെ?\n\n*Where was the All India Muslim League founded in 1906?*",
+     "options": [
+      "ലഖ്നൗ (Lucknow)",
+      "അലിഗഢ് (Aligarh)",
+      "കൊൽക്കത്ത (Calcutta)",
+      "ധാക്ക (Dhaka)"
+     ],
+     "answer": "D",
+     "explanation": "The All India Muslim League (മുസ്ലിം ലീഗ്) was founded at Dhaka in 1906, a year after the Partition of Bengal. The Lucknow Pact between the Congress and the League came later, in 1916."
     }
    ],
    "pyqs": [
@@ -1165,6 +1551,42 @@
      ],
      "answer": "D",
      "explanation": "The Shimla Agreement (ഷിംല കരാർ), 1972, after the 1971 war, was signed by Indira Gandhi and Zulfikar Ali Bhutto of Pakistan. Lal Bahadur Shastri signed the Tashkent Agreement (1966)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഗാന്ധിജി ദക്ഷിണാഫ്രിക്കയിൽ നിന്ന് ഇന്ത്യയിൽ തിരിച്ചെത്തിയ ജനുവരി 9 ഇപ്പോൾ ഏതു ദിനമായി ആചരിക്കുന്നു?\n\n*9 January, the day Gandhi returned to India from South Africa, is now observed as which day?*",
+     "options": [
+      "ദേശീയ യുവജന ദിനം (National Youth Day)",
+      "പ്രവാസി ഭാരതീയ ദിവസ് (Pravasi Bharatiya Divas)",
+      "രക്തസാക്ഷി ദിനം (Martyrs' Day)",
+      "ദേശീയ സമ്മതിദായക ദിനം (National Voters' Day)"
+     ],
+     "answer": "B",
+     "explanation": "Gandhi returned from South Africa on 9 January 1915, so 9 January is celebrated as Pravasi Bharatiya Divas (പ്രവാസി ഭാരതീയ ദിവസ്), honouring Indians abroad. Martyrs' Day is 30 January, the day of his assassination."
+    },
+    {
+     "type": "mcq",
+     "q": "ഓപ്പറേഷൻ വിജയ് വഴി ഗോവ പോർച്ചുഗീസ് ഭരണത്തിൽ നിന്ന് മോചിപ്പിക്കപ്പെട്ട വർഷം?\n\n*In which year was Goa freed from Portuguese rule through Operation Vijay?*",
+     "options": [
+      "1954",
+      "1956",
+      "1961",
+      "1975"
+     ],
+     "answer": "C",
+     "explanation": "Goa was liberated on 19 December 1961 through Operation Vijay (ഓപ്പറേഷൻ വിജയ്). Do not confuse it with Operation Polo (1948), which brought Hyderabad into India."
+    },
+    {
+     "type": "mcq",
+     "q": "1965-ലെ യുദ്ധത്തിനു ശേഷം താഷ്കന്റ് കരാറിൽ ഇന്ത്യയ്ക്കുവേണ്ടി ഒപ്പുവെച്ചതാര്?\n\n*Who signed the Tashkent Agreement for India after the 1965 war?*",
+     "options": [
+      "ലാൽ ബഹദൂർ ശാസ്ത്രി (Lal Bahadur Shastri)",
+      "ജവഹർലാൽ നെഹ്റു (Jawaharlal Nehru)",
+      "ഇന്ദിരാഗാന്ധി (Indira Gandhi)",
+      "മൊറാർജി ദേശായി (Morarji Desai)"
+     ],
+     "answer": "A",
+     "explanation": "Prime Minister Lal Bahadur Shastri signed the Tashkent Agreement (താഷ്കന്റ് കരാർ) with Pakistan's Ayub Khan in January 1966. Indira Gandhi signed the later Shimla Agreement (1972) with Zulfikar Ali Bhutto."
     }
    ],
    "pyqs": [
@@ -1257,6 +1679,36 @@
      "year": 2024,
      "paper": "Sales Assistant Gr II, Qn. 102/2024-M, 06-08-2024 (final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്ന സംഭവങ്ങളെ കാലക്രമത്തിൽ ക്രമീകരിക്കുക.\na. കഴ്സൺ പ്രഭുവിന്റെ ബംഗാൾ വിഭജനം\nb. ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസിന്റെ രൂപീകരണം\nc. ഉപ്പുസത്യാഗ്രഹം\nd. ക്വിറ്റ് ഇന്ത്യാ സമരം\n\n*Arrange the following events in chronological order: a. Partition of Bengal by Lord Curzon, b. Formation of the Indian National Congress, c. Salt Satyagraha, d. Quit India Movement*",
+     "options": [
+      "a b c d",
+      "b a c d",
+      "a c b d",
+      "b c a d"
+     ],
+     "answer": "B",
+     "explanation": "The Indian National Congress was founded in 1885, Curzon's Partition of Bengal came in 1905, the Salt Satyagraha (ഉപ്പുസത്യാഗ്രഹം) in 1930 and the Quit India Movement in 1942, so the order is b, a, c, d.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രസ്താവന (A): സ്വാതന്ത്ര്യാനന്തരം ഇന്ത്യൻ പാർലമെന്റിലേക്കുള്ള ആദ്യ തിരഞ്ഞെടുപ്പ് 1951-52-ൽ നടന്നു; ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ് ഭൂരിപക്ഷം സീറ്റുകൾ നേടി സർക്കാർ രൂപീകരിച്ചു.\nകാരണം (R): 1951-52-ലെ പാർലമെന്റ് തിരഞ്ഞെടുപ്പിൽ വോട്ടവകാശം 21 വയസ്സിനു മുകളിലുള്ള സാക്ഷരരായ ഇന്ത്യൻ പൗരന്മാർക്ക് മാത്രമായി പരിമിതപ്പെടുത്തിയിരുന്നു.\nമുകളിലെ രണ്ട് പ്രസ്താവനകളുടെ അടിസ്ഥാനത്തിൽ ശരിയായത് ഏത്?\n\n*Assertion (A): The first election to the Indian Parliament after independence was held in 1951-52, and the Indian National Congress secured the majority of seats and formed the government. Reason (R): The franchise in the Indian Parliament election of 1951-52 was limited to the literate citizens of India aged above 21 years. Which one of the following is correct?*",
+     "options": [
+      "(A)യും (R)ഉം ശരിയാണ്, (R) ആണ് (A)യുടെ ശരിയായ വിശദീകരണം (Both (A) and (R) are true, and (R) is the correct explanation of (A))",
+      "(A)യും (R)ഉം ശരിയാണ്, എന്നാൽ (R) അല്ല (A)യുടെ ശരിയായ വിശദീകരണം (Both (A) and (R) are true, but (R) is not the correct explanation of (A))",
+      "(A) ശരിയാണ്, എന്നാൽ (R) തെറ്റാണ് ((A) is true, but (R) is false)",
+      "(A) തെറ്റാണ്, എന്നാൽ (R) ശരിയാണ് ((A) is false, but (R) is true)"
+     ],
+     "answer": "C",
+     "explanation": "The first general election (1951-52) was won by the Congress, so (A) is true. But (R) is false: the Constitution gave universal adult franchise (സാർവത്രിക പ്രായപൂർത്തി വോട്ടവകാശം) to every citizen aged 21 or above, with no literacy condition; the voting age was lowered to 18 by the 61st Amendment.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
     }
    ]
   },
@@ -1280,7 +1732,7 @@
     },
     {
      "heading": "The Russian and Chinese revolutions",
-     "body": "**Russian Revolution (റഷ്യൻ വിപ്ലവം), 1917**\n- Ruler: **Tsar Nicholas II**. *Bloody Sunday* (1905) was an early warning.\n- **February Revolution (1917)** ended the Tsar's rule; a provisional government under **Kerensky** followed.\n- **October Revolution (7 November 1917 by the new calendar)**: the **Bolsheviks** under **Lenin** seized power. Slogan: **\"Peace, Land and Bread\"**.\n- The **USSR** was formed in 1922; Stalin later started Five-Year Plans.\n- Ideas came from **Karl Marx** and **Friedrich Engels** (*Communist Manifesto*, 1848; *Das Kapital*).\n\n**Chinese Revolution (ചൈനീസ് വിപ്ലവം)**\n- **1911 Revolution**: **Sun Yat-sen** and his **Kuomintang** overthrew the **Qing (Manchu) dynasty**. Sun Yat-sen's *Three Principles of the People*: nationalism, democracy and people's livelihood.\n- The **Communist Party of China** was founded in 1921. After Sun Yat-sen, **Chiang Kai-shek** led the Kuomintang.\n- **Long March (1934–35)** led by **Mao Zedong**.\n- **People's Republic of China** proclaimed on **1 October 1949**; the Kuomintang retreated to **Taiwan**.\n- The **Cultural Revolution** began in 1966."
+     "body": "**Russian Revolution (റഷ്യൻ വിപ്ലവം), 1917**\n- Ruler: **Tsar Nicholas II**. *Bloody Sunday* (1905) was an early warning.\n- **February Revolution (1917)** ended the Tsar's rule; a provisional government under **Kerensky** followed.\n- **October Revolution (7 November 1917 by the new calendar)**: the **Bolsheviks** under **Lenin** seized power. Slogan: **\"Peace, Land and Bread\"**.\n- The **USSR** was formed in 1922; Stalin later started Five-Year Plans.\n- Ideas came from **Karl Marx** and **Friedrich Engels** (*Communist Manifesto*, 1848; *Das Kapital*).\n\n**Chinese Revolution (ചൈനീസ് വിപ്ലവം)**\n- **1911 Revolution**: **Sun Yat-sen** and his **Kuomintang** overthrew the **Qing (Manchu) dynasty**. The last Qing emperor, the child **Puyi**, gave up the throne in 1912. Sun Yat-sen's *Three Principles of the People*: nationalism, democracy and people's livelihood.\n- The **Communist Party of China** was founded in 1921. After Sun Yat-sen, **Chiang Kai-shek** led the Kuomintang.\n- **Long March (1934–35)** led by **Mao Zedong**.\n- **People's Republic of China** proclaimed on **1 October 1949**; the Kuomintang retreated to **Taiwan**.\n- The **Cultural Revolution** began in 1966."
     },
     {
      "heading": "World Wars and the post-war world",
@@ -1467,6 +1919,42 @@
      ],
      "answer": "D",
      "explanation": "Vijaya Lakshmi Pandit (വിജയലക്ഷ്മി പണ്ഡിറ്റ്), Nehru's sister, presided over the eighth session of the UN General Assembly in 1953, the first woman to do so."
+    },
+    {
+     "type": "mcq",
+     "q": "'നിയമങ്ങളുടെ ആത്മാവ്' (The Spirit of the Laws) എന്ന കൃതി രചിച്ചതാര്?\n\n*Who wrote 'The Spirit of the Laws'?*",
+     "options": [
+      "റൂസോ (Rousseau)",
+      "വോൾട്ടയർ (Voltaire)",
+      "തോമസ് പെയിൻ (Thomas Paine)",
+      "മൊണ്ടെസ്ക്യൂ (Montesquieu)"
+     ],
+     "answer": "D",
+     "explanation": "Montesquieu (മൊണ്ടെസ്ക്യൂ) wrote The Spirit of the Laws, which put forward the separation of powers between legislature, executive and judiciary. Rousseau wrote The Social Contract and Thomas Paine wrote Common Sense."
+    },
+    {
+     "type": "mcq",
+     "q": "ഐക്യരാഷ്ട്രസഭയുടെ സെക്രട്ടറി ജനറലായ ആദ്യത്തെ ഏഷ്യക്കാരൻ ആര്?\n\n*Who was the first Asian to become UN Secretary-General?*",
+     "options": [
+      "ബാൻ കി മൂൺ (Ban Ki-moon)",
+      "യു താന്റ് (U Thant)",
+      "ട്രിഗ്വെ ലീ (Trygve Lie)",
+      "കോഫി അന്നൻ (Kofi Annan)"
+     ],
+     "answer": "B",
+     "explanation": "U Thant (യു താന്റ്) of Myanmar (Burma) was the first Asian Secretary-General of the UN. Trygve Lie of Norway was the first Secretary-General, and Boutros Boutros-Ghali was the first African."
+    },
+    {
+     "type": "mcq",
+     "q": "ബെർലിൻ മതിൽ തകർക്കപ്പെട്ട വർഷം?\n\n*In which year did the Berlin Wall fall?*",
+     "options": [
+      "1989",
+      "1961",
+      "1990",
+      "1991"
+     ],
+     "answer": "A",
+     "explanation": "The Berlin Wall (ബെർലിൻ മതിൽ), built in 1961, fell on 9 November 1989, a symbol of the end of the Cold War. Germany was reunified in 1990 and the USSR broke up in December 1991."
     }
    ],
    "pyqs": [
@@ -1484,6 +1972,21 @@
      "year": 2024,
      "paper": "Sales Assistant Gr II, Qn. 102/2024-M, 06-08-2024 (final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ലിസ്റ്റ് I-നെ ലിസ്റ്റ് II-മായി ചേരുംപടി ചേർക്കുക.\nലിസ്റ്റ് I: a. മഹത്തായ വിപ്ലവം, b. ഫ്രഞ്ച് വിപ്ലവം, c. റഷ്യൻ വിപ്ലവം, d. ചൈനീസ് വിപ്ലവം\nലിസ്റ്റ് II: i. ലൂയി പതിനാറാമൻ, ii. പൂയി, iii. ജെയിംസ് രണ്ടാമൻ, iv. നിക്കോളാസ് രണ്ടാമൻ\n\n*Match List I with List II. List I: a. Glorious Revolution, b. French Revolution, c. Russian Revolution, d. Chinese Revolution. List II: i. Louis XVI, ii. Puyi, iii. James II, iv. Nicholas II*",
+     "options": [
+      "a – iv, b – iii, c – ii, d – i",
+      "a – iii, b – iv, c – i, d – ii",
+      "a – ii, b – i, c – iv, d – iii",
+      "a – iii, b – i, c – iv, d – ii"
+     ],
+     "answer": "D",
+     "explanation": "Each revolution removed a ruler: the Glorious Revolution (മഹത്തായ വിപ്ലവം, 1688) removed James II of England; the French Revolution executed Louis XVI; the Russian Revolution ended the rule of Tsar Nicholas II; and the 1911 Chinese Revolution ended the Qing dynasty, whose last emperor was Puyi.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
     }
    ]
   }

@@ -207,6 +207,42 @@
      ],
      "answer": "D",
      "explanation": "1. By BODMAS (ക്രിയാക്രമം), division and multiplication come first, left to right: 18 ÷ 3 = 6, then 6 × 2 = 12.\n2. Then addition and subtraction, left to right: 12 + 4 = 16, then 16 − 1 = 15.\n3. Answer 15. Doing 3 × 2 first (to get 6) is the common mistake."
+    },
+    {
+     "type": "mcq",
+     "q": "12, 15, 20 എന്നിവ കൊണ്ട് ഹരിക്കുമ്പോൾ ഓരോന്നിലും ശിഷ്ടം 5 വരുന്ന ഏറ്റവും ചെറിയ സംഖ്യ ഏത്?\n\n*What is the smallest number which leaves a remainder of 5 when divided by 12, 15 and 20?*",
+     "options": [
+      "60",
+      "65",
+      "125",
+      "185"
+     ],
+     "answer": "B",
+     "explanation": "1. A number exactly divisible by 12, 15 and 20 is a multiple of their LCM (ലസാഗു).\n2. LCM of 12, 15, 20 = 60.\n3. To leave remainder 5 in each case, add 5: 60 + 5 = 65."
+    },
+    {
+     "type": "mcq",
+     "q": "3⁶⁵ ന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം ഏത്?\n\n*What is the unit digit of 3⁶⁵?*",
+     "options": [
+      "1",
+      "9",
+      "7",
+      "3"
+     ],
+     "answer": "D",
+     "explanation": "1. Powers of 3 end in 3, 9, 7, 1 and then repeat (cycle of 4).\n2. Divide the power by 4: 65 ÷ 4 leaves remainder 1.\n3. Remainder 1 means the first digit of the cycle, so the unit digit is 3."
+    },
+    {
+     "type": "mcq",
+     "q": "3^(x+1) = 81 ആയാൽ x ന്റെ വില എത്ര?\n\n*If 3^(x+1) = 81, what is the value of x?*",
+     "options": [
+      "4",
+      "3",
+      "2",
+      "27"
+     ],
+     "answer": "B",
+     "explanation": "1. Write 81 as a power of 3: 81 = 3⁴.\n2. Equal bases, so the exponents are equal: x + 1 = 4.\n3. Hence x = 3. This is the 'equal bases trick' for exponents (കൃത്യങ്കങ്ങൾ)."
     }
    ],
    "pyqs": [
@@ -269,8 +305,231 @@
      "year": 2024,
      "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "(−13) × (−6) × (−3) ന്റെ വില താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ഏത്?\n\n*Which of the following is the value of (−13) × (−6) × (−3)?*",
+     "options": [
+      "–234",
+      "234",
+      "–22",
+      "22"
+     ],
+     "answer": "A",
+     "explanation": "1. 13 × 6 × 3 = 234.\n2. Sign rule: an odd number of negative factors (three) gives a negative product.\n3. So the value is −234.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
     }
    ]
+  },
+  {
+   "id": "mat-roots-simplification",
+   "title": "Square Roots, Cube Roots, Simplification and Problems on Numbers",
+   "summary": "How to find square roots and cube roots quickly, handle roots of decimals and irrational numbers like √2, simplify expressions using BODMAS and algebraic identities, and solve word problems on numbers. Kerala PSC asks one or two of these in almost every paper, usually as a root, a 'make it a perfect square' question or a two-digit-number puzzle.",
+   "syllabusPoints": [
+    "Numbers",
+    "Fractions",
+    "Decimals",
+    "Exponents"
+   ],
+   "sections": [
+    {
+     "heading": "Square roots (വർഗമൂലം) by factorisation and digit rules",
+     "body": "The **square root (വർഗമൂലം)** of N is the number which, multiplied by itself, gives N. A number like 1764 that has a whole-number square root is a **perfect square (പൂർണവർഗം)**.\n\n**Method 1 – prime factorisation.** Write the number as primes, pair equal primes, and take one from each pair.\n- 1764 = 2 × 2 × 3 × 3 × 7 × 7 → √1764 = 2 × 3 × 7 = **42**.\n- 576 = 2⁶ × 3² → √576 = 2³ × 3 = **24**.\n\n**Method 2 – last digit plus nearest squares.** This is fastest in the exam.\n\n| Square ends in | Root ends in |\n|---|---|\n| 1 | 1 or 9 |\n| 4 | 2 or 8 |\n| 5 | 5 |\n| 6 | 4 or 6 |\n| 9 | 3 or 7 |\n| 0 (even number of zeros) | 0 |\n\nExample: √2209. It ends in 9, so the root ends in 3 or 7. 40² = 1600 and 50² = 2500, so the root is in the 40s: 43 or 47. Since 45² = 2025 is less than 2209, the root is above 45, so it is **47**.\n\n**Facts asked often**\n- A perfect square never ends in **2, 3, 7 or 8**, and never ends in an odd number of zeros.\n- If a number has n digits, its square root has n/2 digits (n even) or (n + 1)/2 digits (n odd). So √15625 has 3 digits (it is 125).\n- Squares from 11² to 30² should be known by heart: 13² = 169, 17² = 289, 19² = 361, 23² = 529, 27² = 729, 29² = 841."
+    },
+    {
+     "heading": "Roots of decimals and fractions; making a perfect square",
+     "body": "**Decimals:** count the decimal places. A perfect square decimal always has an **even** number of decimal places, and its root has half as many.\n- √0.0049 = 0.07 (4 places → 2 places)\n- √1.44 = 1.2 and √0.25 × √0.64 = 0.5 × 0.8 = **0.4**\n- √0.4 is *not* 0.2; since 0.4 = 0.40, √0.4 ≈ 0.632. Watch for this trap.\n\n**Fractions:** take the root of the top and bottom separately: √(49/81) = 7/9. For a mixed number, first make it improper: √(6 1/4) = √(25/4) = 5/2.\n\n**Making a perfect square** – a favourite PSC question.\n\n| Question | Method | Example |\n|---|---|---|\n| Smallest number to **multiply** by | find the unpaired prime factors | 72 = 2³ × 3² → one 2 is unpaired → multiply by **2** (144 = 12²) |\n| Smallest number to **divide** by | the same unpaired factors | 72 ÷ 2 = 36 = 6² |\n| Smallest number to **subtract** | N − (largest square below N) | 1000 − 961 (31²) = **39** |\n| Smallest number to **add** | (next square above N) − N | 1000 → 1024 (32²) − 1000 = **24** |\n\nWorked example: what is the least number to be added to 600 to make it a perfect square? 24² = 576 and 25² = 625, so add 625 − 600 = 25.\n\n**Tip:** when options are given, square the options in your head instead of factorising a big number – PSC options are usually close to each other."
+    },
+    {
+     "heading": "Cube roots (ഘനമൂലം) and irrational roots",
+     "body": "**Cube roots.** ∛N is the number which, used three times in a product, gives N. Know the cubes 1³ to 15³: 8, 27, 64, 125, 216, 343, 512, 729, 1000, 1331, 1728, 2197, 2744, 3375.\n\nThe **last digit** of a cube fixes the last digit of its cube root:\n\n| Cube ends in | 1 | 8 | 7 | 4 | 5 | 6 | 3 | 2 | 9 | 0 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Root ends in | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 |\n\n(2 ↔ 8 and 3 ↔ 7 swap; the others stay the same.)\n\nExample: ∛2744. It ends in 4, so the root ends in 4. Drop the last three digits: 2 lies between 1³ and 2³, so the tens digit is 1. Root = **14**. In the same way ∛9261 = 21 and ∛32768 = 32.\n\n**Irrational roots (അഭിന്നകസംഖ്യകൾ).** Roots of non-squares such as √2 cannot be written as fractions. Learn these values:\n\n| √2 | √3 | √5 | √6 | √7 |\n|---|---|---|---|---|\n| 1.414 | 1.732 | 2.236 | 2.449 | 2.646 |\n\n**Simplifying roots:** take out square factors. √50 = √(25 × 2) = 5√2; √18 = 3√2; so √50 + √18 = **8√2**. Only like roots can be added: √2 + √3 is not √5.\n\n**Rationalising:** 1/√2 = √2/2 ≈ 0.707; 1/(√3 − √2) = √3 + √2, because (√3 − √2)(√3 + √2) = 3 − 2 = 1."
+    },
+    {
+     "heading": "Simplification (സരളീകരണം) and useful identities",
+     "body": "Simplification questions test the order of operations and a few algebraic shortcuts.\n\n**Order:** brackets → **of** → division and multiplication (left to right) → addition and subtraction. 'Of' means multiply, and it is done before ÷ and ×.\n- 3/4 of 2/3 of 480 = 3/4 × 2/3 × 480 = **240**\n- 20 ÷ 4 of 5 = 20 ÷ 20 = 1 (not 25)\n\n**Identities that save time**\n\n| Identity | Use |\n|---|---|\n| (a + b)² = a² + 2ab + b² | 103² = 10000 + 600 + 9 = 10609 |\n| (a − b)² = a² − 2ab + b² | 98² = 10000 − 400 + 4 = 9604 |\n| a² − b² = (a + b)(a − b) | 57² − 43² = 100 × 14 = 1400 |\n| (a + b)² − (a − b)² = 4ab | quick check in algebra questions |\n| a³ + b³ = (a + b)(a² − ab + b²) | (a³ + b³)/(a² − ab + b²) = a + b |\n\n**Fractions and decimals together:** convert to one form. 0.25 × 48 = 1/4 × 48 = 12; 0.125 = 1/8; 0.2 = 1/5; 0.75 = 3/4.\n\n**Approximation:** when options are far apart, round the numbers first. 49.8 × 20.1 ≈ 50 × 20 = 1000.\n\n**Nested roots:** work from the inside out: √(√256) = √16 = 4; √(16 + 9) = 5, not 4 + 3.\n\nWorked example: simplify (0.5 × 0.5 − 0.3 × 0.3) ÷ (0.5 − 0.3). Using a² − b² = (a + b)(a − b), the answer is a + b = 0.8."
+    },
+    {
+     "heading": "Problems on numbers (സംഖ്യാപ്രശ്നങ്ങൾ)",
+     "body": "These are short word problems turned into a simple equation.\n\n**1. Sum and difference.** Larger = (sum + difference) ÷ 2; smaller = (sum − difference) ÷ 2. If the sum is 50 and the difference is 14, the numbers are 32 and 18.\n\n**2. Consecutive numbers (തുടർച്ചയായ സംഖ്യകൾ).** Take the middle number as x. Three consecutive even numbers with sum 78: 3x = 78, x = 26, so they are 24, 26, 28 – the largest is 28. For consecutive numbers the middle number is always sum ÷ count (when the count is odd).\n\n**3. Two-digit numbers.** Write the number as 10a + b, where a is the tens digit and b the units digit. Reversing gives 10b + a. The difference between a number and its reverse is always **9 × (difference of the digits)**.\n- Example: the digits add up to 9, and reversing the digits increases the number by 27. Then 9(b − a) = 27, so b − a = 3; with a + b = 9 we get a = 3, b = 6. The number is **36**.\n\n**4. Fraction of a number.** 'One-third of a number exceeds one-fourth of it by 5': n/3 − n/4 = 5, so n/12 = 5 and n = **60**.\n\n**5. Product and sum.** If two numbers have sum 12 and product 35, they are 7 and 5 (look for factors of 35 that add to 12).\n\n**Exam habit:** always check your answer against the conditions in the question – in a 4-option MCQ you can often just test each option."
+    }
+   ],
+   "keyPoints": [
+    "√1764 = 42, √2209 = 47, √15625 = 125 – use the last digit and nearest squares.",
+    "A perfect square never ends in 2, 3, 7 or 8.",
+    "A perfect-square decimal has an even number of decimal places: √0.0049 = 0.07.",
+    "To make 72 a perfect square, multiply (or divide) by 2.",
+    "Least number to subtract from 1000 for a perfect square = 39 (31² = 961); to add = 24 (32² = 1024).",
+    "∛2744 = 14, ∛9261 = 21; cube endings 2↔8 and 3↔7 swap.",
+    "√2 ≈ 1.414, √3 ≈ 1.732, √5 ≈ 2.236.",
+    "√50 + √18 = 8√2; √2 + √3 is not √5.",
+    "'Of' is done before ÷ and ×: 3/4 of 2/3 of 480 = 240.",
+    "a² − b² = (a + b)(a − b): 57² − 43² = 1400.",
+    "Number minus its reverse = 9 × (difference of digits).",
+    "Sum S and difference D: larger number = (S + D)/2."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Square root",
+     "url": "https://en.wikipedia.org/wiki/Square_root"
+    },
+    {
+     "title": "Wikipedia – Cube root",
+     "url": "https://en.wikipedia.org/wiki/Cube_root"
+    },
+    {
+     "title": "AMSI TIMES Project – Multiples, factors and powers (PDF)",
+     "url": "https://amsi.org.au/teacher_modules/pdfs/Multiples_factors_and_powers.pdf"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "√1764 ന്റെ വില എത്ര?\n\n*What is the value of √1764?*",
+     "options": [
+      "38",
+      "44",
+      "42",
+      "48"
+     ],
+     "answer": "C",
+     "explanation": "1. 1764 = 2² × 3² × 7².\n2. Take one of each pair: 2 × 3 × 7 = 42.\nQuick check: it ends in 4, so the root ends in 2 or 8; 40² = 1600 and 45² = 2025, so it is 42."
+    },
+    {
+     "type": "mcq",
+     "q": "√0.0049 ന്റെ വില എത്ര?\n\n*What is the value of √0.0049?*",
+     "options": [
+      "0.07",
+      "0.7",
+      "0.007",
+      "0.49"
+     ],
+     "answer": "A",
+     "explanation": "1. 0.0049 has 4 decimal places and √49 = 7.\n2. The root has half as many places: 2. So √0.0049 = 0.07.\nCheck: 0.07 × 0.07 = 0.0049."
+    },
+    {
+     "type": "mcq",
+     "q": "∛2744 ന്റെ വില എത്ര?\n\n*What is the value of ∛2744?*",
+     "options": [
+      "12",
+      "16",
+      "18",
+      "14"
+     ],
+     "answer": "D",
+     "explanation": "1. A cube ending in 4 has a cube root (ഘനമൂലം) ending in 4.\n2. Dropping the last three digits leaves 2, which lies between 1³ and 2³, so the tens digit is 1.\n3. ∛2744 = 14 (14 × 14 × 14 = 2744)."
+    },
+    {
+     "type": "mcq",
+     "q": "√50 + √18 ന്റെ വില എത്ര?\n\n*What is the value of √50 + √18?*",
+     "options": [
+      "√68",
+      "8√2",
+      "6√2",
+      "8"
+     ],
+     "answer": "B",
+     "explanation": "1. √50 = √(25 × 2) = 5√2 and √18 = √(9 × 2) = 3√2.\n2. Like roots add: 5√2 + 3√2 = 8√2.\nNote √50 + √18 is not √68 – roots cannot be added inside."
+    },
+    {
+     "type": "mcq",
+     "q": "72 നെ ഒരു പൂർണവർഗമാക്കാൻ ഗുണിക്കേണ്ട ഏറ്റവും ചെറിയ സംഖ്യ ഏത്?\n\n*What is the smallest number by which 72 must be multiplied to make it a perfect square?*",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": "A",
+     "explanation": "1. 72 = 2 × 2 × 2 × 3 × 3 = 2³ × 3².\n2. One 2 is left without a pair, so multiply by 2.\n3. 72 × 2 = 144 = 12², a perfect square (പൂർണവർഗം)."
+    },
+    {
+     "type": "mcq",
+     "q": "1000 ൽ നിന്ന് ഏറ്റവും കുറഞ്ഞത് എത്ര കുറച്ചാൽ ഒരു പൂർണവർഗം ലഭിക്കും?\n\n*What is the least number to be subtracted from 1000 to get a perfect square?*",
+     "options": [
+      "24",
+      "31",
+      "39",
+      "61"
+     ],
+     "answer": "C",
+     "explanation": "1. The largest square below 1000 is 31² = 961 (32² = 1024 is too big).\n2. 1000 − 961 = 39.\nIf the question asked what to add, the answer would be 1024 − 1000 = 24."
+    },
+    {
+     "type": "mcq",
+     "q": "480 ന്റെ 2/3 ന്റെ 3/4 എത്ര?\n\n*What is 3/4 of 2/3 of 480?*",
+     "options": [
+      "320",
+      "360",
+      "180",
+      "240"
+     ],
+     "answer": "D",
+     "explanation": "1. 'Of' means multiply: 3/4 × 2/3 × 480.\n2. 3/4 × 2/3 = 1/2, and 1/2 × 480 = 240."
+    },
+    {
+     "type": "mcq",
+     "q": "രണ്ട് സംഖ്യകളുടെ തുക 50 ഉം വ്യത്യാസം 14 ഉം ആണ്. വലിയ സംഖ്യ ഏത്?\n\n*The sum of two numbers is 50 and their difference is 14. What is the larger number?*",
+     "options": [
+      "32",
+      "36",
+      "18",
+      "28"
+     ],
+     "answer": "A",
+     "explanation": "1. Larger = (sum + difference) ÷ 2 = (50 + 14) ÷ 2 = 32.\n2. Smaller = (50 − 14) ÷ 2 = 18.\nCheck: 32 + 18 = 50 and 32 − 18 = 14."
+    },
+    {
+     "type": "mcq",
+     "q": "തുടർച്ചയായ മൂന്ന് ഇരട്ടസംഖ്യകളുടെ തുക 78 ആണ്. അവയിൽ ഏറ്റവും വലുത് ഏത്?\n\n*The sum of three consecutive even numbers is 78. What is the largest of them?*",
+     "options": [
+      "26",
+      "28",
+      "30",
+      "24"
+     ],
+     "answer": "B",
+     "explanation": "1. The middle number = 78 ÷ 3 = 26.\n2. The numbers are 24, 26, 28, so the largest is 28."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു രണ്ടക്കസംഖ്യയുടെ അക്കങ്ങളുടെ തുക 9 ആണ്. അക്കങ്ങൾ പരസ്പരം മാറ്റിയാൽ സംഖ്യ 27 വർധിക്കും. സംഖ്യ ഏത്?\n\n*The digits of a two-digit number add up to 9. If the digits are reversed, the number increases by 27. What is the number?*",
+     "options": [
+      "45",
+      "63",
+      "36",
+      "27"
+     ],
+     "answer": "C",
+     "explanation": "1. Let the number be 10a + b. Reversing increases it by 9(b − a) = 27, so b − a = 3.\n2. With a + b = 9: a = 3, b = 6. The number is 36.\nCheck: 63 − 36 = 27."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സംഖ്യയുടെ മൂന്നിലൊന്ന്, അതിന്റെ നാലിലൊന്നിനേക്കാൾ 5 കൂടുതലാണ്. സംഖ്യ ഏത്?\n\n*One-third of a number is 5 more than one-fourth of it. What is the number?*",
+     "options": [
+      "48",
+      "72",
+      "84",
+      "60"
+     ],
+     "answer": "D",
+     "explanation": "1. n/3 − n/4 = 5.\n2. (4n − 3n)/12 = 5, so n/12 = 5 and n = 60.\nCheck: 60/3 = 20 and 60/4 = 15; 20 − 15 = 5."
+    },
+    {
+     "type": "mcq",
+     "q": "√0.25 × √0.64 ന്റെ വില എത്ര?\n\n*What is the value of √0.25 × √0.64?*",
+     "options": [
+      "0.04",
+      "0.4",
+      "4",
+      "0.16"
+     ],
+     "answer": "B",
+     "explanation": "1. √0.25 = 0.5 and √0.64 = 0.8.\n2. 0.5 × 0.8 = 0.40 = 0.4."
+    }
+   ],
+   "pyqs": []
   },
   {
    "id": "mat-percentage-profit",
@@ -469,6 +728,42 @@
      ],
      "answer": "A",
      "explanation": "1. Let CP = 100. Marked price = 120.\n2. After 10% discount: 120 × 0.9 = 108.\n3. Profit = 8 on a CP of 100, so 8%."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സംഖ്യയുടെ 40% 72 ആണ്. സംഖ്യ ഏത്?\n\n*40% of a number is 72. What is the number?*",
+     "options": [
+      "180",
+      "160",
+      "200",
+      "288"
+     ],
+     "answer": "A",
+     "explanation": "1. 40% of N = 72, so N = 72 × 100 / 40.\n2. N = 7200 / 40 = 180.\nCheck: 40% of 180 = 72."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സാധനം ₹1140 ന് വിറ്റപ്പോൾ 5% നഷ്ടമുണ്ടായി. 5% ലാഭം കിട്ടാൻ അത് എത്ര രൂപയ്ക്ക് വിൽക്കണം?\n\n*An article sold for ₹1140 gives a loss of 5%. At what price should it be sold to gain 5%?*",
+     "options": [
+      "₹1200",
+      "₹1197",
+      "₹1260",
+      "₹1254"
+     ],
+     "answer": "C",
+     "explanation": "1. A 5% loss means SP = 95% of CP, so CP = 1140 × 100 / 95 = ₹1200.\n2. For a 5% gain (ലാഭം), SP = 105% of 1200 = ₹1260."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കച്ചവടക്കാരൻ വാങ്ങിയ വിലയേക്കാൾ 25% കൂട്ടി വില അടയാളപ്പെടുത്തി, 12% കിഴിവ് നൽകി വിറ്റു. ലാഭശതമാനം എത്ര?\n\n*A trader marks an article 25% above cost price and allows a 12% discount. What is his profit percentage?*",
+     "options": [
+      "13%",
+      "12%",
+      "8%",
+      "10%"
+     ],
+     "answer": "D",
+     "explanation": "1. Take CP = 100. Marked price = 125.\n2. After a 12% discount (കിഴിവ്), SP = 125 × 0.88 = 110.\n3. Profit = 10 on 100, so 10%. Shortcut: 1.25 × 0.88 = 1.10."
     }
    ],
    "pyqs": [
@@ -531,6 +826,21 @@
      "year": 2024,
      "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അരുൺ തന്റെ ടി.വി. ₹1,540 ന് വിറ്റപ്പോൾ 30% നഷ്ടമുണ്ടായി. 30% ലാഭം കിട്ടാൻ ടി.വി. എത്ര രൂപയ്ക്ക് വിൽക്കണം?\n\n*Arun sells his TV at a rate of Rs. 1,540 and bears a loss of 30%. At what rate should he sell his TV so that he gains a profit of 30%?*",
+     "options": [
+      "Rs. 2,860",
+      "Rs. 2,680",
+      "Rs. 2,920",
+      "Rs. 2,480"
+     ],
+     "answer": "A",
+     "explanation": "1. A 30% loss means SP = 70% of CP, so CP = 1540 ÷ 0.7 = ₹2200.\n2. For a 30% profit (ലാഭം), SP = 130% of 2200 = ₹2860.\nShortcut: 1540 × 130/70 = 2860.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
     }
    ]
   },
@@ -730,6 +1040,42 @@
      ],
      "answer": "A",
      "explanation": "1. A = 15625 × (26/25)³ = 15625 × 17576/15625.\n2. A = ₹17576.\n3. CI = 17576 − 15625 = ₹1951. (15625 = 25³ makes the fraction cancel.)"
+    },
+    {
+     "type": "mcq",
+     "q": "സാധാരണ പലിശ നിരക്കിൽ ഒരു തുക 5 വർഷം കൊണ്ട് അതിന്റെ 5/4 മടങ്ങാകുന്നു. പലിശനിരക്ക് എത്ര?\n\n*At simple interest, a sum becomes 5/4 of itself in 5 years. What is the rate of interest?*",
+     "options": [
+      "4%",
+      "5%",
+      "6%",
+      "8%"
+     ],
+     "answer": "B",
+     "explanation": "1. Amount = 5/4 of P, so the interest is 1/4 of P, i.e. 25% of P.\n2. 25% in 5 years means 25 ÷ 5 = 5% per year (സാധാരണ പലിശ)."
+    },
+    {
+     "type": "mcq",
+     "q": "₹7500 ന് 6% നിരക്കിൽ 2½ വർഷത്തേക്കുള്ള സാധാരണ പലിശ എത്ര?\n\n*What is the simple interest on ₹7500 at 6% per annum for 2½ years?*",
+     "options": [
+      "₹1050",
+      "₹900",
+      "₹1125",
+      "₹1200"
+     ],
+     "answer": "C",
+     "explanation": "1. SI = P × R × T / 100.\n2. SI = 7500 × 6 × 2.5 / 100 = 75 × 15 = ₹1125."
+    },
+    {
+     "type": "mcq",
+     "q": "10% കൂട്ടുപലിശ നിരക്കിൽ ഒരു തുക 2 വർഷം കൊണ്ട് ₹4840 ആകുന്നു. മുതൽ എത്ര?\n\n*A sum amounts to ₹4840 in 2 years at 10% compound interest. Find the principal.*",
+     "options": [
+      "₹4000",
+      "₹4200",
+      "₹4400",
+      "₹3800"
+     ],
+     "answer": "A",
+     "explanation": "1. A = P(1 + R/100)ⁿ, so 4840 = P × 1.1 × 1.1 = 1.21P.\n2. P = 4840 ÷ 1.21 = ₹4000.\nCheck: 4000 → 4400 → 4840 (കൂട്ടുപലിശ)."
     }
    ],
    "pyqs": [
@@ -747,6 +1093,21 @@
      "year": 2024,
      "paper": "Woman Police Constable (Cat. 248/2023 and others), question code 078/2024, 29.06.2024",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "₹30,000 ന് 7% വാർഷിക നിരക്കിലുള്ള കൂട്ടുപലിശ ₹4,347 ആണ്. കാലയളവ് (വർഷത്തിൽ) എത്ര?\n\n*The compound interest on Rs. 30,000 at 7% per annum is Rs. 4,347. The period (in years) is:*",
+     "options": [
+      "2.5",
+      "3",
+      "3.5",
+      "2"
+     ],
+     "answer": "D",
+     "explanation": "1. Amount = 30000 + 4347 = 34347.\n2. 34347 ÷ 30000 = 1.1449 = (1.07)².\n3. So the period is 2 years (കൂട്ടുപലിശ). Check: 30000 → 32100 → 34347.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
     }
    ]
   },
@@ -950,6 +1311,42 @@
      ],
      "answer": "A",
      "explanation": "1. Sum of all three = 3 × 20 = 60.\n2. Sum of the first two = 2 × 15 = 30.\n3. Third number = 60 − 30 = 30."
+    },
+    {
+     "type": "mcq",
+     "q": "രണ്ട് സംഖ്യകളുടെ അംശബന്ധം 5 : 7 ഉം തുക 96 ഉം ആണ്. വലിയ സംഖ്യ ഏത്?\n\n*Two numbers are in the ratio 5 : 7 and their sum is 96. What is the larger number?*",
+     "options": [
+      "40",
+      "48",
+      "64",
+      "56"
+     ],
+     "answer": "D",
+     "explanation": "1. Total parts = 5 + 7 = 12; one part = 96 ÷ 12 = 8.\n2. Larger number = 7 × 8 = 56 (smaller = 40). This is the basic sharing rule for a ratio (അംശബന്ധം)."
+    },
+    {
+     "type": "mcq",
+     "q": "4, 12 എന്നിവയുടെ മൂന്നാം അനുപാതി എത്ര?\n\n*What is the third proportional to 4 and 12?*",
+     "options": [
+      "36",
+      "24",
+      "48",
+      "16"
+     ],
+     "answer": "A",
+     "explanation": "1. The third proportional x satisfies 4 : 12 = 12 : x.\n2. So x = 12 × 12 / 4 = 144 / 4 = 36."
+    },
+    {
+     "type": "mcq",
+     "q": "7 ന്റെ ആദ്യത്തെ 10 ഗുണിതങ്ങളുടെ ശരാശരി എത്ര?\n\n*What is the average of the first 10 multiples of 7?*",
+     "options": [
+      "35",
+      "38.5",
+      "42",
+      "70"
+     ],
+     "answer": "B",
+     "explanation": "1. The multiples 7, 14, ..., 70 are 7 × (1 to 10).\n2. Average of 1 to 10 = 5.5, so the average (ശരാശരി) = 7 × 5.5 = 38.5.\nShortcut: (first + last) ÷ 2 = (7 + 70) ÷ 2 = 38.5."
     }
    ],
    "pyqs": [
@@ -982,6 +1379,21 @@
      "year": 2024,
      "paper": "Marketing Organizer, KCMMF main exam (Cat. 527/2022, 528/2022), question code 152/2024, 05.11.2024",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "a, b എന്നീ രണ്ട് സംഖ്യകളുടെ അംശബന്ധം 3 : 7 ആണ്. ഓരോന്നിനോടും 9 കൂട്ടിയാൽ അംശബന്ധം 9 : 17 ആകും. a, b എന്നിവ ഏവ?\n\n*The ratio of two numbers a and b is 3 : 7. After adding 9 to each number, the ratio becomes 9 : 17. The numbers a and b are:*",
+     "options": [
+      "(9, 21)",
+      "(8, 42)",
+      "(15, 35)",
+      "(18, 42)"
+     ],
+     "answer": "D",
+     "explanation": "1. Let a = 3k and b = 7k. Then (3k + 9) : (7k + 9) = 9 : 17.\n2. 17(3k + 9) = 9(7k + 9) → 51k + 153 = 63k + 81 → 12k = 72 → k = 6.\n3. a = 18, b = 42. Check: 27 : 51 = 9 : 17.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
     }
    ]
   },
@@ -1173,6 +1585,42 @@
      ],
      "answer": "B",
      "explanation": "1. Speed and time are inversely proportional: at 4/5 speed the time is 5/4 of usual.\n2. The extra time = 5/4 − 1 = 1/4 of the usual time = 10 minutes.\n3. Usual time = 4 × 10 = 40 minutes."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരാൾ 45 മിനിറ്റ് കൊണ്ട് 36 km സഞ്ചരിക്കുന്നു. അയാളുടെ വേഗം km/h ൽ എത്ര?\n\n*A man covers 36 km in 45 minutes. What is his speed in km/h?*",
+     "options": [
+      "40",
+      "45",
+      "48",
+      "54"
+     ],
+     "answer": "C",
+     "explanation": "1. 45 minutes = 45/60 = 3/4 hour.\n2. Speed (വേഗം) = distance ÷ time = 36 ÷ 3/4 = 36 × 4/3 = 48 km/h."
+    },
+    {
+     "type": "mcq",
+     "q": "നിശ്ചലജലത്തിൽ 10 km/h വേഗമുള്ള ഒരു വള്ളം, 2 km/h ഒഴുക്കുള്ള നദിയിൽ ഒഴുക്കിനനുകൂലമായി 36 km പോകാൻ എത്ര സമയമെടുക്കും?\n\n*A boat with a speed of 10 km/h in still water goes 36 km downstream in a river flowing at 2 km/h. How long does it take?*",
+     "options": [
+      "4.5 hours",
+      "3.6 hours",
+      "2.5 hours",
+      "3 hours"
+     ],
+     "answer": "D",
+     "explanation": "1. Downstream speed = boat + stream = 10 + 2 = 12 km/h.\n2. Time = 36 ÷ 12 = 3 hours. (Upstream it would be 36 ÷ 8 = 4.5 hours.)"
+    },
+    {
+     "type": "mcq",
+     "q": "A ഒരു ജോലി 20 ദിവസം കൊണ്ടും B 30 ദിവസം കൊണ്ടും തീർക്കും. ഇരുവരും ചേർന്ന് 6 ദിവസം ജോലി ചെയ്താൽ ജോലിയുടെ എത്ര ഭാഗം ബാക്കിയുണ്ടാകും?\n\n*A can do a job in 20 days and B in 30 days. If they work together for 6 days, what fraction of the job is left?*",
+     "options": [
+      "1/2",
+      "1/3",
+      "2/5",
+      "3/5"
+     ],
+     "answer": "A",
+     "explanation": "1. One day's work together = 1/20 + 1/30 = 3/60 + 2/60 = 1/12.\n2. In 6 days they finish 6/12 = 1/2.\n3. Work left = 1 − 1/2 = 1/2."
     }
    ],
    "pyqs": [
@@ -1220,6 +1668,21 @@
      "year": 2024,
      "paper": "Woman Police Constable (Cat. 248/2023 and others), question code 078/2024, 29.06.2024",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "A, B, C എന്നിവർക്ക് ഒരു ജോലി യഥാക്രമം 40, 60, 80 ദിവസം കൊണ്ട് തീർക്കാം. അവർ ഒരുമിച്ച് ജോലി തുടങ്ങി. ജോലി തീരുന്നതിന് 11 ദിവസം മുമ്പ് A യും 8 ദിവസം മുമ്പ് B യും പിരിഞ്ഞുപോയെങ്കിൽ ജോലി എത്ര ദിവസം കൊണ്ട് പൂർത്തിയാകും?\n\n*A, B and C can complete a work in 40, 60, and 80 days respectively. They started working together. If A and B left 11 days and 8 days before the completion of work, in how many days will they complete the work?*",
+     "options": [
+      "13",
+      "52",
+      "26",
+      "39"
+     ],
+     "answer": "C",
+     "explanation": "1. Let the work take T days. A works (T − 11) days, B works (T − 8) days and C works T days.\n2. (T − 11)/40 + (T − 8)/60 + T/80 = 1. Multiply by 240: 6(T − 11) + 4(T − 8) + 3T = 240.\n3. 13T − 98 = 240, so 13T = 338 and T = 26 days.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
     }
    ]
   },
@@ -1428,6 +1891,42 @@
      ],
      "answer": "A",
      "explanation": "1. The sum of the first n odd numbers is n².\n2. n = 15.\n3. 15² = 225 (1 + 3 + 5 + ... + 29)."
+    },
+    {
+     "type": "mcq",
+     "q": "ചുറ്റളവ് 48 cm ആയ ഒരു സമചതുരത്തിന്റെ വിസ്തീർണം എത്ര?\n\n*The perimeter of a square is 48 cm. What is its area?*",
+     "options": [
+      "96 cm²",
+      "144 cm²",
+      "192 cm²",
+      "2304 cm²"
+     ],
+     "answer": "B",
+     "explanation": "1. Side = perimeter ÷ 4 = 48 ÷ 4 = 12 cm.\n2. Area (വിസ്തീർണം) = side² = 12² = 144 cm²."
+    },
+    {
+     "type": "mcq",
+     "q": "ആരം 7 cm ഉം ഉയരം 12 cm ഉം ആയ ഒരു വൃത്തസ്തൂപികയുടെ വ്യാപ്തം എത്ര? (π = 22/7)\n\n*What is the volume of a cone of radius 7 cm and height 12 cm? (π = 22/7)*",
+     "options": [
+      "1848 cm³",
+      "924 cm³",
+      "616 cm³",
+      "308 cm³"
+     ],
+     "answer": "C",
+     "explanation": "1. Volume of a cone (വൃത്തസ്തൂപിക) = (1/3)πr²h.\n2. = (1/3) × (22/7) × 49 × 12 = 22 × 7 × 4 = 616 cm³.\nA cylinder of the same size would hold three times as much (1848 cm³)."
+    },
+    {
+     "type": "mcq",
+     "q": "2, 5, 8, ... എന്ന സമാന്തരശ്രേണിയുടെ ആദ്യത്തെ 20 പദങ്ങളുടെ തുക എത്ര?\n\n*What is the sum of the first 20 terms of the arithmetic progression 2, 5, 8, ...?*",
+     "options": [
+      "590",
+      "600",
+      "620",
+      "610"
+     ],
+     "answer": "D",
+     "explanation": "1. a = 2, d = 3, n = 20.\n2. Sum = n/2 × [2a + (n − 1)d] = 10 × [4 + 57] = 10 × 61 = 610.\nCheck: the 20th term is 2 + 19 × 3 = 59, and (2 + 59) × 20/2 = 610."
     }
    ],
    "pyqs": [

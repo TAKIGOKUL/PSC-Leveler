@@ -202,9 +202,76 @@
      ],
      "answer": "D",
      "explanation": "Mountain ranges take 'the' (the Himalayas, the Western Ghats, the Alps), but single peaks do not (Mount Everest, Anamudi)."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct article: ___ European came to see the Collector.",
+     "options": [
+      "An",
+      "A",
+      "The",
+      "No article"
+     ],
+     "answer": "B",
+     "explanation": "'European' begins with the consonant sound 'yu' (like 'you'), so it takes 'a', not 'an'. The article follows the sound, not the letter: a European, a university, a one-rupee coin."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct verb: Bread and butter ___ my favourite breakfast.",
+     "options": [
+      "are",
+      "were",
+      "have been",
+      "is"
+     ],
+     "answer": "D",
+     "explanation": "When two nouns joined by 'and' name a single idea or dish, the subject is singular: 'Bread and butter is my favourite breakfast.' Compare 'Bread and milk are sold here', where they are two separate things."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct verb: Mathematics ___ my favourite subject.",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": "A",
+     "explanation": "Names of subjects ending in -s, such as Mathematics, Physics and Economics, are singular. So: 'Mathematics is my favourite subject.' The same rule covers 'The news is good'."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "Choose the correct article: The teacher selected _____ girl who sang well.",
+     "options": [
+      "the",
+      "an",
+      "a",
+      "none of the above"
+     ],
+     "answer": "A",
+     "explanation": "The clause 'who sang well' identifies a particular girl, so the definite article 'the' is needed: 'The teacher selected the girl who sang well.'",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank with the correct form of the verb: Milan _____ his own piano.",
+     "options": [
+      "have",
+      "has",
+      "having",
+      "none of the above"
+     ],
+     "answer": "B",
+     "explanation": "'Milan' is a singular subject (third person), so the verb takes -s/-es in the simple present: 'Milan has his own piano.'",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "eng-tenses-modals-conditionals",
@@ -230,7 +297,7 @@
     },
     {
      "heading": "Modal auxiliaries",
-     "body": "**Modals** are special helping verbs that show ability, permission, possibility, obligation or advice. They are always followed by the **base form** of the verb (no *to*, except *ought to*), and they never take *-s*: *She can swim* (not \"cans\", not \"can to swim\").\n\n| Modal | Main meanings | Example |\n|---|---|---|\n| can | ability, informal permission | I **can** walk ten miles. **Can** I come in? |\n| could | past ability, polite request | He **could** read at four. **Could** you help me? |\n| may | permission (formal), possibility | **May** I come in, sir? It **may** rain today. |\n| might | weaker possibility | He **might** come late. |\n| must | strong obligation, logical certainty | You **must** obey the law. He **must** be tired after the journey. |\n| should / ought to | duty, advice | You **should** respect your elders. We **ought to** help the poor. |\n| will | future, willingness | I **will** help you. |\n| shall | future with I/we (formal), offers | **Shall** we start? |\n| would | polite request, past habit, conditional | **Would** you mind waiting? He **would** walk every morning. |\n| need / dare | used as modals in negatives and questions | You **needn't** come. How **dare** he say that? |\n| used to | past habit no longer true | I **used to** live in Kollam. |\n\n**Must not vs need not:** *mustn't* means \"it is forbidden\" (*You mustn't smoke here*); *needn't* means \"it is not necessary\" (*You needn't bring an umbrella*).\n\n**Modal + have + past participle** talks about the past: *You **should have** told me* (but you didn't). *He **must have** missed the bus* (I am almost sure). *She **might have** forgotten.*"
+     "body": "**Modals** are special helping verbs that show ability, permission, possibility, obligation or advice. They are always followed by the **base form** of the verb (no *to*, except *ought to*), and they never take *-s*: *She can swim* (not \"cans\", not \"can to swim\").\n\n| Modal | Main meanings | Example |\n|---|---|---|\n| can | ability, informal permission | I **can** walk ten miles. **Can** I come in? |\n| could | past ability, polite request | He **could** read at four. **Could** you help me? |\n| may | permission (formal), possibility | **May** I come in, sir? It **may** rain today. |\n| might | weaker possibility | He **might** come late. |\n| must | strong obligation, logical certainty | You **must** obey the law. He **must** be tired after the journey. |\n| should / ought to | duty, advice | You **should** respect your elders. We **ought to** help the poor. |\n| will | future, willingness | I **will** help you. |\n| shall | future with I/we (formal), offers | **Shall** we start? |\n| would | polite request, past habit, conditional | **Would** you mind waiting? He **would** walk every morning. |\n| need / dare | used as modals in negatives and questions | You **needn't** come. How **dare** he say that? |\n| used to | past habit no longer true | I **used to** live in Kollam. |\n\n**Must not vs need not:** *mustn't* means \"it is forbidden\" (*You mustn't smoke here*); *needn't* means \"it is not necessary\" (*You needn't bring an umbrella*).\n\n**Modal + have + past participle** talks about the past: *You **should have** told me* (but you didn't). *He **must have** missed the bus* (I am almost sure). *She **might have** forgotten.*\n\n**Had better** + base verb gives strong advice about the present or future: *You **had better** consult a doctor.*"
     },
     {
      "heading": "Conditional sentences (if clauses)",
@@ -392,6 +459,42 @@
      ],
      "answer": "C",
      "explanation": "'Unless' already means 'if not', so the sentence means 'If you do not work hard, you will fail'. It is a first conditional: simple present in the condition, 'will + base verb' in the result."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: She ___ in this school for ten years now.",
+     "options": [
+      "teaches",
+      "is teaching",
+      "has been teaching",
+      "taught"
+     ],
+     "answer": "C",
+     "explanation": "An action that began in the past and is still going on, with 'for ten years now', needs the present perfect continuous: has/have + been + verb-ing. So: 'She has been teaching in this school for ten years now.'"
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: If it rains tomorrow, we ___ the match.",
+     "options": [
+      "would cancel",
+      "will cancel",
+      "would have cancelled",
+      "cancelled"
+     ],
+     "answer": "B",
+     "explanation": "This is a first conditional (a real future possibility): if + simple present, will + verb. 'If it rains tomorrow, we will cancel the match.'"
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: You ___ better consult a doctor at once.",
+     "options": [
+      "had",
+      "have",
+      "would",
+      "should"
+     ],
+     "answer": "A",
+     "explanation": "The fixed expression for advice is 'had better' + base verb: 'You had better consult a doctor.' Although 'had' looks past, the meaning is present or future."
     }
    ],
    "pyqs": [
@@ -631,6 +734,42 @@
      ],
      "answer": "B",
      "explanation": "'Elder' is used for family members and directly before a noun: 'my elder brother'. 'Older' is used with 'than' (He is older than me)."
+    },
+    {
+     "type": "mcq",
+     "q": "Add the correct question tag: Nobody came to the party, ___",
+     "options": [
+      "didn't they?",
+      "did he?",
+      "did they?",
+      "didn't he?"
+     ],
+     "answer": "C",
+     "explanation": "'Nobody' makes the statement negative, so the tag is positive. Pronoun words like nobody, everybody and somebody take 'they' in the tag: 'Nobody came, did they?'"
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: He has been ill ___ Monday.",
+     "options": [
+      "for",
+      "since",
+      "from",
+      "by"
+     ],
+     "answer": "B",
+     "explanation": "'Since' is used with a point of time (Monday, 2015, morning); 'for' is used with a period of time (three days, ten years). So: 'He has been ill since Monday.'"
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: Of the two sisters, Meera is the ___ .",
+     "options": [
+      "better singer",
+      "best singer",
+      "good singer",
+      "most good singer"
+     ],
+     "answer": "A",
+     "explanation": "When only two people or things are compared, use the comparative degree, often with 'the': 'Of the two sisters, Meera is the better singer.' The superlative (best) is used for three or more."
     }
    ],
    "pyqs": [
@@ -693,6 +832,36 @@
      "year": 2024,
      "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Complete the sentence with appropriate preposition: These cameras belong _____ Joshua.",
+     "options": [
+      "for",
+      "on",
+      "in",
+      "to"
+     ],
+     "answer": "D",
+     "explanation": "The verb 'belong' takes the preposition 'to' when it shows ownership: 'These cameras belong to Joshua.'",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct Question Tag: It's raining cats and dogs here, _____?",
+     "options": [
+      "is it?",
+      "was it?",
+      "isn't it?",
+      "wasn't it?"
+     ],
+     "answer": "C",
+     "explanation": "'It's' = 'it is', a positive present statement, so the tag is negative and in the same tense: 'isn't it?'",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
     }
    ]
   },
@@ -898,6 +1067,42 @@
      ],
      "answer": "A",
      "explanation": "'Return' already means 'give back' or 'come back', so adding 'back' is redundant. The correct sentence is simply 'Please return the book'."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into indirect speech: He said, \"I have finished my work.\"",
+     "options": [
+      "He said that he has finished his work.",
+      "He said that I had finished my work.",
+      "He said that he finished my work.",
+      "He said that he had finished his work."
+     ],
+     "answer": "D",
+     "explanation": "With a past reporting verb (said), the present perfect 'have finished' becomes the past perfect 'had finished', and 'I/my' change to 'he/his' to match the speaker."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into passive voice: She sings a song.",
+     "options": [
+      "A song is sung by her.",
+      "A song was sung by her.",
+      "A song is being sung by her.",
+      "A song has been sung by her."
+     ],
+     "answer": "A",
+     "explanation": "The simple present active 'sings' becomes 'is/am/are + past participle' in the passive. The object 'a song' becomes the subject and 'she' becomes 'by her': 'A song is sung by her.'"
+    },
+    {
+     "type": "mcq",
+     "q": "Find the part with an error: One of my friends (A) / are coming (B) / to see me (C) / tomorrow. (D)",
+     "options": [
+      "One of my friends",
+      "are coming",
+      "to see me",
+      "tomorrow"
+     ],
+     "answer": "B",
+     "explanation": "The subject is 'One', not 'friends', so the verb must be singular: 'One of my friends is coming to see me tomorrow.' 'One of + plural noun' always takes a singular verb."
     }
    ],
    "pyqs": [
@@ -915,8 +1120,229 @@
      "year": 2024,
      "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Correct the following sentence: The children were little playfull.",
+     "options": [
+      "The children was little playfull",
+      "The children were lightly playfull",
+      "The children were little playful",
+      "None of the above"
+     ],
+     "answer": "D",
+     "explanation": "The correct sentence is 'The children were a little playful': 'playful' has one l at the end, and 'a little' (somewhat) is needed. No option gives this, so the PSC key is 'None of the above'.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
     }
    ]
+  },
+  {
+   "id": "eng-pronouns-conjunctions-transformation",
+   "title": "Pronouns, Conjunctions, Clauses and Transformation of Sentences",
+   "summary": "The correct use of pronouns (case, reflexive and relative pronouns), conjunctions and clauses, and the main ways PSC asks you to change a sentence without changing its meaning: simple, compound and complex forms, too…to and so…that, affirmative and negative, and exclamatory or interrogative to assertive. Expect fill-in-the-blank and 'choose the correct transformation' questions.",
+   "syllabusPoints": [
+    "Grammar: Types of sentences and interchange of sentences",
+    "Grammar: Different parts of speech",
+    "Grammar: Correction of sentences"
+   ],
+   "sections": [
+    {
+     "heading": "Pronouns: case, reflexive and relative pronouns",
+     "body": "**Subject or object form.** Use the subject form (I, we, he, she, they, who) before a verb and the object form (me, us, him, her, them, whom) after a verb or a preposition.\n- *Between you and **me**, he is not honest.* ('between' is a preposition, so 'me', not 'I').\n- *He is taller than **I** (am).* – complete the sentence in your mind to choose.\n- *Let **him** go.* (after 'let', the object form).\n\n**Reflexive and emphatic pronouns** (myself, himself, themselves).\n- Reflexive: the action returns to the subject – *He hurt **himself**.*\n- Emphatic: for emphasis – *I **myself** saw it.*\n- Never use them as a plain subject: *My wife and I* (not *myself*) *attended the function.*\n- 'Hisself' and 'theirselves' are wrong.\n\n**Relative pronouns** join a clause to a noun.\n\n| Pronoun | Used for | Example |\n|---|---|---|\n| who | people (subject) | the man **who** called you |\n| whom | people (object) | the man **whom** you met |\n| whose | possession | the boy **whose** father is a doctor |\n| which | things, animals | the book **which** I bought |\n| that | people or things; after superlatives, 'all', 'only' | the best film **that** I have seen |\n\n**Order of personal pronouns:** 2nd, 3rd, 1st person (*you, he and I*) – but when admitting a fault, 1st comes first (*I and he were punished*)."
+    },
+    {
+     "heading": "Conjunctions (joining words)",
+     "body": "**Coordinating conjunctions** join equal parts: **for, and, nor, but, or, yet, so** (remember FANBOYS).\n- *Walk fast, **or** you will miss the bus.* (otherwise)\n- *He is poor **but** honest.*\n\n**Subordinating conjunctions** begin a dependent clause.\n\n| Meaning | Conjunctions |\n|---|---|\n| time | when, while, before, after, until, till, as soon as, since |\n| reason | because, since, as |\n| condition | if, unless (= if not), provided that |\n| contrast | though, although, even though |\n| purpose | so that, in order that, lest |\n| result | so…that, such…that |\n\n**Rules PSC tests**\n- **Lest** is followed by **should**: *Work hard **lest** you **should** fail.* (Lest already means 'so that…not', so do not add 'not'.)\n- **Though/although** is not followed by 'but': *Though he is poor, he is honest* (not *…but he is honest*). 'Yet' may be used: *Though he is poor, yet he is honest.*\n- **Unless** already contains 'not': *Unless you work hard, you will fail* (not *Unless you do not work*).\n- **Until** shows time up to a point: *Wait here **until** I return.*\n- **No sooner … than**, **hardly … when**, **scarcely … when** are fixed pairs.\n- **Both … and**, **either … or**, **neither … nor**, **not only … but also** are correlatives (see the prepositions and correlatives topic)."
+    },
+    {
+     "heading": "Clauses and the three kinds of sentences by structure",
+     "body": "A **clause** is a group of words with a subject and a verb. A **main (independent) clause** can stand alone; a **subordinate (dependent) clause** cannot.\n\n**Kinds of subordinate clause**\n\n| Clause | Does the work of | Example |\n|---|---|---|\n| Noun clause | a noun | *I know **that he is honest**.* |\n| Adjective (relative) clause | an adjective, describing a noun | *This is the house **where I was born**.* |\n| Adverb clause | an adverb (time, reason, condition…) | *I will go **if you come**.* |\n\n**Sentences by structure**\n\n| Type | Structure | Example |\n|---|---|---|\n| **Simple** | one main clause (one finite verb) | *Having finished his work, he went home.* |\n| **Compound** | two or more main clauses joined by and, but, or, so | *He finished his work **and** went home.* |\n| **Complex** | one main clause + one or more subordinate clauses | ***When** he had finished his work, he went home.* |\n\n**How to identify quickly:** count the finite verbs and look at the joining word. 'And/but/or/so' → compound; 'when/because/if/who/that/although' → complex; a participle phrase (*having finished*) or an infinitive (*to buy*) with only one finite verb → simple.\n\nExample: *When the bell rang, the students left the class* has two finite verbs (rang, left) and the subordinating word 'when', so it is **complex**."
+    },
+    {
+     "heading": "Transformation of sentences (interchange)",
+     "body": "Transformation means changing the form of a sentence without changing its meaning.\n\n**1. Simple ↔ compound ↔ complex**\n- Simple: *Being ill, he stayed at home.*\n- Compound: *He was ill, **so** he stayed at home.*\n- Complex: ***As** he was ill, he stayed at home.*\n\n**2. Too … to ↔ so … that … not**\n- *He is **too** weak **to** walk.* = *He is **so** weak **that** he **cannot** walk.*\n- *The box is too heavy for me to lift.* = *The box is so heavy that I cannot lift it.*\n\n**3. Affirmative ↔ negative**\n- *Only Ravi passed.* = ***None but** Ravi passed.*\n- *He is always honest.* = *He is **never** dishonest.*\n- *Everyone makes mistakes.* = *There is **no one** who does not make mistakes.*\n\n**4. Exclamatory → assertive**\n- *What a beautiful flower it is!* = *It is a **very** beautiful flower.*\n- *How clever she is!* = *She is very clever.*\n- *Alas! He is dead.* = *It is sad that he is dead.*\n\n**5. Interrogative → assertive** (rhetorical questions)\n- *Who does not love his country?* = *Everyone loves his country.*\n- *Can anyone bear such an insult?* = *No one can bear such an insult.*\n\n**6. Degrees of comparison** and **voice/speech** changes are also 'transformations' – see the other grammar topics.\n\n**Check:** the new sentence must keep the tense, the meaning and the same facts. If an option adds or drops an idea, it is wrong."
+    },
+    {
+     "heading": "Common errors with pronouns and conjunctions",
+     "body": "These sentence-correction items appear in almost every PSC English section.\n\n| Wrong | Correct | Why |\n|---|---|---|\n| Myself and Anu went there. | Anu and I went there. | reflexive cannot be a subject; put 'I' last |\n| Each of the boys brought their books. | Each of the boys brought his book. | 'each' is singular (in formal exams) |\n| This is the man who I met. | This is the man whom I met. | object of 'met' → whom |\n| Though he worked hard, but he failed. | Though he worked hard, he failed. | no 'but' after though |\n| Unless you do not hurry, you will be late. | Unless you hurry, you will be late. | 'unless' already means 'if not' |\n| Run fast lest you will miss the train. | Run fast lest you should miss the train. | lest … should |\n| No sooner he came then it rained. | No sooner had he come than it rained. | inversion + 'than' |\n| He is senior than me. | He is senior to me. | senior/junior/superior take 'to' |\n| One should do his duty. | One should do one's duty. | 'one' is followed by 'one's' |\n| The book which cover is torn | The book whose cover is torn | possession → whose |\n\n**Memory hooks**\n- *Who* does, *whom* receives: if you can answer with 'him', use 'whom'.\n- *Lest* → *should*; *though* → no *but*; *unless* → no *not*.\n- *Too … to* is already negative: never add 'not' after it."
+    }
+   ],
+   "keyPoints": [
+    "Between you and me (object form after a preposition).",
+    "who = subject, whom = object, whose = possession, which = things.",
+    "Reflexive pronouns cannot be subjects: 'Anu and I', not 'myself and Anu'.",
+    "'Lest' is followed by 'should': Work hard lest you should fail.",
+    "Though/although is not followed by 'but'.",
+    "'Unless' means 'if not' – do not add another 'not'.",
+    "Simple = one finite verb; compound = and/but/or/so; complex = main + subordinate clause.",
+    "Too…to = so…that…not: too weak to walk = so weak that he cannot walk.",
+    "Only Ravi passed = None but Ravi passed.",
+    "What a beautiful flower it is! = It is a very beautiful flower.",
+    "Who does not love his country? = Everyone loves his country."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Relative pronoun",
+     "url": "https://en.wikipedia.org/wiki/Relative_pronoun"
+    },
+    {
+     "title": "Wikipedia – Conjunction (grammar)",
+     "url": "https://en.wikipedia.org/wiki/Conjunction_(grammar)"
+    },
+    {
+     "title": "Wikipedia – Sentence clause structure",
+     "url": "https://en.wikipedia.org/wiki/Sentence_clause_structure"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "Choose the correct pronoun: Between you and ___, he is not reliable.",
+     "options": [
+      "I",
+      "me",
+      "myself",
+      "mine"
+     ],
+     "answer": "B",
+     "explanation": "'Between' is a preposition, and a pronoun after a preposition takes the object form. So 'between you and me' is correct; 'between you and I' is a common error."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: This is the boy ___ father is a doctor.",
+     "options": [
+      "who",
+      "whom",
+      "which",
+      "whose"
+     ],
+     "answer": "D",
+     "explanation": "The blank shows possession (the boy's father), so the relative pronoun is 'whose'."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: The man ___ you met yesterday is my uncle.",
+     "options": [
+      "whom",
+      "who",
+      "whose",
+      "which"
+     ],
+     "answer": "A",
+     "explanation": "The man is the object of 'met' (you met him), so the object form 'whom' is correct. Test: 'you met him' → whom."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: He hurt ___ while playing football.",
+     "options": [
+      "him",
+      "his",
+      "himself",
+      "hisself"
+     ],
+     "answer": "C",
+     "explanation": "The action returns to the subject, so a reflexive pronoun is needed: 'He hurt himself.' 'Hisself' is not a standard English word."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: ___ he is poor, he is honest.",
+     "options": [
+      "Though",
+      "Because",
+      "Unless",
+      "If"
+     ],
+     "answer": "A",
+     "explanation": "The two ideas contrast (poor yet honest), so a contrast conjunction is needed: 'Though he is poor, he is honest.' Do not add 'but' after 'though'."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: Work hard lest you ___ fail.",
+     "options": [
+      "will",
+      "may not",
+      "should",
+      "would not"
+     ],
+     "answer": "C",
+     "explanation": "'Lest' means 'so that … not' and is followed by 'should': 'Work hard lest you should fail.' Adding 'not' would make a double negative."
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank: Please wait here ___ I return.",
+     "options": [
+      "unless",
+      "until",
+      "since",
+      "lest"
+     ],
+     "answer": "B",
+     "explanation": "'Until' means 'up to the time when': 'Wait here until I return.' 'Unless' means 'if not' and does not fit the sense of time."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct transformation: He is too weak to walk.",
+     "options": [
+      "He is so weak that he can walk.",
+      "He is very weak and walks.",
+      "He is weak so that he walks.",
+      "He is so weak that he cannot walk."
+     ],
+     "answer": "D",
+     "explanation": "'Too … to' already carries a negative idea. When changed to 'so … that', the negative must be stated: 'He is so weak that he cannot walk.'"
+    },
+    {
+     "type": "mcq",
+     "q": "Identify the kind of sentence: When the bell rang, the students left the class.",
+     "options": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Exclamatory"
+     ],
+     "answer": "C",
+     "explanation": "It has two finite verbs (rang, left) and the subordinating conjunction 'when', so it has one main clause and one subordinate clause – a complex sentence."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into a negative sentence without changing the meaning: Only Ravi passed the test.",
+     "options": [
+      "None but Ravi passed the test.",
+      "Ravi did not pass the test.",
+      "Ravi only did not pass the test.",
+      "Nobody passed the test except none."
+     ],
+     "answer": "A",
+     "explanation": "'Only' becomes 'none but' (for people) in the negative form: 'None but Ravi passed the test.' The meaning – Ravi alone passed – stays the same."
+    },
+    {
+     "type": "mcq",
+     "q": "Change into an assertive sentence: What a beautiful flower it is!",
+     "options": [
+      "Is it a beautiful flower?",
+      "It is a very beautiful flower.",
+      "It is not a beautiful flower.",
+      "What is a beautiful flower?"
+     ],
+     "answer": "B",
+     "explanation": "An exclamatory 'What a …!' sentence becomes assertive by using 'very' (or 'great'): 'It is a very beautiful flower.'"
+    },
+    {
+     "type": "mcq",
+     "q": "Combine into a simple sentence: He finished his work. He went home.",
+     "options": [
+      "He finished his work and went home.",
+      "When he finished his work, he went home.",
+      "Having finished his work, he went home.",
+      "He finished his work, so he went home."
+     ],
+     "answer": "C",
+     "explanation": "A simple sentence has only one finite verb. 'Having finished' is a participle, so 'Having finished his work, he went home' is simple. The 'and' version is compound and the 'when' version is complex."
+    }
+   ],
+   "pyqs": []
   },
   {
    "id": "eng-vocabulary-words",
@@ -1120,6 +1546,42 @@
      ],
      "answer": "A",
      "explanation": "'Millennium' has double l and double n (from Latin mille = thousand and annus = year)."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the plural of 'phenomenon'?",
+     "options": [
+      "phenomenons",
+      "phenomenas",
+      "phenomena",
+      "phenomeni"
+     ],
+     "answer": "C",
+     "explanation": "'Phenomenon' is a Greek word whose plural is 'phenomena', like criterion → criteria. 'Phenomenas' is a common wrong form."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the synonym of 'abundant'.",
+     "options": [
+      "scarce",
+      "plentiful",
+      "rare",
+      "empty"
+     ],
+     "answer": "B",
+     "explanation": "'Abundant' means existing in large quantities, so its synonym is 'plentiful'. 'Scarce' and 'rare' are its antonyms."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the antonym of 'ancient'.",
+     "options": [
+      "modern",
+      "old",
+      "antique",
+      "historic"
+     ],
+     "answer": "A",
+     "explanation": "'Ancient' means very old or belonging to the distant past; its opposite is 'modern'. 'Old', 'antique' and 'historic' are close in meaning to 'ancient', not opposite."
     }
    ],
    "pyqs": [
@@ -1152,6 +1614,51 @@
      "year": 2024,
      "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Select the word with correct spelling (British English):",
+     "options": [
+      "Omelet",
+      "Omlett",
+      "Omelette",
+      "Omelitte"
+     ],
+     "answer": "C",
+     "explanation": "The British spelling is 'omelette' (from French); 'omelet' is the American form. The question asks for British English, so Omelette is correct.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Find the right synonym for the word: damp",
+     "options": [
+      "wet",
+      "dry",
+      "leap",
+      "cry"
+     ],
+     "answer": "A",
+     "explanation": "'Damp' means slightly wet, so its synonym is 'wet'. 'Dry' is its antonym.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which collective noun is suitable: I saw a _____ of monkeys.",
+     "options": [
+      "troop of",
+      "group of",
+      "bench of",
+      "brood of"
+     ],
+     "answer": "A",
+     "explanation": "The collective noun for monkeys is a 'troop'. A 'brood' is used for chickens and a 'bench' for judges or magistrates.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
     }
    ]
   },
@@ -1178,7 +1685,7 @@
     },
     {
      "heading": "One-word substitutes",
-     "body": "**One-word substitution** replaces a phrase with a single word. These are among the most frequently asked vocabulary items.\n\n| Phrase | One word |\n|---|---|\n| one who believes in God | theist |\n| one who does not believe in God | atheist |\n| one who is not sure whether God exists | agnostic |\n| a person who loves mankind | philanthropist |\n| one who hates mankind | misanthrope |\n| one who hates women | misogynist |\n| one who eats human flesh | cannibal |\n| one who lives on vegetables | vegetarian |\n| one who cannot read or write | illiterate |\n| a life history written by oneself | autobiography |\n| a life history written by another | biography |\n| a speech made without preparation | extempore |\n| that which cannot be read | illegible |\n| that which cannot be corrected | incorrigible |\n| that which cannot be avoided | inevitable |\n| that which cannot be seen | invisible |\n| that which cannot be described | indescribable |\n| one who knows everything | omniscient |\n| one who is present everywhere | omnipresent |\n| all-powerful | omnipotent |\n| a place where birds are kept | aviary |\n| a place where bees are kept | apiary |\n| a place where fish are kept | aquarium |\n| a place where dead bodies are kept | mortuary |\n| a place where orphans live | orphanage |\n| a place for keeping arms | armoury |\n| a place where coins are made | mint |\n| government by the people | democracy |\n| rule by a few | oligarchy |\n| a person who leaves his country to settle in another | emigrant |\n| a person who comes into a country to settle | immigrant |\n| a medicine that kills germs | antiseptic |\n| a period of ten years / hundred years / thousand years | decade / century / millennium |\n| killing of a king / of a brother / of one's mother / of one's father | regicide / fratricide / matricide / patricide |\n| fear of water / of heights / of closed spaces | hydrophobia / acrophobia / claustrophobia |\n| one who walks in sleep | somnambulist |\n| a handwriting that cannot be read | illegible |\n| a word that is opposite in meaning | antonym |"
+     "body": "**One-word substitution** replaces a phrase with a single word. These are among the most frequently asked vocabulary items.\n\n| Phrase | One word |\n|---|---|\n| one who believes in God | theist |\n| one who does not believe in God | atheist |\n| one who is not sure whether God exists | agnostic |\n| a person who loves mankind | philanthropist |\n| one who hates mankind | misanthrope |\n| one who hates women | misogynist |\n| one who eats human flesh | cannibal |\n| one who lives on vegetables | vegetarian |\n| one who cannot read or write | illiterate |\n| a life history written by oneself | autobiography |\n| a life history written by another | biography |\n| a speech made without preparation | extempore |\n| that which cannot be read | illegible |\n| that which cannot be corrected | incorrigible |\n| that which cannot be avoided | inevitable |\n| that which cannot be seen | invisible |\n| that which cannot be described | indescribable |\n| one who knows everything | omniscient |\n| one who is present everywhere | omnipresent |\n| all-powerful | omnipotent |\n| a place where birds are kept | aviary |\n| a place where bees are kept | apiary |\n| a place where fish are kept | aquarium |\n| a place where dead bodies are kept | mortuary |\n| a place where orphans live | orphanage |\n| a place for keeping arms | armoury |\n| a place where coins are made | mint |\n| government by the people | democracy |\n| rule by a few | oligarchy |\n| a person who leaves his country to settle in another | emigrant |\n| a person who comes into a country to settle | immigrant |\n| a medicine that kills germs | antiseptic |\n| a period of ten years / hundred years / thousand years | decade / century / millennium |\n| killing of a king / of a brother / of one's mother / of one's father | regicide / fratricide / matricide / patricide |\n| fear of water / of heights / of closed spaces | hydrophobia / acrophobia / claustrophobia |\n| one who walks in sleep | somnambulist |\n| a handwriting that cannot be read | illegible |\n| a word that is opposite in meaning | antonym |\n| a person who can speak many languages | polyglot |"
     },
     {
      "heading": "Foreign words and phrases",
@@ -1356,6 +1863,42 @@
      ],
      "answer": "A",
      "explanation": "'i.e.' is short for the Latin 'id est', meaning 'that is'. 'e.g.' stands for exempli gratia, meaning 'for example'."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the meaning of the phrasal verb: Who will *look after* the baby?",
+     "options": [
+      "search for",
+      "take care of",
+      "admire",
+      "examine"
+     ],
+     "answer": "B",
+     "explanation": "'Look after' means to take care of someone or something. Compare 'look for' (search), 'look up to' (admire) and 'look into' (examine)."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the meaning of the idiom 'to bell the cat'.",
+     "options": [
+      "to make a lot of noise",
+      "to punish a criminal",
+      "to take the lead in a risky task for the benefit of others",
+      "to waste time"
+     ],
+     "answer": "C",
+     "explanation": "From the fable of mice who agreed a bell should be tied on the cat but none dared to do it. 'To bell the cat' is to face a danger or take a risky step that helps everyone."
+    },
+    {
+     "type": "mcq",
+     "q": "One word for 'a person who can speak many languages':",
+     "options": [
+      "Linguist",
+      "Bilingual",
+      "Polygamist",
+      "Polyglot"
+     ],
+     "answer": "D",
+     "explanation": "A polyglot speaks many languages (Greek poly = many, glotta = tongue). A bilingual person speaks two, and a linguist studies language scientifically."
     }
    ],
    "pyqs": [
@@ -1373,6 +1916,36 @@
      "year": 2024,
      "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Fill in the blank with appropriate phrasal verb: Do not _____ on your dreams.",
+     "options": [
+      "bring down",
+      "give up",
+      "call off",
+      "put out"
+     ],
+     "answer": "B",
+     "explanation": "'Give up on' means to stop trying or lose hope in something: 'Do not give up on your dreams.' 'Call off' means cancel, 'put out' means extinguish and 'bring down' means reduce or overthrow.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Complete the sentence with the correct idiom: For James and Anne the accident was actually a _____.",
+     "options": [
+      "tie the knot",
+      "blessing in disguise",
+      "beating around the bush",
+      "locking of the horns"
+     ],
+     "answer": "B",
+     "explanation": "A 'blessing in disguise' is something that seems bad at first but turns out to be good. 'Tie the knot' means to marry, 'beat around the bush' means to avoid the main point, and 'lock horns' means to fight or argue.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
     }
    ]
   }

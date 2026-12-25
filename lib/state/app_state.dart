@@ -25,6 +25,9 @@ class Settings {
   double textScale; // 0.8 – 2.0
   String palette; // AppPalette id
 
+  /// The first-launch voice step (download Kokoro) has been shown.
+  bool voiceSetupDone;
+
   Settings({
     this.themeMode = ThemeMode.system,
     Map<String, DateTime>? examDates,
@@ -35,6 +38,7 @@ class Settings {
     this.voiceLocale,
     this.textScale = 1.0,
     this.palette = 'sage',
+    this.voiceSetupDone = false,
   }) : examDates = examDates ?? {};
 
   Map<String, dynamic> toJson() => {
@@ -47,6 +51,7 @@ class Settings {
         'voiceLocale': voiceLocale,
         'scale': textScale,
         'palette': palette,
+        'voiceSetup': voiceSetupDone,
         'pv': 2,
       };
 
@@ -64,6 +69,7 @@ class Settings {
         textScale: ((j['scale'] as num?)?.toDouble() ?? 1.0).clamp(0.8, 2.0),
         // Build 3 briefly defaulted to Ember glow; settings saved before the
         // palette version existed move to the Soft sage default.
+        voiceSetupDone: j['voiceSetup'] == true,
         palette: j['pv'] == null && j['palette'] == 'ember' ? 'sage' : (j['palette'] as String?) ?? 'sage',
       );
 }

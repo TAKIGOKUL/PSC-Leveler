@@ -212,6 +212,42 @@
      ],
      "answer": "D",
      "explanation": "Buckminsterfullerene is a football-shaped cage of 60 carbon atoms, C₆₀, discovered in 1985. It is named after the architect Buckminster Fuller, who designed geodesic domes."
+    },
+    {
+     "type": "mcq",
+     "q": "ആറ്റത്തിന്റെ ന്യൂക്ലിയസ് കണ്ടെത്താൻ സഹായിച്ച സ്വർണത്തകിട് പരീക്ഷണം നടത്തിയത് ആര്?\n\n*Who performed the gold-foil experiment that led to the discovery of the atomic nucleus?*",
+     "options": [
+      "നീൽസ് ബോർ (Niels Bohr)",
+      "ജെ.ജെ. തോംസൺ (J.J. Thomson)",
+      "ജോൺ ഡാൾട്ടൺ (John Dalton)",
+      "ഏണസ്റ്റ് റഥർഫോർഡ് (Ernest Rutherford)"
+     ],
+     "answer": "D",
+     "explanation": "Ernest Rutherford's gold-foil (alpha-particle scattering) experiment showed that an atom's mass and positive charge are packed in a tiny nucleus (ന്യൂക്ലിയസ്). Bohr later placed electrons in fixed shells around it."
+    },
+    {
+     "type": "mcq",
+     "q": "STP-യിൽ ഒരു മോൾ വാതകത്തിന്റെ വ്യാപ്തം എത്ര?\n\n*What is the volume of one mole of a gas at STP?*",
+     "options": [
+      "22.4 L",
+      "11.2 L",
+      "6.022 L",
+      "44.8 L"
+     ],
+     "answer": "A",
+     "explanation": "At standard temperature and pressure, one mole (മോൾ) of any gas occupies 22.4 litres – the molar volume. One mole contains 6.022 × 10²³ particles (the Avogadro number)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരേ അറ്റോമിക നമ്പറും വ്യത്യസ്ത മാസ് നമ്പറുമുള്ള ഒരേ മൂലകത്തിന്റെ ആറ്റങ്ങളെ എന്ത് വിളിക്കുന്നു?\n\n*Atoms of the same element with the same atomic number but different mass numbers are called…*",
+     "options": [
+      "ഐസോബാറുകൾ (Isobars)",
+      "ഐസോടോപ്പുകൾ (Isotopes)",
+      "ഐസോടോണുകൾ (Isotones)",
+      "രൂപാന്തരങ്ങൾ (Allotropes)"
+     ],
+     "answer": "B",
+     "explanation": "Isotopes (ഐസോടോപ്പുകൾ) have the same number of protons but different numbers of neutrons, like protium, deuterium and tritium of hydrogen. Isobars have the same mass number but different atomic numbers."
     }
    ],
    "pyqs": [
@@ -430,6 +466,42 @@
      ],
      "answer": "D",
      "explanation": "Technetium (atomic number 43) was made in 1937, and its name comes from the Greek word for 'artificial'. Uranium occurs naturally; neptunium and plutonium were made later."
+    },
+    {
+     "type": "mcq",
+     "q": "മൂലകങ്ങളെ ത്രികങ്ങളായി (triads) തരംതിരിച്ച ശാസ്ത്രജ്ഞൻ ആര്?\n\n*Which scientist grouped elements into triads?*",
+     "options": [
+      "ജോൺ ന്യൂലാൻഡ്സ് (John Newlands)",
+      "ഹെൻറി മോസ്‌ലി (Henry Moseley)",
+      "ജൊഹാൻ ഡോബറൈനർ (Johann Döbereiner)",
+      "ദിമിത്രി മെൻഡലീവ് (Dmitri Mendeleev)"
+     ],
+     "answer": "C",
+     "explanation": "Döbereiner grouped similar elements in threes (ത്രികങ്ങൾ), such as lithium, sodium and potassium. Newlands gave the law of octaves, Mendeleev the periodic table by atomic mass, and Moseley the modern periodic law by atomic number."
+    },
+    {
+     "type": "mcq",
+     "q": "പരസ്യ ബോർഡുകളിലെ വിളക്കുകളിൽ ഉപയോഗിക്കുന്ന ഉൽകൃഷ്ട വാതകം ഏത്?\n\n*Which noble gas is used in advertisement sign lamps?*",
+     "options": [
+      "നിയോൺ (Neon)",
+      "ആർഗോൺ (Argon)",
+      "ഹീലിയം (Helium)",
+      "റാഡോൺ (Radon)"
+     ],
+     "answer": "A",
+     "explanation": "Neon (നിയോൺ) glows bright orange-red when electricity passes through it, so it is used in advertisement signs. Argon fills electric bulbs and helium fills balloons."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂവൽക്കത്തിൽ ഏറ്റവും കൂടുതലുള്ള മൂലകം ഏത്?\n\n*Which is the most abundant element in the Earth's crust?*",
+     "options": [
+      "സിലിക്കൺ (Silicon)",
+      "അലൂമിനിയം (Aluminium)",
+      "ഇരുമ്പ് (Iron)",
+      "ഓക്സിജൻ (Oxygen)"
+     ],
+     "answer": "D",
+     "explanation": "Oxygen (ഓക്സിജൻ) is the most abundant element in the Earth's crust, followed by silicon. Aluminium is the most abundant metal."
     }
    ],
    "pyqs": [
@@ -685,6 +757,42 @@
      ],
      "answer": "C",
      "explanation": "Crude oil is heated and its fractions – gas, petrol, kerosene, diesel and others – condense at different heights of a tall column according to their boiling points. This is fractional distillation (അംശിക സ്വേദനം)."
+    },
+    {
+     "type": "mcq",
+     "q": "സൾഫ്യൂറിക് ആസിഡ് നിർമ്മിക്കുന്ന സമ്പർക്ക പ്രക്രിയയിൽ (contact process) ഉപയോഗിക്കുന്ന ഉൽപ്രേരകം ഏത്?\n\n*Which catalyst is used in the contact process for making sulphuric acid?*",
+     "options": [
+      "ഇരുമ്പ് (Iron)",
+      "വനേഡിയം പെന്റോക്സൈഡ് (Vanadium pentoxide)",
+      "നിക്കൽ (Nickel)",
+      "പ്ലാറ്റിനം (Platinum)"
+     ],
+     "answer": "B",
+     "explanation": "The contact process uses vanadium pentoxide, V₂O₅, as the catalyst (ഉൽപ്രേരകം). Iron is used in the Haber process for ammonia and nickel in the hydrogenation of oils."
+    },
+    {
+     "type": "mcq",
+     "q": "ജൈവ ഉൽപ്രേരകങ്ങൾ എന്നറിയപ്പെടുന്നത് എന്ത്?\n\n*What are known as biological catalysts?*",
+     "options": [
+      "ഹോർമോണുകൾ (Hormones)",
+      "വിറ്റാമിനുകൾ (Vitamins)",
+      "എൻസൈമുകൾ (Enzymes)",
+      "ആന്റിബോഡികൾ (Antibodies)"
+     ],
+     "answer": "C",
+     "explanation": "Enzymes (എൻസൈമുകൾ) are proteins that speed up reactions in living bodies without being used up, so they are called biological catalysts. Amylase in saliva and pepsin in the stomach are examples."
+    },
+    {
+     "type": "mcq",
+     "q": "മീഥേൻ (CH₄) തന്മാത്രയിലുള്ള രാസബന്ധനം ഏത്?\n\n*What type of chemical bond is present in a methane (CH₄) molecule?*",
+     "options": [
+      "സഹസംയോജക ബന്ധനം (Covalent bond)",
+      "അയോണിക ബന്ധനം (Ionic bond)",
+      "ലോഹബന്ധനം (Metallic bond)",
+      "ഹൈഡ്രജൻ ബന്ധനം (Hydrogen bond)"
+     ],
+     "answer": "A",
+     "explanation": "In methane, carbon shares electrons with four hydrogen atoms, forming covalent bonds (സഹസംയോജക ബന്ധനം). Ionic bonds form by transfer of electrons, as in sodium chloride."
     }
    ],
    "pyqs": []
@@ -897,6 +1005,42 @@
      ],
      "answer": "D",
      "explanation": "Baking soda is sodium hydrogen carbonate (sodium bicarbonate), NaHCO₃; on heating it gives CO₂, which makes cakes rise. Sodium carbonate (Na₂CO₃·10H₂O) is washing soda."
+    },
+    {
+     "type": "mcq",
+     "q": "ഏറ്റവും കൂടുതൽ അടിച്ചുപരത്താനും വലിച്ചുനീട്ടാനും കഴിയുന്ന ലോഹം ഏത്?\n\n*Which metal is the most malleable and ductile?*",
+     "options": [
+      "വെള്ളി (Silver)",
+      "ചെമ്പ് (Copper)",
+      "അലൂമിനിയം (Aluminium)",
+      "സ്വർണം (Gold)"
+     ],
+     "answer": "D",
+     "explanation": "Gold (സ്വർണം) is the most malleable and ductile metal; it can be beaten into very thin leaves and drawn into fine wires. Silver is the best conductor of electricity."
+    },
+    {
+     "type": "mcq",
+     "q": "ഓട് (bronze) ഏതെല്ലാം ലോഹങ്ങൾ ചേർന്ന ലോഹസങ്കരമാണ്?\n\n*Bronze is an alloy of which metals?*",
+     "options": [
+      "ചെമ്പും സിങ്കും (Copper and zinc)",
+      "ചെമ്പും ടിന്നും (Copper and tin)",
+      "ടിന്നും ലെഡും (Tin and lead)",
+      "ഇരുമ്പും കാർബണും (Iron and carbon)"
+     ],
+     "answer": "B",
+     "explanation": "Bronze (ഓട്) is copper plus tin; it was used for tools and bells in the Bronze Age. Brass is copper plus zinc, solder is tin plus lead and steel is iron plus carbon."
+    },
+    {
+     "type": "mcq",
+     "q": "വിനാഗിരിയിൽ അടങ്ങിയിരിക്കുന്ന ആസിഡ് ഏത്?\n\n*Which acid is present in vinegar?*",
+     "options": [
+      "അസറ്റിക് ആസിഡ് (Acetic acid)",
+      "സിട്രിക് ആസിഡ് (Citric acid)",
+      "ലാക്ടിക് ആസിഡ് (Lactic acid)",
+      "ടാർടാറിക് ആസിഡ് (Tartaric acid)"
+     ],
+     "answer": "A",
+     "explanation": "Vinegar is a dilute solution of acetic acid (അസറ്റിക് ആസിഡ്). Citric acid is in lemon, lactic acid in curd and tartaric acid in tamarind."
     }
    ],
    "pyqs": [
@@ -914,8 +1058,245 @@
      "year": 2026,
      "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "2N HCl ന്റെ pH :\n\n*The pH of 2N HCl is:*",
+     "options": [
+      "7 നേക്കാൾ വലുത് (Greater than 7)",
+      "7 നേക്കാൾ ചെറുത് (Less than 7)",
+      "പൂജ്യത്തിന് തുല്യം (Equal to zero)",
+      "പ്രവചിക്കാൻ കഴിയില്ല (Cannot be predicted)"
+     ],
+     "answer": "B",
+     "explanation": "HCl is a strong acid, and every acid solution has a pH (പി.എച്ച്) below 7. A 2N solution is so concentrated that its pH is actually slightly below zero, but of the choices only \"less than 7\" is correct.",
+     "year": 2024,
+     "paper": "Secretary, Local Self Government Institutions – Q.P. 155/2024-M (test 09-11-2024; answer from provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/155-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "_________ ചേർന്ന മിശ്രിതമാണ് അക്വാ റീജിയ.\n\n*Aqua regia is a mixture of _________.*",
+     "options": [
+      "വോളിയം അനുസരിച്ച് 1 : 3 എന്ന അനുപാതത്തിൽ സാന്ദ്രീകൃത സൾഫ്യൂറിക് ആസിഡും സാന്ദ്രീകൃത ഹൈഡ്രോക്ലോറിക് ആസിഡും (Conc. sulphuric acid and conc. hydrochloric acid in 1 : 3 by volume)",
+      "വോളിയം അനുസരിച്ച് 3 : 1 എന്ന അനുപാതത്തിൽ സാന്ദ്രീകൃത സൾഫ്യൂറിക് ആസിഡും സാന്ദ്രീകൃത ഹൈഡ്രോക്ലോറിക് ആസിഡും (Conc. sulphuric acid and conc. hydrochloric acid in 3 : 1 by volume)",
+      "വോളിയം അനുസരിച്ച് 3 : 1 എന്ന അനുപാതത്തിൽ സാന്ദ്രീകൃത നൈട്രിക് ആസിഡും സാന്ദ്രീകൃത ഹൈഡ്രോക്ലോറിക് ആസിഡും (Conc. nitric acid and conc. hydrochloric acid in 3 : 1 by volume)",
+      "വോളിയം അനുസരിച്ച് 1 : 3 എന്ന അനുപാതത്തിൽ സാന്ദ്രീകൃത നൈട്രിക് ആസിഡും സാന്ദ്രീകൃത ഹൈഡ്രോക്ലോറിക് ആസിഡും (Conc. nitric acid and conc. hydrochloric acid in 1 : 3 by volume)"
+     ],
+     "answer": "D",
+     "explanation": "Aqua regia (അക്വാ റീജിയ, \"royal water\") is one part concentrated nitric acid to three parts concentrated hydrochloric acid by volume. It can dissolve gold and platinum, which neither acid can do alone.",
+     "year": 2024,
+     "paper": "Secretary, Local Self Government Institutions – Q.P. 155/2024-M (test 09-11-2024; answer from provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/155-2024-M-A.pdf"
     }
    ]
+  },
+  {
+   "id": "che-daily-life",
+   "title": "Chemistry in Daily Life: Water, Fuels, Polymers, Fertilisers and Building Materials",
+   "summary": "The chemistry we meet every day: hydrogen, oxygen and hard water, fuels such as LPG, CNG and coal, plastics, rubber and fibres, fertilisers, soaps and medicines, and cement and glass. PSC asks 'main constituent of…', 'who invented…', 'which plastic / fertiliser…' and common-name questions from this area.",
+   "syllabusPoints": [
+    "Compounds",
+    "Elements",
+    "Chemical reactions"
+   ],
+   "sections": [
+    {
+     "heading": "Hydrogen, oxygen and water",
+     "body": "**Hydrogen (ഹൈഡ്രജൻ)** is the lightest and most abundant element in the universe. Henry Cavendish discovered it (1766) as 'inflammable air', and Lavoisier named it ('water-former'). It burns with a pop and gives only water, so it is a clean **fuel of the future**; liquid hydrogen is used as rocket fuel.\n\n**Oxygen (ഓക്സിജൻ)** was discovered by Joseph Priestley and Carl Scheele and named by Lavoisier ('acid-former'). It supports burning but does not burn itself. **Ozone (O₃)** is an allotrope of oxygen.\n\n**Water (ജലം), H₂O**, is called the **universal solvent** because it dissolves more substances than any other liquid.\n\n**Hard water (കഠിനജലം)** does not lather easily with soap because it contains salts of **calcium and magnesium**.\n\n| Type of hardness | Caused by | Removed by |\n|---|---|---|\n| **Temporary** | **Bicarbonates** of Ca and Mg | **Boiling**, or adding lime (Clark's method) |\n| **Permanent** | **Chlorides and sulphates** of Ca and Mg | Washing soda, ion-exchange resins (permutit) |\n\n**Heavy water (D₂O)** is used as a **moderator** in nuclear reactors to slow down neutrons.\n\n**Purifying drinking water**: **alum** makes suspended mud settle (coagulation); **chlorine or bleaching powder** kills germs (chlorination); UV light and boiling are also used. Too much **fluoride** in water causes fluorosis, while too little causes tooth decay."
+    },
+    {
+     "heading": "Fuels",
+     "body": "A good fuel has a high **calorific value (കലോറിക മൂല്യം)** – the heat given by burning 1 kg of it – burns easily and leaves little smoke or ash. **Hydrogen has the highest calorific value** of common fuels.\n\n| Fuel | Main constituent / fact |\n|---|---|\n| **LPG** (liquefied petroleum gas) | Mainly **propane and butane**; **ethyl mercaptan** is added to give a smell so leaks can be noticed |\n| **CNG** (compressed natural gas) | Mainly **methane**; cleaner fuel for vehicles |\n| **Biogas** (gobar gas) | Mainly **methane** (with CO₂), made by bacteria breaking down dung and waste without air |\n| Marsh gas | Methane |\n| Producer gas | Carbon monoxide + nitrogen |\n| Water gas | Carbon monoxide + hydrogen |\n\n**Coal** forms from plants buried for millions of years. In order of carbon content: **peat → lignite → bituminous → anthracite**. **Anthracite** has the most carbon and is the best quality coal. Neyveli in Tamil Nadu is known for lignite.\n\n**Petroleum (പെട്രോളിയം)**, called **black gold**, is refined by fractional distillation into LPG, petrol, kerosene, diesel, lubricating oil and bitumen. The quality of petrol is shown by its **octane number**; that of diesel by its **cetane number**.\n\n**Burning fuels** releases **carbon dioxide**, a greenhouse gas; incomplete burning gives poisonous **carbon monoxide**, which combines with haemoglobin and blocks oxygen transport. **CO₂ fire extinguishers** are used for electrical and oil fires."
+    },
+    {
+     "heading": "Polymers: plastics, rubber and fibres",
+     "body": "A **polymer (പോളിമർ)** is a giant molecule made by joining many small units called **monomers**.\n\n- **Natural polymers**: rubber (polymer of **isoprene**), cellulose, starch, proteins, silk, wool.\n- **Synthetic polymers**: plastics, nylon, polyester.\n\n| Polymer | Fact / use |\n|---|---|\n| **Bakelite** | **First fully synthetic plastic**, made by **Leo Baekeland** (1907); electrical switches and handles |\n| Polythene | Polymer of ethylene; carry bags, sheets |\n| **PVC** (polyvinyl chloride) | Pipes, cable insulation |\n| **Teflon** (PTFE) | **Non-stick** coating on cookware |\n| **Nylon** | **First synthetic fibre**, made by **Wallace Carothers** (1935); ropes, parachutes |\n| Polyester (terylene) | Clothes, often blended with cotton |\n| Rayon | **Artificial silk**, made from wood cellulose |\n| Kevlar | Very strong fibre for bulletproof jackets |\n| Melamine | Unbreakable crockery |\n\n**Thermoplastics** (polythene, PVC) soften on heating and can be remoulded. **Thermosetting plastics** (Bakelite, melamine) set hard once and do not soften again.\n\n**Vulcanisation**: natural rubber is heated with **sulphur** to make it harder, stronger and less sticky – discovered by **Charles Goodyear** (1839). Tyres are made of vulcanised rubber. Kerala produces most of India's natural rubber.\n\nMost plastics are **not biodegradable** and pollute land and sea. Kerala **banned single-use plastic items from 1 January 2020**."
+    },
+    {
+     "heading": "Fertilisers, soaps and medicines",
+     "body": "Plants need **nitrogen (N), phosphorus (P) and potassium (K)** in large amounts.\n\n| Fertiliser | Nutrient |\n|---|---|\n| **Urea** CO(NH₂)₂ | Nitrogen – about **46%**, the highest among common solid fertilisers |\n| Ammonium sulphate | Nitrogen |\n| Superphosphate | Phosphorus |\n| Muriate of potash (KCl) | Potassium |\n| NPK mixtures | All three |\n\nThe **Fertilisers and Chemicals Travancore (FACT)**, set up in **1943** at **Udyogamandal**, Eloor (Ernakulam), is one of India's oldest large fertiliser factories.\n\n**Soap (സോപ്പ്)** is the sodium or potassium salt of fatty acids. It is made by heating oil or fat with sodium hydroxide – **saponification**. Potassium soaps are softer and are used in shaving creams. **Detergents** clean even in hard water, but some are not biodegradable and cause foam in rivers.\n\n**Medicines**\n\n| Type | Example | Use |\n|---|---|---|\n| Analgesic | Aspirin (acetylsalicylic acid) | Relieves pain |\n| Antipyretic | Paracetamol | Brings down fever |\n| Antacid | Milk of magnesia (Mg(OH)₂) | Neutralises excess stomach acid |\n| Antiseptic | Tincture of iodine, Dettol | Applied on wounds |\n| Antibiotic | Penicillin | Kills bacteria |\n| Anaesthetic | Chloroform, nitrous oxide | Loss of sensation during surgery |\n\n**Nitrous oxide (N₂O)** is called **laughing gas**; it was discovered by Joseph Priestley."
+    },
+    {
+     "heading": "Cement, glass and other common substances",
+     "body": "**Cement (സിമന്റ്)**: **Portland cement** was patented by **Joseph Aspdin** of England in **1824**; it was named after Portland stone, which it resembled when set. It is made by heating **limestone and clay**; a little **gypsum** is added to slow down setting. Cement + sand + gravel + water = **concrete**; concrete with steel rods = reinforced concrete.\n\n**Glass (ഗ്ലാസ്)** is made by melting **silica (sand)** with **soda ash** (sodium carbonate) and **limestone**. It has no fixed melting point and is described as a supercooled liquid.\n\n| Glass / colour | Fact |\n|---|---|\n| **Pyrex** (borosilicate glass) | Resists heat; laboratory and oven ware |\n| Blue glass | Cobalt oxide |\n| Green glass | Chromium oxide or iron compounds |\n| Photochromic glass | Darkens in sunlight; silver halides |\n| Optical fibre | Thin glass fibre carrying light by total internal reflection |\n\n**Common names to remember**\n\n| Common name | Chemical |\n|---|---|\n| Caustic soda | Sodium hydroxide, NaOH |\n| Caustic potash | Potassium hydroxide, KOH |\n| Limestone / marble / chalk | Calcium carbonate, CaCO₃ |\n| Green vitriol | Ferrous sulphate, FeSO₄·7H₂O |\n| Saltpetre | Potassium nitrate, KNO₃ (used in gunpowder) |\n| Marsh gas | Methane, CH₄ |\n| Tear gas | Chloroacetophenone (irritates the eyes) |\n\n**Memory hook**: cement = **L**imestone + **C**lay, think 'LC' – the initials of 'Laying Concrete'."
+    }
+   ],
+   "keyPoints": [
+    "Temporary hardness (bicarbonates of Ca, Mg) is removed by boiling; permanent hardness (chlorides, sulphates) needs washing soda or ion exchange.",
+    "Heavy water (D₂O) is a moderator in nuclear reactors.",
+    "Hydrogen has the highest calorific value and burns to give only water.",
+    "LPG is mainly propane and butane; ethyl mercaptan gives it a smell; CNG and biogas are mainly methane.",
+    "Coal by carbon content: peat < lignite < bituminous < anthracite.",
+    "Bakelite (Leo Baekeland, 1907) was the first fully synthetic plastic; Teflon is the non-stick coating.",
+    "Nylon (Wallace Carothers) was the first synthetic fibre; rayon is artificial silk.",
+    "Vulcanisation hardens rubber with sulphur (Charles Goodyear, 1839).",
+    "Urea has about 46% nitrogen; FACT (1943) is at Udyogamandal, Eloor.",
+    "Soap is made by saponification of fat with sodium hydroxide.",
+    "Portland cement: Joseph Aspdin (1824); gypsum slows the setting of cement.",
+    "Pyrex is borosilicate glass; cobalt oxide colours glass blue."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Bakelite",
+     "url": "https://en.wikipedia.org/wiki/Bakelite"
+    },
+    {
+     "title": "Wikipedia – Portland cement",
+     "url": "https://en.wikipedia.org/wiki/Portland_cement"
+    },
+    {
+     "title": "Wikipedia – Joseph Aspdin",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Aspdin"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ജലത്തിന്റെ താൽക്കാലിക കാഠിന്യത്തിന് കാരണം എന്ത്?\n\n*What causes the temporary hardness of water?*",
+     "options": [
+      "കാൽസ്യം, മഗ്നീഷ്യം എന്നിവയുടെ ക്ലോറൈഡുകൾ (Chlorides of calcium and magnesium)",
+      "കാൽസ്യം, മഗ്നീഷ്യം എന്നിവയുടെ ബൈകാർബണേറ്റുകൾ (Bicarbonates of calcium and magnesium)",
+      "സോഡിയം ക്ലോറൈഡ് (Sodium chloride)",
+      "കാൽസ്യം, മഗ്നീഷ്യം എന്നിവയുടെ സൾഫേറ്റുകൾ (Sulphates of calcium and magnesium)"
+     ],
+     "answer": "B",
+     "explanation": "Temporary hardness (താൽക്കാലിക കാഠിന്യം) comes from calcium and magnesium bicarbonates and is removed simply by boiling. Chlorides and sulphates cause permanent hardness."
+    },
+    {
+     "type": "mcq",
+     "q": "LPG-യിലെ പ്രധാന ഘടകങ്ങൾ ഏവ?\n\n*What are the main constituents of LPG?*",
+     "options": [
+      "പ്രൊപ്പെയ്നും ബ്യൂട്ടെയ്നും (Propane and butane)",
+      "മീഥേനും ഈഥേനും (Methane and ethane)",
+      "കാർബൺ മോണോക്സൈഡും ഹൈഡ്രജനും (Carbon monoxide and hydrogen)",
+      "മീഥേനും കാർബൺ ഡൈഓക്സൈഡും (Methane and carbon dioxide)"
+     ],
+     "answer": "A",
+     "explanation": "LPG (ദ്രവീകൃത പെട്രോളിയം വാതകം) is mainly propane and butane. Ethyl mercaptan is added so that a leak can be smelt, because the gases themselves have no smell."
+    },
+    {
+     "type": "mcq",
+     "q": "CNG-യിലെയും ബയോഗ്യാസിലെയും പ്രധാന ഘടകം ഏത്?\n\n*What is the main constituent of both CNG and biogas?*",
+     "options": [
+      "ബ്യൂട്ടെയ്ൻ (Butane)",
+      "ഹൈഡ്രജൻ (Hydrogen)",
+      "മീഥേൻ (Methane)",
+      "അസറ്റിലീൻ (Acetylene)"
+     ],
+     "answer": "C",
+     "explanation": "Both CNG and biogas are mainly methane (മീഥേൻ), CH₄, which is also called marsh gas. Biogas is made when bacteria break down dung and waste without oxygen."
+    },
+    {
+     "type": "mcq",
+     "q": "ഏറ്റവും കൂടുതൽ കാർബൺ അടങ്ങിയ, ഏറ്റവും മികച്ച ഇനം കൽക്കരി ഏത്?\n\n*Which variety of coal has the highest carbon content and is the best quality?*",
+     "options": [
+      "പീറ്റ് (Peat)",
+      "ലിഗ്നൈറ്റ് (Lignite)",
+      "ബിറ്റുമിനസ് (Bituminous)",
+      "ആന്ത്രസൈറ്റ് (Anthracite)"
+     ],
+     "answer": "D",
+     "explanation": "Anthracite (ആന്ത്രസൈറ്റ്) has the highest carbon content and burns with little smoke. The order of carbon content is peat < lignite < bituminous < anthracite."
+    },
+    {
+     "type": "mcq",
+     "q": "ആണവ റിയാക്ടറുകളിൽ മോഡറേറ്ററായി ഉപയോഗിക്കുന്നത് എന്ത്?\n\n*What is used as a moderator in nuclear reactors?*",
+     "options": [
+      "ഘനജലം (Heavy water)",
+      "കഠിനജലം (Hard water)",
+      "ദ്രവ ഹൈഡ്രജൻ (Liquid hydrogen)",
+      "മെർക്കുറി (Mercury)"
+     ],
+     "answer": "A",
+     "explanation": "Heavy water (ഘനജലം), D₂O, slows down fast neutrons so they can keep the chain reaction going; this is the job of a moderator. Graphite is another moderator."
+    },
+    {
+     "type": "mcq",
+     "q": "പൂർണമായും കൃത്രിമമായി നിർമ്മിച്ച ആദ്യത്തെ പ്ലാസ്റ്റിക് ഏത്?\n\n*Which was the first fully synthetic plastic?*",
+     "options": [
+      "പി.വി.സി (PVC)",
+      "പോളിത്തീൻ (Polythene)",
+      "ബേക്കലൈറ്റ് (Bakelite)",
+      "ടെഫ്ലോൺ (Teflon)"
+     ],
+     "answer": "C",
+     "explanation": "Bakelite (ബേക്കലൈറ്റ്), made by Leo Baekeland in 1907, was the first fully synthetic plastic. It is a thermosetting plastic used for electrical switches and handles."
+    },
+    {
+     "type": "mcq",
+     "q": "പാചകപ്പാത്രങ്ങളിൽ നോൺ-സ്റ്റിക്ക് ആവരണമായി ഉപയോഗിക്കുന്ന പോളിമർ ഏത്?\n\n*Which polymer is used as the non-stick coating on cooking pans?*",
+     "options": [
+      "നൈലോൺ (Nylon)",
+      "മെലാമിൻ (Melamine)",
+      "ബേക്കലൈറ്റ് (Bakelite)",
+      "ടെഫ്ലോൺ (Teflon)"
+     ],
+     "answer": "D",
+     "explanation": "Teflon (ടെഫ്ലോൺ), polytetrafluoroethylene, resists heat and food does not stick to it, so it coats non-stick cookware. Melamine is used for unbreakable crockery."
+    },
+    {
+     "type": "mcq",
+     "q": "റബ്ബറിന്റെ വൾക്കനൈസേഷന് ഉപയോഗിക്കുന്ന മൂലകം ഏത്?\n\n*Which element is used in the vulcanisation of rubber?*",
+     "options": [
+      "സൾഫർ (Sulphur)",
+      "കാർബൺ (Carbon)",
+      "ഫോസ്ഫറസ് (Phosphorus)",
+      "ക്ലോറിൻ (Chlorine)"
+     ],
+     "answer": "A",
+     "explanation": "In vulcanisation (വൾക്കനൈസേഷൻ), natural rubber is heated with sulphur, which makes it harder, stronger and less sticky. Charles Goodyear discovered the process in 1839."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഏറ്റവും കൂടുതൽ നൈട്രജൻ അടങ്ങിയ വളം ഏത്?\n\n*Which of the following fertilisers has the highest percentage of nitrogen?*",
+     "options": [
+      "അമോണിയം സൾഫേറ്റ് (Ammonium sulphate)",
+      "യൂറിയ (Urea)",
+      "സൂപ്പർഫോസ്ഫേറ്റ് (Superphosphate)",
+      "മ്യൂറിയേറ്റ് ഓഫ് പൊട്ടാഷ് (Muriate of potash)"
+     ],
+     "answer": "B",
+     "explanation": "Urea (യൂറിയ) contains about 46% nitrogen, the most among common solid fertilisers. Superphosphate supplies phosphorus and muriate of potash supplies potassium."
+    },
+    {
+     "type": "mcq",
+     "q": "പോർട്ട്ലാൻഡ് സിമന്റ് കണ്ടുപിടിച്ചത് ആര്?\n\n*Who invented Portland cement?*",
+     "options": [
+      "ലിയോ ബേക്കലാൻഡ് (Leo Baekeland)",
+      "ചാൾസ് ഗുഡ്ഇയർ (Charles Goodyear)",
+      "ജോസഫ് ആസ്പ്ഡിൻ (Joseph Aspdin)",
+      "ഹെൻറി കാവൻഡിഷ് (Henry Cavendish)"
+     ],
+     "answer": "C",
+     "explanation": "Joseph Aspdin, an English bricklayer, patented Portland cement (പോർട്ട്ലാൻഡ് സിമന്റ്) in 1824. It is made by heating limestone and clay, and gypsum is added to slow its setting."
+    },
+    {
+     "type": "mcq",
+     "q": "എണ്ണയോ കൊഴുപ്പോ സോഡിയം ഹൈഡ്രോക്സൈഡുമായി ചേർത്ത് സോപ്പ് നിർമ്മിക്കുന്ന പ്രക്രിയ ഏത്?\n\n*What is the process of making soap by heating oil or fat with sodium hydroxide called?*",
+     "options": [
+      "ഹൈഡ്രജനേഷൻ (Hydrogenation)",
+      "വൾക്കനൈസേഷൻ (Vulcanisation)",
+      "പോളിമറൈസേഷൻ (Polymerisation)",
+      "സാപ്പോണിഫിക്കേഷൻ (Saponification)"
+     ],
+     "answer": "D",
+     "explanation": "Saponification (സാപ്പോണിഫിക്കേഷൻ) is the reaction of fat or oil with an alkali such as NaOH to give soap and glycerol. Hydrogenation, with a nickel catalyst, turns oils into vanaspati."
+    },
+    {
+     "type": "mcq",
+     "q": "ചൂടിനെ പ്രതിരോധിക്കുന്ന പൈറക്സ് ഗ്ലാസ് ഏത് തരം ഗ്ലാസാണ്?\n\n*Heat-resistant Pyrex glass is which type of glass?*",
+     "options": [
+      "ബോറോസിലിക്കേറ്റ് ഗ്ലാസ് (Borosilicate glass)",
+      "ഫ്ലിന്റ് ഗ്ലാസ് (Flint glass)",
+      "സോഡാ ഗ്ലാസ് (Soda glass)",
+      "ഫോട്ടോക്രോമിക് ഗ്ലാസ് (Photochromic glass)"
+     ],
+     "answer": "A",
+     "explanation": "Pyrex is borosilicate glass (ബോറോസിലിക്കേറ്റ് ഗ്ലാസ്); boron oxide makes it expand very little on heating, so it does not crack easily. It is used for laboratory and oven ware."
+    }
+   ],
+   "pyqs": []
   }
  ]
 }

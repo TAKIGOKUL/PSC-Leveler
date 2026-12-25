@@ -209,6 +209,42 @@
      ],
      "answer": "D",
      "explanation": "Kannur won the Gold Cup (സ്വർണക്കപ്പ്) with 1,028 points; host Thrissur was second (1,023) and Kozhikode third (1,017). The festival ran from 14 to 18 January 2026."
+    },
+    {
+     "type": "mcq",
+     "q": "2026-ലെ നിയമസഭാ തിരഞ്ഞെടുപ്പിൽ ബി.ജെ.പി. നിലനിർത്തിയ മണ്ഡലം ഏത്?\n\n*Which seat did the BJP retain in the 2026 Kerala Assembly election?*",
+     "options": [
+      "നേമം (Nemom)",
+      "കഴക്കൂട്ടം (Kazhakkoottam)",
+      "ചാത്തന്നൂർ (Chathannoor)",
+      "പാലക്കാട് (Palakkad)"
+     ],
+     "answer": "A",
+     "explanation": "The BJP won 3 seats in 2026: it retained Nemom (നേമം) and won Kazhakkoottam and Chathannoor for the first time. Hook: 'one kept, two new'."
+    },
+    {
+     "type": "mcq",
+     "q": "യു.ഡി.എഫ്. സർക്കാരിന്റെ ആദ്യ മന്ത്രിസഭാ തീരുമാനപ്രകാരം സ്ത്രീകൾക്ക് കെ.എസ്.ആർ.ടി.സി. ബസുകളിൽ സൗജന്യ യാത്ര ആരംഭിച്ചത് എന്നു മുതൽ?\n\n*From when did free KSRTC bus travel for women begin under the first cabinet decision of the UDF government?*",
+     "options": [
+      "2026 മേയ് 18",
+      "2026 ജൂൺ 1",
+      "2026 ജൂൺ 15",
+      "2026 ഓഗസ്റ്റ് 25"
+     ],
+     "answer": "C",
+     "explanation": "Free KSRTC travel for women started on 15 June 2026, one of the first cabinet decisions of the V. D. Satheesan government (സൗജന്യ യാത്ര). The same decisions raised the ASHA workers' honorarium by ₹3,000."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ഒക്ടോബർ 23-ന് കേരളത്തിന്റെ 29-ാമത് ഗവർണറായി ചുമതലയേറ്റത് ആര്?\n\n*Who took charge as the 29th Governor of Kerala on 23 October 2026?*",
+     "options": [
+      "രാജേന്ദ്ര വിശ്വനാഥ് ആർലേക്കർ (Rajendra Vishwanath Arlekar)",
+      "ആരിഫ് മുഹമ്മദ് ഖാൻ (Arif Mohammed Khan)",
+      "സി.പി. രാധാകൃഷ്ണൻ (C. P. Radhakrishnan)",
+      "ഓം പ്രകാശ് മാഥുർ (Om Prakash Mathur)"
+     ],
+     "answer": "D",
+     "explanation": "Om Prakash Mathur became Kerala's 29th Governor (ഗവർണർ) on 23 October 2026, succeeding Rajendra Vishwanath Arlekar, who had sworn in the Satheesan ministry in May 2026."
     }
    ],
    "pyqs": []
@@ -419,6 +455,252 @@
      ],
      "answer": "A",
      "explanation": "Suvendu Adhikari was sworn in on 9 May 2026 after the BJP's landslide in the April 2026 West Bengal election, ending 15 years of Trinamool Congress rule under Mamata Banerjee."
+    },
+    {
+     "type": "mcq",
+     "q": "2026-ൽ ഇന്ത്യയുടെ ഉപരാഷ്ട്രപതി ആര്?\n\n*Who is the Vice President of India in 2026?*",
+     "options": [
+      "ജഗ്ദീപ് ധൻകർ (Jagdeep Dhankhar)",
+      "സി.പി. രാധാകൃഷ്ണൻ (C. P. Radhakrishnan)",
+      "ഓം ബിർള (Om Birla)",
+      "വെങ്കയ്യ നായിഡു (Venkaiah Naidu)"
+     ],
+     "answer": "B",
+     "explanation": "C. P. Radhakrishnan has been Vice President (ഉപരാഷ്ട്രപതി) since 12 September 2025, after Jagdeep Dhankhar resigned. The Vice President is the ex-officio Chairman of the Rajya Sabha."
+    },
+    {
+     "type": "mcq",
+     "q": "VB-G RAM G നിയമപ്രകാരം മിക്ക സംസ്ഥാനങ്ങളിലും കേന്ദ്രവും സംസ്ഥാനവും തമ്മിലുള്ള ഫണ്ട് പങ്കിടൽ അനുപാതം എത്ര?\n\n*Under the VB-G RAM G Act, what is the Centre : State funding ratio for most states?*",
+     "options": [
+      "60 : 40",
+      "75 : 25",
+      "90 : 10",
+      "50 : 50"
+     ],
+     "answer": "A",
+     "explanation": "The VB-G RAM G Act, which replaced MGNREGA (തൊഴിലുറപ്പ് പദ്ധതി) from 1 July 2026, shares costs 60 : 40 between the Centre and most states, and 90 : 10 for north-eastern states and Union Territories."
+    },
+    {
+     "type": "mcq",
+     "q": "ഗഗൻയാൻ പദ്ധതിയുടെ ആദ്യ ആളില്ലാ പരീക്ഷണ ദൗത്യമായ G1-ൽ സഞ്ചരിക്കുന്ന അർധ-ഹ്യൂമനോയ്ഡ് റോബോട്ട് ഏത്?\n\n*Which half-humanoid robot will fly on G1, the first uncrewed test mission of Gaganyaan?*",
+     "options": [
+      "വിക്രം (Vikram)",
+      "പ്രഗ്യാൻ (Pragyan)",
+      "വ്യോമമിത്ര (Vyommitra)",
+      "അന്വേഷ (Anvesha)"
+     ],
+     "answer": "C",
+     "explanation": "Vyommitra (വ്യോമമിത്ര) is the robot for Gaganyaan's G1 flight, which was targeted for December 2026 but slipped to 2027. Vikram and Pragyan were Chandrayaan's lander and rover; Anvesha was the satellite lost on PSLV-C62."
+    }
+   ],
+   "pyqs": []
+  },
+  {
+   "id": "cur-states-economy-environment-2026",
+   "title": "More from 2026: States, Economy, Environment and Defence",
+   "summary": "Important 2026 events not covered in the other current-affairs topics: new Chief Ministers in Bihar and Karnataka, the BJP's new president, the renaming of Raj Bhavans as Lok Bhavans and Kerala's new Chief Secretary; the RBI's return to rate hikes; India's Ramsar sites crossing 100 and Cyclone Arnab; and defence and institutional news such as INS Amini and the National Dental Commission. PSC asks these as 'who/which/when' one-liners, often linked to a static fact.",
+   "syllabusPoints": [
+    "Current affairs (Part II): India and Kerala – appointments, economy, environment, defence (2026)",
+    "Economics: financial institutions (RBI); Geography: wetlands; Kerala administration (latest)"
+   ],
+   "sections": [
+    {
+     "heading": "New Chief Ministers, party heads and administration",
+     "body": "| Date | Event |\n|---|---|\n| 1 December 2025 | Kerala's **Raj Bhavan** in Thiruvananthapuram renamed **Lok Bhavan (ലോക് ഭവൻ)** |\n| 20 January 2026 | **Nitin Nabin** takes charge as BJP national president |\n| 15 April 2026 | **Samrat Choudhary** sworn in as **Chief Minister of Bihar** |\n| 3 June 2026 | **D. K. Shivakumar** sworn in as **Chief Minister of Karnataka** |\n| 30 June 2026 | **Bishwanath Sinha** becomes **Chief Secretary (ചീഫ് സെക്രട്ടറി)** of Kerala |\n\n**Bihar:** after Nitish Kumar resigned on 14 April 2026, the BJP's **Samrat Choudhary** took oath on 15 April at Lok Bhavan, Patna, before Governor Syed Ata Hasnain. He is the **24th Chief Minister** of Bihar and the **first BJP leader** to head the state; two JD(U) leaders, Bijendra Prasad Yadav and Vijay Kumar Chaudhary, became Deputy CMs.\n\n**Karnataka:** Congress leader **D. K. Shivakumar** became the **25th Chief Minister**, succeeding Siddaramaiah. Governor Thaawarchand Gehlot administered the oath; **G. Parameshwara** is Deputy CM.\n\n**BJP president:** **Nitin Nabin** (45), elected unopposed, succeeded J. P. Nadda as the party's 12th national president and is the youngest person to hold the post.\n\n**Lok Bhavan:** following a Union Home Ministry direction, Governors' residences (Raj Bhavans) across India are now called **Lok Bhavan**, and Lieutenant Governors' residences **Lok Niwas**. Kerala's Governor described it as a move from a 'colonial' to a 'democratic' mindset.\n\n**Kerala Chief Secretary:** **Bishwanath Sinha** (IAS, 1992 batch) took over on 30 June 2026 when Dr A. Jayathilak retired. The Chief Secretary is the senior-most civil servant of the state and secretary to the Cabinet."
+    },
+    {
+     "heading": "RBI and the economy: rate hikes return (റിപ്പോ നിരക്ക്)",
+     "body": "The **repo rate (റിപ്പോ നിരക്ക്)** is the rate at which the RBI lends short-term money to banks. A higher repo rate makes loans dearer and is used to control **inflation (പണപ്പെരുപ്പം)**. It is fixed by the six-member **Monetary Policy Committee (MPC)**, chaired by the RBI Governor (**Sanjay Malhotra**). The inflation target is **4% CPI, with a tolerance band of 2–6%**.\n\n| Date | Decision | Repo rate |\n|---|---|---|\n| December 2025 | cut by 25 basis points | 5.25% |\n| **7 October 2026** | **raised by 25 bps** – first hike since February 2023; stance changed from 'neutral' to **'calibrated tightening'** | **5.50%** |\n| **4 December 2026** | **raised by 50 bps** | **6.00%** |\n\nAfter the December hike the **Standing Deposit Facility (SDF)** rate is **5.75%** and the **Marginal Standing Facility (MSF)** rate and **Bank Rate** are **6.25%**.\n\n**Why the hikes?** Retail (CPI) inflation reached **6.1% in October 2026**, breaching the RBI's **6% upper tolerance limit** for the first time in two years. Food and fuel prices and El Niño damage to farming were the main pressures.\n\n**Growth:** the RBI raised its GDP growth forecast for 2026–27 to **7.5%**; growth in the July–September 2026 quarter was 7.9%.\n\n**Trade:** on **2 February 2026** the USA cut its tariff on Indian goods from **50% to 18%** in a trade deal under which India agreed to stop buying Russian oil.\n\n**Memory hook:** '5.25 → 5.50 → 6' – October +25, December +50."
+    },
+    {
+     "heading": "Environment: Ramsar sites cross 100, Cyclone Arnab",
+     "body": "**Ramsar sites (റാംസർ തണ്ണീർത്തടങ്ങൾ)** are wetlands of international importance listed under the **Ramsar Convention**, signed in **1971 at Ramsar, Iran**. India joined in **1982**; its first sites were **Chilika Lake** (Odisha) and **Keoladeo** (Rajasthan). World Wetlands Day is **2 February**.\n\nIndia added seven sites in 2026, taking the total from 96 to **103** (as of December 2026).\n\n| No. | Site | State/UT | Added |\n|---|---|---|---|\n| 97 | Chhari-Dhand | Gujarat | 30 Jan 2026 |\n| 98 | Patna Bird Sanctuary | Uttar Pradesh | 30 Jan 2026 |\n| 99 | Shekha Jheel Bird Sanctuary | Uttar Pradesh | 22 Apr 2026 |\n| **100** | Jai Prakash Narayan Bird Sanctuary (Surha Tal) | Uttar Pradesh | 5 Jun 2026 (World Environment Day) |\n| 101 | **Glaw Lake** | **Arunachal Pradesh** – the state's **first** | 3 Aug 2026 |\n| 102 | Sukhna Wetland | Chandigarh | 15 Oct 2026 |\n| 103 | Sauj Jheel | Uttar Pradesh | 15 Oct 2026 |\n\n- **Tamil Nadu** has the most Ramsar sites (**20**); Uttar Pradesh is second (14).\n- **Kerala** has three: **Vembanad-Kol**, **Ashtamudi** and **Sasthamkotta** (all listed in 2002). Vembanad-Kol is the largest wetland in Kerala.\n- Glaw Lake is in Lohit district of Arunachal Pradesh.\n\n**Cyclone Arnab (അർണബ് ചുഴലിക്കാറ്റ്):** formed in the Bay of Bengal and crossed the **Andhra Pradesh coast near Yanam** (a part of the Union Territory of Puducherry) on **28 October 2026**; its peak winds were 150–160 km/h. About one lakh people were evacuated.\n\n**Also:** major floods hit Assam from July 2026."
+    },
+    {
+     "heading": "Defence, science and institutions",
+     "body": "**Navy – INS Amini (ഐ.എൻ.എസ്. അമിനി)**\n- Commissioned on **18 December 2026** at the Naval Dockyard, **Visakhapatnam** (Eastern Naval Command).\n- An **Anti-Submarine Warfare Shallow Water Craft (ASW-SWC)** – the **fifth of eight** built by **Garden Reach Shipbuilders and Engineers (GRSE), Kolkata**.\n- Named after **Amini Island** in **Lakshadweep (ലക്ഷദ്വീപ്)**; it revives the name of an earlier corvette that served from 1974 to 2002.\n- A diving support craft, **DSC A22** (built by Titagarh Rail Systems), was commissioned in the same ceremony.\n\n**DRDO – cruise missile:** on **15 June 2026** DRDO flight-tested the indigenous **Long Range Land Attack Cruise Missile (LRLACM)** from **Abdul Kalam Island**, off the Odisha coast. (Abdul Kalam Island, earlier Wheeler Island, is India's main missile test site.)\n\n**Health regulation – National Dental Commission:** from **19 March 2026** the **National Dental Commission (NDC)** replaced the **Dental Council of India**, and the **Dentists Act, 1948** was repealed. Its first chairperson is **Dr Sanjay Tewari**. (In the same way, the National Medical Commission replaced the Medical Council of India in 2020.)\n\n**Aviation:** PM Narendra Modi inaugurated the **Alluri Sitarama Raju International Airport** at **Bhogapuram** (Vizianagaram district, Andhra Pradesh) on **1 August 2026**. Built by GMR under a public-private partnership, it replaces Visakhapatnam's civil airport. Alluri Sitarama Raju led the **Rampa Rebellion (1922–24)** against British rule.\n\n**Remember the pairs:** INS Amini – Lakshadweep island; LRLACM – Abdul Kalam Island; NDC – replaced DCI; Bhogapuram – Alluri Sitarama Raju."
+    },
+    {
+     "heading": "Quick revision table",
+     "body": "| Question | Answer (2026) |\n|---|---|\n| First BJP Chief Minister of Bihar | Samrat Choudhary (15 April 2026) |\n| 25th Chief Minister of Karnataka | D. K. Shivakumar (3 June 2026) |\n| Youngest BJP national president | Nitin Nabin (20 January 2026) |\n| New name of Raj Bhavans | Lok Bhavan (Kerala: 1 December 2025) |\n| Kerala Chief Secretary from 30 June 2026 | Bishwanath Sinha |\n| Repo rate after 4 December 2026 | 6% |\n| RBI stance from October 2026 | Calibrated tightening |\n| CPI inflation, October 2026 | 6.1% (above the 6% limit) |\n| US tariff on India after 2 February 2026 deal | 18% |\n| Total Ramsar sites in India | 103 |\n| India's 100th Ramsar site | Surha Tal (Jai Prakash Narayan Bird Sanctuary), UP |\n| Arunachal Pradesh's first Ramsar site | Glaw Lake (101st) |\n| State with most Ramsar sites | Tamil Nadu (20) |\n| Cyclone that hit Andhra Pradesh, 28 October 2026 | Arnab (near Yanam) |\n| ASW craft commissioned 18 December 2026 | INS Amini (named after a Lakshadweep island) |\n| Replaced Dental Council of India | National Dental Commission (19 March 2026) |\n| Bhogapuram airport named after | Alluri Sitarama Raju |\n\n**Static links PSC likes:** Ramsar Convention – 1971, Iran; India's first Ramsar sites – Chilika and Keoladeo (1981); Kerala's Ramsar sites – Vembanad-Kol, Ashtamudi, Sasthamkotta; repo rate – fixed by the MPC; inflation target – 4% ± 2%."
+    }
+   ],
+   "keyPoints": [
+    "Samrat Choudhary – first BJP Chief Minister of Bihar (24th CM), sworn in 15 April 2026.",
+    "D. K. Shivakumar – 25th Chief Minister of Karnataka, sworn in 3 June 2026.",
+    "Nitin Nabin – BJP national president from 20 January 2026, the youngest ever.",
+    "Raj Bhavans renamed Lok Bhavan; Kerala's on 1 December 2025.",
+    "Bishwanath Sinha – Kerala Chief Secretary from 30 June 2026.",
+    "RBI repo rate: 5.50% (7 October 2026), 6% (4 December 2026); stance 'calibrated tightening'.",
+    "CPI inflation 6.1% in October 2026 – above the 6% upper limit.",
+    "India has 103 Ramsar sites; Tamil Nadu has the most (20); Kerala has 3.",
+    "Glaw Lake – Arunachal Pradesh's first Ramsar site (101st, August 2026).",
+    "Cyclone Arnab crossed the Andhra Pradesh coast near Yanam on 28 October 2026.",
+    "INS Amini – ASW shallow water craft, commissioned 18 December 2026 at Visakhapatnam.",
+    "National Dental Commission replaced the Dental Council of India on 19 March 2026."
+   ],
+   "references": [
+    {
+     "title": "Moneylife – RBI raises repo rate by 50 bps to 6% (December 2026)",
+     "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+    },
+    {
+     "title": "Adda247 Current Affairs – Rewind 2026: 7 new Ramsar sites for India",
+     "url": "https://currentaffairs.adda247.com/rewind-2026-complete-list-of-7-new-ramsar-sites-added-in-2026-for-india/"
+    },
+    {
+     "title": "Siasat – D. K. Shivakumar takes oath as 25th Chief Minister of Karnataka",
+     "url": "https://www.siasat.com/dk-shivakumar-takes-oath-as-25th-chief-minister-of-karnataka-3482041/amp/"
+    },
+    {
+     "title": "Naval News – Indian Navy commissions INS Amini and Diving Support Craft",
+     "url": "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft/"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ബിഹാറിലെ ആദ്യ ബി.ജെ.പി. മുഖ്യമന്ത്രിയായി 2026 ഏപ്രിലിൽ സത്യപ്രതിജ്ഞ ചെയ്തത് ആര്?\n\n*Who was sworn in as the first BJP Chief Minister of Bihar in April 2026?*",
+     "options": [
+      "നിതീഷ് കുമാർ (Nitish Kumar)",
+      "സമ്രാട്ട് ചൗധരി (Samrat Choudhary)",
+      "വിജയ് കുമാർ ചൗധരി (Vijay Kumar Chaudhary)",
+      "നിതിൻ നബീൻ (Nitin Nabin)"
+     ],
+     "answer": "B",
+     "explanation": "Samrat Choudhary took oath on 15 April 2026 as Bihar's 24th Chief Minister (മുഖ്യമന്ത്രി) and its first from the BJP, after Nitish Kumar resigned. Vijay Kumar Chaudhary of the JD(U) became a Deputy CM."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ജൂൺ 3-ന് കർണാടകയുടെ 25-ാമത് മുഖ്യമന്ത്രിയായി സത്യപ്രതിജ്ഞ ചെയ്തത് ആര്?\n\n*Who was sworn in as the 25th Chief Minister of Karnataka on 3 June 2026?*",
+     "options": [
+      "സിദ്ധരാമയ്യ (Siddaramaiah)",
+      "ജി. പരമേശ്വര (G. Parameshwara)",
+      "ഡി.കെ. ശിവകുമാർ (D. K. Shivakumar)",
+      "പ്രിയങ്ക് ഖാർഗെ (Priyank Kharge)"
+     ],
+     "answer": "C",
+     "explanation": "Congress leader D. K. Shivakumar succeeded Siddaramaiah as Karnataka's 25th Chief Minister; G. Parameshwara became Deputy Chief Minister. Governor Thaawarchand Gehlot administered the oath."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ജനുവരിയിൽ ബി.ജെ.പി.യുടെ ദേശീയ അധ്യക്ഷനായി ചുമതലയേറ്റ, ഈ പദവി വഹിക്കുന്ന ഏറ്റവും പ്രായം കുറഞ്ഞയാൾ ആര്?\n\n*Who took charge as BJP national president in January 2026, becoming the youngest person to hold the post?*",
+     "options": [
+      "നിതിൻ നബീൻ (Nitin Nabin)",
+      "ജെ.പി. നഡ്ഡ (J. P. Nadda)",
+      "സമ്രാട്ട് ചൗധരി (Samrat Choudhary)",
+      "സുവേന്ദു അധികാരി (Suvendu Adhikari)"
+     ],
+     "answer": "A",
+     "explanation": "Nitin Nabin, aged 45, was elected unopposed and took charge on 20 January 2026, succeeding J. P. Nadda. He is the youngest national president (ദേശീയ അധ്യക്ഷൻ) in the BJP's history."
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയത്തിന്റെ നിർദേശപ്രകാരം ഗവർണർമാരുടെ ഔദ്യോഗിക വസതിയായ 'രാജ് ഭവൻ' ഏത് പേരിലാണ് പുനർനാമകരണം ചെയ്യപ്പെട്ടത്?\n\n*Following a Union Home Ministry direction, by what name are the Governors' residences ('Raj Bhavan') now known?*",
+     "options": [
+      "ജൻ ഭവൻ (Jan Bhavan)",
+      "ലോക് നിവാസ് (Lok Niwas)",
+      "സേവാ ഭവൻ (Seva Bhavan)",
+      "ലോക് ഭവൻ (Lok Bhavan)"
+     ],
+     "answer": "D",
+     "explanation": "Raj Bhavans became Lok Bhavan (ലോക് ഭവൻ); Kerala's Raj Bhavan in Thiruvananthapuram was renamed on 1 December 2025. Lieutenant Governors' residences are called Lok Niwas."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ജൂൺ 30-ന് കേരളത്തിന്റെ ചീഫ് സെക്രട്ടറിയായി ചുമതലയേറ്റത് ആര്?\n\n*Who took charge as Chief Secretary of Kerala on 30 June 2026?*",
+     "options": [
+      "ഡോ. എ. ജയതിലക് (Dr A. Jayathilak)",
+      "ബിശ്വനാഥ് സിൻഹ (Bishwanath Sinha)",
+      "ശാരദ മുരളീധരൻ (Sarada Muraleedharan)",
+      "കെ.ആർ. ജ്യോതിലാൽ (K. R. Jyothilal)"
+     ],
+     "answer": "B",
+     "explanation": "Bishwanath Sinha, a 1992-batch IAS officer, became Chief Secretary (ചീഫ് സെക്രട്ടറി) when Dr A. Jayathilak retired on 30 June 2026. The Chief Secretary heads the state civil service."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ഡിസംബർ 4-ലെ പണനയ പ്രഖ്യാപനത്തിനു ശേഷം റിസർവ് ബാങ്കിന്റെ റിപ്പോ നിരക്ക് എത്ര?\n\n*What is the RBI's repo rate after the monetary policy announcement of 4 December 2026?*",
+     "options": [
+      "5.25%",
+      "5.50%",
+      "6.00%",
+      "6.25%"
+     ],
+     "answer": "C",
+     "explanation": "The MPC raised the repo rate (റിപ്പോ നിരക്ക്) by 50 basis points to 6% on 4 December 2026, after a 25 bps hike to 5.50% on 7 October. 6.25% is the new MSF and Bank Rate."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ഒക്ടോബറിൽ റിസർവ് ബാങ്കിന്റെ പണനയ സമിതി സ്വീകരിച്ച പുതിയ നയസമീപനം (stance) ഏത്?\n\n*Which new policy stance did the RBI's Monetary Policy Committee adopt in October 2026?*",
+     "options": [
+      "കാലിബ്രേറ്റഡ് ടൈറ്റനിങ് (Calibrated tightening)",
+      "ന്യൂട്രൽ (Neutral)",
+      "അക്കോമഡേറ്റീവ് (Accommodative)",
+      "വിത്ഡ്രോവൽ ഓഫ് അക്കോമഡേഷൻ (Withdrawal of accommodation)"
+     ],
+     "answer": "A",
+     "explanation": "On 7 October 2026 the MPC raised the repo rate to 5.50% – its first hike since February 2023 – and changed the stance from 'neutral' to 'calibrated tightening' because inflation (പണപ്പെരുപ്പം) was rising."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ഡിസംബറിലെ കണക്കനുസരിച്ച് ഇന്ത്യയിലെ ആകെ റാംസർ സൈറ്റുകളുടെ എണ്ണം എത്ര?\n\n*As of December 2026, how many Ramsar sites does India have?*",
+     "options": [
+      "96",
+      "100",
+      "101",
+      "103"
+     ],
+     "answer": "D",
+     "explanation": "Seven wetlands were added in 2026, taking India from 96 to 103 Ramsar sites (റാംസർ തണ്ണീർത്തടങ്ങൾ). The last two, Sukhna Wetland (Chandigarh) and Sauj Jheel (UP), were added on 15 October 2026."
+    },
+    {
+     "type": "mcq",
+     "q": "അരുണാചൽ പ്രദേശിലെ ആദ്യ റാംസർ സൈറ്റായി 2026-ൽ പ്രഖ്യാപിക്കപ്പെട്ട തടാകം ഏത്?\n\n*Which lake was declared Arunachal Pradesh's first Ramsar site in 2026?*",
+     "options": [
+      "സുഖ്ന തടാകം (Sukhna Lake)",
+      "ഗ്ലോ തടാകം (Glaw Lake)",
+      "ചിൽക്ക തടാകം (Chilika Lake)",
+      "ലോക്തക് തടാകം (Loktak Lake)"
+     ],
+     "answer": "B",
+     "explanation": "Glaw Lake in Lohit district became India's 101st and Arunachal Pradesh's first Ramsar site on 3 August 2026. Chilika (Odisha) was one of India's first two Ramsar sites, and Loktak is in Manipur."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ഡിസംബർ 18-ന് കമ്മീഷൻ ചെയ്ത ഐ.എൻ.എസ്. അമിനി എന്ന യുദ്ധക്കപ്പലിന് പേര് ലഭിച്ചത് ഏത് പ്രദേശത്തെ ദ്വീപിൽ നിന്നാണ്?\n\n*INS Amini, commissioned on 18 December 2026, is named after an island in which territory?*",
+     "options": [
+      "ആൻഡമാൻ നിക്കോബാർ (Andaman and Nicobar)",
+      "ലക്ഷദ്വീപ് (Lakshadweep)",
+      "ഗോവ (Goa)",
+      "പുതുച്ചേരി (Puducherry)"
+     ],
+     "answer": "B",
+     "explanation": "INS Amini, an anti-submarine warfare shallow water craft built by GRSE, Kolkata, is named after Amini Island in Lakshadweep (ലക്ഷദ്വീപ്). It was commissioned at Visakhapatnam."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ഒക്ടോബർ 28-ന് യാനത്തിനു സമീപം ആന്ധ്രാപ്രദേശ് തീരം കടന്ന ചുഴലിക്കാറ്റ് ഏത്?\n\n*Which cyclone crossed the Andhra Pradesh coast near Yanam on 28 October 2026?*",
+     "options": [
+      "മോൻത (Montha)",
+      "ഫെൻഗൽ (Fengal)",
+      "മിഷോങ് (Michaung)",
+      "അർണബ് (Arnab)"
+     ],
+     "answer": "D",
+     "explanation": "Cyclone Arnab (അർണബ് ചുഴലിക്കാറ്റ്) crossed the coast near Yanam, a part of the Union Territory of Puducherry, on 28 October 2026; about one lakh people were evacuated."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 മാർച്ച് 19 മുതൽ ഡെന്റൽ കൗൺസിൽ ഓഫ് ഇന്ത്യയ്ക്ക് പകരം നിലവിൽ വന്ന സ്ഥാപനം ഏത്?\n\n*Which body replaced the Dental Council of India from 19 March 2026?*",
+     "options": [
+      "നാഷണൽ ഡെന്റൽ കമ്മീഷൻ (National Dental Commission)",
+      "നാഷണൽ മെഡിക്കൽ കമ്മീഷൻ (National Medical Commission)",
+      "ഡെന്റൽ റെഗുലേറ്ററി അതോറിറ്റി (Dental Regulatory Authority)",
+      "നാഷണൽ ഹെൽത്ത് അതോറിറ്റി (National Health Authority)"
+     ],
+     "answer": "A",
+     "explanation": "The National Dental Commission replaced the Dental Council of India on 19 March 2026, and the Dentists Act, 1948 was repealed; Dr Sanjay Tewari is its first chairperson. The National Medical Commission had similarly replaced the Medical Council of India in 2020."
     }
    ],
    "pyqs": []
@@ -434,7 +716,7 @@
    "sections": [
     {
      "heading": "Conflicts and leaders removed",
-     "body": "| Date (2026) | Event |\n|---|---|\n| 3 January | US forces captured Venezuela's President **Nicolás Maduro** and his wife in Caracas and flew them to New York to face drug and terrorism charges |\n| 28 February | The **US and Israel launched a war on Iran**; Supreme Leader **Ayatollah Ali Khamenei (ആയത്തുള്ള അലി ഖമേനി)** was killed in a strike on Tehran |\n| 8 March | Iran's **Assembly of Experts** (88-member clerical body) named his son **Mojtaba Khamenei** the new Supreme Leader |\n| After the attack | Iran blockaded the **Strait of Hormuz (ഹോർമുസ് കടലിടുക്ക്)**, pushing up world oil prices; groups allied to Iran in Lebanon and Yemen joined the fighting |\n| June | The G7 welcomed an announced US–Iran deal and backed efforts to reopen the strait |\n\n**Background facts PSC links to these:**\n- Iran's Supreme Leader is chosen by the **Assembly of Experts**. Ali Khamenei had held the post since **1989**, after Ayatollah Khomeini.\n- The Strait of Hormuz links the **Persian Gulf** with the **Gulf of Oman** and the Arabian Sea; a large share of the world's oil passes through it.\n- Venezuela has the world's largest proven oil reserves; Maduro had ruled since 2013 after Hugo Chávez.\n\n**Health emergency:** In May 2026 the Democratic Republic of Congo declared an outbreak of the **Bundibugyo strain of Ebola (എബോള)**, for which there is no proven vaccine. It spread to Uganda, Kenya and Nigeria and became the DRC's worst Ebola outbreak."
+     "body": "| Date (2026) | Event |\n|---|---|\n| 3 January | US forces captured Venezuela's President **Nicolás Maduro** and his wife in Caracas and flew them to New York to face drug and terrorism charges |\n| 28 February | The **US and Israel launched a war on Iran**; Supreme Leader **Ayatollah Ali Khamenei (ആയത്തുള്ള അലി ഖമേനി)** was killed in a strike on Tehran |\n| 8 March | Iran's **Assembly of Experts** (88-member clerical body) named his son **Mojtaba Khamenei** the new Supreme Leader |\n| After the attack | Iran blockaded the **Strait of Hormuz (ഹോർമുസ് കടലിടുക്ക്)**, pushing up world oil prices; groups allied to Iran in Lebanon and Yemen joined the fighting |\n| June | The G7 welcomed an announced US–Iran deal and backed efforts to reopen the strait |\n\n**Background facts PSC links to these:**\n- Iran's Supreme Leader is chosen by the **Assembly of Experts**. Ali Khamenei had held the post since **1989**, after Ayatollah Khomeini.\n- The Strait of Hormuz links the **Persian Gulf** with the **Gulf of Oman** and the Arabian Sea; a large share of the world's oil passes through it.\n- Venezuela has the world's largest proven oil reserves; Maduro had ruled since 2013 after Hugo Chávez.\n\n**Health emergency:** In May 2026 the Democratic Republic of Congo declared an outbreak of the **Bundibugyo strain of Ebola (എബോള)**, for which there is no proven vaccine. It spread to Uganda, Kenya and Nigeria and became the DRC's worst Ebola outbreak.\n\n**2025 background asked in 2026 papers:** US President Donald Trump and Russian President Vladimir Putin met at the **Alaska summit** (Anchorage, 15 August 2025) to discuss the war in Ukraine."
     },
     {
      "heading": "Elections and new leaders",
@@ -446,7 +728,7 @@
     },
     {
      "heading": "The UN and international organisations",
-     "body": "**UN leadership change (ഐക്യരാഷ്ട്രസഭ)**\n- **António Guterres**' second five-year term as UN Secretary-General ends on **31 December 2026**.\n- Member states had not agreed on a permanent successor by December. On **23 December 2026** the General Assembly (on the Security Council's recommendation of 21 December) appointed **Catherine Pollard** of **Guyana** as **caretaker Secretary-General** from **1 January to 28 February 2027**.\n- She is the **first woman to lead the United Nations**. Under the Council's text she will not be considered for the permanent post. She was the UN's Under-Secretary-General for Management Strategy, Policy and Compliance.\n\n**UN International Years 2026 (അന്താരാഷ്ട്ര വർഷങ്ങൾ)**\n1. International Year of **Rangelands and Pastoralists**\n2. International Year of **Volunteers for Sustainable Development**\n3. International Year of **the Woman Farmer**\n\n**World Environment Day 2026 (5 June):** hosted by **Azerbaijan**; the focus was climate change.\n\n**Science and space:** NASA's **Artemis II** launched on **1 April 2026** with four astronauts – the **first crewed flight around the Moon in more than 50 years** (since Apollo 17 in 1972). The crew travelled farther from Earth than any humans before, beating Apollo 13's 1970 record, and splashed down on 10 April 2026.\n\n**Disaster:** On 26 August 2026 a glacier collapse on the Nepal–China (Tibet) border caused a huge flood that killed more than 1,400 people."
+     "body": "**UN leadership change (ഐക്യരാഷ്ട്രസഭ)**\n- **António Guterres**' second five-year term as UN Secretary-General ends on **31 December 2026**.\n- Member states had not agreed on a permanent successor by December. On **23 December 2026** the General Assembly (on the Security Council's recommendation of 21 December) appointed **Catherine Pollard** of **Guyana** as **caretaker Secretary-General** from **1 January to 28 February 2027**.\n- She is the **first woman to lead the United Nations**. Under the Council's text she will not be considered for the permanent post. She was the UN's Under-Secretary-General for Management Strategy, Policy and Compliance.\n\n**UN International Years 2026 (അന്താരാഷ്ട്ര വർഷങ്ങൾ)**\n1. International Year of **Rangelands and Pastoralists**\n2. International Year of **Volunteers for Sustainable Development**\n3. International Year of **the Woman Farmer**\n\n**World Environment Day 2026 (5 June):** hosted by **Azerbaijan**; the focus was climate change.\n\n**Science and space:** NASA's **Artemis II** launched on **1 April 2026** with four astronauts – the **first crewed flight around the Moon in more than 50 years** (since Apollo 17 in 1972). The crew travelled farther from Earth than any humans before, beating Apollo 13's 1970 record, and splashed down on 10 April 2026.\n\n**Disaster:** On 26 August 2026 a glacier collapse on the Nepal–China (Tibet) border caused a huge flood that killed more than 1,400 people.\n\n**Earlier International Years:** 2025 was the **International Year of Quantum Science and Technology**; 2023 was the International Year of Millets."
     }
    ],
    "keyPoints": [
@@ -625,9 +907,76 @@
      ],
      "answer": "A",
      "explanation": "The USA hosted the 2026 G20 (ജി-20) at Miami (Doral), planned for 14–15 December 2026; South Africa, the 2025 host, was not invited. India hosted in 2023 and Brazil in 2024."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ജനുവരി 3-ന് യു.എസ്. സേന പിടികൂടി ന്യൂയോർക്കിലേക്ക് കൊണ്ടുപോയ ഭരണാധികാരി ഏത് രാജ്യത്തിന്റെ പ്രസിഡന്റായിരുന്നു?\n\n*The leader captured by US forces on 3 January 2026 and flown to New York was the President of which country?*",
+     "options": [
+      "ക്യൂബ (Cuba)",
+      "ഇറാൻ (Iran)",
+      "നിക്കരാഗ്വ (Nicaragua)",
+      "വെനസ്വേല (Venezuela)"
+     ],
+     "answer": "D",
+     "explanation": "Nicolás Maduro, President of Venezuela (വെനസ്വേല) since 2013, was captured in Caracas on 3 January 2026. Venezuela has the world's largest proven oil reserves."
+    },
+    {
+     "type": "mcq",
+     "q": "2026-ലെ യുദ്ധകാലത്ത് ഇറാൻ ഉപരോധിച്ച ഹോർമുസ് കടലിടുക്ക് പേർഷ്യൻ ഉൾക്കടലിനെ ഏതുമായി ബന്ധിപ്പിക്കുന്നു?\n\n*The Strait of Hormuz, blockaded by Iran during the 2026 war, links the Persian Gulf with which water body?*",
+     "options": [
+      "ഒമാൻ ഉൾക്കടൽ (Gulf of Oman)",
+      "ചെങ്കടൽ (Red Sea)",
+      "ഏഡൻ ഉൾക്കടൽ (Gulf of Aden)",
+      "കാസ്പിയൻ കടൽ (Caspian Sea)"
+     ],
+     "answer": "A",
+     "explanation": "The Strait of Hormuz (ഹോർമുസ് കടലിടുക്ക്) joins the Persian Gulf to the Gulf of Oman and the Arabian Sea; a large share of the world's oil passes through it, so the blockade pushed up oil prices."
+    },
+    {
+     "type": "mcq",
+     "q": "18-ാമത് ബ്രിക്സ് ഉച്ചകോടി (2026 സെപ്റ്റംബർ) നടന്ന നഗരം ഏത്?\n\n*Where was the 18th BRICS Summit (September 2026) held?*",
+     "options": [
+      "റിയോ ഡി ജനീറോ (Rio de Janeiro)",
+      "ന്യൂഡൽഹി (New Delhi)",
+      "കസാൻ (Kazan)",
+      "ജോഹന്നാസ്ബർഗ് (Johannesburg)"
+     ],
+     "answer": "B",
+     "explanation": "India chaired BRICS in 2026 and hosted the 18th summit (ഉച്ചകോടി) in New Delhi on 12–13 September, which adopted the New Delhi Declaration. India took over the chair from Brazil on 1 January 2026."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "അലാസ്ക ഉച്ചകോടി ഏതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?\n\n*Alaska summit is related with :*",
+     "options": [
+      "ട്രംപ് – സെലൻസ്കി (Trump – Zelensky)",
+      "മോദി – ട്രംപ് (Modi – Trump)",
+      "ട്രംപ് – പുടിൻ (Trump – Putin)",
+      "നെതന്യാഹു – ട്രംപ് (Netanyahu – Trump)"
+     ],
+     "answer": "C",
+     "explanation": "The Alaska summit (ഉച്ചകോടി) of 15 August 2025 at Anchorage was a meeting between US President Donald Trump and Russian President Vladimir Putin on the war in Ukraine.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഐക്യരാഷ്ട്രസഭ 2025-നെ ഏത് വർഷമായാണ് പ്രഖ്യാപിച്ചത്?\n\n*The United Nations has proclaimed the year 2025 as the __________ :*",
+     "options": [
+      "വനിതാ കർഷകരുടെ അന്താരാഷ്ട്ര വർഷം (International Year of the Woman Farmer)",
+      "ക്വാണ്ടം ശാസ്ത്ര-സാങ്കേതികവിദ്യയുടെ അന്താരാഷ്ട്ര വർഷം (International Year of Quantum Science and Technology)",
+      "ചെറുധാന്യങ്ങളുടെ അന്താരാഷ്ട്ര വർഷം (International Year of Millets)",
+      "സുസ്ഥിര വികസനത്തിനായുള്ള അടിസ്ഥാന ശാസ്ത്രങ്ങളുടെ അന്താരാഷ്ട്ര വർഷം (International Year of Basic Sciences for Sustainable Development)"
+     ],
+     "answer": "B",
+     "explanation": "2025 was the International Year of Quantum Science and Technology, marking 100 years of quantum mechanics. The Woman Farmer is one of the UN International Years of 2026, and 2023 was the International Year of Millets.",
+     "year": 2026,
+     "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "cur-sports-2026",
@@ -831,6 +1180,42 @@
      ],
      "answer": "D",
      "explanation": "Italy's Jannik Sinner beat Alexander Zverev in four sets to retain his Wimbledon (വിംബിൾഡൺ) title. Linda Nosková of Czechia won the women's singles, her first major."
+    },
+    {
+     "type": "mcq",
+     "q": "2025–26 രഞ്ജി ട്രോഫി ക്രിക്കറ്റ് കിരീടം ആദ്യമായി നേടിയ ടീം ഏത്?\n\n*Which team won the Ranji Trophy for the first time in 2025–26?*",
+     "options": [
+      "കർണാടക (Karnataka)",
+      "കേരളം (Kerala)",
+      "ജമ്മു കശ്മീർ (Jammu and Kashmir)",
+      "വിദർഭ (Vidarbha)"
+     ],
+     "answer": "C",
+     "explanation": "Jammu and Kashmir won their first Ranji Trophy (രഞ്ജി ട്രോഫി) title in 2025–26, beating Karnataka on first-innings lead in a final that ended in February 2026."
+    },
+    {
+     "type": "mcq",
+     "q": "2026-ലെ വനിതാ ടി20 ലോകകപ്പ് ക്രിക്കറ്റ് ജേതാക്കൾ ആര്?\n\n*Who won the 2026 Women's T20 World Cup?*",
+     "options": [
+      "ഓസ്ട്രേലിയ (Australia)",
+      "ഇന്ത്യ (India)",
+      "ഇംഗ്ലണ്ട് (England)",
+      "ന്യൂസിലൻഡ് (New Zealand)"
+     ],
+     "answer": "A",
+     "explanation": "Australia won the 2026 Women's T20 World Cup held in England and Wales (12 June – 5 July 2026); India went out in the group stage. Do not mix it up with the men's event, which India won."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 ഫിഫ ലോകകപ്പിലെ മികച്ച കളിക്കാരനുള്ള ഗോൾഡൻ ബോൾ നേടിയത് ആര്?\n\n*Who won the Golden Ball for the best player at the 2026 FIFA World Cup?*",
+     "options": [
+      "കിലിയൻ എംബാപ്പെ (Kylian Mbappé)",
+      "ലയണൽ മെസ്സി (Lionel Messi)",
+      "ഉനായ് സിമോൺ (Unai Simón)",
+      "റോഡ്രി (Rodri)"
+     ],
+     "answer": "D",
+     "explanation": "Spain's Rodri won the Golden Ball as Spain took their second World Cup. Mbappé won the Golden Boot (10 goals) and Unai Simón the Golden Glove."
     }
    ],
    "pyqs": []
@@ -1041,6 +1426,42 @@
      ],
      "answer": "A",
      "explanation": "R. Rajasree won the 50th Vayalar Award (വയലാർ അവാർഡ്) for Athreyakam, announced on 4 October 2026. The award, in memory of poet Vayalar Ramavarma, carries ₹1 lakh and a bronze sculpture by Kanayi Kunhiraman."
+    },
+    {
+     "type": "mcq",
+     "q": "2026-ൽ പ്രഖ്യാപിച്ച ആകെ പത്മ പുരസ്കാരങ്ങളുടെ എണ്ണം എത്ര?\n\n*How many Padma awards were announced in 2026?*",
+     "options": [
+      "139",
+      "131",
+      "113",
+      "128"
+     ],
+     "answer": "B",
+     "explanation": "131 Padma awards (പത്മ പുരസ്കാരങ്ങൾ) were announced on 25 January 2026: 5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri. Note 113 is the Padma Shri count alone."
+    },
+    {
+     "type": "mcq",
+     "q": "2025-ലെ കേന്ദ്ര സാഹിത്യ അക്കാദമി പുരസ്കാരം (മലയാളം) നേടിയ 'മായാമനുഷ്യർ' എന്ന നോവലിന്റെ രചയിതാവ് ആര്?\n\n*Who wrote the novel 'Maayaamanushyar', which won the Kendra Sahitya Akademi Award 2025 for Malayalam?*",
+     "options": [
+      "ആർ. രാജശ്രീ (R. Rajasree)",
+      "മേതിൽ രാധാകൃഷ്ണൻ (Methil Radhakrishnan)",
+      "എൻ. പ്രഭാകരൻ (N. Prabhakaran)",
+      "കെ.ജി. ശങ്കരപ്പിള്ള (K. G. Sankara Pillai)"
+     ],
+     "answer": "C",
+     "explanation": "N. Prabhakaran won the Kendra Sahitya Akademi Award (സാഹിത്യ അക്കാദമി പുരസ്കാരം) 2025 for Malayalam for Maayaamanushyar, announced on 16 March 2026. R. Rajasree won the 50th Vayalar Award and Methil Radhakrishnan the Ezhuthachan Puraskaram."
+    },
+    {
+     "type": "mcq",
+     "q": "72-ാമത് ദേശീയ ചലച്ചിത്ര പുരസ്കാരങ്ങളിൽ മികച്ച മലയാള ചിത്രമായി തിരഞ്ഞെടുക്കപ്പെട്ടത് ഏത്?\n\n*Which film was chosen as the Best Malayalam Film at the 72nd National Film Awards?*",
+     "options": [
+      "ഫെമിനിച്ചി ഫാത്തിമ (Feminichi Fathima)",
+      "ഭ്രമയുഗം (Bramayugam)",
+      "മഞ്ഞുമ്മൽ ബോയ്സ് (Manjummel Boys)",
+      "പ്രേമലു (Premalu)"
+     ],
+     "answer": "A",
+     "explanation": "Feminichi Fathima was the Best Malayalam Film at the 72nd National Film Awards (announced 18 July 2026). Its lead, Shamla Hamza, had won the Kerala State Best Actress award for the same film."
     }
    ],
    "pyqs": []
@@ -1242,6 +1663,42 @@
      ],
      "answer": "D",
      "explanation": "Ahmedabad will host the centenary 2030 Commonwealth Games; New Delhi hosted in 2010. Bhubaneswar will host the 2028 World Athletics Indoor Championships."
+    },
+    {
+     "type": "mcq",
+     "q": "സാരനാഥിനെ ലോക പൈതൃക പട്ടികയിൽ ഉൾപ്പെടുത്തിയ 48-ാമത് ലോക പൈതൃക സമിതി സമ്മേളനം (2026 ജൂലൈ) നടന്ന നഗരം ഏത്?\n\n*In which city was the 48th World Heritage Committee session (July 2026), which inscribed Sarnath, held?*",
+     "options": [
+      "പാരിസ് (Paris)",
+      "ന്യൂഡൽഹി (New Delhi)",
+      "ബുസാൻ (Busan)",
+      "റിയാദ് (Riyadh)"
+     ],
+     "answer": "C",
+     "explanation": "The 48th World Heritage Committee met at Busan, South Korea, and inscribed the Ancient Buddhist Site of Sarnath as India's 45th UNESCO World Heritage Site (ലോക പൈതൃക കേന്ദ്രം) on 25 July 2026."
+    },
+    {
+     "type": "mcq",
+     "q": "2026-ലെ റിപ്പബ്ലിക് ദിന പ്രമേയമായ 'വന്ദേമാതരം' ബങ്കിം ചന്ദ്ര ചാറ്റർജി രചിച്ചത് ഏത് വർഷം?\n\n*In which year did Bankim Chandra Chattopadhyay write 'Vande Mataram', the theme of Republic Day 2026?*",
+     "options": [
+      "1882",
+      "1905",
+      "1857",
+      "1875"
+     ],
+     "answer": "D",
+     "explanation": "Vande Mataram was written in 1875, hence '150 years of Vande Mataram' in 2026. It later appeared in his novel Anandamath (1882) and is India's national song (ദേശീയ ഗീതം)."
+    },
+    {
+     "type": "mcq",
+     "q": "2026 നവംബർ 1-ലെ കേരളപ്പിറവി സംസ്ഥാന രൂപീകരണത്തിന്റെ എത്രാമത്തെ വാർഷികമായിരുന്നു?\n\n*Kerala Piravi on 1 November 2026 marked which anniversary of the formation of the state?*",
+     "options": [
+      "70-ാമത്തെ (70th)",
+      "69-ാമത്തെ (69th)",
+      "75-ാമത്തെ (75th)",
+      "65-ാമത്തെ (65th)"
+     ],
+     "answer": "A",
+     "explanation": "Kerala was formed on 1 November 1956, so Kerala Piravi (കേരളപ്പിറവി) 2026 was the 70th. It was also the first Kerala Piravi under the new official name 'Keralam'."
     }
    ],
    "pyqs": []

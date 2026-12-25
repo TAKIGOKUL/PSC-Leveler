@@ -2,6 +2,7 @@ import '../theme.dart';
 import '../ui.dart';
 import '../widgets/common.dart';
 import '../widgets/glass_nav.dart';
+import '../widgets/voice_setup.dart';
 import 'practice_screen.dart';
 import 'settings_screen.dart';
 import 'study_screen.dart';
@@ -28,6 +29,14 @@ class HomeShell extends StatefulWidget {
 class _HomeShellState extends State<HomeShell> {
   int _index = 0;
   final _visited = <int>{0};
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) maybeShowVoiceSetup(context);
+    });
+  }
 
   void _select(int i) => setState(() {
         _index = i;

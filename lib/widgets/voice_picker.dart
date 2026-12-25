@@ -55,7 +55,16 @@ class _VoiceSheet extends StatelessWidget {
                       padding: const EdgeInsets.fromLTRB(8, 0, 8, 12),
                       children: [
                         if (tts.kokoro.supported) ..._kokoro(context, tts),
-                        if (tts.kokoro.supported) _heading(context, 'Device voices'),
+                        _heading(context, tts.indianVoices || !tts.voicesLoaded ? 'Device voices · English (India)' : 'Device voices'),
+                        if (tts.voicesLoaded && tts.voices.isNotEmpty && !tts.indianVoices)
+                          Padding(
+                            padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                            child: Text(
+                              'This device has no English (India) voice, so other English voices are shown. On Android, '
+                              'open Speech Services by Google in system settings and install English (India).',
+                              style: TextStyle(color: c.muted, fontSize: 13),
+                            ),
+                          ),
                         _tile(context, null, auto, 'Automatic',
                             tts.usingKokoro ? 'Kokoro when downloaded' : (tts.bestVoice == null ? 'System default voice' : tts.bestVoice!.label)),
                         if (tts.voices.isEmpty)

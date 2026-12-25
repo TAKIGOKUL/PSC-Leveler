@@ -199,6 +199,42 @@
      ],
      "answer": "D",
      "explanation": "-തോറും already means 'every', so adding എല്ലാ repeats the idea. 'ഞായറാഴ്ചതോറും' (or 'എല്ലാ ഞായറാഴ്ചയും') is correct on its own."
+    },
+    {
+     "type": "mcq",
+     "q": "'സ്വതന്ത്രമായിരിക്കുന്ന അവസ്ഥ' എന്നർഥമുള്ള പദത്തിന്റെ ശരിയായ രൂപം ഏത്?",
+     "options": [
+      "സ്വാതന്ത്രം",
+      "സ്വതന്ത്ര്യം",
+      "സ്വാതന്ത്ര്യം",
+      "സ്വാതന്ദ്ര്യം"
+     ],
+     "answer": "C",
+     "explanation": "The abstract noun is സ്വാതന്ത്ര്യം (freedom): long സ്വാ at the start and the cluster ന്ത്ര്യ at the end. Dropping the final യ (സ്വാതന്ത്രം) is the commonest error, as in ദാരിദ്ര്യം."
+    },
+    {
+     "type": "mcq",
+     "q": "'ചെയ്ത തെറ്റിനുള്ള പരിഹാരകർമം' എന്നർഥമുള്ള പദത്തിന്റെ ശരിയായ എഴുത്ത് ഏത്?",
+     "options": [
+      "പ്രായശ്ചിത്തം",
+      "പ്രായചിത്തം",
+      "പ്രാശ്ചിത്തം",
+      "പ്രായശ്ചിതം"
+     ],
+     "answer": "A",
+     "explanation": "പ്രായശ്ചിത്തം (atonement) has the ശ്ച cluster and a doubled ത്ത at the end. പ്രായചിത്തം and പ്രായശ്ചിതം are wrong forms often given as options."
+    },
+    {
+     "type": "mcq",
+     "q": "'കണ്ണുകൊണ്ട് നേരിട്ടു കണ്ട സാക്ഷി' എന്നർഥമുള്ള പദത്തിന്റെ ശരിയായ രൂപം ഏത്?",
+     "options": [
+      "ദൃഷ്ടസാക്ഷി",
+      "ദൃക്സാക്ഷി",
+      "ദ്രിക്സാക്ഷി",
+      "ദൃസാക്ഷി"
+     ],
+     "answer": "B",
+     "explanation": "The correct word for an eye-witness is ദൃക്സാക്ഷി, from ദൃക് (sight) + സാക്ഷി (witness). ദൃഷ്ടസാക്ഷി is a common wrong form."
     }
    ],
    "pyqs": [
@@ -415,6 +451,42 @@
      ],
      "answer": "B",
      "explanation": "കൂപമണ്ഡൂകം (കൂപം = well, മണ്ഡൂകം = frog) describes a person with narrow knowledge who thinks their small world is everything – exactly 'a frog in the well'."
+    },
+    {
+     "type": "mcq",
+     "q": "'Where there is a will, there is a way' എന്നതിന്റെ ഉചിതമായ മലയാള സമാനം ഏത്?",
+     "options": [
+      "പലതുള്ളി പെരുവെള്ളം",
+      "വിതച്ചതേ കൊയ്യൂ",
+      "ഒത്തുപിടിച്ചാൽ മലയും പോരും",
+      "മനസ്സുണ്ടെങ്കിൽ മാർഗമുണ്ട്"
+     ],
+     "answer": "D",
+     "explanation": "മനസ്സുണ്ടെങ്കിൽ മാർഗമുണ്ട് (if there is a mind, there is a way) matches 'Where there is a will, there is a way'. In translation (പരിഭാഷ) questions, match the idea of the proverb, not the words."
+    },
+    {
+     "type": "mcq",
+     "q": "'Barking dogs seldom bite' എന്നതിന്റെ മലയാള സമാനം ഏത്?",
+     "options": [
+      "കുരയ്ക്കും പട്ടി കടിക്കില്ല",
+      "ആനയ്ക്കും അടി തെറ്റും",
+      "മുറ്റത്തെ മുല്ലയ്ക്ക് മണമില്ല",
+      "നിറകുടം തുളുമ്പില്ല"
+     ],
+     "answer": "A",
+     "explanation": "കുരയ്ക്കും പട്ടി കടിക്കില്ല is the direct Malayalam equivalent: those who threaten loudly seldom act. Note the related proverb നിറകുടം തുളുമ്പില്ല, which matches 'Empty vessels make the most noise'."
+    },
+    {
+     "type": "mcq",
+     "q": "'Notification' എന്ന പദത്തിന്റെ ഔദ്യോഗിക മലയാളം ഏത്?",
+     "options": [
+      "നിവേദനം",
+      "സത്യവാങ്മൂലം",
+      "വിജ്ഞാപനം",
+      "അവധി"
+     ],
+     "answer": "C",
+     "explanation": "Notification = വിജ്ഞാപനം, the official term used in Kerala government orders. നിവേദനം is a memorandum or petition and സത്യവാങ്മൂലം is an affidavit."
     }
    ],
    "pyqs": [
@@ -633,6 +705,42 @@
      ],
      "answer": "B",
      "explanation": "അംബരം is a നാനാർഥപദം meaning both sky (ആകാശം) and cloth (വസ്ത്രം). That is why ദിഗംബരൻ means 'one clothed by the directions', i.e. unclothed."
+    },
+    {
+     "type": "mcq",
+     "q": "'കുടിക്കാനുള്ള ആഗ്രഹം' – ഒറ്റപ്പദം ഏത്?",
+     "options": [
+      "ബുഭുക്ഷ",
+      "പിപാസ",
+      "ജിഗീഷ",
+      "ദിദൃക്ഷ"
+     ],
+     "answer": "B",
+     "explanation": "പിപാസ is the desire to drink (thirst). ബുഭുക്ഷ is the desire to eat, ജിഗീഷ the desire to win and ദിദൃക്ഷ the desire to see – a group of 'desire' words (ഒറ്റപ്പദം) PSC loves to mix up."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഭൂമി' എന്ന പദത്തിന്റെ പര്യായം ഏത്?",
+     "options": [
+      "ഗഗനം",
+      "ജലദം",
+      "അനലൻ",
+      "വസുധ"
+     ],
+     "answer": "D",
+     "explanation": "വസുധ is a synonym (പര്യായം) of ഭൂമി, along with ധര, ക്ഷിതി, ഉർവി, അവനി and മേദിനി. ഗഗനം means sky, ജലദം means cloud and അനലൻ means fire."
+    },
+    {
+     "type": "mcq",
+     "q": "'ശാശ്വതം' എന്ന പദത്തിന്റെ വിപരീതം ഏത്?",
+     "options": [
+      "നശ്വരം",
+      "നിത്യം",
+      "സ്ഥിരം",
+      "അനശ്വരം"
+     ],
+     "answer": "A",
+     "explanation": "ശാശ്വതം means everlasting; its opposite (വിപരീതം) is നശ്വരം (perishable). നിത്യം, സ്ഥിരം and അനശ്വരം all mean nearly the same as ശാശ്വതം."
     }
    ],
    "pyqs": [
@@ -879,6 +987,42 @@
      ],
      "answer": "A",
      "explanation": "Someone asks how much rice there is and the reply is about five measures of gram. The proverb describes an answer that has nothing to do with the question."
+    },
+    {
+     "type": "mcq",
+     "q": "'കടലാസുപുലി' എന്ന ശൈലിയുടെ അർഥം എന്ത്?",
+     "options": [
+      "അതിബുദ്ധിമാൻ",
+      "പേരിനു മാത്രം ശക്തൻ",
+      "കപടസ്നേഹി",
+      "അലസൻ"
+     ],
+     "answer": "B",
+     "explanation": "A കടലാസുപുലി (paper tiger) looks fierce but has no real power, so the meaning is 'strong only in name'. The English idiom 'paper tiger' has the same sense."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഉണ്ടചോറിൽ കല്ലിടുക' എന്ന ശൈലിയുടെ അർഥം എന്ത്?",
+     "options": [
+      "അധ്വാനം പാഴാക്കുക",
+      "ഭക്ഷണം പാഴാക്കുക",
+      "കള്ളം പറയുക",
+      "നന്ദികേട് കാണിക്കുക"
+     ],
+     "answer": "D",
+     "explanation": "To put a stone in the rice one has eaten means to betray the person who fed you – showing ingratitude (നന്ദികേട്). It is close in sense to ഇരിക്കും കൊമ്പ് മുറിക്കുക."
+    },
+    {
+     "type": "mcq",
+     "q": "'അണ്ണാൻകുഞ്ഞും തന്നാലായത്' എന്ന പഴഞ്ചൊല്ലിന്റെ അർഥം എന്ത്?",
+     "options": [
+      "ചെറിയവരും കഴിവിനൊത്ത് സഹായിക്കണം",
+      "ചെറിയവർക്ക് ഒന്നും ചെയ്യാനാവില്ല",
+      "അധ്വാനിച്ചാലേ ഫലമുള്ളൂ",
+      "ഐക്യമാണ് ശക്തി"
+     ],
+     "answer": "A",
+     "explanation": "From the Ramayana story of the squirrel that helped build the bridge to Lanka: everyone, however small, should help as far as they can. This പഴഞ്ചൊല്ല് praises small but sincere contributions."
     }
    ],
    "pyqs": [
@@ -1096,6 +1240,42 @@
      ],
      "answer": "A",
      "explanation": "Malayalam has two numbers, ഏകവചനം and ബഹുവചനം. Sanskrit's third number, the dual (ദ്വിവചനം), does not exist in Malayalam or other Dravidian languages."
+    },
+    {
+     "type": "mcq",
+     "q": "'ശ്രീമാൻ' എന്ന പദത്തിന്റെ സ്ത്രീലിംഗം ഏത്?",
+     "options": [
+      "ശ്രീമാനി",
+      "ശ്രീമതി",
+      "ശ്രീമത്തി",
+      "ശ്രീമാട്ടി"
+     ],
+     "answer": "B",
+     "explanation": "ശ്രീമാൻ → ശ്രീമതി, like ഭഗവാൻ → ഭഗവതി: Sanskrit words in -മാൻ/-വാൻ form the feminine (സ്ത്രീലിംഗം) with -മതി/-വതി."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഗായകൻ' എന്ന പദത്തിന്റെ സ്ത്രീലിംഗം ഏത്?",
+     "options": [
+      "ഗായകി",
+      "ഗായത്രി",
+      "ഗായകത്തി",
+      "ഗായിക"
+     ],
+     "answer": "D",
+     "explanation": "Sanskrit nouns ending in -അകൻ take -ഇക in the feminine: ഗായകൻ → ഗായിക, ബാലകൻ → ബാലിക, അധ്യാപകൻ → അധ്യാപിക."
+    },
+    {
+     "type": "mcq",
+     "q": "'മരം' എന്ന പദം ഏത് ലിംഗത്തിൽ പെടുന്നു?",
+     "options": [
+      "പുല്ലിംഗം",
+      "സ്ത്രീലിംഗം",
+      "നപുംസകലിംഗം",
+      "ഉഭയലിംഗം"
+     ],
+     "answer": "C",
+     "explanation": "Words for non-living things, plants and most animals are in the neuter gender, നപുംസകലിംഗം. മരം (tree) is neither masculine nor feminine."
     }
    ],
    "pyqs": [
@@ -1318,6 +1498,42 @@
      ],
      "answer": "A",
      "explanation": "വിദ്യാധനം treats learning itself as wealth: വിദ്യയാകുന്ന ധനം. Identifying one thing with another in this way is രൂപകസമാസം."
+    },
+    {
+     "type": "mcq",
+     "q": "'വാഗ്ദാനം' എന്ന പദം പിരിച്ചെഴുതുന്നത് എങ്ങനെ?",
+     "options": [
+      "വാക് + ദാനം",
+      "വാഗ് + ദാനം",
+      "വാക്ക് + ദാനം",
+      "വാ + ഗ്ദാനം"
+     ],
+     "answer": "A",
+     "explanation": "വാക് + ദാനം = വാഗ്ദാനം: the hard consonant ക് becomes the soft ഗ് before the soft ദ. When splitting (പിരിച്ചെഴുതൽ), write the original form വാക്."
+    },
+    {
+     "type": "mcq",
+     "q": "'സൂര്യോദയം' എന്ന പദം പിരിച്ചെഴുതുന്നത് എങ്ങനെ?",
+     "options": [
+      "സൂര്യോ + ദയം",
+      "സൂര്യ + ഉദയം",
+      "സൂര്യ + ഓദയം",
+      "സൂര്യൻ + ഉദയം"
+     ],
+     "answer": "B",
+     "explanation": "സൂര്യ + ഉദയം = സൂര്യോദയം. അ + ഉ becomes ഓ – this is the Sanskrit ഗുണസന്ധി, as in മഹാ + ഉത്സവം = മഹോത്സവം."
+    },
+    {
+     "type": "mcq",
+     "q": "'നീലാകാശം' ഏത് സമാസത്തിന് ഉദാഹരണമാണ്?",
+     "options": [
+      "ദ്വന്ദ്വൻ",
+      "ദ്വിഗു",
+      "കർമധാരയൻ",
+      "ബഹുവ്രീഹി"
+     ],
+     "answer": "C",
+     "explanation": "നീലാകാശം = നീലയായ ആകാശം. The first word describes the second, so it is കർമധാരയൻ. Compare നീലകണ്ഠൻ (Shiva), which points to someone outside the words and is ബഹുവ്രീഹി."
     }
    ],
    "pyqs": [
@@ -1352,6 +1568,212 @@
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
     }
    ]
+  },
+  {
+   "id": "mal-vibhakti-kaalam-prakaram",
+   "title": "Case Endings, Tense, Mood and Kinds of Words (വിഭക്തി, കാലം, പ്രകാരം)",
+   "summary": "The grammar behind correct Malayalam sentences: the kinds of nouns and pronouns (നാമം, സർവനാമം, പുരുഷൻ), the seven case endings (വിഭക്തി), the three tenses (കാലം), the four moods (പ്രകാരം) and the kinds of verbs. PSC asks 'which വിഭക്തി / പ്രകാരം / കാലം is this?' directly, and the same rules decide many വാക്യശുദ്ധി and ഘടകപദം questions.",
+   "syllabusPoints": [
+    "വാക്യശുദ്ധി",
+    "പദശുദ്ധി",
+    "ഘടകപദം"
+   ],
+   "sections": [
+    {
+     "heading": "Kinds of nouns and pronouns (നാമം, സർവനാമം)",
+     "body": "In A. R. Raja Raja Varma's **Keralapaniniyam (കേരളപാണിനീയം)** a noun (**നാമം**) is classified by what it names.\n\n| Kind | Meaning | Examples |\n|---|---|---|\n| **ദ്രവ്യനാമം** | names a thing, person or place | രാമൻ, മരം, വെള്ളം |\n| **ഗുണനാമം** | names a quality | സൗന്ദര്യം, മധുരം, വെളുപ്പ് |\n| **ക്രിയാനാമം** | names an action | ഓട്ടം, ചാട്ടം, നടത്തം, പഠിത്തം |\n\nThe ദ്രവ്യനാമം is divided further:\n- **സംജ്ഞാനാമം** – a proper name: കേരളം, പെരിയാർ, ഗാന്ധിജി.\n- **സാമാന്യനാമം** – a common name for a class: നദി, പുഴ, കുട്ടി.\n- **മേയനാമം** – things that are measured, not counted: വെള്ളം, പാൽ, മണ്ണ്.\n- **സർവനാമം** – a pronoun, used in place of a noun: അവൻ, അത്, ഞാൻ.\n\n**Pronouns and person (പുരുഷൻ)**\n\n| Person | Who | Pronouns |\n|---|---|---|\n| **ഉത്തമപുരുഷൻ** (first) | the speaker | ഞാൻ, ഞങ്ങൾ, നാം, നമ്മൾ |\n| **മധ്യമപുരുഷൻ** (second) | the listener | നീ, നിങ്ങൾ, താങ്കൾ |\n| **പ്രഥമപുരുഷൻ** (third) | the one spoken about | അവൻ, അവൾ, അത്, അവർ |\n\n**Note:** ഞങ്ങൾ excludes the listener (we, not you), while നാം/നമ്മൾ includes the listener (we, including you). This difference is sometimes asked in വാക്യശുദ്ധി questions.\n\n**Memory hook:** ഉത്തമ = 'I' am the best (first person); പ്രഥമ means 'first' in Sanskrit but is the *third* person in grammar – a favourite trap."
+    },
+    {
+     "heading": "The seven case endings (വിഭക്തി)",
+     "body": "A **വിഭക്തി** is the ending added to a noun to show its relation to the verb or to another noun. The suffix itself is called a **പ്രത്യയം**. Keralapaniniyam lists **seven** വിഭക്തികൾ; only the first has no suffix.\n\n| വിഭക്തി | English | പ്രത്യയം | Example |\n|---|---|---|---|\n| **നിർദ്ദേശിക** | nominative | – (none) | രാമൻ കാട്ടിൽ താമസിച്ചു |\n| **പ്രതിഗ്രാഹിക** | accusative | എ | രാമനെ, ആനയെ |\n| **സംയോജിക** | sociative | ഓട് | രാമനോട്, അമ്മയോട് |\n| **ഉദ്ദേശിക** | dative | ക്ക്, ന് | കുട്ടിക്ക്, രാമന് |\n| **പ്രയോജിക** | instrumental | ആൽ | ഭാഗ്യത്താൽ, വടിയാൽ |\n| **സംബന്ധിക** | genitive | ന്റെ, ഉടെ | രാമന്റെ, ജാനകിയുടെ |\n| **ആധാരിക** | locative | ഇൽ, കൽ | മെത്തയിൽ, പടിക്കൽ |\n\n**Memory hook:** the order നി-പ്ര-സം, ഉ-പ്ര-സം, ആ (നിപ്രസം ഉപ്രസം ആ).\n\n**How PSC asks:** 'രാമനോട് – ഏത് വിഭക്തി?' (സംയോജിക), 'ആൽ എന്ന പ്രത്യയം ഏത് വിഭക്തിയുടേത്?' (പ്രയോജിക), 'പ്രത്യയമില്ലാത്ത വിഭക്തി ഏത്?' (നിർദ്ദേശിക).\n\n**Postpositions (ഗതി).** Words such as **കൊണ്ട്, ഒപ്പം, വേണ്ടി, പറ്റി, കുറിച്ച്** are added after a case form to give extra meanings: വടികൊണ്ട് (with a stick), അവനുവേണ്ടി (for him), കേരളത്തെക്കുറിച്ച് (about Kerala). They are not separate വിഭക്തികൾ, but they combine with them."
+    },
+    {
+     "heading": "Tense (കാലം)",
+     "body": "Malayalam verbs show three tenses (**കാലം**) by adding a suffix to the root (**ധാതു**).\n\n| കാലം | Suffix | Examples |\n|---|---|---|\n| **ഭൂതകാലം** (past) | ഇ, തു (and its sound changes: ന്നു, ച്ചു, ട്ടു…) | ഓടി, ചാടി, ചെയ്തു, വന്നു, പഠിച്ചു |\n| **വർത്തമാനകാലം** (present) | ഉന്നു | ഓടുന്നു, ചെയ്യുന്നു, പഠിക്കുന്നു |\n| **ഭാവികാലം** (future) | ഉം | ഓടും, ചെയ്യും, പഠിക്കും |\n\nKeralapaniniyam's examples: ബാലന്മാർ കുളിക്കുന്നു (present), രാമൻ രാവണനെ കൊന്നു (past), കല്ക്കി അവതരിക്കും (future).\n\n**Compound tense forms** are made with helping verbs:\n- **-ഇട്ടുണ്ട്** for an experience in the past (present perfect): ഞാൻ ആ സിനിമ കണ്ടിട്ടുണ്ട്.\n- **-ഉകയായിരുന്നു** for a continuous action in the past: അവൻ പഠിക്കുകയായിരുന്നു.\n- **-ആറുണ്ട്** for a habit: അവൾ ദിവസവും പാടാറുണ്ട്.\n\n**Tense agreement in a sentence.** The time words must match the tense: *ഇന്നലെ ഞാൻ വരും* is wrong; it should be *ഇന്നലെ ഞാൻ വന്നു* or *നാളെ ഞാൻ വരും*. Questions on വാക്യശുദ്ധി often hide such a mismatch.\n\n**How PSC asks:** 'ഉന്നു എന്ന പ്രത്യയം ഏത് കാലത്തെ കുറിക്കുന്നു?' (വർത്തമാനകാലം), 'ഭാവികാലപ്രത്യയം ഏത്?' (ഉം), 'പഠിച്ചു – ഏത് കാലം?' (ഭൂതകാലം).\n\n**Memory hook:** ഓടി (done) – ഓടുന്നു (doing now) – ഓടും (will do): ഇ/തു, ഉന്നു, ഉം."
+    },
+    {
+     "heading": "Mood (പ്രകാരം) and kinds of verbs",
+     "body": "A **പ്രകാരം** shows the speaker's attitude – a plain statement, a wish or command, a duty, or a permission. Keralapaniniyam gives **four** prakarams.\n\n| പ്രകാരം | Meaning | പ്രത്യയം | Examples |\n|---|---|---|---|\n| **നിർദ്ദേശകം** | plain statement (indicative) | none – the ordinary tense forms | പറയുന്നു, പറഞ്ഞു, പറയും |\n| **നിയോജകം** | command, wish, 'let…' | അട്ടെ (third person); bare root for നീ | പറയട്ടെ, വരട്ടെ; നീ പോ |\n| **വിധായകം** | duty, 'must' | അണം | പറയണം, വരണം, പഠിക്കണം |\n| **അനുജ്ഞായകം** | permission, 'may' | ആം | പറയാം, വരാം, പോകാം |\n\nFor the second person plural the നിയോജകം takes **-ഇൻ**: നിങ്ങൾ പോകുവിൻ, വരുവിൻ.\n\n**Kinds of verbs (ക്രിയ)**\n- **സകർമ്മകക്രിയ** – needs an object: അവൻ പന്ത് **എറിഞ്ഞു** (threw what? the ball).\n- **അകർമ്മകക്രിയ** – needs no object: കുട്ടി **ഉറങ്ങി**.\n- **കേവലക്രിയ** – the subject does the action itself: കേൾക്കുന്നു, ചെയ്യുന്നു.\n- **പ്രയോജകക്രിയ** – the subject makes someone else do it (causative): കേൾപ്പിക്കുന്നു, ചെയ്യിക്കുന്നു, പഠിപ്പിക്കുന്നു.\n- **മുറ്റുവിന (finite verb)** completes a sentence (വന്നു); **പറ്റുവിന (non-finite)** does not (വന്ന കുട്ടി, വന്നിട്ട്).\n\n**Memory hook for prakarams:** -ട്ടെ = 'let' (നിയോജകം), -ണം = 'must' (വിധായകം), -ആം = 'may' (അനുജ്ഞായകം)."
+    },
+    {
+     "heading": "Quick revision and exam strategy",
+     "body": "Most questions from this topic are one-line identifications. Learn the endings; the names follow.\n\n| If you see… | Answer |\n|---|---|\n| no suffix (രാമൻ വന്നു) | നിർദ്ദേശിക |\n| -എ (രാമനെ) | പ്രതിഗ്രാഹിക |\n| -ഓട് (രാമനോട്) | സംയോജിക |\n| -ക്ക്, -ന് (കുട്ടിക്ക്, രാമന്) | ഉദ്ദേശിക |\n| -ആൽ (വടിയാൽ) | പ്രയോജിക |\n| -ന്റെ, -ഉടെ (രാമന്റെ) | സംബന്ധിക |\n| -ഇൽ, -കൽ (വീട്ടിൽ) | ആധാരിക |\n| -ഉന്നു / -ഇ, -തു / -ഉം | വർത്തമാനം / ഭൂതം / ഭാവി |\n| -ട്ടെ / -അണം / -ആം | നിയോജകം / വിധായകം / അനുജ്ഞായകം |\n| causative forms: ചെയ്യിക്കുന്നു, പഠിപ്പിക്കുന്നു, കേൾപ്പിക്കുന്നു | പ്രയോജകക്രിയ |\n| ഓട്ടം, ചാട്ടം | ക്രിയാനാമം |\n| സൗന്ദര്യം, മധുരം | ഗുണനാമം |\n\n**Common confusions**\n- **പ്രയോജിക** (a case ending, -ആൽ) is not the same as **പ്രയോജകക്രിയ** (a causative verb). Read the question carefully.\n- **സംയോജിക** (-ഓട്) vs **സംബന്ധിക** (-ന്റെ): 'സംയോജ' = joining with someone; 'സംബന്ധ' = belonging.\n- **പ്രഥമപുരുഷൻ** is the third person (അവൻ), not the first.\n\n**Exam habit:** when a sentence-correction option looks odd, check three things in order – the case ending, the tense against the time words, and the agreement of the verb with honorific or plural subjects."
+    }
+   ],
+   "keyPoints": [
+    "Seven വിഭക്തികൾ: നിർദ്ദേശിക, പ്രതിഗ്രാഹിക, സംയോജിക, ഉദ്ദേശിക, പ്രയോജിക, സംബന്ധിക, ആധാരിക (നിപ്രസം ഉപ്രസം ആ).",
+    "നിർദ്ദേശിക has no പ്രത്യയം.",
+    "പ്രതിഗ്രാഹിക – എ; സംയോജിക – ഓട്; ഉദ്ദേശിക – ക്ക്, ന്.",
+    "പ്രയോജിക – ആൽ; സംബന്ധിക – ന്റെ, ഉടെ; ആധാരിക – ഇൽ, കൽ.",
+    "Tense suffixes: ഭൂതം – ഇ, തു; വർത്തമാനം – ഉന്നു; ഭാവി – ഉം.",
+    "Four പ്രകാരങ്ങൾ: നിർദ്ദേശകം, നിയോജകം (അട്ടെ), വിധായകം (അണം), അനുജ്ഞായകം (ആം).",
+    "വരട്ടെ – നിയോജകം; പഠിക്കണം – വിധായകം; പോകാം – അനുജ്ഞായകം.",
+    "ഉത്തമപുരുഷൻ – ഞാൻ; മധ്യമപുരുഷൻ – നീ; പ്രഥമപുരുഷൻ – അവൻ.",
+    "Nouns: ദ്രവ്യനാമം, ഗുണനാമം (സൗന്ദര്യം), ക്രിയാനാമം (ഓട്ടം).",
+    "കേൾപ്പിക്കുന്നു, പഠിപ്പിക്കുന്നു – പ്രയോജകക്രിയ (causative).",
+    "സകർമ്മകക്രിയ takes an object; അകർമ്മകക്രിയ does not."
+   ],
+   "references": [
+    {
+     "title": "Sayahna – Keralapaniniyam (A. R. Raja Raja Varma), section 3.3 (വിഭക്തി)",
+     "url": "https://books.sayahna.org/ml/pdf/kerala-panineeyam-3.3.pdf"
+    },
+    {
+     "title": "Sayahna – Keralapaniniyam, section 4.3 (പ്രകാരം)",
+     "url": "https://books.sayahna.org/ml/pdf/kerala-panineeyam-4.3.pdf"
+    },
+    {
+     "title": "Bharatpedia – Malayalam grammar",
+     "url": "https://en.bharatpedia.org/wiki/Malayalam_grammar"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "'രാമനോട്' എന്ന പദത്തിലെ വിഭക്തി ഏത്?",
+     "options": [
+      "പ്രതിഗ്രാഹിക",
+      "സംയോജിക",
+      "ഉദ്ദേശിക",
+      "ആധാരിക"
+     ],
+     "answer": "B",
+     "explanation": "The suffix ഓട് marks the sociative case, സംയോജിക (joining with someone): രാമനോട് പറഞ്ഞു. പ്രതിഗ്രാഹിക would be രാമനെ and ഉദ്ദേശിക രാമന്."
+    },
+    {
+     "type": "mcq",
+     "q": "'ആൽ' എന്ന പ്രത്യയം ചേരുന്ന വിഭക്തി ഏത്?",
+     "options": [
+      "സംബന്ധിക",
+      "ഉദ്ദേശിക",
+      "ആധാരിക",
+      "പ്രയോജിക"
+     ],
+     "answer": "D",
+     "explanation": "ആൽ is the suffix of the instrumental case, പ്രയോജിക: ഭാഗ്യത്താൽ, വടിയാൽ. Do not confuse it with പ്രയോജകക്രിയ, which is a causative verb."
+    },
+    {
+     "type": "mcq",
+     "q": "'കുട്ടിക്ക്' എന്ന പദത്തിലെ വിഭക്തി ഏത്?",
+     "options": [
+      "ഉദ്ദേശിക",
+      "പ്രതിഗ്രാഹിക",
+      "സംയോജിക",
+      "നിർദ്ദേശിക"
+     ],
+     "answer": "A",
+     "explanation": "ക്ക് (or ന്) marks the dative case, ഉദ്ദേശിക – the person for whom or to whom something is done: കുട്ടിക്ക് സമ്മാനം കിട്ടി."
+    },
+    {
+     "type": "mcq",
+     "q": "'ജാനകിയുടെ പുസ്തകം' – 'ജാനകിയുടെ' എന്ന പദത്തിലെ വിഭക്തി ഏത്?",
+     "options": [
+      "ആധാരിക",
+      "പ്രയോജിക",
+      "സംബന്ധിക",
+      "സംയോജിക"
+     ],
+     "answer": "C",
+     "explanation": "ഉടെ (and ന്റെ) mark the genitive case, സംബന്ധിക, which shows belonging. Keralapaniniyam itself uses the example ജാനകിയുടെ പുസ്തകം."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രത്യയം ചേരാത്ത വിഭക്തി ഏത്?",
+     "options": [
+      "പ്രതിഗ്രാഹിക",
+      "നിർദ്ദേശിക",
+      "ആധാരിക",
+      "സംബന്ധിക"
+     ],
+     "answer": "B",
+     "explanation": "നിർദ്ദേശിക (the nominative) is the plain form of the noun with no suffix, e.g. രാമൻ in രാമൻ കാട്ടിൽ താമസിച്ചു. The other six വിഭക്തികൾ each have a പ്രത്യയം."
+    },
+    {
+     "type": "mcq",
+     "q": "'പഠിക്കണം' എന്ന ക്രിയാരൂപം ഏത് പ്രകാരത്തിൽ പെടുന്നു?",
+     "options": [
+      "നിയോജകം",
+      "അനുജ്ഞായകം",
+      "നിർദ്ദേശകം",
+      "വിധായകം"
+     ],
+     "answer": "D",
+     "explanation": "The suffix അണം expresses duty ('must'), which is the വിധായകപ്രകാരം: പറയണം, വരണം, പഠിക്കണം."
+    },
+    {
+     "type": "mcq",
+     "q": "'അവൻ വരട്ടെ' – 'വരട്ടെ' ഏത് പ്രകാരമാണ്?",
+     "options": [
+      "നിയോജകം",
+      "വിധായകം",
+      "അനുജ്ഞായകം",
+      "നിർദ്ദേശകം"
+     ],
+     "answer": "A",
+     "explanation": "The suffix അട്ടെ ('let him…') marks the നിയോജകപ്രകാരം, used for a wish or a command: പറയട്ടെ, വരട്ടെ."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഞാൻ നാളെ പോകാം' – 'പോകാം' ഏത് പ്രകാരമാണ്?",
+     "options": [
+      "വിധായകം",
+      "നിയോജകം",
+      "അനുജ്ഞായകം",
+      "നിർദ്ദേശകം"
+     ],
+     "answer": "C",
+     "explanation": "The suffix ആം shows permission or consent ('may', 'I agree to'), which is the അനുജ്ഞായകപ്രകാരം: പറയാം, വരാം, പോകാം."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഉന്നു' എന്ന പ്രത്യയം ഏത് കാലത്തെ കുറിക്കുന്നു?",
+     "options": [
+      "ഭൂതകാലം",
+      "വർത്തമാനകാലം",
+      "ഭാവികാലം",
+      "ഇവയൊന്നുമല്ല"
+     ],
+     "answer": "B",
+     "explanation": "ഉന്നു marks the present tense, വർത്തമാനകാലം: ഓടുന്നു, പഠിക്കുന്നു. The past uses ഇ or തു (ഓടി, ചെയ്തു) and the future uses ഉം (ഓടും)."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഞാൻ' എന്ന സർവനാമം ഏത് പുരുഷനിൽ പെടുന്നു?",
+     "options": [
+      "പ്രഥമപുരുഷൻ",
+      "മധ്യമപുരുഷൻ",
+      "ഉഭയപുരുഷൻ",
+      "ഉത്തമപുരുഷൻ"
+     ],
+     "answer": "D",
+     "explanation": "The speaker's pronoun ഞാൻ is ഉത്തമപുരുഷൻ (first person). നീ is മധ്യമപുരുഷൻ and അവൻ is പ്രഥമപുരുഷൻ – remember that പ്രഥമ is the third person in grammar."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഓട്ടം' ഏതിനം നാമമാണ്?",
+     "options": [
+      "ക്രിയാനാമം",
+      "ഗുണനാമം",
+      "സംജ്ഞാനാമം",
+      "മേയനാമം"
+     ],
+     "answer": "A",
+     "explanation": "ഓട്ടം names the action of running (from ഓടുക), so it is a ക്രിയാനാമം, like ചാട്ടം and നടത്തം. സൗന്ദര്യം or മധുരം would be ഗുണനാമം."
+    },
+    {
+     "type": "mcq",
+     "q": "'കേൾപ്പിക്കുന്നു' എന്നത് ഏതിനം ക്രിയയാണ്?",
+     "options": [
+      "കേവലക്രിയ",
+      "അകർമ്മകക്രിയ",
+      "പ്രയോജകക്രിയ",
+      "പറ്റുവിന"
+     ],
+     "answer": "C",
+     "explanation": "കേൾപ്പിക്കുന്നു means 'makes someone hear', so the subject causes another to act: a പ്രയോജകക്രിയ (causative). Its കേവലക്രിയ form is കേൾക്കുന്നു."
+    }
+   ],
+   "pyqs": []
   }
  ]
 }

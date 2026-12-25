@@ -194,6 +194,42 @@
      ],
      "answer": "D",
      "explanation": "The tertiary or service sector (തൃതീയ മേഖല) contributed about 63.45% of Kerala's GSVA in 2024-25, the secondary sector about 28.49% and the primary sector about 8%. Kerala is a service-led economy."
+    },
+    {
+     "type": "mcq",
+     "q": "അറ്റ ദേശീയ ഉൽപ്പന്നം (NNP) കണക്കാക്കാൻ മൊത്ത ദേശീയ ഉൽപ്പന്നത്തിൽ (GNP) നിന്ന് കുറയ്ക്കുന്നത്?\n\n*To get NNP, what is subtracted from GNP?*",
+     "options": [
+      "പരോക്ഷ നികുതി (Indirect taxes)",
+      "തേയ്മാനം (Depreciation)",
+      "സബ്സിഡി (Subsidies)",
+      "വിദേശ വരുമാനം (Factor income from abroad)"
+     ],
+     "answer": "B",
+     "explanation": "Net National Product (അറ്റ ദേശീയ ഉൽപ്പന്നം) = GNP minus depreciation, the wear and tear of machines and buildings during the year. Adding net factor income from abroad to GDP gives GNP."
+    },
+    {
+     "type": "mcq",
+     "q": "പൊതുമേഖലയ്ക്ക് സമ്പദ്‌വ്യവസ്ഥയുടെ 'നിയന്ത്രണ കേന്ദ്രങ്ങൾ' (commanding heights) നൽകിയ വ്യവസായ നയ പ്രമേയം ഏതു വർഷത്തേതാണ്?\n\n*The Industrial Policy Resolution of which year gave the public sector the 'commanding heights' of the economy?*",
+     "options": [
+      "1948",
+      "1991",
+      "1956",
+      "1977"
+     ],
+     "answer": "C",
+     "explanation": "The Industrial Policy Resolution (വ്യവസായ നയ പ്രമേയം) of 1956 gave the public sector the 'commanding heights' and matched the heavy-industry focus of the Second Plan. The 1948 resolution first set out the roles of public and private sectors, and 1991 brought liberalisation."
+    },
+    {
+     "type": "mcq",
+     "q": "സാമ്പത്തിക അവലോകനം 2025 പ്രകാരം കേരളത്തിൽ ഏറ്റവും ഉയർന്ന ആളോഹരി വരുമാനമുള്ള ജില്ല ഏത്?\n\n*According to the Economic Review 2025, which district of Kerala has the highest per capita income?*",
+     "options": [
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "തൃശ്ശൂർ (Thrissur)",
+      "കോഴിക്കോട് (Kozhikode)",
+      "എറണാകുളം (Ernakulam)"
+     ],
+     "answer": "D",
+     "explanation": "Ernakulam (എറണാകുളം) has both the highest district income and the highest per capita income (ആളോഹരി വരുമാനം) in Kerala as per the Economic Review 2025; Thrissur and Thiruvananthapuram follow. Malappuram and Wayanad have the lowest per capita income."
     }
    ],
    "pyqs": []
@@ -388,6 +424,42 @@
      ],
      "answer": "A",
      "explanation": "Kerala began the People's Plan Campaign (ജനകീയാസൂത്രണം) in 1996, at the start of the Ninth Plan, handing a large share of plan funds to local bodies. It followed the 73rd and 74th Amendments."
+    },
+    {
+     "type": "mcq",
+     "q": "1945-ൽ 'ജനകീയ പദ്ധതി' (People's Plan) തയ്യാറാക്കിയതാര്?\n\n*Who prepared the 'People's Plan' of 1945?*",
+     "options": [
+      "എം.എൻ. റോയ് (M.N. Roy)",
+      "ജയപ്രകാശ് നാരായൺ (Jayaprakash Narayan)",
+      "ശ്രീമൻ നാരായൺ അഗർവാൾ (Sriman Narayan Agarwal)",
+      "ജെ.ആർ.ഡി. ടാറ്റ (J.R.D. Tata)"
+     ],
+     "answer": "A",
+     "explanation": "M.N. Roy (എം.എൻ. റോയ്) prepared the People's Plan in 1945. The Gandhian Plan (1944) was by Sriman Narayan Agarwal, the Sarvodaya Plan (1950) by Jayaprakash Narayan, and the Bombay Plan (1944) by industrialists such as J.R.D. Tata."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡ് രൂപീകരിച്ച വർഷം?\n\n*In which year was the Kerala State Planning Board formed?*",
+     "options": [
+      "1957",
+      "1967",
+      "1996",
+      "1972"
+     ],
+     "answer": "B",
+     "explanation": "The Kerala State Planning Board (സംസ്ഥാന ആസൂത്രണ ബോർഡ്) was formed in 1967; the Chief Minister is its chairman and a Vice Chairman runs it day to day. It also publishes the annual Economic Review."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ അവസാനത്തെ പഞ്ചവത്സര പദ്ധതി ഏത്?\n\n*Which was the last Five-Year Plan of India?*",
+     "options": [
+      "പത്താം പദ്ധതി (Tenth Plan)",
+      "പതിനൊന്നാം പദ്ധതി (Eleventh Plan)",
+      "പതിമൂന്നാം പദ്ധതി (Thirteenth Plan)",
+      "പന്ത്രണ്ടാം പദ്ധതി (Twelfth Plan)"
+     ],
+     "answer": "D",
+     "explanation": "The Twelfth Five-Year Plan (2012-17), with the goal of faster, more inclusive and sustainable growth, was the last national plan (പഞ്ചവത്സര പദ്ധതി). NITI Aayog replaced the Planning Commission in 2015; Kerala, however, still makes its own Five-Year Plans."
     }
    ],
    "pyqs": [
@@ -435,6 +507,21 @@
      "year": 2024,
      "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024 M (26-10-2024); final key 147-24M",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മഹലനോബിസ് നിക്ഷേപ തന്ത്രം പിന്തുടർന്ന ഇന്ത്യയിലെ പഞ്ചവത്സര പദ്ധതി ഏതാണ്?\n\n*Which Five Year Plan in India followed the Mahalanobis strategy of investment?*",
+     "options": [
+      "ഒന്നാം പഞ്ചവത്സര പദ്ധതി (First Five Year Plan)",
+      "രണ്ടാം പഞ്ചവത്സര പദ്ധതി (Second Five Year Plan)",
+      "മൂന്നാം പഞ്ചവത്സര പദ്ധതി (Third Five Year Plan)",
+      "നാലാം പഞ്ചവത്സര പദ്ധതി (Fourth Five Year Plan)"
+     ],
+     "answer": "B",
+     "explanation": "The Second Five-Year Plan (1956-61) followed the P.C. Mahalanobis model, investing heavily in basic and heavy industries such as the Bhilai, Rourkela and Durgapur steel plants. The First Plan (1951-56) stressed agriculture and was based on the Harrod-Domar model.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
     }
    ]
   },
@@ -635,6 +722,42 @@
      ],
      "answer": "B",
      "explanation": "The Narasimham Committee (1991 and 1998), headed by M. Narasimham, recommended banking sector reforms. Tax reform is linked with Raja Chelliah, and insurance with the Malhotra Committee."
+    },
+    {
+     "type": "mcq",
+     "q": "റിസർവ് ബാങ്ക് ദേശസാൽക്കരിച്ചത് എന്ന്?\n\n*When was the Reserve Bank of India nationalised?*",
+     "options": [
+      "1935 ഏപ്രിൽ 1 (1 April 1935)",
+      "1969 ജൂലൈ 19 (19 July 1969)",
+      "1949 ജനുവരി 1 (1 January 1949)",
+      "1955 ജൂലൈ 1 (1 July 1955)"
+     ],
+     "answer": "C",
+     "explanation": "The RBI (റിസർവ് ബാങ്ക്) began on 1 April 1935 as a shareholders' bank and was nationalised on 1 January 1949. 19 July 1969 was the nationalisation of 14 commercial banks, and 1 July 1955 the formation of SBI."
+    },
+    {
+     "type": "mcq",
+     "q": "ഫെഡറൽ ബാങ്കിന്റെ ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of the Federal Bank?*",
+     "options": [
+      "ആലുവ (Aluva)",
+      "തൃശ്ശൂർ (Thrissur)",
+      "കൊച്ചി (Kochi)",
+      "തിരുവല്ല (Thiruvalla)"
+     ],
+     "answer": "A",
+     "explanation": "The Federal Bank, started in 1931 as the Travancore Federal Bank, has its headquarters at Aluva (ആലുവ). Thrissur is the 'banking capital' of Kerala because South Indian Bank, Dhanlaxmi Bank and CSB Bank began there."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ റീജിയണൽ റൂറൽ ബാങ്കുകൾ (RRB) ആരംഭിച്ചത് എന്ന്?\n\n*When did Regional Rural Banks (RRBs) begin in India?*",
+     "options": [
+      "1969 ജൂലൈ 19 (19 July 1969)",
+      "1975 ഒക്ടോബർ 2 (2 October 1975)",
+      "1982 ജൂലൈ 12 (12 July 1982)",
+      "1980 ഏപ്രിൽ 15 (15 April 1980)"
+     ],
+     "answer": "B",
+     "explanation": "Regional Rural Banks (റീജിയണൽ റൂറൽ ബാങ്കുകൾ) started on 2 October 1975; the first was Prathama Bank at Moradabad. NABARD, set up on 12 July 1982, now supervises them."
     }
    ],
    "pyqs": [
@@ -684,6 +807,217 @@
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
     }
    ]
+  },
+  {
+   "id": "eco-public-finance",
+   "title": "Public Finance: Budget, Taxes, Money, Poverty and Unemployment",
+   "summary": "How governments raise and spend money: the Union and Kerala budgets, deficits, direct and indirect taxes, the Finance Commission, money and inflation, and how poverty and unemployment are measured. PSC asks Article numbers, 'firsts' in budget history, committees and definitions.",
+   "syllabusPoints": [
+    "Economics: basic concepts of the Indian economy (budget, taxation, money and inflation)",
+    "Financial institutions (Finance Commission)",
+    "Five-Year Plans and new economic reforms (poverty and unemployment as development goals)"
+   ],
+   "sections": [
+    {
+     "heading": "The budget and its history",
+     "body": "A **budget (ബജറ്റ്)** is the government's statement of expected income (receipts) and spending (expenditure) for one financial year (**1 April to 31 March**).\n\n- The Constitution does not use the word 'budget'. **Article 112** calls the Union budget the **Annual Financial Statement (വാർഷിക സാമ്പത്തിക പ്രസ്താവന)**; **Article 202** does the same for states.\n- The budget is passed by Parliament through the **Appropriation Bill** (spending) and the **Finance Bill** (taxes). A **Money Bill** is defined in **Article 110** and can be introduced only in the Lok Sabha.\n- **Vote on account** lets the government spend for a few months before the full budget is passed, for example in an election year.\n\n| Budget fact | Answer |\n|---|---|\n| First budget in India | **James Wilson**, 7 April 1860 (he also introduced **income tax**, 1860) |\n| First budget of independent India | **R.K. Shanmukham Chetty**, 26 November 1947 |\n| First woman to present the Union budget | **Indira Gandhi** (1970, as Prime Minister holding Finance) |\n| Most Union budgets | **Morarji Desai** (10) |\n| Railway budget | Separated in 1924 (Acworth Committee); **merged with the general budget in 2017** |\n| Budget date | Moved to **1 February** from 2017 |\n| Kerala's first budget | **C. Achutha Menon**, 7 June 1957 (first Finance Minister of Kerala) |\n| Most Kerala budgets | **K.M. Mani** (13) |\n\n**Special budgets:** the **Outcome Budget** (2005) links spending to results; **Gender Budgeting** (2005-06) shows spending on women; **zero-based budgeting** starts every item from zero instead of last year's figure.\n\n**Funds of the government:**\n\n| Fund | Article | Note |\n|---|---|---|\n| Consolidated Fund of India | 266 | All revenue and loans; spending needs Parliament's approval |\n| Contingency Fund of India | 267 | For emergencies; at the disposal of the **President** |\n| Public Account | 266(2) | Money held in trust, e.g. provident fund |"
+    },
+    {
+     "heading": "Receipts, expenditure and deficits",
+     "body": "Budget receipts and spending are divided into **revenue** and **capital** parts.\n\n| Item | Revenue (റവന്യൂ) | Capital (മൂലധനം) |\n|---|---|---|\n| Receipts | Taxes, fees, dividends, interest received – do not create a liability | **Borrowings**, recovery of loans, **disinvestment** |\n| Expenditure | Salaries, pensions, interest payments, subsidies – create no asset | Building roads, dams, buildings, giving loans – creates assets |\n\n**Deficits (കമ്മി):**\n\n| Deficit | Formula |\n|---|---|\n| **Revenue deficit** | Revenue expenditure − Revenue receipts |\n| **Fiscal deficit (ധനക്കമ്മി)** | Total expenditure − Total receipts **excluding borrowings** (it shows how much the government must borrow) |\n| **Primary deficit** | Fiscal deficit − **Interest payments** |\n\n- The **fiscal deficit** is the most watched figure and is given as a percentage of GDP (or GSDP for states).\n- The **Fiscal Responsibility and Budget Management (FRBM) Act, 2003** set targets to reduce deficits. Kerala passed its own Fiscal Responsibility Act in 2003.\n- **Fiscal policy (ധനനയം)** is the government's use of taxes and spending to guide the economy; **monetary policy** is the RBI's control of money and interest rates.\n\nMemory hook: **Fiscal = Finance Ministry (budget); Monetary = Money (RBI).**\n\n**How PSC asks it:** \"Fiscal deficit minus interest payments is?\" (primary deficit), \"Borrowing is a revenue or capital receipt?\" (capital), \"Which Article deals with the Contingency Fund?\" (267)."
+    },
+    {
+     "heading": "Taxes and the Finance Commission",
+     "body": "**Article 265**: no tax can be levied or collected except by the **authority of law**.\n\n**Direct and indirect taxes**\n\n| Type | Meaning | Examples |\n|---|---|---|\n| **Direct tax (പ്രത്യക്ഷ നികുതി)** | Paid by the person on whom it is imposed; burden cannot be shifted | Income tax, corporation tax |\n| **Indirect tax (പരോക്ഷ നികുതി)** | Collected from sellers but passed on to consumers | **GST**, customs duty, excise on petrol and liquor |\n\n- A **progressive tax** takes a higher rate from higher incomes (income tax slabs); a **regressive tax** falls more heavily on the poor.\n- **Corporation tax** is a tax on company profits. The **Central Board of Direct Taxes (CBDT)** and the **Central Board of Indirect Taxes and Customs (CBIC)** run tax administration under the Ministry of Finance.\n- **GST** (1 July 2017) replaced many indirect taxes; petroleum products and alcoholic liquor for human consumption remain outside it, which is why states still tax them.\n- States' own taxes include stamp duty and registration fees, land revenue, and tax on liquor. In Kerala, **lottery** income is also an important non-tax revenue.\n\n**Finance Commission (ധനകാര്യ കമ്മീഷൻ)**\n- A **constitutional body** under **Article 280**, appointed by the **President every five years**.\n- It recommends how the Union's tax revenue is shared with the states (vertical sharing) and among the states (horizontal sharing).\n- **First Finance Commission**: chairman **K.C. Neogy** (1951).\n- **16th Finance Commission**: chairman **Arvind Panagariya**; covers **2026-31** and kept the states' share at 41%.\n- Each state has a **State Finance Commission** (**Article 243-I**) to share state funds with panchayats and municipalities. Kerala's State Finance Commissions have recommended large transfers to local bodies, building on the People's Plan of 1996."
+    },
+    {
+     "heading": "Money, currency and inflation",
+     "body": "**Money (പണം)** is anything accepted as a medium of exchange, a measure of value and a store of value.\n\n**Currency facts**\n- The **RBI** issues currency notes; the **₹1 note and coins** are issued by the **Government of India (Ministry of Finance)**, and the ₹1 note carries the Finance Secretary's signature.\n- The **rupee symbol ₹** was designed by **D. Udaya Kumar** and adopted in **2010**. It combines the Devanagari 'र' and the Roman 'R'.\n- Coins are minted by government mints at **Mumbai, Kolkata, Hyderabad and Noida**. Notes are printed at **Nashik and Dewas** (government presses) and **Mysuru and Salboni** (RBI's own presses).\n\n**Measures of money supply:** **M1** (narrow money) = currency with the public + demand deposits with banks + other deposits with RBI; **M3** (broad money) = M1 + time deposits with banks. M3 is the most used measure.\n\n**Inflation (പണപ്പെരുപ്പം)** is a continuous rise in the general price level, which reduces the purchasing power of money.\n\n| Term | Meaning |\n|---|---|\n| **Demand-pull inflation** | Too much money chasing too few goods |\n| **Cost-push inflation** | Rising costs of production (wages, fuel) push prices up |\n| **Deflation (പണച്ചുരുക്കം)** | Continuous fall in the general price level |\n| **Stagflation** | High inflation together with low growth and high unemployment |\n| **Hyperinflation** | Extremely fast price rise |\n\n- India measures inflation by the **Consumer Price Index (CPI)** and the **Wholesale Price Index (WPI)**. The RBI's inflation target is based on **CPI** (4% ±2%).\n- Inflation hurts people on **fixed incomes** (pensioners, salaried workers) and lenders, and helps borrowers.\n- To control inflation the RBI raises the **repo rate**; the government can cut its spending or raise taxes."
+    },
+    {
+     "heading": "Poverty and unemployment",
+     "body": "**Poverty (ദാരിദ്ര്യം)** is measured by a **poverty line**, the income or spending needed for a minimum standard of living.\n\n| Committee / index | Fact |\n|---|---|\n| Dadabhai Naoroji | First to discuss a poverty line in India (*Poverty and Un-British Rule in India*) |\n| **Tendulkar Committee** (2009) | Official poverty line based on consumption spending |\n| **Rangarajan Committee** (2014) | Revised the poverty line estimate |\n| **Multidimensional Poverty Index (MPI)** | Measures deprivation in health, education and standard of living; NITI Aayog's national MPI ranks **Kerala** as the state with the **lowest** share of multidimensionally poor people |\n\nKerala declared itself **free of extreme poverty on 1 November 2025**. 'Garibi Hatao' was the slogan of the Fifth Plan.\n\n**Unemployment (തൊഴിലില്ലായ്മ)** means people willing and able to work at current wages cannot find work.\n\n| Type | Meaning |\n|---|---|\n| **Disguised unemployment (പ്രച്ഛന്ന തൊഴിലില്ലായ്മ)** | More people work than needed, so removing some does not reduce output; common in **agriculture** |\n| **Seasonal unemployment** | Work only in some seasons, e.g. farming, tourism |\n| **Structural unemployment** | Skills do not match the jobs available, or the economy changes |\n| **Frictional unemployment** | Short gap while changing jobs |\n| **Educated unemployment** | Educated people without suitable jobs; a big problem in **Kerala** |\n\n- Unemployment is measured by the **Periodic Labour Force Survey (PLFS)** of the National Statistics Office.\n- Major job schemes: **MGNREGA (2005)** guarantees 100 days of wage work to rural households; **Deendayal Antyodaya Yojana – National Rural Livelihood Mission (2011)** works through self-help groups (in Kerala through **Kudumbashree**); earlier schemes include IRDP (1978-80) and Jawahar Rozgar Yojana (1989).\n\n**How PSC asks it:** \"Disguised unemployment is mostly seen in?\" (agriculture), \"Which committee fixed the poverty line in 2009?\" (Tendulkar)."
+    }
+   ],
+   "keyPoints": [
+    "Article 112: Annual Financial Statement (Union budget); Article 202: state budget; Article 110: Money Bill.",
+    "James Wilson presented India's first budget (1860) and introduced income tax.",
+    "R.K. Shanmukham Chetty presented free India's first budget on 26 November 1947.",
+    "The railway budget was merged with the general budget in 2017; the budget is presented on 1 February.",
+    "C. Achutha Menon presented Kerala's first budget (1957); K.M. Mani presented the most (13).",
+    "Fiscal deficit = total expenditure − total receipts excluding borrowings; primary deficit = fiscal deficit − interest.",
+    "Consolidated Fund: Article 266; Contingency Fund: Article 267 (at the President's disposal).",
+    "Income tax is a direct tax; GST is an indirect tax; Article 265 – no tax without authority of law.",
+    "Finance Commission: Article 280, every 5 years; first chairman K.C. Neogy; 16th – Arvind Panagariya (2026-31).",
+    "The ₹ symbol was designed by D. Udaya Kumar (2010); the ₹1 note is issued by the Ministry of Finance.",
+    "Stagflation = high inflation with stagnant growth; RBI targets CPI inflation of 4% ±2%.",
+    "Disguised unemployment is typical of agriculture; Tendulkar (2009) and Rangarajan (2014) committees on poverty."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Union budget of India",
+     "url": "https://en.wikipedia.org/wiki/Union_budget_of_India"
+    },
+    {
+     "title": "Wikipedia – Finance Commission (India)",
+     "url": "https://en.wikipedia.org/wiki/Finance_Commission"
+    },
+    {
+     "title": "Wikipedia – Indian rupee sign",
+     "url": "https://en.wikipedia.org/wiki/Indian_rupee_sign"
+    },
+    {
+     "title": "The South First – Kerala's first budget (C. Achutha Menon, 1957)",
+     "url": "https://thesouthfirst.com/keralam/did-political-revenge-and-kaumudi-take-the-sheen-out-of-keralas-first-budget/"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര ബജറ്റിനെ 'വാർഷിക സാമ്പത്തിക പ്രസ്താവന' എന്ന് വിശേഷിപ്പിക്കുന്ന ഭരണഘടനാ അനുച്ഛേദം?\n\n*Which Article of the Constitution calls the Union budget the 'Annual Financial Statement'?*",
+     "options": [
+      "അനുച്ഛേദം 110 (Article 110)",
+      "അനുച്ഛേദം 112 (Article 112)",
+      "അനുച്ഛേദം 202 (Article 202)",
+      "അനുച്ഛേദം 280 (Article 280)"
+     ],
+     "answer": "B",
+     "explanation": "Article 112 calls the Union budget (ബജറ്റ്) the Annual Financial Statement; the word 'budget' itself is not used in the Constitution. Article 202 is the state equivalent, Article 110 defines a Money Bill and Article 280 sets up the Finance Commission."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ആദ്യമായി ബജറ്റ് അവതരിപ്പിക്കുകയും ആദായനികുതി ഏർപ്പെടുത്തുകയും ചെയ്തതാര്?\n\n*Who presented the first budget in India and introduced income tax?*",
+     "options": [
+      "ജെയിംസ് വിൽസൺ (James Wilson)",
+      "ആർ.കെ. ഷൺമുഖം ചെട്ടി (R.K. Shanmukham Chetty)",
+      "ജോൺ മത്തായി (John Mathai)",
+      "കാനിങ് പ്രഭു (Lord Canning)"
+     ],
+     "answer": "A",
+     "explanation": "James Wilson presented India's first budget on 7 April 1860 and introduced income tax (ആദായനികുതി) the same year to meet the costs after the 1857 revolt. R.K. Shanmukham Chetty presented the first budget of independent India in 1947."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യത്തെ ബജറ്റ് അവതരിപ്പിച്ച ധനമന്ത്രി ആര്?\n\n*Which Finance Minister presented Kerala's first budget?*",
+     "options": [
+      "കെ.എം. മാണി (K.M. Mani)",
+      "ജോസഫ് മുണ്ടശ്ശേരി (Joseph Mundassery)",
+      "സി. അച്യുതമേനോൻ (C. Achutha Menon)",
+      "കെ.ആർ. ഗൗരിയമ്മ (K.R. Gouri Amma)"
+     ],
+     "answer": "C",
+     "explanation": "C. Achutha Menon (സി. അച്യുതമേനോൻ), Finance Minister in the first E.M.S. ministry, presented Kerala's first budget on 7 June 1957. K.M. Mani holds the record for presenting the most Kerala budgets (13)."
+    },
+    {
+     "type": "mcq",
+     "q": "റെയിൽവേ ബജറ്റ് പൊതു ബജറ്റുമായി ലയിപ്പിച്ച വർഷം?\n\n*In which year was the railway budget merged with the general budget?*",
+     "options": [
+      "2014",
+      "2016",
+      "2019",
+      "2017"
+     ],
+     "answer": "D",
+     "explanation": "The railway budget, kept separate since 1924 on the Acworth Committee's advice, was merged with the general budget in 2017. The same year the budget date was moved to 1 February."
+    },
+    {
+     "type": "mcq",
+     "q": "ധനക്കമ്മിയിൽ നിന്ന് പലിശ അടവുകൾ കുറച്ചാൽ ലഭിക്കുന്നത്?\n\n*Fiscal deficit minus interest payments gives the:*",
+     "options": [
+      "റവന്യൂ കമ്മി (Revenue deficit)",
+      "ബജറ്റ് കമ്മി (Budget deficit)",
+      "പ്രാഥമിക കമ്മി (Primary deficit)",
+      "വ്യാപാര കമ്മി (Trade deficit)"
+     ],
+     "answer": "C",
+     "explanation": "Primary deficit (പ്രാഥമിക കമ്മി) = fiscal deficit − interest payments; it shows borrowing needed for current needs other than old debts. Revenue deficit = revenue expenditure − revenue receipts."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ കണ്ടിജൻസി ഫണ്ടിനെക്കുറിച്ച് പ്രതിപാദിക്കുന്ന അനുച്ഛേദം?\n\n*Which Article deals with the Contingency Fund of India?*",
+     "options": [
+      "അനുച്ഛേദം 267 (Article 267)",
+      "അനുച്ഛേദം 266 (Article 266)",
+      "അനുച്ഛേദം 265 (Article 265)",
+      "അനുച്ഛേദം 243 (Article 243)"
+     ],
+     "answer": "A",
+     "explanation": "The Contingency Fund of India (കണ്ടിജൻസി ഫണ്ട്) is under Article 267 and is at the disposal of the President for unforeseen expenses. Article 266 deals with the Consolidated Fund and the Public Account."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ പ്രത്യക്ഷ നികുതി ഏത്?\n\n*Which of the following is a direct tax?*",
+     "options": [
+      "ചരക്ക് സേവന നികുതി (GST)",
+      "കസ്റ്റംസ് തീരുവ (Customs duty)",
+      "എക്സൈസ് തീരുവ (Excise duty)",
+      "ആദായനികുതി (Income tax)"
+     ],
+     "answer": "D",
+     "explanation": "Income tax is a direct tax (പ്രത്യക്ഷ നികുതി) because the person who earns the income pays it and cannot shift the burden. GST, customs and excise are indirect taxes passed on to consumers."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒന്നാം ധനകാര്യ കമ്മീഷന്റെ ചെയർമാൻ ആരായിരുന്നു?\n\n*Who was the chairman of the First Finance Commission?*",
+     "options": [
+      "ഗുൽസാരിലാൽ നന്ദ (Gulzarilal Nanda)",
+      "കെ.സി. നിയോഗി (K.C. Neogy)",
+      "പി.സി. മഹലനോബിസ് (P.C. Mahalanobis)",
+      "അരവിന്ദ് പനഗരിയ (Arvind Panagariya)"
+     ],
+     "answer": "B",
+     "explanation": "K.C. Neogy chaired the First Finance Commission (ധനകാര്യ കമ്മീഷൻ), set up in 1951 under Article 280. Arvind Panagariya chairs the 16th Finance Commission, which covers 2026-31."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ രൂപയുടെ ചിഹ്നം (₹) രൂപകൽപ്പന ചെയ്തതാര്?\n\n*Who designed the Indian rupee symbol (₹)?*",
+     "options": [
+      "ഡി. ഉദയകുമാർ (D. Udaya Kumar)",
+      "പിംഗലി വെങ്കയ്യ (Pingali Venkayya)",
+      "നന്ദലാൽ ബോസ് (Nandalal Bose)",
+      "ആർ.കെ. ലക്ഷ്മൺ (R.K. Laxman)"
+     ],
+     "answer": "A",
+     "explanation": "The rupee symbol ₹ was designed by D. Udaya Kumar and adopted in 2010; it combines the Devanagari letter 'र' (ra) and the Roman 'R'. Pingali Venkayya designed the national flag."
+    },
+    {
+     "type": "mcq",
+     "q": "ഉയർന്ന വിലക്കയറ്റവും സാമ്പത്തിക മുരടിപ്പും ഒരുമിച്ചുണ്ടാകുന്ന അവസ്ഥ?\n\n*The situation of high inflation together with economic stagnation is called:*",
+     "options": [
+      "പണച്ചുരുക്കം (Deflation)",
+      "സ്റ്റാഗ്ഫ്ലേഷൻ (Stagflation)",
+      "ഹൈപ്പർ ഇൻഫ്ലേഷൻ (Hyperinflation)",
+      "മാന്ദ്യം (Recession)"
+     ],
+     "answer": "B",
+     "explanation": "Stagflation (stagnation + inflation) is high inflation (പണപ്പെരുപ്പം) together with low growth and high unemployment. Deflation is a continuous fall in prices, and hyperinflation is an extremely fast rise in prices."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രച്ഛന്ന തൊഴിലില്ലായ്മ പ്രധാനമായും കാണപ്പെടുന്ന മേഖല?\n\n*Disguised unemployment is mainly found in which sector?*",
+     "options": [
+      "വ്യവസായം (Industry)",
+      "ബാങ്കിങ് (Banking)",
+      "കൃഷി (Agriculture)",
+      "വിനോദസഞ്ചാരം (Tourism)"
+     ],
+     "answer": "C",
+     "explanation": "Disguised unemployment (പ്രച്ഛന്ന തൊഴിലില്ലായ്മ) occurs when more people work on a job than needed, so removing some does not cut output; it is typical of family farms in agriculture. Tourism is better known for seasonal unemployment."
+    },
+    {
+     "type": "mcq",
+     "q": "2009-ൽ ഇന്ത്യയിലെ ദാരിദ്ര്യരേഖ പുനർനിർണ്ണയിച്ച കമ്മിറ്റി?\n\n*Which committee revised India's poverty line in 2009?*",
+     "options": [
+      "രംഗരാജൻ കമ്മിറ്റി (Rangarajan Committee)",
+      "നരസിംഹം കമ്മിറ്റി (Narasimham Committee)",
+      "കേൽക്കർ കമ്മിറ്റി (Kelkar Committee)",
+      "ടെൻഡുൽക്കർ കമ്മിറ്റി (Tendulkar Committee)"
+     ],
+     "answer": "D",
+     "explanation": "The Suresh Tendulkar Committee (2009) set the official poverty line (ദാരിദ്ര്യരേഖ) based on consumption spending; the Rangarajan Committee revised it in 2014. The Narasimham Committee dealt with banking reforms."
+    }
+   ],
+   "pyqs": []
   },
   {
    "id": "eco-agriculture-minerals",
@@ -872,6 +1206,42 @@
      ],
      "answer": "C",
      "explanation": "Mundakan (മുണ്ടകൻ) is the winter crop, sown in September-October and harvested in December-January. Virippu is the autumn crop and Puncha the summer crop. Hook: V-M-P follows the calendar from April."
+    },
+    {
+     "type": "mcq",
+     "q": "'സുവർണ്ണ നാര്' (golden fibre) എന്നറിയപ്പെടുന്നത്?\n\n*Which crop is called the 'golden fibre'?*",
+     "options": [
+      "പരുത്തി (Cotton)",
+      "കയർ (Coir)",
+      "ചണം (Jute)",
+      "പട്ട് (Silk)"
+     ],
+     "answer": "C",
+     "explanation": "Jute (ചണം) is called the 'golden fibre' because of its colour and value; West Bengal grows most of India's jute. It is a kharif cash crop (നാണ്യവിള)."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ക്ഷീര വികസന ബോർഡിന്റെ (NDDB) ആസ്ഥാനം?\n\n*Where is the headquarters of the National Dairy Development Board (NDDB)?*",
+     "options": [
+      "കർണാൽ (Karnal)",
+      "ന്യൂഡൽഹി (New Delhi)",
+      "ഹൈദരാബാദ് (Hyderabad)",
+      "ആനന്ദ് (Anand)"
+     ],
+     "answer": "D",
+     "explanation": "The NDDB (ദേശീയ ക്ഷീര വികസന ബോർഡ്), set up in 1965, is at Anand in Gujarat, home of Amul. It ran Operation Flood (1970), the White Revolution led by Verghese Kurien."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ ചൈന ക്ലേ (കളിമണ്ണ്) ഖനനം ചെയ്യുന്ന പ്രധാന സ്ഥലം?\n\n*Which is the main place in Kerala where china clay is mined?*",
+     "options": [
+      "കുണ്ടറ (Kundara)",
+      "ചവറ (Chavara)",
+      "വാളയാർ (Walayar)",
+      "നിലമ്പൂർ (Nilambur)"
+     ],
+     "answer": "A",
+     "explanation": "China clay (kaolin) is mined at Kundara (കുണ്ടറ) in Kollam and at Thonnakkal. Chavara is famous for mineral sands, Walayar for limestone (Malabar Cements) and Nilambur for traces of gold."
     }
    ],
    "pyqs": [

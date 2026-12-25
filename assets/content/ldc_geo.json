@@ -209,6 +209,262 @@
      ],
      "answer": "D",
      "explanation": "IST (ഇന്ത്യൻ സ്റ്റാൻഡേർഡ് സമയം) is based on 82½° E. Since 1° = 4 minutes, 82.5 × 4 = 330 minutes = 5 hours 30 minutes ahead of GMT."
+    },
+    {
+     "type": "mcq",
+     "q": "ഓസോൺ പാളി സ്ഥിതി ചെയ്യുന്നത് അന്തരീക്ഷത്തിന്റെ ഏതു പാളിയിലാണ്?\n\n*In which layer of the atmosphere is the ozone layer found?*",
+     "options": [
+      "ട്രോപ്പോസ്ഫിയർ (Troposphere)",
+      "മിസോസ്ഫിയർ (Mesosphere)",
+      "സ്ട്രാറ്റോസ്ഫിയർ (Stratosphere)",
+      "തെർമോസ്ഫിയർ (Thermosphere)"
+     ],
+     "answer": "C",
+     "explanation": "The ozone layer (ഓസോൺ പാളി) lies in the stratosphere and absorbs harmful ultraviolet rays. The calm air of the stratosphere is also ideal for jet aircraft, while all weather happens below it, in the troposphere."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഡോക്ടർ' എന്നറിയപ്പെടുന്ന പശ്ചിമ ആഫ്രിക്കയിലെ പ്രാദേശിക വാതം ഏത്?\n\n*Which local wind of West Africa is called 'the Doctor'?*",
+     "options": [
+      "ഹർമാട്ടൻ (Harmattan)",
+      "സിറോക്കോ (Sirocco)",
+      "ഫൊൻ (Foehn)",
+      "മിസ്ട്രൽ (Mistral)"
+     ],
+     "answer": "A",
+     "explanation": "The Harmattan (ഹർമാട്ടൻ) is a dry wind of West Africa; it is called 'the Doctor' because it brings relief from the humid heat. The Chinook is the 'snow eater' and the Sirocco blows from the Sahara to Italy."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ സ്റ്റാൻഡേർഡ് സമയം കണക്കാക്കുന്ന 82½° കിഴക്കൻ രേഖാംശം കടന്നുപോകുന്നത് ഏതു സ്ഥലത്തിനടുത്തുകൂടിയാണ്?\n\n*The 82½° E meridian, on which Indian Standard Time is based, passes near which place?*",
+     "options": [
+      "അലഹബാദ് (Allahabad)",
+      "നാഗ്പൂർ (Nagpur)",
+      "വാരാണസി (Varanasi)",
+      "മിർസാപൂർ (Mirzapur)"
+     ],
+     "answer": "D",
+     "explanation": "Indian Standard Time (ഇന്ത്യൻ സ്റ്റാൻഡേർഡ് സമയം) is based on 82½° E longitude, which passes near Mirzapur in Uttar Pradesh. Since 1° of longitude equals 4 minutes, 82½° × 4 = 330 minutes, which is why IST is 5 h 30 min ahead of GMT."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഉഷ്ണമേഖലാ ചുഴലിക്കാറ്റുകൾ പതിവായി അനുഭവപ്പെടാൻ ഏറ്റവും കുറഞ്ഞ സാധ്യതയുള്ള പ്രദേശം ഏത്?\n\n*Which of the following regions is least likely to experience tropical cyclones frequently?*",
+     "options": [
+      "ബംഗാൾ ഉൾക്കടൽ തീരം (Bay of Bengal coast)",
+      "അറബിക്കടൽ തീരം (Arabian Sea coast)",
+      "ഉൾനാടൻ ഡക്കാൻ പീഠഭൂമി (Interior Deccan Plateau)",
+      "ഒഡീഷ തീരം (Coastal Odisha)"
+     ],
+     "answer": "C",
+     "explanation": "Tropical cyclones (ഉഷ്ണമേഖലാ ചുഴലിക്കാറ്റുകൾ) form over warm seas and weaken quickly after landfall because they lose their supply of moist sea air. So coasts such as Odisha and the Bay of Bengal are hit often, while the interior Deccan Plateau is least affected.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    }
+   ]
+  },
+  {
+   "id": "geo-solar-system-landforms",
+   "title": "The Solar System, Plate Tectonics, Earthquakes, Volcanoes and Landforms",
+   "summary": "The sun, planets and other bodies of the solar system, the theories of continental drift and plate tectonics, earthquakes and volcanoes, and the landforms made by rivers, glaciers, wind, sea and groundwater. PSC asks 'largest/smallest/hottest' planets, scientists and theories, instruments and scales, and names of landforms.",
+   "syllabusPoints": [
+    "Geography: earth and its structure",
+    "The earth in the solar system",
+    "Plate movements, earthquakes and volcanoes",
+    "Landforms (agents of erosion)"
+   ],
+   "sections": [
+    {
+     "heading": "The sun and the solar system",
+     "body": "The **solar system (സൗരയൂഥം)** is the sun with the eight planets and the many smaller bodies held by its gravity. It formed about **4.6 billion years** ago.\n\n**The sun (സൂര്യൻ)** is a star made mostly of **hydrogen and helium**. Its energy comes from **nuclear fusion**, in which hydrogen joins to form helium. Sunlight takes about **8 minutes 20 seconds** to reach the earth. The mean earth–sun distance, about **15 crore km (150 million km)**, is called one **Astronomical Unit (AU)**.\n\n**The eight planets (ഗ്രഹങ്ങൾ)**, in order from the sun: **Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune**. The first four are rocky **inner (terrestrial) planets**; the last four are giant **outer planets** made mostly of gases.\n\n**Other members:**\n- **Dwarf planets (കുള്ളൻ ഗ്രഹങ്ങൾ)**: **Pluto** was removed from the list of planets and classed as a dwarf planet by the International Astronomical Union in **2006**. Ceres and Eris are also dwarf planets.\n- **Asteroid belt (ഛിന്നഗ്രഹ വലയം)**: a ring of rocky bodies **between Mars and Jupiter**; **Ceres** is the largest body in it.\n- **Comets (വാൽനക്ഷത്രങ്ങൾ)**: bodies of ice and dust that grow a tail near the sun. **Halley's Comet** returns about every **76 years**; it was last seen in **1986** and will return in **2061**.\n- **Meteors** are 'shooting stars' that burn up in the atmosphere; a piece that reaches the ground is a **meteorite**.\n\n**Beyond the solar system:** a **light year** is the distance light travels in one year (a unit of distance, not time). The nearest star after the sun is **Proxima Centauri** (about 4.2 light years). Our galaxy is the **Milky Way (ആകാശഗംഗ)**; the nearest large galaxy is **Andromeda**."
+    },
+    {
+     "heading": "The planets at a glance",
+     "body": "| Planet | Malayalam | Remember |\n|---|---|---|\n| **Mercury** | ബുധൻ | Smallest planet and nearest to the sun; fastest orbit (88 days); no moon |\n| **Venus** | ശുക്രൻ | **Hottest** planet (thick CO₂ atmosphere); **brightest** planet, seen as the 'morning star' and 'evening star'; called **earth's twin** for its size; rotates **east to west**; no moon |\n| **Earth** | ഭൂമി | 'Blue planet'; only known planet with life; one moon |\n| **Mars** | ചൊവ്വ | **Red planet** (iron oxide in the soil); **Olympus Mons**, the highest volcano in the solar system; moons **Phobos and Deimos**; India's **Mangalyaan** (2013) reached it on the first attempt |\n| **Jupiter** | വ്യാഴം | **Largest** planet; **Great Red Spot** (a giant storm); moon **Ganymede** is the largest moon in the solar system |\n| **Saturn** | ശനി | Famous **rings**; **least dense** planet (lighter than water); largest moon **Titan** |\n| **Uranus** | യുറാനസ് | Discovered by **William Herschel (1781)**, the first planet found with a telescope; axis tilted so much that it 'rolls' on its side; rotates east to west |\n| **Neptune** | നെപ്ട്യൂൺ | **Farthest** planet from the sun; found by mathematical prediction (1846) |\n\n**The moon (ചന്ദ്രൻ)** is the earth's only natural satellite. Its light takes about **1.3 seconds** to reach us, and we always see the same side of it because it turns once on its axis in the time it takes to go round the earth. **Neil Armstrong** of **Apollo 11** was the first person to walk on the moon (**20 July 1969**). India's **Chandrayaan-3** landed near the lunar south pole on **23 August 2023** (now National Space Day).\n\nMemory hook for the order of planets: **'My Very Educated Mother Just Served Us Noodles'**."
+    },
+    {
+     "heading": "Continental drift and plate tectonics",
+     "body": "**Continental Drift Theory (വൻകര വിസ്ഥാപന സിദ്ധാന്തം)** was put forward by the German scientist **Alfred Wegener (ആൽഫ്രഡ് വെഗനർ)** in **1912** and explained in his book *The Origin of Continents and Oceans* (1915).\n\n- All the continents were once joined in a single super-continent called **Pangaea (പാൻജിയ)**, surrounded by a huge ocean, **Panthalassa**.\n- Pangaea broke into a northern part, **Laurasia**, and a southern part, **Gondwanaland**, separated by the **Tethys Sea**.\n- Evidence: the matching coastlines of South America and Africa (the 'jig-saw fit'), similar rocks and fossils on continents now far apart.\n- India, Africa, South America, Australia and Antarctica were parts of Gondwanaland; India's peninsular plateau is a piece of it.\n\n**Sea-floor spreading**: in the 1960s **Harry Hess** showed that new ocean floor forms at **mid-ocean ridges** and spreads outwards.\n\n**Plate Tectonics (ഫലക ചലന സിദ്ധാന്തം)**: the **lithosphere** is broken into large **plates** that move slowly over the soft **asthenosphere**. There are about **seven major plates** – Pacific, North American, South American, Eurasian, African, Antarctic and Indo-Australian – and many minor ones.\n\n| Plate boundary | What happens | Example |\n|---|---|---|\n| **Convergent** (plates meet) | Fold mountains, trenches, volcanoes | **Himalaya** – Indian plate pushing into the Eurasian plate; the Tethys sediments were folded up |\n| **Divergent** (plates move apart) | New crust forms; ridges and rift valleys | Mid-Atlantic Ridge |\n| **Transform** (plates slide past) | Earthquakes | San Andreas Fault, USA |\n\nBecause the Indian plate is still moving north, the Himalaya are still rising and the region has frequent earthquakes."
+    },
+    {
+     "heading": "Earthquakes and volcanoes",
+     "body": "**Earthquakes (ഭൂകമ്പങ്ങൾ)** are sudden shakings of the earth caused mainly by movements along plate boundaries and faults. Their study is **seismology**.\n\n- **Focus / hypocentre (പ്രഭവകേന്ദ്രം)**: the point inside the earth where the earthquake starts.\n- **Epicentre (അധികേന്ദ്രം)**: the point on the surface **directly above the focus**; damage is greatest here.\n- **Seismograph (സീസ്മോഗ്രാഫ്)** records earthquake waves.\n- **Richter scale** (Charles Richter, **1935**) measures the **magnitude** (energy) of an earthquake; each step is about ten times bigger in wave size. The **Mercalli scale** measures **intensity** (damage).\n\n| Earthquake wave | Feature |\n|---|---|\n| **P waves (primary)** | Fastest; travel through solids, liquids and gases |\n| **S waves (secondary)** | Travel only through solids – they do not pass the outer core, which shows the outer core is liquid |\n| **L waves (surface)** | Slowest but cause the most destruction |\n\nAn undersea earthquake can cause a **tsunami**, like the Indian Ocean tsunami of 26 December 2004.\n\n**Volcanoes (അഗ്നിപർവ്വതങ്ങൾ)** are openings through which molten rock comes out. Molten rock underground is **magma**; on the surface it is **lava**. The mouth is the **crater**. Study of volcanoes is **volcanology**.\n\n- **Active** volcanoes erupt often; **dormant** ones have not erupted for a long time but may; **extinct** ones will not erupt again.\n- The belt of volcanoes and earthquakes around the Pacific Ocean is the **'Ring of Fire' (അഗ്നിവലയം)**; about two-thirds of the world's active volcanoes are here.\n- **Mauna Loa** (Hawaii) is the largest active volcano on earth; **Stromboli** (Italy) is called the **'Lighthouse of the Mediterranean'**; **Vesuvius** buried the Roman town of **Pompeii** in AD 79; **Mount Fuji** (Japan) and **Kilimanjaro** (Africa's highest peak) are volcanic mountains."
+    },
+    {
+     "heading": "Mountains and landforms",
+     "body": "**Types of mountains (പർവ്വതങ്ങൾ):**\n\n| Type | How formed | Examples |\n|---|---|---|\n| **Fold mountains** | Folding of rock layers when plates collide | Himalaya, Alps, Andes, Rockies (young); Aravalli (old) |\n| **Block mountains** | Land uplifted between faults (the sunken part is a **rift valley**) | Vosges (France), Black Forest (Germany); Satpura in India |\n| **Volcanic mountains** | Piling up of lava | Kilimanjaro, Fuji |\n| **Residual mountains** | Remains of old mountains worn down by erosion | Nilgiri hills, Aravalli |\n\n**Weathering (അപക്ഷയം)** is the breaking of rocks in place (physical, chemical and biological). **Erosion** is the wearing away and carrying of material by agents such as rivers, glaciers, wind and waves.\n\n| Agent | Erosional landforms | Depositional landforms |\n|---|---|---|\n| **River** | **V-shaped valley**, gorge, waterfall | **Meander**, **ox-bow lake**, flood plain, **delta** (Sundarbans) |\n| **Glacier** | **U-shaped valley**, **cirque**, horn | **Moraine** |\n| **Wind** (deserts) | **Mushroom rock**, deflation hollow | **Sand dunes**; crescent-shaped dunes are **barchans**; fine wind-blown dust deposits are **loess** |\n| **Sea waves** | Sea cliff, sea cave, sea **arch**, **stack** | Beach, spit, bar |\n| **Groundwater** (limestone, *karst* areas) | Caves, sinkholes | **Stalactites** (hang from the roof) and **stalagmites** (rise from the floor) |\n\nMemory hook: stalac**t**ites hold **t**ight to the ceiling; stalag**m**ites **m**ight reach them from the ground.\n\nThe highest peak on earth is **Mount Everest (8,849 m**, re-measured by Nepal and China in 2020). The study of landforms is called **geomorphology**."
+    }
+   ],
+   "keyPoints": [
+    "The solar system has 8 planets; Pluto was made a dwarf planet in 2006.",
+    "Jupiter is the largest planet; Mercury the smallest and nearest to the sun.",
+    "Venus is the hottest and brightest planet; Venus and Uranus rotate east to west.",
+    "Mars is the Red Planet; its moons are Phobos and Deimos.",
+    "Saturn is the least dense planet; Neptune is the farthest.",
+    "The asteroid belt lies between Mars and Jupiter; Halley's Comet returns about every 76 years (next in 2061).",
+    "Sunlight reaches the earth in about 8 minutes 20 seconds; 1 AU ≈ 150 million km.",
+    "Alfred Wegener proposed Continental Drift (1912); the super-continent was Pangaea.",
+    "The Himalaya formed when the Indian plate pushed into the Eurasian plate.",
+    "Epicentre is the surface point directly above the focus; the Richter scale measures magnitude.",
+    "S waves cannot pass through liquids, showing the outer core is liquid.",
+    "The Pacific 'Ring of Fire' holds most active volcanoes; Stromboli is the 'Lighthouse of the Mediterranean'."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Solar System",
+     "url": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+     "title": "Wikipedia – Plate tectonics",
+     "url": "https://en.wikipedia.org/wiki/Plate_tectonics"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "സൗരയൂഥത്തിലെ ഏറ്റവും വലിയ ഗ്രഹം ഏത്?\n\n*Which is the largest planet in the solar system?*",
+     "options": [
+      "ശനി (Saturn)",
+      "വ്യാഴം (Jupiter)",
+      "നെപ്ട്യൂൺ (Neptune)",
+      "യുറാനസ് (Uranus)"
+     ],
+     "answer": "B",
+     "explanation": "Jupiter (വ്യാഴം) is the largest and most massive planet. Its Great Red Spot is a giant storm, and its moon Ganymede is the largest moon in the solar system."
+    },
+    {
+     "type": "mcq",
+     "q": "'ചുവന്ന ഗ്രഹം' എന്നറിയപ്പെടുന്നത്?\n\n*Which planet is known as the 'Red Planet'?*",
+     "options": [
+      "ശുക്രൻ (Venus)",
+      "ബുധൻ (Mercury)",
+      "ചൊവ്വ (Mars)",
+      "വ്യാഴം (Jupiter)"
+     ],
+     "answer": "C",
+     "explanation": "Mars (ചൊവ്വ) looks red because of iron oxide (rust) in its soil. Its two moons are Phobos and Deimos, and India's Mangalyaan reached Mars on its first attempt."
+    },
+    {
+     "type": "mcq",
+     "q": "സൗരയൂഥത്തിലെ ഏറ്റവും ചൂടു കൂടിയ ഗ്രഹം ഏത്?\n\n*Which is the hottest planet in the solar system?*",
+     "options": [
+      "ബുധൻ (Mercury)",
+      "ചൊവ്വ (Mars)",
+      "വ്യാഴം (Jupiter)",
+      "ശുക്രൻ (Venus)"
+     ],
+     "answer": "D",
+     "explanation": "Venus (ശുക്രൻ) is the hottest planet, even though Mercury is nearer the sun, because its thick carbon dioxide atmosphere traps heat (a runaway greenhouse effect). Venus is also the brightest planet."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്ലൂട്ടോയെ കുള്ളൻ ഗ്രഹമായി പുനർനിർവചിച്ച വർഷം?\n\n*In which year was Pluto reclassified as a dwarf planet?*",
+     "options": [
+      "2006",
+      "2001",
+      "2010",
+      "1996"
+     ],
+     "answer": "A",
+     "explanation": "In 2006 the International Astronomical Union classed Pluto as a dwarf planet (കുള്ളൻ ഗ്രഹം), leaving eight planets in the solar system. Ceres and Eris are other dwarf planets."
+    },
+    {
+     "type": "mcq",
+     "q": "ഛിന്നഗ്രഹ വലയം സ്ഥിതി ചെയ്യുന്നത് ഏതെല്ലാം ഗ്രഹങ്ങൾക്കിടയിലാണ്?\n\n*The asteroid belt lies between which two planets?*",
+     "options": [
+      "ഭൂമി – ചൊവ്വ (Earth – Mars)",
+      "ചൊവ്വ – വ്യാഴം (Mars – Jupiter)",
+      "വ്യാഴം – ശനി (Jupiter – Saturn)",
+      "ശുക്രൻ – ഭൂമി (Venus – Earth)"
+     ],
+     "answer": "B",
+     "explanation": "The asteroid belt (ഛിന്നഗ്രഹ വലയം) is a ring of rocky bodies between the orbits of Mars and Jupiter. Ceres, the largest body in it, is classed as a dwarf planet."
+    },
+    {
+     "type": "mcq",
+     "q": "വൻകര വിസ്ഥാപന സിദ്ധാന്തം ആവിഷ്കരിച്ചതാര്?\n\n*Who put forward the Continental Drift Theory?*",
+     "options": [
+      "ഹാരി ഹെസ് (Harry Hess)",
+      "ചാൾസ് റിക്ടർ (Charles Richter)",
+      "ആൽഫ്രഡ് വെഗനർ (Alfred Wegener)",
+      "ഐസക് ന്യൂട്ടൺ (Isaac Newton)"
+     ],
+     "answer": "C",
+     "explanation": "Alfred Wegener (ആൽഫ്രഡ് വെഗനർ), a German scientist, proposed the Continental Drift Theory (വൻകര വിസ്ഥാപന സിദ്ധാന്തം) in 1912. Harry Hess later explained sea-floor spreading, and Charles Richter devised the earthquake scale."
+    },
+    {
+     "type": "mcq",
+     "q": "എല്ലാ വൻകരകളും ചേർന്നിരുന്ന ഭീമൻ ഭൂഖണ്ഡം അറിയപ്പെടുന്നത്?\n\n*What was the single super-continent made of all the continents called?*",
+     "options": [
+      "പാൻജിയ (Pangaea)",
+      "ഗോണ്ട്വാനാലാൻഡ് (Gondwanaland)",
+      "ലോറേഷ്യ (Laurasia)",
+      "പന്തലാസ (Panthalassa)"
+     ],
+     "answer": "A",
+     "explanation": "Wegener called the super-continent Pangaea (പാൻജിയ); the ocean around it was Panthalassa. Pangaea split into Laurasia in the north and Gondwanaland in the south, separated by the Tethys Sea."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂകമ്പത്തിന്റെ പ്രഭവകേന്ദ്രത്തിന് നേർമുകളിൽ ഭൗമോപരിതലത്തിലുള്ള ബിന്ദു അറിയപ്പെടുന്നത്?\n\n*The point on the earth's surface directly above the focus of an earthquake is called the:*",
+     "options": [
+      "ഫോക്കസ് (Focus)",
+      "ക്രേറ്റർ (Crater)",
+      "ഫോൾട്ട് (Fault)",
+      "അധികേന്ദ്രം (Epicentre)"
+     ],
+     "answer": "D",
+     "explanation": "The epicentre (അധികേന്ദ്രം) lies on the surface directly above the focus (പ്രഭവകേന്ദ്രം), the point inside the earth where the earthquake starts. Damage is usually greatest near the epicentre."
+    },
+    {
+     "type": "mcq",
+     "q": "റിക്ടർ സ്കെയിൽ ഉപയോഗിച്ച് അളക്കുന്നത്?\n\n*What is measured on the Richter scale?*",
+     "options": [
+      "ഭൂകമ്പത്തിന്റെ തീവ്രത (Magnitude of earthquakes)",
+      "കാറ്റിന്റെ വേഗത (Wind speed)",
+      "അന്തരീക്ഷ മർദ്ദം (Atmospheric pressure)",
+      "സമുദ്രത്തിന്റെ ആഴം (Depth of the sea)"
+     ],
+     "answer": "A",
+     "explanation": "The Richter scale (1935) measures the magnitude, or energy released, of an earthquake (ഭൂകമ്പം); each step is about ten times larger in wave size. The Mercalli scale measures damage (intensity). Wind speed is measured by an anemometer."
+    },
+    {
+     "type": "mcq",
+     "q": "പസഫിക് സമുദ്രത്തിനു ചുറ്റുമുള്ള അഗ്നിപർവ്വത – ഭൂകമ്പ മേഖല അറിയപ്പെടുന്നത്?\n\n*The belt of volcanoes and earthquakes around the Pacific Ocean is known as the:*",
+     "options": [
+      "ഹിമാലയൻ മേഖല (Himalayan belt)",
+      "അഗ്നിവലയം (Ring of Fire)",
+      "മധ്യ അറ്റ്ലാന്റിക് പർവ്വതനിര (Mid-Atlantic Ridge)",
+      "കുതിര അക്ഷാംശം (Horse Latitudes)"
+     ],
+     "answer": "B",
+     "explanation": "The 'Ring of Fire' (അഗ്നിവലയം) around the Pacific contains about two-thirds of the world's active volcanoes because many plates meet there. The Horse Latitudes are subtropical high-pressure belts."
+    },
+    {
+     "type": "mcq",
+     "q": "ചുണ്ണാമ്പുകല്ല് ഗുഹകളുടെ മേൽത്തട്ടിൽ നിന്ന് താഴേക്ക് തൂങ്ങിക്കിടക്കുന്ന രൂപങ്ങൾ അറിയപ്പെടുന്നത്?\n\n*The formations hanging down from the roof of limestone caves are called:*",
+     "options": [
+      "സ്റ്റാലഗ്മൈറ്റ് (Stalagmite)",
+      "മൊറൈൻ (Moraine)",
+      "സ്റ്റാലക്റ്റൈറ്റ് (Stalactite)",
+      "ബർക്കൻ (Barchan)"
+     ],
+     "answer": "C",
+     "explanation": "Stalactites (സ്റ്റാലക്റ്റൈറ്റ്) hang from the roof of limestone (karst) caves, while stalagmites rise from the floor; both form from dripping groundwater. Hook: stalaCtites hang from the Ceiling, stalaGmites grow from the Ground."
+    },
+    {
+     "type": "mcq",
+     "q": "മരുഭൂമികളിൽ കാണുന്ന ചന്ദ്രക്കല ആകൃതിയിലുള്ള മണൽക്കൂനകൾ അറിയപ്പെടുന്നത്?\n\n*What are the crescent-shaped sand dunes of deserts called?*",
+     "options": [
+      "ലോയസ് (Loess)",
+      "സർക്ക് (Cirque)",
+      "മിയാൻഡർ (Meander)",
+      "ബർക്കൻ (Barchan)"
+     ],
+     "answer": "D",
+     "explanation": "Barchans (ബർക്കൻ) are crescent-shaped sand dunes built by wind in deserts. Loess is fine wind-blown dust, a cirque is a glacial hollow, and a meander is a bend in a river."
     }
    ],
    "pyqs": []
@@ -423,9 +679,61 @@
      ],
      "answer": "A",
      "explanation": "On the night of 2–3 December 1984, methyl isocyanate (മീഥൈൽ ഐസോസയനേറ്റ്) leaked from the Union Carbide pesticide plant in Bhopal, killing thousands. It led to the Environment (Protection) Act, 1986."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂമിയിലെ ഏറ്റവും ആഴം കൂടിയ സ്ഥലം ഏത്?\n\n*Which is the deepest point on earth?*",
+     "options": [
+      "ജാവ ട്രെഞ്ച് (Java Trench)",
+      "മരിയാന ട്രെഞ്ച് (Mariana Trench)",
+      "പ്യൂർട്ടോ റിക്കോ ട്രെഞ്ച് (Puerto Rico Trench)",
+      "ചാവുകടൽ (Dead Sea)"
+     ],
+     "answer": "B",
+     "explanation": "The Challenger Deep in the Mariana Trench (മരിയാന ട്രെഞ്ച്) of the Pacific Ocean, about 11 km deep, is the deepest point on earth. The Java (Sunda) Trench is the deepest point of the Indian Ocean."
+    },
+    {
+     "type": "mcq",
+     "q": "മിനമാത രോഗത്തിന് കാരണമായ ലോഹം ഏത്?\n\n*Which metal causes Minamata disease?*",
+     "options": [
+      "കാഡ്മിയം (Cadmium)",
+      "ഈയം (Lead)",
+      "രസം / മെർക്കുറി (Mercury)",
+      "ആഴ്സനിക് (Arsenic)"
+     ],
+     "answer": "C",
+     "explanation": "Minamata disease (മിനമാത രോഗം), first seen in Minamata, Japan, was caused by mercury in fish from polluted water. Itai-itai disease, also from Japan, was caused by cadmium."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യ തദ്ദേശീയമായി നിർമ്മിച്ച ആദ്യത്തെ വിദൂര സംവേദന ഉപഗ്രഹം ഏത്?\n\n*Which was India's first indigenous remote sensing satellite?*",
+     "options": [
+      "ഐ.ആർ.എസ്.-1എ (IRS-1A)",
+      "ആര്യഭട്ട (Aryabhata)",
+      "ഭാസ്കര (Bhaskara)",
+      "ഇൻസാറ്റ്-1എ (INSAT-1A)"
+     ],
+     "answer": "A",
+     "explanation": "IRS-1A (ഐ.ആർ.എസ്.-1എ), launched in 1988, was India's first indigenous remote sensing (വിദൂര സംവേദനം) satellite. Aryabhata (1975) was India's first satellite, and INSAT satellites serve communication and weather."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "വിദൂര സംവേദനവുമായി ബന്ധപ്പെട്ട താഴെ പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക.\n1. വസ്തുക്കളുമായി നേരിട്ട് സമ്പർക്കമില്ലാതെ വിവരങ്ങൾ ശേഖരിക്കാൻ ഇത് സഹായിക്കുന്നു.\n2. വനനശീകരണവും നഗരവളർച്ചയും നിരീക്ഷിക്കാൻ ഉപഗ്രഹ ചിത്രങ്ങൾ സഹായിക്കും.\n3. വിദൂര സംവേദനം കാലാവസ്ഥാ പ്രവചനത്തിന് മാത്രമേ ഉപയോഗപ്രദമാകൂ.\nമുകളിൽ പറഞ്ഞവയിൽ ശരിയായ പ്രസ്താവനകൾ ഏവ?\n\n*Consider the following statements regarding remote sensing. 1. It allows collection of information without physical contact with objects. 2. Satellite imagery can help monitor deforestation and urban growth. 3. Remote sensing is useful only for weather forecasting. Which of the above statements are correct?*",
+     "options": [
+      "1, 2 എന്നിവ മാത്രം (1 and 2 only)",
+      "2, 3 എന്നിവ മാത്രം (2 and 3 only)",
+      "1, 3 എന്നിവ മാത്രം (1 and 3 only)",
+      "1, 2, 3 എന്നിവ (1, 2 and 3)"
+     ],
+     "answer": "A",
+     "explanation": "Remote sensing (വിദൂര സംവേദനം) collects information without physical contact, and satellite images are used for forest mapping, urban planning, crop estimation and disaster monitoring. So statement 3, which limits it to weather forecasting, is wrong.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    }
+   ]
   },
   {
    "id": "geo-india-physical",
@@ -637,6 +945,42 @@
      ],
      "answer": "C",
      "explanation": "Jim Corbett National Park (ജിം കോർബറ്റ്) in Uttarakhand, set up in 1936 as Hailey National Park, is India's first. Project Tiger was launched there in 1973."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഏറ്റവും വലിയ ഓരുജല തടാകം (lagoon) ഏത്?\n\n*Which is the largest brackish-water lagoon in India?*",
+     "options": [
+      "പുലിക്കാട്ട് (Pulicat)",
+      "വേമ്പനാട് (Vembanad)",
+      "വൂളാർ (Wular)",
+      "ചിൽക്ക (Chilika)"
+     ],
+     "answer": "D",
+     "explanation": "Chilika Lake (ചിൽക്ക) on the Utkal coast of Odisha is India's largest brackish-water lagoon. Pulicat lies on the Andhra–Tamil Nadu border, and Vembanad is Kerala's largest lake."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ സജീവമായ ഏക അഗ്നിപർവ്വതം സ്ഥിതി ചെയ്യുന്നത് എവിടെ?\n\n*Where is India's only active volcano located?*",
+     "options": [
+      "ബാരൻ ദ്വീപ് (Barren Island)",
+      "ലക്ഷദ്വീപ് (Lakshadweep)",
+      "മജൂലി (Majuli)",
+      "ഗ്രേറ്റ് നിക്കോബാർ (Great Nicobar)"
+     ],
+     "answer": "A",
+     "explanation": "Barren Island (ബാരൻ ദ്വീപ്) in the Andaman Sea, part of the Andaman and Nicobar Islands, has India's only active volcano. Lakshadweep is made of coral islands, and Majuli is a river island in the Brahmaputra."
+    },
+    {
+     "type": "mcq",
+     "q": "ആൻഡമാൻ ദ്വീപുകളെയും നിക്കോബാർ ദ്വീപുകളെയും വേർതിരിക്കുന്നത്?\n\n*What separates the Andaman Islands from the Nicobar Islands?*",
+     "options": [
+      "പാക് കടലിടുക്ക് (Palk Strait)",
+      "എട്ട് ഡിഗ്രി ചാനൽ (Eight Degree Channel)",
+      "പത്ത് ഡിഗ്രി ചാനൽ (Ten Degree Channel)",
+      "ഒൻപത് ഡിഗ്രി ചാനൽ (Nine Degree Channel)"
+     ],
+     "answer": "C",
+     "explanation": "The Ten Degree Channel (പത്ത് ഡിഗ്രി ചാനൽ) separates the Andaman group from the Nicobar group in the Bay of Bengal. The Palk Strait separates India from Sri Lanka."
     }
    ],
    "pyqs": [
@@ -669,6 +1013,21 @@
      "year": 2024,
      "paper": "Sales Assistant Gr II, Qn. 102/2024-M, 06-08-2024 (final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രസ്താവന (A): ഇന്ത്യയുടെ പടിഞ്ഞാറൻ തീരസമതലം കിഴക്കൻ തീരസമതലത്തേക്കാൾ ഇടുങ്ങിയതാണ്.\nകാരണം (R): പശ്ചിമഘട്ടം അറബിക്കടൽ തീരത്തിന് സമാന്തരമായും അടുത്തുമായി സ്ഥിതി ചെയ്യുന്നു.\n\n*Assertion (A): The western coastal plains of India are narrower than the eastern coastal plains. Reason (R): The Western Ghats run parallel and close to the Arabian Sea coast.*",
+     "options": [
+      "(A)യും (R)ഉം ശരിയാണ്, (R) ആണ് (A)യുടെ ശരിയായ വിശദീകരണം (Both (A) and (R) are true, and (R) is the correct explanation of (A))",
+      "(A)യും (R)ഉം ശരിയാണ്, എന്നാൽ (R) അല്ല (A)യുടെ ശരിയായ വിശദീകരണം (Both (A) and (R) are true, but (R) is not the correct explanation of (A))",
+      "(A) ശരിയാണ്, എന്നാൽ (R) തെറ്റാണ് ((A) is true, but (R) is false)",
+      "(A) തെറ്റാണ്, എന്നാൽ (R) ശരിയാണ് ((A) is false, but (R) is true)"
+     ],
+     "answer": "A",
+     "explanation": "Both statements are true and (R) explains (A): the Western Ghats (പശ്ചിമഘട്ടം) rise close to the Arabian Sea, leaving only a narrow strip of coastal plain, while the Eastern Ghats are far from the coast and broken by rivers that build wide deltas on the east coast.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
     }
    ]
   },
@@ -873,6 +1232,42 @@
      ],
      "answer": "A",
      "explanation": "National Waterway 3 (ദേശീയ ജലപാത 3) is the West Coast Canal in Kerala, from Kollam to Kottapuram, with the Champakara and Udyogamandal canals. NW 1 is on the Ganga and NW 2 on the Brahmaputra."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ ചണമിൽ (1855) സ്ഥാപിച്ചത് എവിടെ?\n\n*Where was India's first jute mill (1855) set up?*",
+     "options": [
+      "ഹൗറ (Howrah)",
+      "റിഷ്റ (Rishra)",
+      "ഹാൽദിയ (Haldia)",
+      "ദുർഗാപൂർ (Durgapur)"
+     ],
+     "answer": "B",
+     "explanation": "India's first jute (ചണം) mill was set up at Rishra near Kolkata in 1855, and the industry grew along the Hooghly river. The first successful cotton mill was at Mumbai in 1854."
+    },
+    {
+     "type": "mcq",
+     "q": "ജാദുഗുഡ ഏതു ധാതുവിന് പ്രസിദ്ധമാണ്?\n\n*Jaduguda is famous for which mineral?*",
+     "options": [
+      "ചെമ്പ് (Copper)",
+      "ബോക്സൈറ്റ് (Bauxite)",
+      "വജ്രം (Diamond)",
+      "യുറേനിയം (Uranium)"
+     ],
+     "answer": "D",
+     "explanation": "Jaduguda (ജാദുഗുഡ) in Jharkhand is India's best-known uranium (യുറേനിയം) mine. Khetri is known for copper and Panna for diamonds."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഏറ്റവും വലിയ കണ്ടെയ്നർ തുറമുഖം ഏത്?\n\n*Which is the largest container port in India?*",
+     "options": [
+      "ജവഹർലാൽ നെഹ്റു തുറമുഖം (JNPT, Nhava Sheva)",
+      "കാമരാജർ തുറമുഖം (Kamarajar Port)",
+      "കൊച്ചി തുറമുഖം (Kochi Port)",
+      "മർമ്മഗോവ (Mormugao)"
+     ],
+     "answer": "A",
+     "explanation": "Jawaharlal Nehru Port (JNPT) at Nhava Sheva near Mumbai is India's largest container port. Kamarajar (Ennore) is the first corporate port, and Mormugao in Goa is known for iron ore exports."
     }
    ],
    "pyqs": [
@@ -1110,6 +1505,42 @@
      ],
      "answer": "C",
      "explanation": "Pallivasal (പള്ളിവാസൽ) in Idukki, commissioned in 1940 in Travancore, was Kerala's first hydroelectric project. Idukki is the largest, with its power house at Moolamattom."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ കറുത്ത മണ്ണ് കാണപ്പെടുന്ന ഏക പ്രദേശം ഏത്?\n\n*Which is the only area of Kerala where black soil is found?*",
+     "options": [
+      "കുട്ടനാട് (Kuttanad)",
+      "ചിറ്റൂർ താലൂക്ക് (Chittur taluk)",
+      "അട്ടപ്പാടി (Attappadi)",
+      "മൂന്നാർ (Munnar)"
+     ],
+     "answer": "B",
+     "explanation": "Black soil (കറുത്ത മണ്ണ്) in Kerala is found only in Chittur taluk of Palakkad district, which lies in the rain shadow east of the Palakkad Gap. Kuttanad has peaty, acidic Kari soil."
+    },
+    {
+     "type": "mcq",
+     "q": "'കേരളത്തിലെ ചിറാപ്പുഞ്ചി' എന്നറിയപ്പെടുന്ന സ്ഥലം?\n\n*Which place is called the 'Cherrapunji of Kerala'?*",
+     "options": [
+      "ചിന്നാർ (Chinnar)",
+      "പൊന്മുടി (Ponmudi)",
+      "ലക്കിടി (Lakkidi)",
+      "നെല്ലിയാമ്പതി (Nelliyampathy)"
+     ],
+     "answer": "C",
+     "explanation": "Lakkidi (ലക്കിടി) in Wayanad gets very heavy rainfall and is called the 'Cherrapunji of Kerala'. Chinnar in Idukki, in the rain shadow, gets the least rain in Kerala."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യത്തെ റെയിൽപ്പാത (1861) ഏതു സ്ഥലങ്ങൾക്കിടയിലായിരുന്നു?\n\n*Between which places was Kerala's first railway line (1861)?*",
+     "options": [
+      "ഷൊർണൂർ – എറണാകുളം (Shoranur – Ernakulam)",
+      "കൊല്ലം – തിരുവനന്തപുരം (Kollam – Thiruvananthapuram)",
+      "കോഴിക്കോട് – കണ്ണൂർ (Kozhikode – Kannur)",
+      "ബേപ്പൂർ – തിരൂർ (Beypore – Tirur)"
+     ],
+     "answer": "D",
+     "explanation": "Kerala's first railway line ran from Beypore to Tirur in 1861, in British Malabar. Hook: Kerala's railway story begins at Beypore, the old shipbuilding port at the mouth of the Chaliyar."
     }
    ],
    "pyqs": [

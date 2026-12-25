@@ -205,6 +205,42 @@
      ],
      "answer": "D",
      "explanation": "A sphygmomanometer measures blood pressure (രക്തസമ്മർദ്ദം); normal adult BP is about 120/80 mm Hg. The stethoscope (invented by Laennec) is for listening to heart and lung sounds, and the ECG records the heart's electrical activity."
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യശരീരത്തിലെ ഏറ്റവും വലിയ അവയവം ഏത്?\n\n*Which is the largest organ of the human body?*",
+     "options": [
+      "കരൾ (Liver)",
+      "ത്വക്ക് (Skin)",
+      "ശ്വാസകോശം (Lungs)",
+      "ചെറുകുടൽ (Small intestine)"
+     ],
+     "answer": "B",
+     "explanation": "The skin (ത്വക്ക്) is the largest organ of the body. The liver is the largest gland and the largest internal organ, so read the question carefully: \"organ\" means skin, \"internal organ\" or \"gland\" means liver."
+    },
+    {
+     "type": "mcq",
+     "q": "ചുവന്ന രക്താണുക്കളുടെ ശവപ്പറമ്പ് എന്നറിയപ്പെടുന്ന അവയവം ഏത്?\n\n*Which organ is known as the 'graveyard of red blood cells'?*",
+     "options": [
+      "വൃക്ക (Kidney)",
+      "അസ്ഥിമജ്ജ (Bone marrow)",
+      "ഹൃദയം (Heart)",
+      "പ്ലീഹ (Spleen)"
+     ],
+     "answer": "D",
+     "explanation": "Old red blood cells, which live about 120 days, are broken down in the spleen (പ്ലീഹ), so it is called the graveyard of RBCs. New RBCs are made in the red bone marrow."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹൃദയമിടിപ്പ്, ശ്വസനം തുടങ്ങിയ അനൈച്ഛിക പ്രവർത്തനങ്ങളെ നിയന്ത്രിക്കുന്ന മസ്തിഷ്കഭാഗം ഏത്?\n\n*Which part of the brain controls involuntary actions such as heartbeat and breathing?*",
+     "options": [
+      "മെഡുല്ല ഒബ്ലോംഗേറ്റ (Medulla oblongata)",
+      "സെറിബ്രം (Cerebrum)",
+      "സെറിബെല്ലം (Cerebellum)",
+      "ഹൈപ്പോതലാമസ് (Hypothalamus)"
+     ],
+     "answer": "A",
+     "explanation": "The medulla oblongata (മെഡുല്ല ഒബ്ലോംഗേറ്റ) in the brain stem controls heartbeat, breathing, coughing and sneezing. The cerebellum keeps balance and the cerebrum handles thinking and memory."
     }
    ],
    "pyqs": [
@@ -270,7 +306,7 @@
     },
     {
      "heading": "Fat-soluble vitamins: A, D, E, K",
-     "body": "| Vitamin | Chemical name | Deficiency disease | Sources / notes |\n|---|---|---|---|\n| A | Retinol | **Night blindness (നിശാന്ധത)**, xerophthalmia (dry eyes) | Carrot, papaya, mango, leafy greens, fish-liver oil; carrot's orange pigment beta-carotene is turned into vitamin A |\n| D | Calciferol | **Rickets (കണ)** in children, osteomalacia in adults | Made in the skin in sunlight – the 'sunshine vitamin'; fish, egg yolk, milk |\n| E | Tocopherol | Infertility; weak muscles | Vegetable oils, nuts; antioxidant, called the 'anti-sterility vitamin' |\n| K | Phylloquinone | Blood does not clot; excessive bleeding | Leafy greens; also made by gut bacteria; 'anti-haemorrhagic vitamin' |\n\n**Vitamin A** forms rhodopsin (visual purple) in the rods of the retina, which lets us see in dim light. That is why its lack first shows as night blindness.\n\n**Vitamin D** helps the body absorb calcium and phosphorus; without it bones become soft and bent (bow legs in rickets). Because the body can make it, vitamin D is often described as a hormone too.\n\n**Vitamin K** is given to newborn babies to prevent bleeding. 'K' comes from the German word *Koagulation*.\n\nExcess vitamin A or D taken as supplements can be toxic, because fat-soluble vitamins build up in the body."
+     "body": "| Vitamin | Chemical name | Deficiency disease | Sources / notes |\n|---|---|---|---|\n| A | Retinol | **Night blindness (നിശാന്ധത)**, xerophthalmia (dry eyes) | Carrot, papaya, mango, leafy greens, fish-liver oil; carrot's orange pigment beta-carotene is turned into vitamin A |\n| D | Calciferol | **Rickets (കണ)** in children, osteomalacia in adults | Made in the skin in sunlight – the 'sunshine vitamin'; fish, egg yolk, milk |\n| E | Tocopherol | Infertility; weak muscles | Vegetable oils, nuts; antioxidant, called the 'anti-sterility vitamin' |\n| K | Phylloquinone | Blood does not clot; excessive bleeding | Leafy greens; also made by gut bacteria; 'anti-haemorrhagic vitamin' |\n\n**Vitamin A** forms rhodopsin (visual purple) in the rods of the retina, which lets us see in dim light. That is why its lack first shows as night blindness.\n\n**Vitamin D** helps the body absorb calcium and phosphorus; without it bones become soft and bent (bow legs in rickets). Because the body can make it, vitamin D is often described as a hormone too.\n\n**Vitamin K** is given to newborn babies to prevent bleeding. 'K' comes from the German word *Koagulation*.\n\nExcess vitamin A or D taken as supplements can be toxic, because fat-soluble vitamins build up in the body.\n\n**Not a vitamin D source**: ragi (finger millet) is rich in calcium, but plant foods like ragi give almost no vitamin D. Sunlight, fatty fish (fish-liver oil) and egg yolk are the main sources."
     },
     {
      "heading": "Water-soluble vitamins: B group and C",
@@ -448,6 +484,42 @@
      ],
      "answer": "C",
      "explanation": "Casimir Funk coined 'vitamine' (vital amine) in 1912. James Lind is remembered for showing that citrus fruit prevents scurvy (1747)."
+    },
+    {
+     "type": "mcq",
+     "q": "ബെറിബെറി എന്ന രോഗത്തിന് കാരണം ഏത് ജീവകത്തിന്റെ അഭാവമാണ്?\n\n*Beriberi is caused by the deficiency of which vitamin?*",
+     "options": [
+      "ജീവകം ബി12 (Vitamin B12)",
+      "ജീവകം ബി3 (Vitamin B3)",
+      "ജീവകം ബി1 – തയാമിൻ (Vitamin B1 – Thiamine)",
+      "ജീവകം സി (Vitamin C)"
+     ],
+     "answer": "C",
+     "explanation": "Lack of vitamin B1, thiamine (തയാമിൻ), causes beriberi, which affects nerves and the heart. It was common where people ate only polished rice. B3 deficiency causes pellagra and B12 deficiency causes pernicious anaemia."
+    },
+    {
+     "type": "mcq",
+     "q": "'വന്ധ്യതാ പ്രതിരോധ ജീവകം' എന്നറിയപ്പെടുന്നത് ഏത്?\n\n*Which vitamin is known as the 'anti-sterility vitamin'?*",
+     "options": [
+      "ജീവകം ഇ (Vitamin E)",
+      "ജീവകം എ (Vitamin A)",
+      "ജീവകം കെ (Vitamin K)",
+      "ജീവകം ഡി (Vitamin D)"
+     ],
+     "answer": "A",
+     "explanation": "Vitamin E (ജീവകം ഇ), chemical name tocopherol, is called the anti-sterility vitamin and is also an antioxidant. Vegetable oils and nuts are good sources."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രോട്ടീനിന്റെയും ഊർജത്തിന്റെയും (കലോറി) ഒരുമിച്ചുള്ള അഭാവം മൂലം കുട്ടികളിൽ ഉണ്ടാകുന്ന രോഗം ഏത്?\n\n*Which disease in children is caused by a deficiency of both protein and calories?*",
+     "options": [
+      "ക്വാഷിയോർക്കർ (Kwashiorkor)",
+      "മരാസ്മസ് (Marasmus)",
+      "റിക്കറ്റ്സ് (Rickets)",
+      "സ്കർവി (Scurvy)"
+     ],
+     "answer": "B",
+     "explanation": "Marasmus (മരാസ്മസ്) results from a shortage of both protein and energy; the child becomes very thin, \"skin and bones\". Kwashiorkor is mainly protein deficiency and shows a swollen belly and legs."
     }
    ],
    "pyqs": [
@@ -465,6 +537,21 @@
      "year": 2026,
      "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഏതാണ് വിറ്റാമിൻ ഡിയുടെ സമ്പന്നമായ ഉറവിടം അല്ലാത്തത്?\n\n*Which of the following is NOT a rich source of vitamin D?*",
+     "options": [
+      "സൂര്യപ്രകാശം (Sunlight)",
+      "കൊഴുപ്പുള്ള മത്സ്യം (Fatty fish)",
+      "മുട്ടയുടെ മഞ്ഞക്കരു (Egg yolk)",
+      "ഫിംഗർ മില്ലറ്റ് (Finger millet)"
+     ],
+     "answer": "D",
+     "explanation": "Vitamin D (ജീവകം ഡി) is made in the skin under sunlight and is found in fatty fish and egg yolk. Finger millet (ragi) is a good source of calcium, not of vitamin D.",
+     "year": 2024,
+     "paper": "Secretary, Local Self Government Institutions – Q.P. 155/2024-M (test 09-11-2024; answer from provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/155-2024-M-A.pdf"
     }
    ]
   },
@@ -670,6 +757,42 @@
      ],
      "answer": "D",
      "explanation": "Alexander Fleming discovered penicillin, the first antibiotic, from the *Penicillium* mould in 1928. Antibiotics act against bacteria, not viruses."
+    },
+    {
+     "type": "mcq",
+     "q": "മലമ്പനി കൊതുകുകൾ വഴി പകരുന്നുവെന്ന് 1897-ൽ തെളിയിച്ച ശാസ്ത്രജ്ഞൻ ആര്?\n\n*Which scientist proved in 1897 that malaria is spread by mosquitoes?*",
+     "options": [
+      "ലൂയി പാസ്ചർ (Louis Pasteur)",
+      "റോബർട്ട് കോക്ക് (Robert Koch)",
+      "എഡ്വേർഡ് ജെന്നർ (Edward Jenner)",
+      "റൊണാൾഡ് റോസ് (Ronald Ross)"
+     ],
+     "answer": "D",
+     "explanation": "Ronald Ross (റൊണാൾഡ് റോസ്) showed in 1897 that the malaria parasite Plasmodium is carried by the female Anopheles mosquito. He received the Nobel Prize in 1902 for this work."
+    },
+    {
+     "type": "mcq",
+     "q": "വായിലൂടെ നൽകുന്ന പോളിയോ വാക്സിൻ (OPV) വികസിപ്പിച്ചത് ആര്?\n\n*Who developed the oral polio vaccine (OPV)?*",
+     "options": [
+      "ആൽബർട്ട് സാബിൻ (Albert Sabin)",
+      "ജോനാസ് സാൽക്ക് (Jonas Salk)",
+      "അലക്സാണ്ടർ ഫ്ലെമിങ് (Alexander Fleming)",
+      "കാൾ ലാൻഡ്സ്റ്റെയ്നർ (Karl Landsteiner)"
+     ],
+     "answer": "A",
+     "explanation": "Albert Sabin made the oral polio vaccine (പോളിയോ തുള്ളിമരുന്ന്), while Jonas Salk made the injectable polio vaccine. Memory hook: Sabin – Sip it (oral); Salk – Syringe (injection)."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യ കോവിഡ്-19 കേസ് സ്ഥിരീകരിച്ചത് ഏത് ജില്ലയിലാണ്?\n\n*In which district was India's first COVID-19 case confirmed?*",
+     "options": [
+      "കോഴിക്കോട് (Kozhikode)",
+      "എറണാകുളം (Ernakulam)",
+      "തൃശ്ശൂർ (Thrissur)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)"
+     ],
+     "answer": "C",
+     "explanation": "India's first COVID-19 (കോവിഡ്-19) case was confirmed in Thrissur, Kerala, on 30 January 2020, in a student who had returned from Wuhan, China. Do not confuse it with Nipah, first confirmed in Kozhikode in 2018."
     }
    ],
    "pyqs": [
@@ -875,6 +998,42 @@
      ],
      "answer": "B",
      "explanation": "World No Tobacco Day is observed on 31 May. Tobacco is the leading preventable cause of cancer. 4 February is World Cancer Day, 29 September World Heart Day and 5 June World Environment Day."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകാരോഗ്യ ദിനം ആചരിക്കുന്നത് എന്ന്?\n\n*When is World Health Day observed?*",
+     "options": [
+      "ഏപ്രിൽ 7 (7 April)",
+      "മെയ് 31 (31 May)",
+      "ഡിസംബർ 1 (1 December)",
+      "സെപ്റ്റംബർ 29 (29 September)"
+     ],
+     "answer": "A",
+     "explanation": "World Health Day (ലോകാരോഗ്യ ദിനം) is on 7 April, the day the WHO was founded in 1948. 31 May is World No Tobacco Day and 29 September is World Heart Day."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യ ഹൃദയം മാറ്റിവയ്ക്കൽ ശസ്ത്രക്രിയ (1994, AIIMS) നടത്തിയത് ആര്?\n\n*Who performed India's first heart transplant (AIIMS, 1994)?*",
+     "options": [
+      "ഡോ. ക്രിസ്റ്റ്യൻ ബർണാഡ് (Dr Christiaan Barnard)",
+      "ഡോ. പി. വേണുഗോപാൽ (Dr P. Venugopal)",
+      "ഡോ. ദേവി ഷെട്ടി (Dr Devi Shetty)",
+      "ഡോ. നരേഷ് ട്രെഹാൻ (Dr Naresh Trehan)"
+     ],
+     "answer": "B",
+     "explanation": "Dr P. Venugopal led India's first successful heart transplant (ഹൃദയം മാറ്റിവയ്ക്കൽ) at AIIMS, New Delhi, in 1994. The world's first was by Christiaan Barnard in South Africa in 1967."
+    },
+    {
+     "type": "mcq",
+     "q": "ബോഡി മാസ് ഇൻഡക്സ് (BMI) എത്രയോ അതിൽ കൂടുതലോ ആയാൽ പൊണ്ണത്തടി (obesity) ആയി കണക്കാക്കുന്നു?\n\n*A Body Mass Index (BMI) of how much or above is classed as obese?*",
+     "options": [
+      "18.5",
+      "25",
+      "30",
+      "24.9"
+     ],
+     "answer": "C",
+     "explanation": "BMI = weight (kg) ÷ height² (m²). A value of 18.5–24.9 is normal, 25–29.9 overweight and 30 or above is obesity (പൊണ്ണത്തടി). Below 18.5 is underweight."
     }
    ],
    "pyqs": [
@@ -1104,6 +1263,42 @@
      ],
      "answer": "C",
      "explanation": "The Madhav Gadgil panel reported in 2011 on protecting the Western Ghats. Its recommendations were reviewed by the High-Level Working Group under K. Kasturirangan in 2013."
+    },
+    {
+     "type": "mcq",
+     "q": "പാലിയേറ്റീവ് കെയർ നയം ആദ്യമായി (2008) പ്രഖ്യാപിച്ച ഇന്ത്യൻ സംസ്ഥാനം ഏത്?\n\n*Which was the first Indian state to adopt a palliative care policy (2008)?*",
+     "options": [
+      "തമിഴ്നാട് (Tamil Nadu)",
+      "കർണാടക (Karnataka)",
+      "മഹാരാഷ്ട്ര (Maharashtra)",
+      "കേരളം (Kerala)"
+     ],
+     "answer": "D",
+     "explanation": "Kerala was the first state to adopt a palliative care policy (സാന്ത്വന പരിചരണ നയം), in 2008. Community-based palliative care through local bodies is a well-known part of the Kerala health model."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള ആരോഗ്യ ശാസ്ത്ര സർവകലാശാലയുടെ (KUHS) ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of the Kerala University of Health Sciences (KUHS)?*",
+     "options": [
+      "തൃശ്ശൂർ (Thrissur)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "കോട്ടയം (Kottayam)",
+      "കോഴിക്കോട് (Kozhikode)"
+     ],
+     "answer": "A",
+     "explanation": "The Kerala University of Health Sciences (ആരോഗ്യ ശാസ്ത്ര സർവകലാശാല) was set up in 2010 with its headquarters in Thrissur. It affiliates the medical, dental, nursing, Ayurveda and other health colleges of the state."
+    },
+    {
+     "type": "mcq",
+     "q": "അപ്പിക്കോ പ്രസ്ഥാനത്തിന് (1983) നേതൃത്വം നൽകിയത് ആര്?\n\n*Who led the Appiko movement (1983)?*",
+     "options": [
+      "സുന്ദർലാൽ ബഹുഗുണ (Sunderlal Bahuguna)",
+      "മേധാ പട്കർ (Medha Patkar)",
+      "പാണ്ഡുരംഗ ഹെഗ്ഡെ (Panduranga Hegde)",
+      "സുഗതകുമാരി (Sugathakumari)"
+     ],
+     "answer": "C",
+     "explanation": "The Appiko movement (അപ്പിക്കോ പ്രസ്ഥാനം), led by Panduranga Hegde in Karnataka in 1983, was the southern version of Chipko; villagers hugged trees to stop felling. Chipko (1973) is linked to Sunderlal Bahuguna."
     }
    ],
    "pyqs": [
@@ -1121,8 +1316,232 @@
      "year": 2026,
      "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ അടുത്തിടെ നടപ്പാക്കിയ, രോഗികളോ ആശുപത്രി സന്ദർശകരോ ആക്രമണകാരികളാകുമ്പോൾ ആരോഗ്യ പ്രവർത്തകർക്കെതിരായ അതിക്രമങ്ങൾ തടയുന്നതിനും കൈകാര്യം ചെയ്യുന്നതിനുമുള്ള അടിയന്തര പ്രതികരണത്തിന്റെ പേരെന്താണ്?\n\n*What is the name of the emergency response recently implemented in Kerala to prevent and handle violence against health workers when patients or hospital visitors become aggressive?*",
+     "options": [
+      "കോഡ് ഗ്രേ പ്രോട്ടോക്കോൾ (Code Grey protocol)",
+      "കോഡ് ബ്ലൂ പ്രോട്ടോക്കോൾ (Code Blue protocol)",
+      "കോഡ് റെഡ് പ്രോട്ടോക്കോൾ (Code Red protocol)",
+      "കോഡ് ഓറഞ്ച് പ്രോട്ടോക്കോൾ (Code Orange protocol)"
+     ],
+     "answer": "A",
+     "explanation": "The Code Grey protocol (കോഡ് ഗ്രേ), introduced in Kerala hospitals in 2024, lays down steps to prevent and respond to violence against health workers. In hospital codes, Code Blue usually means a medical emergency such as cardiac arrest and Code Red means fire.",
+     "year": 2024,
+     "paper": "Secretary, Local Self Government Institutions – Q.P. 155/2024-M (test 09-11-2024; answer from provisional key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/155-2024-M-A.pdf"
     }
    ]
+  },
+  {
+   "id": "bio-biodiversity-conservation",
+   "title": "Biodiversity, Forests and Wildlife Conservation",
+   "summary": "What biodiversity is, why it is in danger, and how it is protected: hotspots, the IUCN Red List, in-situ and ex-situ conservation, India's wildlife laws and projects, and Kerala's national parks, sanctuaries, biosphere reserves and state symbols. PSC asks 'which national park / sanctuary is famous for…', 'first / largest / newest' and state-symbol questions.",
+   "syllabusPoints": [
+    "Environment and environmental issues"
+   ],
+   "sections": [
+    {
+     "heading": "Biodiversity and hotspots",
+     "body": "**Biodiversity (ജൈവവൈവിധ്യം)** is the variety of life on Earth. It is studied at three levels:\n\n| Level | Meaning | Example |\n|---|---|---|\n| **Genetic diversity** | Variation within one species | Hundreds of rice varieties such as Navara and Pokkali |\n| **Species diversity** | Number and variety of species in an area | Plants and animals of the Western Ghats |\n| **Ecosystem diversity** | Variety of habitats | Forests, wetlands, mangroves, coral reefs |\n\nThe word *biodiversity* was coined by **Walter G. Rosen** (1985) and made popular by **E.O. Wilson**, often called the father of biodiversity. A species found naturally in only one region is **endemic (തദ്ദേശീയം)** – the Nilgiri tahr and the lion-tailed macaque are endemic to the Western Ghats.\n\n**Biodiversity hotspots (ജൈവവൈവിധ്യ ഹോട്ട്സ്പോട്ടുകൾ)**: the idea was given by British ecologist **Norman Myers** in **1988**. A hotspot must have at least 1,500 endemic plant species and must have lost at least 70% of its original habitat. Conservation International now lists **36 hotspots** in the world.\n\nIndia has parts of **four** hotspots:\n\n1. **Himalaya**\n2. **Indo-Burma** (North-East India)\n3. **Western Ghats and Sri Lanka** (includes Kerala)\n4. **Sundaland** (Nicobar Islands)\n\nIndia is one of the world's **megadiverse countries**, with about 7–8% of recorded species on about 2.4% of the world's land. **International Day for Biological Diversity** is on **22 May**."
+    },
+    {
+     "heading": "Threats and the IUCN Red List",
+     "body": "The main threats to biodiversity are **habitat loss** (clearing forests, filling wetlands), **invasive species**, **over-exploitation** (poaching, over-fishing), **pollution** and **climate change**. In Kerala, invasive plants such as **Senna spectabilis** and **Lantana** spread through Wayanad's forests and reduce food for wild animals, and the clearing of forests adds to **human–wildlife conflict**.\n\n**IUCN (International Union for Conservation of Nature)** was founded in **1948**; its headquarters is at **Gland, Switzerland**. It publishes the **Red List** of threatened species (the **Red Data Book**).\n\n| Red List category | Meaning |\n|---|---|\n| Extinct (EX) | No individual left (dodo of Mauritius) |\n| Extinct in the Wild (EW) | Survives only in captivity |\n| **Critically Endangered (CR)** | Extremely high risk of extinction |\n| **Endangered (EN)** | Very high risk (Bengal tiger, Asian elephant, lion-tailed macaque) |\n| **Vulnerable (VU)** | High risk |\n| Near Threatened (NT) | Close to qualifying |\n| Least Concern (LC) | Widespread and common |\n\nThe **cheetah** was declared extinct in India in **1952**. Under **Project Cheetah**, cheetahs from Namibia were released in **Kuno National Park**, Madhya Pradesh, on **17 September 2022**.\n\n**Memory hook – HIPPO**: Habitat loss, Invasive species, Pollution, Population pressure, Over-exploitation."
+    },
+    {
+     "heading": "Ways of conservation, laws and projects",
+     "body": "**In-situ conservation (സ്വസ്ഥാന സംരക്ഷണം)** protects species in their natural home: national parks, wildlife sanctuaries, biosphere reserves, community reserves and **sacred groves (കാവുകൾ)**. **Ex-situ conservation (പരസ്ഥാന സംരക്ഷണം)** protects them outside: zoos, botanical gardens, seed banks, gene banks and cryopreservation. The **Svalbard Global Seed Vault** in Norway stores seeds from all over the world.\n\n**Biosphere reserves (ജൈവമണ്ഡല സംരക്ഷണ കേന്ദ്രങ്ങൾ)** come from UNESCO's **Man and the Biosphere (MAB)** programme (1971). Each has a **core zone** (strictly protected), a **buffer zone** (research, limited use) and a **transition zone** (people live and work). India's first is the **Nilgiri Biosphere Reserve (1986)**, shared by Kerala, Tamil Nadu and Karnataka.\n\n| Law / project | Year | Key point |\n|---|---|---|\n| First national park of India | 1936 | Hailey National Park, now **Jim Corbett** (Uttarakhand) |\n| Wildlife (Protection) Act | 1972 | Schedules of protected animals; sanctuaries and parks |\n| **Project Tiger** | **1973** | Started at Jim Corbett National Park |\n| Forest (Conservation) Act | 1980 | Central approval needed to divert forest land |\n| **Project Elephant** | **1992** | Protects elephants and their corridors |\n| Biological Diversity Act | 2002 | **National Biodiversity Authority**, Chennai (2003) |\n\nIn Kerala, the **Kerala Forest Research Institute (KFRI)** works at **Peechi**, Thrissur, and the **Kerala State Biodiversity Board** prepares People's Biodiversity Registers with local bodies."
+    },
+    {
+     "heading": "Kerala's national parks, sanctuaries and reserves",
+     "body": "Kerala has **six national parks (ദേശീയോദ്യാനങ്ങൾ)**, five of them in **Idukki** district:\n\n| National park | Year | Known for |\n|---|---|---|\n| **Eravikulam** (Idukki) | **1978** – Kerala's first | **Nilgiri tahr (വരയാട്)**; Anamudi, the highest peak, is nearby |\n| **Periyar** (Idukki) | 1982 | Core of the Periyar Tiger Reserve; elephants |\n| **Silent Valley** (Palakkad) | 1984 | **Lion-tailed macaque (സിംഹവാലൻ കുരങ്ങ്)**; Kunthipuzha river |\n| Mathikettan Shola, Anamudi Shola, Pambadum Shola (Idukki) | 2003 | Shola forests and grasslands |\n\n**Wildlife sanctuaries to remember**\n\n| Sanctuary | Fact |\n|---|---|\n| **Periyar** (1950) | Kerala's oldest sanctuary; **Periyar Tiger Reserve (1978)** is Kerala's first tiger reserve |\n| Neyyar and Peechi-Vazhani | Both 1958 |\n| **Thattekkad** (Ernakulam, 1983) | Kerala's first **bird sanctuary**, named after **Dr Salim Ali** |\n| **Chinnar** (Idukki) | In the rain-shadow area; **grizzled giant squirrel** and **star tortoise** |\n| **Kurinjimala** (Idukki, 2006) | Protects **Neelakurinji**, which blooms once in **12 years** |\n| **Choolannur** (Palakkad, 2007) | Kerala's only **peafowl sanctuary** |\n| **Mangalavanam** (Kochi) | Smallest sanctuary; a bird sanctuary in the heart of the city |\n| **Karimpuzha** (Malappuram, 2020) | The newest sanctuary |\n\nKerala's second tiger reserve is **Parambikulam** (Palakkad). Its two biosphere reserves are **Nilgiri (1986)** and **Agasthyamala (2001)**; Agasthyamala joined UNESCO's world network of biosphere reserves in **2016**."
+    },
+    {
+     "heading": "Kerala's state symbols and conservationists",
+     "body": "| State symbol | Kerala |\n|---|---|\n| Animal | **Indian elephant (ആന)** |\n| Bird | **Great hornbill (മലമുഴക്കി വേഴാമ്പൽ)** |\n| Fish | **Green chromide – Karimeen (കരിമീൻ)**, declared in 2010 |\n| Tree | **Coconut tree (തെങ്ങ്)** |\n| Flower | **Golden shower – Kanikonna (കണിക്കൊന്ന)** |\n| Fruit | **Jackfruit (ചക്ക)**, declared on 21 March 2018 |\n| Butterfly | **Malabar banded peacock (ബുദ്ധമയൂരി)** |\n\n**Special animals of Kerala's forests**\n\n- **Nilgiri tahr (വരയാട്)** – a mountain goat endemic to the Western Ghats; largest population at Eravikulam.\n- **Lion-tailed macaque** – an endangered monkey with a grey mane; symbol of the Silent Valley movement.\n- **Purple frog (പാതാളത്തവള)** – a burrowing frog described from Idukki in **2003**; it spends most of the year underground.\n- **Great hornbill** – helps spread seeds of forest trees, so it is called a 'farmer of the forest'.\n\n**Conservationists to know**\n\n- **Dr Salim Ali** – the 'Birdman of India'; Thattekkad bird sanctuary is named after him.\n- **Kallen Pokkudan** – planted and protected **mangroves (കണ്ടൽക്കാടുകൾ)** along the Kannur coast.\n- **Sugathakumari** – poet who led the **Save Silent Valley** campaign.\n\n**Sacred groves (കാവുകൾ)** are patches of forest protected for generations because of local worship; they keep rare plants, ponds and groundwater alive."
+    }
+   ],
+   "keyPoints": [
+    "Biodiversity has three levels: genetic, species and ecosystem diversity.",
+    "Norman Myers gave the hotspot idea (1988); India has parts of 4 hotspots – Himalaya, Indo-Burma, Western Ghats–Sri Lanka, Sundaland.",
+    "IUCN was founded in 1948, headquarters Gland (Switzerland); it publishes the Red List (Red Data Book).",
+    "In-situ = national parks, sanctuaries, biosphere reserves, sacred groves; ex-situ = zoos, botanical gardens, seed and gene banks.",
+    "India's first biosphere reserve: Nilgiri (1986); Kerala's other is Agasthyamala (2001, UNESCO list 2016).",
+    "Project Tiger 1973; Project Elephant 1992; Wildlife (Protection) Act 1972.",
+    "Kerala has 6 national parks; Eravikulam (1978, Nilgiri tahr) is the first; 5 of the 6 are in Idukki.",
+    "Silent Valley (1984) is famous for the lion-tailed macaque.",
+    "Thattekkad (1983) is Kerala's first bird sanctuary, named after Salim Ali; Choolannur is the peafowl sanctuary.",
+    "Kurinjimala sanctuary protects Neelakurinji, which flowers once in 12 years; Karimpuzha (2020) is the newest sanctuary.",
+    "State fish: Karimeen (2010); state fruit: jackfruit (2018); state butterfly: Malabar banded peacock.",
+    "Kallen Pokkudan is known for protecting mangroves in Kannur."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – List of protected areas of Kerala",
+     "url": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Kerala"
+    },
+    {
+     "title": "Wikipedia – Wildlife of Kerala",
+     "url": "https://en.wikipedia.org/wiki/Wildlife_of_Kerala"
+    },
+    {
+     "title": "Wikipedia – List of Kerala state symbols",
+     "url": "https://en.wikipedia.org/wiki/List_of_Kerala_state_symbols"
+    },
+    {
+     "title": "Wikipedia – Biodiversity hotspot",
+     "url": "https://en.wikipedia.org/wiki/Biodiversity_hotspot"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "ജൈവവൈവിധ്യ ഹോട്ട്സ്പോട്ട് എന്ന ആശയം അവതരിപ്പിച്ചത് ആര്?\n\n*Who introduced the concept of biodiversity hotspots?*",
+     "options": [
+      "ഇ.ഒ. വിൽസൺ (E.O. Wilson)",
+      "നോർമൻ മയേഴ്സ് (Norman Myers)",
+      "വാൾട്ടർ ജി. റോസൻ (Walter G. Rosen)",
+      "സാലിം അലി (Salim Ali)"
+     ],
+     "answer": "B",
+     "explanation": "British ecologist Norman Myers gave the idea of biodiversity hotspots (ഹോട്ട്സ്പോട്ട്) in 1988. Walter G. Rosen coined the word biodiversity and E.O. Wilson popularised it."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഇന്ത്യയിലെ ജൈവവൈവിധ്യ ഹോട്ട്സ്പോട്ട് അല്ലാത്തത് ഏത്?\n\n*Which of the following is NOT one of India's biodiversity hotspots?*",
+     "options": [
+      "പശ്ചിമഘട്ടം – ശ്രീലങ്ക (Western Ghats – Sri Lanka)",
+      "ഇന്തോ-ബർമ (Indo-Burma)",
+      "സുന്ദാലാൻഡ് (Sundaland)",
+      "ഥാർ മരുഭൂമി (Thar Desert)"
+     ],
+     "answer": "D",
+     "explanation": "India's four hotspots (ഹോട്ട്സ്പോട്ടുകൾ) are the Himalaya, Indo-Burma, Western Ghats–Sri Lanka and Sundaland (Nicobar Islands). The Thar Desert is not a hotspot."
+    },
+    {
+     "type": "mcq",
+     "q": "IUCN-ന്റെ ആസ്ഥാനം എവിടെ?\n\n*Where is the headquarters of the IUCN?*",
+     "options": [
+      "ഗ്ലാൻഡ്, സ്വിറ്റ്സർലൻഡ് (Gland, Switzerland)",
+      "ജനീവ (Geneva)",
+      "നെയ്റോബി (Nairobi)",
+      "പാരീസ് (Paris)"
+     ],
+     "answer": "A",
+     "explanation": "The International Union for Conservation of Nature (IUCN), founded in 1948, has its headquarters at Gland, Switzerland, and publishes the Red List (ചുവപ്പ് പട്ടിക). Nairobi is the headquarters of UNEP."
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ പരസ്ഥാന (ex-situ) സംരക്ഷണ മാർഗം ഏത്?\n\n*Which of the following is an ex-situ conservation method?*",
+     "options": [
+      "ദേശീയോദ്യാനം (National park)",
+      "വന്യജീവി സങ്കേതം (Wildlife sanctuary)",
+      "വിത്ത് ബാങ്ക് (Seed bank)",
+      "കാവ് (Sacred grove)"
+     ],
+     "answer": "C",
+     "explanation": "Ex-situ conservation (പരസ്ഥാന സംരക്ഷണം) protects species outside their natural habitat – seed banks, gene banks, zoos and botanical gardens. National parks, sanctuaries and sacred groves are in-situ methods."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ ബയോസ്ഫിയർ റിസർവ് ഏത്?\n\n*Which was India's first biosphere reserve?*",
+     "options": [
+      "അഗസ്ത്യമല (Agasthyamala)",
+      "നീലഗിരി (Nilgiri)",
+      "സുന്ദർബൻസ് (Sundarbans)",
+      "നന്ദാദേവി (Nanda Devi)"
+     ],
+     "answer": "B",
+     "explanation": "The Nilgiri Biosphere Reserve (ജൈവമണ്ഡല സംരക്ഷണ കേന്ദ്രം), set up in 1986 across Kerala, Tamil Nadu and Karnataka, was India's first. Kerala's other one, Agasthyamala, came in 2001."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യത്തെ ദേശീയോദ്യാനം ഏത്?\n\n*Which was the first national park in Kerala?*",
+     "options": [
+      "ഇരവികുളം (Eravikulam)",
+      "സൈലന്റ് വാലി (Silent Valley)",
+      "പെരിയാർ (Periyar)",
+      "ആനമുടി ചോല (Anamudi Shola)"
+     ],
+     "answer": "A",
+     "explanation": "Eravikulam National Park (ഇരവികുളം ദേശീയോദ്യാനം) in Idukki, declared in 1978, is Kerala's first national park and is home to the largest population of the Nilgiri tahr."
+    },
+    {
+     "type": "mcq",
+     "q": "സൈലന്റ് വാലി ദേശീയോദ്യാനം ഏത് ജീവിയുടെ സംരക്ഷണത്തിന് പ്രസിദ്ധമാണ്?\n\n*Silent Valley National Park is famous for protecting which animal?*",
+     "options": [
+      "വരയാട് (Nilgiri tahr)",
+      "നക്ഷത്ര ആമ (Star tortoise)",
+      "സിംഹവാലൻ കുരങ്ങ് (Lion-tailed macaque)",
+      "മലയണ്ണാൻ (Grizzled giant squirrel)"
+     ],
+     "answer": "C",
+     "explanation": "Silent Valley (സൈലന്റ് വാലി) in Palakkad, a national park since 1984, is the best-known home of the endangered lion-tailed macaque, the symbol of the Save Silent Valley movement. The Nilgiri tahr is linked to Eravikulam."
+    },
+    {
+     "type": "mcq",
+     "q": "ഡോ. സാലിം അലിയുടെ പേരിലുള്ള കേരളത്തിലെ ആദ്യത്തെ പക്ഷിസങ്കേതം ഏത്?\n\n*Which is Kerala's first bird sanctuary, named after Dr Salim Ali?*",
+     "options": [
+      "മംഗളവനം (Mangalavanam)",
+      "കുമരകം (Kumarakom)",
+      "ചൂലന്നൂർ (Choolannur)",
+      "തട്ടേക്കാട് (Thattekkad)"
+     ],
+     "answer": "D",
+     "explanation": "Thattekkad Bird Sanctuary (തട്ടേക്കാട് പക്ഷിസങ്കേതം) in Ernakulam district, set up in 1983, is Kerala's first bird sanctuary and is named after Salim Ali, the Birdman of India. Choolannur is a peafowl sanctuary."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിന്റെ ഔദ്യോഗിക മത്സ്യം ഏത്?\n\n*What is the state fish of Kerala?*",
+     "options": [
+      "അയല (Mackerel)",
+      "കരിമീൻ (Green chromide)",
+      "മത്തി (Sardine)",
+      "ചെമ്മീൻ (Prawn)"
+     ],
+     "answer": "B",
+     "explanation": "The green chromide, Karimeen (കരിമീൻ), was declared Kerala's state fish in 2010. It lives in the brackish backwaters and is a popular dish."
+    },
+    {
+     "type": "mcq",
+     "q": "നീലക്കുറിഞ്ഞിയുടെ സംരക്ഷണത്തിനായി രൂപീകരിച്ച വന്യജീവി സങ്കേതം ഏത്?\n\n*Which wildlife sanctuary was set up to protect the Neelakurinji?*",
+     "options": [
+      "ചിന്നാർ (Chinnar)",
+      "ഇടുക്കി (Idukki)",
+      "കുറിഞ്ഞിമല (Kurinjimala)",
+      "പാമ്പാടും ചോല (Pambadum Shola)"
+     ],
+     "answer": "C",
+     "explanation": "Kurinjimala Sanctuary (കുറിഞ്ഞിമല) in Idukki was declared in 2006 to protect the Neelakurinji, which flowers once in 12 years and turns the hills blue."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രോജക്ട് ടൈഗർ ആരംഭിച്ച വർഷം ഏത്?\n\n*In which year was Project Tiger launched?*",
+     "options": [
+      "1973",
+      "1972",
+      "1992",
+      "1986"
+     ],
+     "answer": "A",
+     "explanation": "Project Tiger (പ്രോജക്ട് ടൈഗർ) began in 1973 at Jim Corbett National Park. The Wildlife (Protection) Act came in 1972 and Project Elephant in 1992."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിന്റെ ഔദ്യോഗിക ശലഭം ഏത്?\n\n*Which is the state butterfly of Kerala?*",
+     "options": [
+      "ഗരുഡശലഭം (Southern birdwing)",
+      "നീലക്കടുവ (Blue tiger)",
+      "ചക്കര ശലഭം (Common rose)",
+      "ബുദ്ധമയൂരി (Malabar banded peacock)"
+     ],
+     "answer": "D",
+     "explanation": "The Malabar banded peacock, Buddhamayoori (ബുദ്ധമയൂരി), is the state butterfly of Kerala. It is a swallowtail of the Western Ghats with a bright green-blue band on its wings."
+    }
+   ],
+   "pyqs": []
   }
  ]
 }

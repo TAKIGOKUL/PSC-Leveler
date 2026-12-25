@@ -197,6 +197,42 @@
      ],
      "answer": "B",
      "explanation": "The Kerala State Information Commission (കേരള സംസ്ഥാന വിവരാവകാശ കമ്മീഷൻ) was set up on 19 December 2005 under Section 15 of the Act. Its headquarters is in Thiruvananthapuram."
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരാവകാശ അപേക്ഷയ്ക്കുള്ള സാധാരണ അപേക്ഷാ ഫീസ് എത്ര?\n\n*What is the normal application fee for an RTI application?*",
+     "options": [
+      "5 രൂപ (Rs 5)",
+      "10 രൂപ (Rs 10)",
+      "50 രൂപ (Rs 50)",
+      "100 രൂപ (Rs 100)"
+     ],
+     "answer": "B",
+     "explanation": "The RTI application fee (അപേക്ഷാ ഫീസ്) is Rs 10. Applicants below the poverty line (BPL) do not have to pay any fee."
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരാവകാശ നിയമം 2005 ഏത് നിയമത്തിന് പകരമായാണ് വന്നത്?\n\n*The RTI Act 2005 replaced which earlier law?*",
+     "options": [
+      "ഔദ്യോഗിക രഹസ്യ നിയമം, 1923 (Official Secrets Act, 1923)",
+      "ഇന്ത്യൻ തെളിവ് നിയമം, 1872 (Indian Evidence Act, 1872)",
+      "വിവര സ്വാതന്ത്ര്യ നിയമം, 2002 (Freedom of Information Act, 2002)",
+      "ലോക്പാൽ നിയമം, 2013 (Lokpal Act, 2013)"
+     ],
+     "answer": "C",
+     "explanation": "The Right to Information Act (വിവരാവകാശ നിയമം), fully in force from 12 October 2005, replaced the weaker Freedom of Information Act, 2002, which never came into force properly."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വിവരാവകാശ കമ്മീഷനിൽ മുഖ്യ വിവരാവകാശ കമ്മീഷണർക്ക് പുറമേ പരമാവധി എത്ര വിവരാവകാശ കമ്മീഷണർമാർ ഉണ്ടാകാം?\n\n*Besides the Chief Information Commissioner, how many Information Commissioners at most can an Information Commission have?*",
+     "options": [
+      "10",
+      "5",
+      "7",
+      "12"
+     ],
+     "answer": "A",
+     "explanation": "Each Information Commission (വിവരാവകാശ കമ്മീഷൻ), Central or State, has a Chief Information Commissioner and up to 10 Information Commissioners."
     }
    ],
    "pyqs": [
@@ -451,6 +487,42 @@
      ],
      "answer": "C",
      "explanation": "The District Consumer Protection Council is an advisory body chaired by the District Collector. The Central Council is chaired by the Union Minister of Consumer Affairs, and the State Council by the state minister in charge."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ഉപഭോക്തൃ ഹെൽപ്‌ലൈൻ നമ്പർ ഏത്?\n\n*What is the National Consumer Helpline number?*",
+     "options": [
+      "1098",
+      "1930",
+      "1091",
+      "1915"
+     ],
+     "answer": "D",
+     "explanation": "The National Consumer Helpline (ഉപഭോക്തൃ ഹെൽപ്‌ലൈൻ) is 1915. 1098 is Childline, 1930 is the cyber crime helpline and 1091 is the women helpline."
+    },
+    {
+     "type": "mcq",
+     "q": "ഉപഭോക്തൃ പരാതികൾ ഓൺലൈനായി നൽകാനുള്ള പോർട്ടൽ ഏത്?\n\n*Which portal is used to file consumer complaints online?*",
+     "options": [
+      "ഇ-ദാഖിൽ (e-Daakhil)",
+      "ഡിജിലോക്കർ (DigiLocker)",
+      "ഉമംഗ് (UMANG)",
+      "ഇ-സേവനം (e-Sevanam)"
+     ],
+     "answer": "A",
+     "explanation": "e-Daakhil (ഇ-ദാഖിൽ) lets consumers file complaints before the consumer commissions online, from where they live. DigiLocker stores official documents."
+    },
+    {
+     "type": "mcq",
+     "q": "തെറ്റിദ്ധരിപ്പിക്കുന്ന പരസ്യത്തിന് CCPA-ക്ക് ആദ്യതവണ ചുമത്താവുന്ന പരമാവധി പിഴ എത്ര?\n\n*What is the maximum penalty the CCPA can impose for a misleading advertisement on the first occasion?*",
+     "options": [
+      "1 ലക്ഷം രൂപ (Rs 1 lakh)",
+      "50 ലക്ഷം രൂപ (Rs 50 lakh)",
+      "10 ലക്ഷം രൂപ (Rs 10 lakh)",
+      "25,000 രൂപ (Rs 25,000)"
+     ],
+     "answer": "C",
+     "explanation": "The Central Consumer Protection Authority (കേന്ദ്ര ഉപഭോക്തൃ സംരക്ഷണ അതോറിറ്റി) can fine a misleading advertisement up to Rs 10 lakh, and up to Rs 50 lakh for repeat offences. It can also ban endorsers for up to one year (three years for repeats)."
     }
    ],
    "pyqs": [
@@ -671,6 +743,42 @@
      ],
      "answer": "B",
      "explanation": "Kerala passed the Kerala Senior Citizens Commission Act in March 2025 and set up the country's first Senior Citizens Commission (മുതിർന്ന പൗരന്മാരുടെ കമ്മീഷൻ), with K. Somaprasad as chairperson."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ പട്ടികജാതി കമ്മീഷനെയും ദേശീയ പട്ടികവർഗ കമ്മീഷനെയും വേർതിരിച്ച ഭരണഘടനാ ഭേദഗതി ഏത്?\n\n*Which Constitutional Amendment split the joint commission into separate National Commissions for SCs and STs?*",
+     "options": [
+      "73-ാം ഭേദഗതി (73rd Amendment)",
+      "89-ാം ഭേദഗതി (89th Amendment)",
+      "86-ാം ഭേദഗതി (86th Amendment)",
+      "65-ാം ഭേദഗതി (65th Amendment)"
+     ],
+     "answer": "B",
+     "explanation": "The 89th Amendment (2003) split the joint body into the National Commission for Scheduled Castes (Article 338) and the National Commission for Scheduled Tribes (Article 338A) (പട്ടികവർഗ കമ്മീഷൻ)."
+    },
+    {
+     "type": "mcq",
+     "q": "മുതിർന്ന പൗരന്മാരുടെ സംരക്ഷണ നിയമം 2007 പ്രകാരം മുതിർന്ന പൗരൻ എന്നാൽ എത്ര വയസ്സോ അതിൽ കൂടുതലോ ഉള്ള ഇന്ത്യൻ പൗരനാണ്?\n\n*Under the Senior Citizens Act 2007, a senior citizen is an Indian citizen of what age or above?*",
+     "options": [
+      "58",
+      "65",
+      "70",
+      "60"
+     ],
+     "answer": "D",
+     "explanation": "Under the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, a senior citizen (മുതിർന്ന പൗരൻ) is any Indian citizen aged 60 or above. A tribunal can order maintenance of up to Rs 10,000 a month."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷന്റെ ആദ്യ ചെയർപേഴ്സൺ ആര്?\n\n*Who was the first chairperson of the Kerala State Human Rights Commission?*",
+     "options": [
+      "ജസ്റ്റിസ് എം.എം. പരീത് പിള്ള (Justice M.M. Pareed Pillay)",
+      "ജസ്റ്റിസ് രംഗനാഥ് മിശ്ര (Justice Ranganath Misra)",
+      "ജസ്റ്റിസ് വി.ആർ. കൃഷ്ണയ്യർ (Justice V.R. Krishna Iyer)",
+      "ജസ്റ്റിസ് കെ.ടി. തോമസ് (Justice K.T. Thomas)"
+     ],
+     "answer": "A",
+     "explanation": "Justice M.M. Pareed Pillay was the first chairperson of the Kerala State Human Rights Commission (മനുഷ്യാവകാശ കമ്മീഷൻ), formed on 11 December 1998. Justice Ranganath Misra was the first NHRC chairperson."
     }
    ],
    "pyqs": []
@@ -874,6 +982,42 @@
      ],
      "answer": "B",
      "explanation": "The Sexual Harassment of Women at Workplace Act was passed in 2013. It gave statutory form to the Supreme Court's Vishaka guidelines of 1997. Every workplace with 10 or more employees must have an Internal Committee."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭാരതീയ ന്യായ സംഹിതയിൽ (BNS) സ്ത്രീധന മരണം (പഴയ IPC 304B) ഏത് വകുപ്പിലാണ്?\n\n*Under the Bharatiya Nyaya Sanhita (BNS), dowry death (old IPC 304B) falls under which section?*",
+     "options": [
+      "വകുപ്പ് 74 (Section 74)",
+      "വകുപ്പ് 85 (Section 85)",
+      "വകുപ്പ് 80 (Section 80)",
+      "വകുപ്പ് 69 (Section 69)"
+     ],
+     "answer": "C",
+     "explanation": "Dowry death (സ്ത്രീധന മരണം), IPC 304B, is now BNS Section 80. Cruelty by husband or relatives (old 498A) is BNS 85, and outraging modesty (old 354) is BNS 74."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭർത്താവോ ബന്ധുക്കളോ സ്ത്രീയോട് കാണിക്കുന്ന ക്രൂരത (പഴയ IPC 498A) BNS-ൽ ഏത് വകുപ്പിലാണ്?\n\n*Cruelty towards a woman by her husband or his relatives (old IPC 498A) is under which BNS section?*",
+     "options": [
+      "വകുപ്പ് 79 (Section 79)",
+      "വകുപ്പ് 85 (Section 85)",
+      "വകുപ്പ് 78 (Section 78)",
+      "വകുപ്പ് 296 (Section 296)"
+     ],
+     "answer": "B",
+     "explanation": "Cruelty by husband or relatives (ക്രൂരത), IPC 498A, is now BNS Section 85. BNS 78 covers stalking and BNS 79 covers insulting the modesty of a woman."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള വനിതാ കമ്മീഷൻ രൂപീകരിച്ച വർഷം ഏത്?\n\n*In which year was the Kerala Women's Commission formed?*",
+     "options": [
+      "1990",
+      "1992",
+      "2005",
+      "1996"
+     ],
+     "answer": "D",
+     "explanation": "The Kerala Women's Commission (വനിതാ കമ്മീഷൻ) was formed on 14 March 1996 under the Kerala Women's Commission Act, 1990, with poet Sugathakumari as its first chairperson."
     }
    ],
    "pyqs": [
@@ -1080,6 +1224,42 @@
      ],
      "answer": "A",
      "explanation": "The Juvenile Justice Act, 2015 (ബാലനീതി നിയമം) allows a child aged 16 to 18 accused of a heinous offence to be tried as an adult after the Juvenile Justice Board assesses the child. The change followed public debate after the 2012 Delhi gang rape case."
+    },
+    {
+     "type": "mcq",
+     "q": "കുറ്റാരോപിതൻ കുറ്റം ചെയ്തതായി അനുമാനിക്കാൻ (presumption of guilt) വ്യവസ്ഥ ചെയ്യുന്ന POCSO വകുപ്പ് ഏത്?\n\n*Which section of the POCSO Act presumes that the accused committed the offence unless proved otherwise?*",
+     "options": [
+      "വകുപ്പ് 29 (Section 29)",
+      "വകുപ്പ് 19 (Section 19)",
+      "വകുപ്പ് 21 (Section 21)",
+      "വകുപ്പ് 42 (Section 42)"
+     ],
+     "answer": "A",
+     "explanation": "Section 29 of POCSO (പോക്സോ) presumes the accused guilty unless he proves otherwise, shifting the burden of proof. Section 19 is about reporting offences and Section 21 punishes failure to report."
+    },
+    {
+     "type": "mcq",
+     "q": "POCSO പ്രത്യേക കോടതി വിചാരണ കഴിയുന്നതും എത്ര കാലയളവിനുള്ളിൽ പൂർത്തിയാക്കണം?\n\n*Within what period should a POCSO Special Court complete the trial, as far as possible?*",
+     "options": [
+      "30 ദിവസം (30 days)",
+      "6 മാസം (6 months)",
+      "1 വർഷം (1 year)",
+      "2 വർഷം (2 years)"
+     ],
+     "answer": "C",
+     "explanation": "A POCSO Special Court (പ്രത്യേക കോടതി) must record the child's evidence within 30 days and complete the trial within one year, as far as possible, so the child is not kept in court for long."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ബാലാവകാശ സംരക്ഷണ കമ്മീഷൻ (NCPCR) രൂപീകരിച്ച വർഷം ഏത്?\n\n*In which year was the National Commission for Protection of Child Rights (NCPCR) formed?*",
+     "options": [
+      "2005",
+      "2013",
+      "2012",
+      "2007"
+     ],
+     "answer": "D",
+     "explanation": "The NCPCR (ബാലാവകാശ സംരക്ഷണ കമ്മീഷൻ) was formed in March 2007 under the Commissions for Protection of Child Rights Act, 2005. It monitors the POCSO Act and the RTE Act."
     }
    ],
    "pyqs": [
@@ -1098,6 +1278,232 @@
      "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
      "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    }
+   ]
+  },
+  {
+   "id": "law-welfare-laws",
+   "title": "Other Welfare Laws: Dowry, Child Marriage, Workplace Harassment, Disability, Transgender Rights and RTE",
+   "summary": "Other social welfare laws that protect women, children and vulnerable groups: the Dowry Prohibition Act, the Prohibition of Child Marriage Act, the POSH Act on workplace harassment, the Rights of Persons with Disabilities Act, the Transgender Persons Act, and the RTE and Juvenile Justice Acts. PSC asks years, ages, percentages, committees and landmark cases.",
+   "syllabusPoints": [
+    "Protection and Safeguarding of Women – Offences affecting Public Decency and Morals",
+    "Protection and Safeguards of Children – Protection of Children from Sexual Offences (POCSO) Act, 2012",
+    "Law for the Protection of Vulnerable Sections – Protection of Civil Rights – Atrocities against SC & ST"
+   ],
+   "sections": [
+    {
+     "heading": "Dowry Prohibition Act, 1961",
+     "body": "The **Dowry Prohibition Act (സ്ത്രീധന നിരോധന നിയമം)** was the first all-India law against dowry. It came into force on **1 July 1961**.\n\n**Dowry** means any property or valuable security given or agreed to be given, directly or indirectly, by one party to a marriage (or their parents) to the other party **in connection with the marriage**, before, at or after it. Voluntary presents given at the wedding without any demand, and recorded in a list, are not dowry.\n\n| Section | Offence | Punishment |\n|---|---|---|\n| 3 | **Giving or taking** dowry, or abetting it | At least **5 years** in prison and a fine of at least **Rs 15,000** or the value of the dowry, whichever is more |\n| 4 | **Demanding** dowry | **6 months to 2 years** in prison and fine up to **Rs 10,000** |\n| 4A | Advertising a share of property or money in return for marriage | 6 months to 5 years, or fine up to Rs 15,000 |\n\n- Offences are **non-bailable** (after the 1986 amendment).\n- State governments appoint **Dowry Prohibition Officers** to prevent dowry and collect evidence.\n- Any dowry received must be transferred to the woman; it is held in trust for her.\n\n**Related criminal law (BNS 2023)**: **dowry death** – an unnatural death of a woman within **7 years of marriage** after cruelty linked to dowry – is now **BNS Section 80** (old IPC 304B), with at least 7 years and up to life imprisonment. **Cruelty by husband or relatives** is **BNS 85** (old IPC 498A).\n\n**Hook**: '61 law, 5 years minimum, 7 years for dowry death'."
+    },
+    {
+     "heading": "Prohibition of Child Marriage Act, 2006",
+     "body": "The **Prohibition of Child Marriage Act (ശൈശവ വിവാഹ നിരോധന നിയമം)** received assent on 10 January 2007 and came into force on **1 November 2007**. It replaced the **Child Marriage Restraint Act, 1929**, popularly called the **Sarda Act**.\n\n**Key provisions**\n\n| Point | Rule |\n|---|---|\n| Who is a 'child' | A **male below 21** or a **female below 18** |\n| Status of a child marriage | **Voidable** at the option of the party who was a child; petition to the district court within **2 years of reaching majority** |\n| Void marriages | Marriages where the minor was taken away by force or deceit, or sold, are void from the start |\n| Punishment | Up to **2 years' rigorous imprisonment** or fine up to **Rs 1 lakh** or both – for an adult man who marries a child, for anyone who performs or promotes a child marriage, and for parents who allow it |\n| Women | No woman can be punished with imprisonment under the Act |\n| Officers | **Child Marriage Prohibition Officers** appointed by the state government prevent such marriages and collect evidence |\n\nCourts can issue **injunctions** to stop a child marriage that is about to take place; a marriage held against such an order is void. The court can also order maintenance and residence for the girl and the return of gifts and money.\n\n**Remember the ages**: 18 for girls, 21 for boys – the same as the minimum marriage ages in personal laws. A 2021 bill to raise the age of women to 21 lapsed when the Lok Sabha was dissolved in 2024."
+    },
+    {
+     "heading": "Sexual Harassment of Women at Workplace Act, 2013",
+     "body": "The **POSH Act (തൊഴിലിടങ്ങളിലെ ലൈംഗികാതിക്രമം തടയൽ നിയമം)** – the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 – came into force on **9 December 2013**.\n\n**Background**: in **Vishaka v. State of Rajasthan (1997)**, the Supreme Court laid down the **Vishaka guidelines** after the gang-rape of Bhanwari Devi, a social worker in Rajasthan who tried to stop a child marriage. The guidelines applied until the Act was passed.\n\n**Sexual harassment** includes physical contact and advances, a demand or request for sexual favours, sexually coloured remarks, showing pornography, and any other unwelcome conduct of a sexual nature.\n\n| Body | Where | Composition |\n|---|---|---|\n| **Internal Committee (IC)** | Every workplace with **10 or more employees** | Presiding officer: a **senior woman employee**; at least **half the members must be women**; one outside member from an NGO |\n| **Local Committee (LC)** | Every district, set up by the **District Officer** (usually the Collector) | For workplaces with fewer than 10 employees, domestic workers, or when the complaint is against the employer |\n\n- A complaint must be made within **3 months** of the incident (extendable by another 3 months).\n- The inquiry must be completed within **90 days**.\n- The woman can ask for **conciliation**, but no money settlement can be the basis of it.\n- An employer who fails to set up an IC can be fined up to **Rs 50,000**.\n\n**Workplace** is defined widely: offices, hospitals, sports venues, dwelling houses (for domestic workers) and places visited during work, including transport provided by the employer."
+    },
+    {
+     "heading": "Rights of persons with disabilities and transgender persons",
+     "body": "**Rights of Persons with Disabilities Act, 2016 (ഭിന്നശേഷി അവകാശ നിയമം)** replaced the Persons with Disabilities Act, 1995. Parliament passed it in December 2016, in line with the UN Convention on the Rights of Persons with Disabilities.\n\n| Point | Rule |\n|---|---|\n| Types of disability | **21** (the 1995 Act had 7); new ones include acid attack victims, autism, thalassaemia, haemophilia, Parkinson's disease and specific learning disabilities |\n| Benchmark disability | At least **40%** of a specified disability |\n| Government jobs | **4%** reservation for persons with benchmark disabilities |\n| Higher education | At least **5%** of seats in government and aided institutions |\n| Education | Free education up to the age of **18** for children with benchmark disabilities |\n| Authorities | Chief Commissioner for Persons with Disabilities (Centre); State Commissioners |\n\n**International Day of Persons with Disabilities** is on **3 December**.\n\n**Transgender Persons (Protection of Rights) Act, 2019 (ട്രാൻസ്ജെൻഡർ വ്യക്തികളുടെ അവകാശ സംരക്ഷണ നിയമം)**\n\n- Background: in **NALSA v. Union of India (15 April 2014)** the Supreme Court recognised transgender persons as the **'third gender'** with full fundamental rights.\n- The Act got presidential assent on 5 December 2019 and came into force on **10 January 2020**.\n- A transgender person can get a **certificate of identity** from the **District Magistrate**.\n- It bans discrimination in education, jobs, health care and access to public places, and sets up a **National Council for Transgender Persons**.\n\n**Kerala** was the first state to announce a **State Policy for Transgenders (2015)**."
+    },
+    {
+     "heading": "Right to Education Act, 2009 and Juvenile Justice Act, 2015",
+     "body": "**Right of Children to Free and Compulsory Education Act, 2009 (വിദ്യാഭ്യാസ അവകാശ നിയമം)**\n\n- The **86th Amendment (2002)** added **Article 21A** – free and compulsory education for children of **6 to 14 years** as a Fundamental Right; it also added a Fundamental Duty (Article 51A(k)) for parents.\n- The RTE Act was passed in August 2009 and came into force on **1 April 2010**.\n- Private unaided schools must reserve **25%** of seats at the entry level for children from **weaker and disadvantaged sections**.\n- No **capitation fee** and no **screening test** for admission; no physical punishment or mental harassment.\n- Pupil–teacher ratio of **30 : 1** at the primary level.\n- The 2019 amendment allows states to hold back children who fail exams in **classes 5 and 8**, ending the earlier blanket 'no-detention' rule.\n- The NCPCR and State Commissions for Protection of Child Rights monitor the Act.\n\n**Juvenile Justice (Care and Protection of Children) Act, 2015 (ബാലനീതി നിയമം)**\n\n- Came into force on **15 January 2016**, replacing the JJ Act of 2000.\n- **Juvenile Justice Board** (a Metropolitan or Judicial Magistrate and two social workers, at least one of them a woman) deals with **children in conflict with law**.\n- **Child Welfare Committee** (a chairperson and four members, at least one a woman) deals with **children in need of care and protection**.\n- A child of **16–18** accused of a **heinous offence** (punishable with at least 7 years) may be tried as an adult after a preliminary assessment.\n- Adoption is regulated through the **Central Adoption Resource Authority (CARA)**.\n\n**Hook**: RTE – '21A, 6 to 14, 25%'; JJ – 'Board for conflict, Committee for care'."
+    }
+   ],
+   "keyPoints": [
+    "Dowry Prohibition Act came into force on 1 July 1961; giving or taking dowry – at least 5 years and fine of at least Rs 15,000.",
+    "Dowry death is BNS 80 (old IPC 304B) – within 7 years of marriage; cruelty is BNS 85 (old 498A).",
+    "Prohibition of Child Marriage Act 2006 came into force on 1 November 2007 and replaced the Child Marriage Restraint Act 1929 (Sarda Act).",
+    "Child marriage age limits: below 18 for girls, below 21 for boys; such a marriage is voidable.",
+    "POSH Act 2013 is based on the Vishaka guidelines (1997); Internal Committee needed where there are 10 or more employees.",
+    "POSH complaint within 3 months; inquiry within 90 days; Local Committee set up by the District Officer.",
+    "RPwD Act 2016 covers 21 disabilities; benchmark disability 40%; 4% job and 5% higher-education reservation.",
+    "NALSA v. Union of India (2014) recognised the third gender; Transgender Persons Act in force from 10 January 2020.",
+    "Transgender certificate of identity is issued by the District Magistrate; Kerala's transgender policy (2015) was India's first.",
+    "Article 21A (86th Amendment, 2002); RTE Act in force 1 April 2010; 25% seats in private unaided schools.",
+    "JJ Act 2015 in force 15 January 2016; Juvenile Justice Board and Child Welfare Committee; adoption through CARA."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Dowry Prohibition Act, 1961",
+     "url": "https://en.wikipedia.org/wiki/Dowry_Prohibition_Act,_1961"
+    },
+    {
+     "title": "Wikipedia – Prohibition of Child Marriage Act, 2006",
+     "url": "https://en.wikipedia.org/wiki/Prohibition_of_Child_Marriage_Act,_2006"
+    },
+    {
+     "title": "Wikipedia – Transgender Persons (Protection of Rights) Act, 2019",
+     "url": "https://en.wikipedia.org/wiki/Transgender_Persons_(Protection_of_Rights)_Act,_2019"
+    },
+    {
+     "title": "IDR – A primer on India's disability law",
+     "url": "https://idronline.org/a-primer-on-indias-disability-law/"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "സ്ത്രീധന നിരോധന നിയമം നിലവിൽ വന്ന വർഷം ഏത്?\n\n*In which year did the Dowry Prohibition Act come into force?*",
+     "options": [
+      "1955",
+      "1961",
+      "1976",
+      "1986"
+     ],
+     "answer": "B",
+     "explanation": "The Dowry Prohibition Act (സ്ത്രീധന നിരോധന നിയമം) came into force on 1 July 1961 and was the first all-India law against dowry. The 1986 amendment made its offences non-bailable."
+    },
+    {
+     "type": "mcq",
+     "q": "സ്ത്രീധനം നൽകുകയോ വാങ്ങുകയോ ചെയ്യുന്നതിനുള്ള കുറഞ്ഞ തടവുശിക്ഷ എത്ര?\n\n*What is the minimum prison term for giving or taking dowry?*",
+     "options": [
+      "6 മാസം (6 months)",
+      "2 വർഷം (2 years)",
+      "5 വർഷം (5 years)",
+      "7 വർഷം (7 years)"
+     ],
+     "answer": "C",
+     "explanation": "Under Section 3, giving or taking dowry (സ്ത്രീധനം) is punished with at least 5 years in prison and a fine of at least Rs 15,000 or the value of the dowry. Merely demanding dowry (Section 4) carries 6 months to 2 years."
+    },
+    {
+     "type": "mcq",
+     "q": "ശൈശവ വിവാഹ നിരോധന നിയമം 2006 പ്രകാരം എത്ര വയസ്സിൽ താഴെയുള്ള പുരുഷനെയാണ് കുട്ടിയായി കണക്കാക്കുന്നത്?\n\n*Under the Prohibition of Child Marriage Act 2006, a male below what age is treated as a child?*",
+     "options": [
+      "21",
+      "18",
+      "16",
+      "25"
+     ],
+     "answer": "A",
+     "explanation": "The Act (ശൈശവ വിവാഹ നിരോധന നിയമം) treats a male below 21 and a female below 18 as a child. A marriage involving a child is voidable at the option of that party."
+    },
+    {
+     "type": "mcq",
+     "q": "ശൈശവ വിവാഹ നിരോധന നിയമം 2006 ഏത് നിയമത്തിന് പകരമായാണ് വന്നത്?\n\n*The Prohibition of Child Marriage Act 2006 replaced which law?*",
+     "options": [
+      "ഹിന്ദു വിവാഹ നിയമം, 1955 (Hindu Marriage Act, 1955)",
+      "പ്രത്യേക വിവാഹ നിയമം, 1954 (Special Marriage Act, 1954)",
+      "ബാലനീതി നിയമം, 2000 (Juvenile Justice Act, 2000)",
+      "ശൈശവ വിവാഹ നിയന്ത്രണ നിയമം, 1929 (Child Marriage Restraint Act, 1929)"
+     ],
+     "answer": "D",
+     "explanation": "It replaced the Child Marriage Restraint Act, 1929 (ശൈശവ വിവാഹ നിയന്ത്രണ നിയമം), popularly called the Sarda Act. The new Act came into force on 1 November 2007."
+    },
+    {
+     "type": "mcq",
+     "q": "തൊഴിലിടങ്ങളിലെ ലൈംഗികാതിക്രമം തടയാൻ സുപ്രീംകോടതി മാർഗനിർദ്ദേശങ്ങൾ പുറപ്പെടുവിച്ച കേസ് ഏത്?\n\n*In which case did the Supreme Court lay down guidelines against sexual harassment at the workplace?*",
+     "options": [
+      "ശ്രേയ സിംഗാൾ v. യൂണിയൻ ഓഫ് ഇന്ത്യ (Shreya Singhal v. Union of India)",
+      "വിശാഖ v. രാജസ്ഥാൻ സംസ്ഥാനം (Vishaka v. State of Rajasthan)",
+      "നൽസ v. യൂണിയൻ ഓഫ് ഇന്ത്യ (NALSA v. Union of India)",
+      "കേശവാനന്ദ ഭാരതി v. കേരള സംസ്ഥാനം (Kesavananda Bharati v. State of Kerala)"
+     ],
+     "answer": "B",
+     "explanation": "In Vishaka v. State of Rajasthan (1997) the Supreme Court issued the Vishaka guidelines (വിശാഖ മാർഗനിർദ്ദേശങ്ങൾ), which were later turned into the POSH Act, 2013."
+    },
+    {
+     "type": "mcq",
+     "q": "POSH നിയമം പ്രകാരം എത്രയോ അതിൽ കൂടുതലോ ജീവനക്കാരുള്ള സ്ഥാപനങ്ങളിൽ ഇന്റേണൽ കമ്മിറ്റി നിർബന്ധമാണ്?\n\n*Under the POSH Act, an Internal Committee is compulsory in workplaces with how many or more employees?*",
+     "options": [
+      "10",
+      "20",
+      "50",
+      "100"
+     ],
+     "answer": "A",
+     "explanation": "Every workplace with 10 or more employees must set up an Internal Committee (ഇന്റേണൽ കമ്മിറ്റി), presided over by a senior woman employee. Smaller workplaces are covered by the district Local Committee."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭിന്നശേഷി അവകാശ നിയമം 2016 എത്ര തരം ഭിന്നശേഷികളെ അംഗീകരിക്കുന്നു?\n\n*How many types of disability are recognised by the Rights of Persons with Disabilities Act 2016?*",
+     "options": [
+      "7",
+      "14",
+      "21",
+      "40"
+     ],
+     "answer": "C",
+     "explanation": "The RPwD Act 2016 (ഭിന്നശേഷി അവകാശ നിയമം) recognises 21 disabilities, up from 7 in the 1995 Act. Acid attack victims, autism and thalassaemia are among the new additions."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭിന്നശേഷി അവകാശ നിയമം 2016 പ്രകാരം സർക്കാർ ജോലികളിൽ ബെഞ്ച്മാർക്ക് ഭിന്നശേഷിയുള്ളവർക്കുള്ള സംവരണം എത്ര?\n\n*Under the RPwD Act 2016, what is the reservation in government jobs for persons with benchmark disabilities?*",
+     "options": [
+      "3%",
+      "5%",
+      "10%",
+      "4%"
+     ],
+     "answer": "D",
+     "explanation": "Persons with benchmark disabilities (40% or more) get 4% reservation (സംവരണം) in government jobs and at least 5% of seats in government and aided higher education institutions."
+    },
+    {
+     "type": "mcq",
+     "q": "ട്രാൻസ്ജെൻഡർ വ്യക്തികളെ മൂന്നാം ലിംഗമായി അംഗീകരിച്ച സുപ്രീംകോടതി വിധി ഏത്?\n\n*Which Supreme Court judgment recognised transgender persons as the third gender?*",
+     "options": [
+      "വിശാഖ കേസ് (Vishaka case)",
+      "നൽസ v. യൂണിയൻ ഓഫ് ഇന്ത്യ (NALSA v. Union of India)",
+      "ഇന്ദിര സാഹ്നി കേസ് (Indra Sawhney case)",
+      "മേനക ഗാന്ധി കേസ് (Maneka Gandhi case)"
+     ],
+     "answer": "B",
+     "explanation": "In NALSA v. Union of India (15 April 2014), the Supreme Court recognised transgender persons as the third gender (മൂന്നാം ലിംഗം) with full fundamental rights. The Transgender Persons Act, 2019 followed."
+    },
+    {
+     "type": "mcq",
+     "q": "ട്രാൻസ്ജെൻഡർ വ്യക്തികൾക്ക് തിരിച്ചറിയൽ സർട്ടിഫിക്കറ്റ് നൽകുന്നത് ആര്?\n\n*Who issues the certificate of identity to a transgender person?*",
+     "options": [
+      "ജില്ലാ മജിസ്ട്രേറ്റ് (District Magistrate)",
+      "സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ (State Human Rights Commission)",
+      "വില്ലേജ് ഓഫീസർ (Village Officer)",
+      "ദേശീയ വനിതാ കമ്മീഷൻ (National Commission for Women)"
+     ],
+     "answer": "A",
+     "explanation": "Under the Transgender Persons (Protection of Rights) Act, 2019, the certificate of identity (തിരിച്ചറിയൽ സർട്ടിഫിക്കറ്റ്) is issued by the District Magistrate on application. The Act came into force on 10 January 2020."
+    },
+    {
+     "type": "mcq",
+     "q": "6 മുതൽ 14 വയസ്സ് വരെയുള്ള കുട്ടികൾക്ക് സൗജന്യവും നിർബന്ധിതവുമായ വിദ്യാഭ്യാസം ഉറപ്പാക്കുന്ന ഭരണഘടനാ അനുച്ഛേദം ഏത്?\n\n*Which Article of the Constitution guarantees free and compulsory education to children aged 6 to 14?*",
+     "options": [
+      "അനുച്ഛേദം 45 (Article 45)",
+      "അനുച്ഛേദം 24 (Article 24)",
+      "അനുച്ഛേദം 21A (Article 21A)",
+      "അനുച്ഛേദം 51A (Article 51A)"
+     ],
+     "answer": "C",
+     "explanation": "Article 21A (അനുച്ഛേദം 21A), added by the 86th Amendment in 2002, makes education for children of 6–14 a Fundamental Right. The RTE Act, 2009 puts it into effect."
+    },
+    {
+     "type": "mcq",
+     "q": "വിദ്യാഭ്യാസ അവകാശ നിയമം പ്രകാരം സ്വകാര്യ അൺഎയ്ഡഡ് സ്കൂളുകൾ ദുർബല വിഭാഗങ്ങളിലെ കുട്ടികൾക്കായി മാറ്റിവയ്ക്കേണ്ട സീറ്റുകൾ എത്ര ശതമാനം?\n\n*Under the RTE Act, what percentage of seats must private unaided schools reserve for children from weaker sections?*",
+     "options": [
+      "10%",
+      "15%",
+      "20%",
+      "25%"
+     ],
+     "answer": "D",
+     "explanation": "Private unaided schools must keep 25% of entry-level seats for children from weaker and disadvantaged sections (ദുർബല വിഭാഗങ്ങൾ); the government reimburses their fees."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "വികലാംഗരായ ആളുകൾ (PWD) ഇന്ത്യയിൽ വളരെ താഴ്ന്ന തൊഴിലവസരങ്ങൾ അനുഭവിക്കുന്നു. നാഷണൽ സാമ്പിൾ സർവേ (2017-18) പ്രകാരം 15 വയസ്സിന് മുകളിലുള്ള PWD യുടെ 23% മാത്രമാണ് ഇന്ത്യയിൽ ജോലി ചെയ്യുന്നത്. പീരിയോഡിക് ലേബർ ഫോഴ്സ് സർവേ (2018) ഡാറ്റ പ്രകാരം ഒരേ പ്രായത്തിലുള്ള എല്ലാ ജനസംഖ്യയുടെയും തൊഴിലിന്റെ പകുതിയിൽ താഴെയാണിത്. താഴെപ്പറയുന്നവയിൽ ഏതാണ് പിഡബ്ല്യുഡിയുടെ താഴ്ന്ന തൊഴിൽ നിലവാരം വിശദീകരിക്കുന്നത്?\n\n*People With Disabilities (PWD) suffer from very low employment levels in India. According to National Sample Survey (2017-18), only 23% of PWD over the age of 15 years are employed in India. This is less than half of the employment of all population for the same age group according to the Periodic Labour Force Survey (2018) data. Which of the following best explains the low employment levels of PWD?*",
+     "options": [
+      "അനുയോജ്യമായ അടിസ്ഥാന സൗകര്യങ്ങളുടെ അഭാവം (Lack of appropriate infrastructure)",
+      "വിദ്യാഭ്യാസത്തിനുള്ള കുറഞ്ഞ പ്രവേശനം (Low access to education)",
+      "മുകളിൽ പറഞ്ഞവ ഒന്നുമല്ല (None of the above)",
+      "(A) ഉം (B) ഉം ((A) and (B))"
+     ],
+     "answer": "D",
+     "explanation": "Both barriers matter: workplaces and transport often lack accessible infrastructure, and many persons with disabilities (ഭിന്നശേഷിക്കാർ) have had poor access to education. The RPwD Act 2016 tries to address both through accessibility rules, free education up to 18 and 4% job reservation.",
+     "year": 2024,
+     "paper": "Secretary, Local Self Government Institutions – Q.P. 156/2024-M (test 09-11-2024; answer from provisional key)",
+     "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/156-2024-M-A.pdf"
     }
    ]
   }

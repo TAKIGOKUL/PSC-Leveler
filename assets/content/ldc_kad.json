@@ -206,6 +206,42 @@
      ],
      "answer": "B",
      "explanation": "The State Election Commission (സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ), a constitutional body under Article 243K, conducts panchayat and municipal elections. Kerala held its last general local body elections in December 2025."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള പി.എസ്.സി. അംഗങ്ങളുടെ കാലാവധി 6 വർഷമോ എത്ര വയസ്സു വരെയോ ആണ് (ഏതാണോ ആദ്യം)?\n\n*A Kerala PSC member holds office for 6 years or until what age, whichever is earlier?*",
+     "options": [
+      "60 വയസ്സ് (60 years)",
+      "65 വയസ്സ് (65 years)",
+      "58 വയസ്സ് (58 years)",
+      "62 വയസ്സ് (62 years)"
+     ],
+     "answer": "D",
+     "explanation": "Members of a State PSC, including the Kerala Public Service Commission (കേരള പബ്ലിക് സർവീസ് കമ്മീഷൻ), hold office for 6 years or until age 62, whichever comes first. UPSC members serve until 65."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള അഡ്മിനിസ്ട്രേറ്റീവ് ട്രൈബ്യൂണൽ പ്രവർത്തിക്കുന്നത് ഏതു നിയമപ്രകാരമാണ്?\n\n*Under which law does the Kerala Administrative Tribunal work?*",
+     "options": [
+      "വിവരാവകാശ നിയമം, 2005 (RTI Act, 2005)",
+      "അഡ്മിനിസ്ട്രേറ്റീവ് ട്രൈബ്യൂണൽസ് ആക്ട്, 1985 (Administrative Tribunals Act, 1985)",
+      "ദുരന്ത നിവാരണ നിയമം, 2005 (Disaster Management Act, 2005)",
+      "കേരള പഞ്ചായത്ത് രാജ് ആക്ട്, 1994 (Kerala Panchayat Raj Act, 1994)"
+     ],
+     "answer": "B",
+     "explanation": "The Kerala Administrative Tribunal works under the Administrative Tribunals Act, 1985, which flows from Article 323A added by the 42nd Amendment. It decides service disputes (സേവന തർക്കങ്ങൾ) of state government employees."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാന വയോജന കമ്മീഷന്റെ ആദ്യ ചെയർപേഴ്സൺ ആര്?\n\n*Who is the first chairperson of the Kerala State Senior Citizens Commission?*",
+     "options": [
+      "കെ. സോമപ്രസാദ് (K. Somaprasad)",
+      "സുഗതകുമാരി (Sugathakumari)",
+      "വി.എസ്. അച്യുതാനന്ദൻ (V.S. Achuthanandan)",
+      "ജി.ഡി. നോക്സ് (G.D. Nokes)"
+     ],
+     "answer": "A",
+     "explanation": "K. Somaprasad is the first chairperson of the Kerala State Senior Citizens Commission (വയോജന കമ്മീഷൻ), India's first such state commission (bill passed in March 2025). Sugathakumari was the first chairperson of the Kerala Women's Commission."
     }
    ],
    "pyqs": [
@@ -223,6 +259,244 @@
      "year": 2024,
      "paper": "Sales Assistant Gr II, Q.P. 102/2024 M (06-08-2024); final key 102-24M",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സംസ്ഥാന പബ്ലിക് സർവീസ് കമ്മീഷൻ അംഗത്തെ സ്ഥാനത്തുനിന്ന് നീക്കം ചെയ്യുന്നത് ആര്?\n\n*A member of the State Public Service Commission is removed from his office by*",
+     "options": [
+      "പ്രസിഡന്റ് (The President)",
+      "ഗവർണർ (The Governor)",
+      "മുഖ്യമന്ത്രി (The Chief Minister)",
+      "സംസ്ഥാന മന്ത്രിസഭ (The Council of Ministers of the state)"
+     ],
+     "answer": "A",
+     "explanation": "Although the Governor appoints State PSC members, only the President can remove them, after a Supreme Court inquiry for misbehaviour (Article 317). The Governor can only suspend a member while the inquiry is going on.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kad-local-governance-egov",
+   "title": "Local Governance, e-Governance and Citizen Services in Kerala",
+   "summary": "How Kerala brings government closer to people: decentralised planning through local bodies, laws that make officials accountable (RTI, Right to Services, Lok Ayukta), and e-governance projects such as Akshaya, FRIENDS, e-Sevanam and K-FON. PSC asks launch places and years, full forms, and which body or scheme does what.",
+   "syllabusPoints": [
+    "Kerala administration and governance: Kerala civil service and citizen services",
+    "Constitutional bodies and commissions (local governance institutions)",
+    "Social inclusion (digital inclusion)"
+   ],
+   "sections": [
+    {
+     "heading": "Decentralisation and the People's Plan",
+     "body": "Kerala is known across India for giving real power to its **local self-government institutions (തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങൾ)**.\n\n- After the 73rd and 74th Amendments, Kerala passed the **Kerala Panchayat Raj Act, 1994** and the **Kerala Municipality Act, 1994**.\n- Kerala has **1,200 local bodies**: 941 grama panchayats, 152 block panchayats, 14 district panchayats, 87 municipalities and 6 corporations. **50%** of seats are reserved for **women**.\n- Elections are held every five years by the **State Election Commission** (Art. 243K); the **State Finance Commission** (Art. 243-I) recommends how state funds are shared with local bodies.\n\n**People's Plan Campaign (ജനകീയാസൂത്രണം)**\n- Launched on **17 August 1996** at the start of the **Ninth Five-Year Plan**; also called the 'People's Campaign for the Ninth Plan'.\n- About **35% of the state's plan funds** were handed over to local bodies, which prepared their own development plans starting from the **Grama Sabha**.\n- It was supervised jointly by the **State Planning Board** and the **Local Self-Government Department**.\n- Kudumbashree (1998) grew out of this decentralised approach and works closely with local bodies.\n\n**Grama Sabha (ഗ്രാമസഭ)**: in Kerala a Grama Sabha is formed for **each ward** of a grama panchayat and includes **all voters** of that ward. It selects beneficiaries of welfare schemes, suggests projects and reviews the work of the panchayat. **Social audit** of employment guarantee works is also done through Grama Sabhas.\n\n**Support institutions**\n| Institution | Role |\n|---|---|\n| **KILA** (Kerala Institute of Local Administration) | Training and research for local bodies; at **Mulamkunnathukavu, Thrissur** |\n| **Ombudsman for local self-government institutions** | Hears complaints of corruption and maladministration against local bodies |\n| **Information Kerala Mission (IKM)** | Built software for local bodies, e.g. **Sevana** (birth, death and marriage registration) and **Sanchaya** (property tax) |"
+    },
+    {
+     "heading": "Accountability laws: RTI, Right to Services and Lok Ayukta",
+     "body": "**Right to Information Act, 2005 (വിവരാവകാശ നിയമം)**\n- Any citizen can ask a public authority for information by applying to its **Public Information Officer (PIO)**; a reply is due within **30 days** (48 hours if the life or liberty of a person is involved).\n- A first appeal goes to an officer senior to the PIO; the **second appeal** goes to the **Kerala State Information Commission** (set up in **2005**).\n- The Commission is headed by the **State Chief Information Commissioner**.\n\n**Kerala State Right to Services Act, 2012 (സേവനാവകാശ നിയമം)**\n- Every department must notify its services with a **fixed time limit** for delivering each one, for example certificates from village offices.\n- If an officer fails to deliver a notified service on time without good reason, the officer can be **fined**.\n- It turns the **Citizen's Charter**, a public promise of service standards, into a legal right.\n\n**Anti-corruption bodies**\n| Body | Role |\n|---|---|\n| **Kerala Lok Ayukta** | Statutory ombudsman under the **Kerala Lok Ayukta Act, 1999**; inquires into complaints of corruption against ministers and public servants; headed by a retired Supreme Court judge or High Court Chief Justice |\n| **Vigilance and Anti-Corruption Bureau (VACB)** | Police wing that investigates bribery and corruption by public servants |\n| **Kerala Administrative Tribunal** | Decides service disputes of government employees |\n\n**Other citizen-friendly steps**\n- Public grievance portals let people file complaints online and track them.\n- **Social audit** and the publication of plans and accounts by local bodies make spending transparent.\n\n**How PSC asks it:** \"Second appeal under RTI goes to?\" (State Information Commission), \"In which year did Kerala pass the Right to Services Act?\" (2012), \"Kerala Lok Ayukta Act was passed in?\" (1999)."
+    },
+    {
+     "heading": "e-Governance projects of Kerala",
+     "body": "**e-Governance (ഇ-ഗവേണൻസ്)** means using computers and the internet to deliver government services. In Kerala it is led by the **Kerala State IT Mission (KSITM)**, an **autonomous agency** under the Electronics and IT Department that aims to make Kerala a **digitally inclusive state**.\n\n| Project | Key facts |\n|---|---|\n| **FRIENDS** | **Fast, Reliable, Instant, Efficient Network for Disbursement of Services**; single-window centres, started in Thiruvananthapuram, where people pay **electricity and water bills, taxes, university fees** and other dues in one place; later opened in all districts |\n| **Akshaya (അക്ഷയ)** | Launched on **18 November 2002** in **Malappuram** district; inaugurated by President **Dr. A.P.J. Abdul Kalam** as a 'bridging the digital divide' campaign; first aim: **at least one e-literate person in every family**; Malappuram is regarded as India's **first e-literate district**; Akshaya centres now offer many online government services |\n| **e-District** | Online certificates (income, caste, residence and others) from revenue offices |\n| **e-Sevanam** | Single **one-stop portal** for about **900 government services** |\n| **KSWAN** | Kerala State Wide Area Network linking government offices |\n| **Kerala State Data Centre** | Hosts government websites and applications |\n\nOn **25 May 2023** Kerala was declared India's **first fully e-governed state** ('total e-governed state').\n\n**K-FON (Kerala Fibre Optic Network)**\n- A state-owned fibre network that aims to give high-speed internet to all and **free internet to poor (BPL) families**, along with connecting government offices and schools.\n- K-FON received an **Internet Service Provider licence** in **2022**, making Kerala the first Indian state with its own internet service.\n- It was dedicated to the people on **5 June 2023**.\n\n**Hook:** **F**RIENDS = **F**ees and bills in one place; **A**kshaya = **A** computer-literate person in every home."
+    },
+    {
+     "heading": "Digital Kerala: IT parks, startups and digital literacy",
+     "body": "Kerala built a strong base for the IT and knowledge economy:\n\n| Institution | Fact |\n|---|---|\n| **Technopark** | Thiruvananthapuram, **1990**; India's first technology park |\n| **Infopark** | Kochi; IT park of the Government of Kerala |\n| **Cyberpark** | Kozhikode; IT park for north Kerala |\n| **Kerala Startup Mission (KSUM)** | Nodal agency for startups; runs incubators and funding programmes |\n| **Digital University Kerala** | Thiruvananthapuram; India's first digital university, upgraded from IIITM-K |\n| **Kerala Knowledge Economy Mission** | Links educated job seekers with employers (DWMS portal) |\n\n**Digital literacy and inclusion**\n- **Akshaya** (2002) began the e-literacy drive in Malappuram.\n- On **21 August 2025** Kerala was declared India's **first fully digitally literate state**; **Pullampara** grama panchayat (Thiruvananthapuram) was the first local body to achieve full digital literacy, through the **Digi Keralam** campaign.\n- **KITE** (Kerala Infrastructure and Technology for Education) runs high-tech classrooms and the **Little KITEs** IT clubs in schools, and the KITE VICTERS educational channel.\n- K-FON aims to give internet to poor families so that the digital divide does not leave them behind.\n\n**Cyber safety:** the Kerala Police **Cyberdome** (Thiruvananthapuram) works on cyber security and online crime, and cyber police stations handle complaints under the **IT Act, 2000**.\n\n**How PSC asks it:** \"Which was the first state to be fully digitally literate?\" (Kerala, 2025), \"India's first technology park?\" (Technopark), \"Akshaya project began in which district?\" (Malappuram)."
+    }
+   ],
+   "keyPoints": [
+    "Kerala Panchayat Raj Act and Kerala Municipality Act were passed in 1994.",
+    "People's Plan Campaign: 17 August 1996, Ninth Plan; about 35% of plan funds to local bodies.",
+    "In Kerala a Grama Sabha is formed for each ward and includes all its voters.",
+    "KILA is at Mulamkunnathukavu, Thrissur; IKM built Sevana for birth and death registration.",
+    "Second appeals under the RTI Act go to the Kerala State Information Commission (2005).",
+    "Kerala State Right to Services Act, 2012: time-bound services, fines on officials who delay.",
+    "Kerala Lok Ayukta Act, 1999: anti-corruption ombudsman for public servants.",
+    "Akshaya: launched 18 November 2002 in Malappuram by Dr. A.P.J. Abdul Kalam; one e-literate person per family.",
+    "FRIENDS = Fast, Reliable, Instant, Efficient Network for Disbursement of Services (single-window bill payment).",
+    "Kerala State IT Mission implements e-governance projects; e-Sevanam offers about 900 services.",
+    "Kerala was declared India's first fully e-governed state on 25 May 2023.",
+    "K-FON got an ISP licence in 2022 and was dedicated on 5 June 2023; free internet for BPL families."
+   ],
+   "references": [
+    {
+     "title": "Wikipedia – Akshaya project",
+     "url": "https://en.wikipedia.org/wiki/Akshaya_project"
+    },
+    {
+     "title": "Wikipedia – Kerala Fiber Optic Network",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Fiber_Optic_Network"
+    },
+    {
+     "title": "Business Standard – Kerala declared first fully e-governed state (25 May 2023)",
+     "url": "https://business-standard.com/india-news/kerala-declared-as-first-fully-e-governed-state-in-india-cm-vijayan-123052501008_1.html"
+    },
+    {
+     "title": "Wikipedia – People's Planning in Kerala",
+     "url": "https://en.wikipedia.org/wiki/People%27s_Planning_in_Kerala"
+    }
+   ],
+   "practice": [
+    {
+     "type": "mcq",
+     "q": "അക്ഷയ പദ്ധതി ആരംഭിച്ചത് ഏതു ജില്ലയിലാണ്?\n\n*In which district was the Akshaya project launched?*",
+     "options": [
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "മലപ്പുറം (Malappuram)",
+      "എറണാകുളം (Ernakulam)",
+      "കോഴിക്കോട് (Kozhikode)"
+     ],
+     "answer": "B",
+     "explanation": "Akshaya (അക്ഷയ) was launched in Malappuram district on 18 November 2002; Malappuram is regarded as India's first e-literate district. The project later spread across Kerala."
+    },
+    {
+     "type": "mcq",
+     "q": "2002-ൽ അക്ഷയ പദ്ധതി ഉദ്ഘാടനം ചെയ്തതാര്?\n\n*Who inaugurated the Akshaya project in 2002?*",
+     "options": [
+      "എ.ബി. വാജ്പേയി (A.B. Vajpayee)",
+      "കെ.ആർ. നാരായണൻ (K.R. Narayanan)",
+      "ഡോ. എ.പി.ജെ. അബ്ദുൽ കലാം (Dr. A.P.J. Abdul Kalam)",
+      "മൻമോഹൻ സിങ് (Manmohan Singh)"
+     ],
+     "answer": "C",
+     "explanation": "President Dr. A.P.J. Abdul Kalam inaugurated Akshaya on 18 November 2002 as a campaign for 'bridging the digital divide'. A.B. Vajpayee inaugurated Kudumbashree in 1998."
+    },
+    {
+     "type": "mcq",
+     "q": "അക്ഷയ പദ്ധതിയുടെ ആദ്യ ലക്ഷ്യം എന്തായിരുന്നു?\n\n*What was the first aim of the Akshaya project?*",
+     "options": [
+      "ഓരോ കുടുംബത്തിലും കുറഞ്ഞത് ഒരാളെ ഇ-സാക്ഷരരാക്കുക (At least one e-literate person in every family)",
+      "എല്ലാ വീടുകളിലും സൗജന്യ ഇന്റർനെറ്റ് (Free internet in every home)",
+      "എല്ലാ സ്കൂളുകളിലും കമ്പ്യൂട്ടർ (A computer in every school)",
+      "എല്ലാ ഓഫീസുകളും ഓൺലൈനാക്കുക (Put all offices online)"
+     ],
+     "answer": "A",
+     "explanation": "Akshaya began with the goal of making at least one person in every family computer literate (ഇ-സാക്ഷരത). Free internet for poor families is the aim of the later K-FON project."
+    },
+    {
+     "type": "mcq",
+     "q": "'ഫ്രണ്ട്സ്' (FRIENDS) ജനസേവന കേന്ദ്രങ്ങൾ എന്തിനുള്ളതാണ്?\n\n*What are the FRIENDS centres in Kerala used for?*",
+     "options": [
+      "ജനന-മരണ രജിസ്ട്രേഷൻ (Birth and death registration)",
+      "വെള്ളം, വൈദ്യുതി ബില്ലുകൾ, നികുതികൾ എന്നിവ ഒരിടത്ത് അടയ്ക്കാൻ (Paying water and electricity bills, taxes and fees at one place)",
+      "തൊഴിൽ രജിസ്ട്രേഷൻ (Job registration)",
+      "റേഷൻ വിതരണം (Ration distribution)"
+     ],
+     "answer": "B",
+     "explanation": "FRIENDS (Fast, Reliable, Instant, Efficient Network for Disbursement of Services) are single-window centres where people pay electricity and water bills, taxes, university fees and other dues in one place. Birth and death registration uses the Sevana software."
+    },
+    {
+     "type": "mcq",
+     "q": "അക്ഷയ, ഫ്രണ്ട്സ് തുടങ്ങിയ ഇ-ഗവേണൻസ് പദ്ധതികൾ നടപ്പാക്കുന്ന ഏജൻസി?\n\n*Which agency implements e-governance projects such as Akshaya and FRIENDS?*",
+     "options": [
+      "കേരള സ്റ്റാർട്ടപ്പ് മിഷൻ (Kerala Startup Mission)",
+      "കില (KILA)",
+      "കൈറ്റ് (KITE)",
+      "കേരള സംസ്ഥാന ഐ.ടി. മിഷൻ (Kerala State IT Mission)"
+     ],
+     "answer": "D",
+     "explanation": "The Kerala State IT Mission (KSITM) is the state's nodal agency for e-governance (ഇ-ഗവേണൻസ്) and runs Akshaya and FRIENDS. KITE handles IT in schools and KILA trains local body members."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ സമ്പൂർണ്ണ ഇ-ഗവേണൻസ് സംസ്ഥാനമായി കേരളം പ്രഖ്യാപിക്കപ്പെട്ട വർഷം?\n\n*In which year was Kerala declared India's first fully e-governed state?*",
+     "options": [
+      "2021",
+      "2025",
+      "2023",
+      "2019"
+     ],
+     "answer": "C",
+     "explanation": "Kerala was declared India's first fully e-governed state on 25 May 2023. Do not confuse it with 21 August 2025, when Kerala was declared the first fully digitally literate state."
+    },
+    {
+     "type": "mcq",
+     "q": "കെ-ഫോൺ (K-FON) എന്തുമായി ബന്ധപ്പെട്ടതാണ്?\n\n*K-FON is related to:*",
+     "options": [
+      "ഇന്റർനെറ്റ് കണക്റ്റിവിറ്റി (Internet connectivity)",
+      "ഭവനനിർമ്മാണം (Housing)",
+      "ആരോഗ്യ ഇൻഷുറൻസ് (Health insurance)",
+      "മാലിന്യ സംസ്കരണം (Waste management)"
+     ],
+     "answer": "A",
+     "explanation": "K-FON (Kerala Fibre Optic Network) provides high-speed internet and free connections to poor families; it got an ISP licence in 2022 and was dedicated on 5 June 2023. Housing is LIFE Mission and waste management is Haritha Keralam."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാന സേവനാവകാശ നിയമം പാസാക്കിയ വർഷം?\n\n*In which year was the Kerala State Right to Services Act passed?*",
+     "options": [
+      "2005",
+      "2012",
+      "2008",
+      "1999"
+     ],
+     "answer": "B",
+     "explanation": "The Kerala State Right to Services Act (സേവനാവകാശ നിയമം), 2012, requires services to be delivered within notified time limits and lets officers who delay be fined. 2005 is the RTI Act and 1999 the Kerala Lok Ayukta Act."
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരാവകാശ നിയമപ്രകാരമുള്ള രണ്ടാം അപ്പീൽ സമർപ്പിക്കേണ്ടത് ആർക്കാണ്?\n\n*To whom is the second appeal under the RTI Act made in Kerala?*",
+     "options": [
+      "പബ്ലിക് ഇൻഫർമേഷൻ ഓഫീസർ (Public Information Officer)",
+      "ലോകായുക്ത (Lok Ayukta)",
+      "ഹൈക്കോടതി (High Court)",
+      "സംസ്ഥാന വിവരാവകാശ കമ്മീഷൻ (State Information Commission)"
+     ],
+     "answer": "D",
+     "explanation": "Under the RTI Act (വിവരാവകാശ നിയമം), 2005, the first appeal goes to an officer senior to the PIO and the second appeal to the Kerala State Information Commission, set up in 2005."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ഏകജാലക സേവന പോർട്ടലായ 'ഇ-സേവനം' വഴി ഏകദേശം എത്ര സർക്കാർ സേവനങ്ങൾ ലഭ്യമാണ്?\n\n*About how many government services are available through 'e-Sevanam', Kerala's one-stop portal?*",
+     "options": [
+      "100",
+      "500",
+      "900",
+      "2000"
+     ],
+     "answer": "C",
+     "explanation": "e-Sevanam (ഇ-സേവനം) was launched as a one-stop portal offering about 900 government services, when Kerala was declared fully e-governed in May 2023."
+    },
+    {
+     "type": "mcq",
+     "q": "തദ്ദേശ സ്ഥാപന പ്രതിനിധികൾക്ക് പരിശീലനം നൽകുന്ന 'കില' (KILA) സ്ഥിതി ചെയ്യുന്നത്?\n\n*Where is KILA, which trains members of local bodies, located?*",
+     "options": [
+      "മുളങ്കുന്നത്തുകാവ്, തൃശ്ശൂർ (Mulamkunnathukavu, Thrissur)",
+      "പട്ടം, തിരുവനന്തപുരം (Pattom, Thiruvananthapuram)",
+      "കാക്കനാട്, എറണാകുളം (Kakkanad, Ernakulam)",
+      "കോഴിക്കോട് (Kozhikode)"
+     ],
+     "answer": "A",
+     "explanation": "The Kerala Institute of Local Administration (KILA, കില) is at Mulamkunnathukavu in Thrissur and trains elected members and officials of local self-government institutions. Pattom is the headquarters of the Kerala PSC."
+    },
+    {
+     "type": "mcq",
+     "q": "ജനകീയാസൂത്രണ പ്രസ്ഥാനം ആരംഭിച്ച വർഷം?\n\n*In which year did the People's Plan Campaign begin?*",
+     "options": [
+      "1994",
+      "1998",
+      "2002",
+      "1996"
+     ],
+     "answer": "D",
+     "explanation": "The People's Plan Campaign (ജനകീയാസൂത്രണം) began on 17 August 1996, at the start of the Ninth Five-Year Plan, handing about 35% of plan funds to local bodies. The Kerala Panchayat Raj Act came earlier, in 1994."
+    }
+   ],
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാന ഐ.ടി. മിഷനുമായി ബന്ധപ്പെട്ട പ്രസ്താവനകൾ താഴെ കൊടുക്കുന്നു. അവയിൽ ഏതാണ് ശരി?\ni) 2000-ൽ സ്ഥാപിതമായത്.\nii) കേരള സർക്കാരിന്റെ ഇലക്ട്രോണിക്സ് ആൻഡ് ഇൻഫർമേഷൻ ടെക്നോളജി വകുപ്പിന് കീഴിലുള്ള ഒരു സ്വയംഭരണ ഏജൻസി.\niii) ഡിജിറ്റൽ ഉൾച്ചേർക്കലുള്ള ഒരു സംസ്ഥാനം സൃഷ്ടിക്കാൻ ലക്ഷ്യമിടുന്നു.\niv) കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളെ കമ്പ്യൂട്ടർവൽക്കരിക്കുന്നതിനായി.\n\n*Following are statements related to the Kerala State IT Mission. Which of them are correct? i) Established in the year 2000. ii) An autonomous agency under the Department of Electronics and Information Technology, Government of Kerala. iii) Aims at creating a digital inclusive state. iv) For computerizing local self-government institutions in Kerala.*",
+     "options": [
+      "iii ഉം iv ഉം മാത്രം (Only iii & iv)",
+      "i ഉം iv ഉം മാത്രം (Only i & iv)",
+      "ii ഉം iii ഉം മാത്രം (Only ii & iii)",
+      "മുകളിൽ പറഞ്ഞവയെല്ലാം (All of the above: i, ii, iii & iv)"
+     ],
+     "answer": "C",
+     "explanation": "The Kerala State IT Mission (KSITM, കേരള സംസ്ഥാന ഐ.ടി. മിഷൻ) is an autonomous agency under the state's Electronics and IT Department that aims at a digitally inclusive state through projects like Akshaya and FRIENDS. The final key treats statements i and iv as incorrect; computerising local bodies is mainly the work of the Information Kerala Mission.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
     }
    ]
   },
@@ -427,6 +701,42 @@
      ],
      "answer": "B",
      "explanation": "Ernakulam has both the highest district income and the highest per capita income (ആളോഹരി വരുമാനം), ₹2,61,319 at constant prices in 2024-25. Malappuram and Wayanad have the lowest."
+    },
+    {
+     "type": "mcq",
+     "q": "2011 സെൻസസ് പ്രകാരം കേരളത്തിൽ ജനസാന്ദ്രത ഏറ്റവും കുറഞ്ഞ ജില്ല?\n\n*As per Census 2011, which Kerala district has the lowest population density?*",
+     "options": [
+      "വയനാട് (Wayanad)",
+      "പത്തനംതിട്ട (Pathanamthitta)",
+      "ഇടുക്കി (Idukki)",
+      "പാലക്കാട് (Palakkad)"
+     ],
+     "answer": "C",
+     "explanation": "Idukki, a hilly and forested district, has the lowest population density (ജനസാന്ദ്രത) in Kerala at 254 per sq km; Thiruvananthapuram has the highest at 1,508. Wayanad has the smallest population, which is a different fact."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ സമ്പൂർണ്ണ സാക്ഷരതാ പട്ടണം (1989) ഏത്?\n\n*Which was India's first fully literate town (1989)?*",
+     "options": [
+      "കോട്ടയം (Kottayam)",
+      "എറണാകുളം (Ernakulam)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "കോഴിക്കോട് (Kozhikode)"
+     ],
+     "answer": "A",
+     "explanation": "Kottayam became India's first fully literate town in 1989; Ernakulam became the first fully literate district in 1990, and Kerala the first fully literate state (സമ്പൂർണ്ണ സാക്ഷരത) on 18 April 1991."
+    },
+    {
+     "type": "mcq",
+     "q": "2011 സെൻസസ് പ്രകാരം കേരളത്തിൽ സാക്ഷരതാ നിരക്ക് ഏറ്റവും കുറഞ്ഞ ജില്ല?\n\n*As per Census 2011, which Kerala district has the lowest literacy rate?*",
+     "options": [
+      "വയനാട് (Wayanad)",
+      "മലപ്പുറം (Malappuram)",
+      "ഇടുക്കി (Idukki)",
+      "പാലക്കാട് (Palakkad)"
+     ],
+     "answer": "D",
+     "explanation": "Palakkad has the lowest literacy (സാക്ഷരത) in Kerala at 89.31%, while Kottayam has the highest at 97.21% (Census 2011). Even Palakkad is well above the national average."
     }
    ],
    "pyqs": [
@@ -506,7 +816,7 @@
    "sections": [
     {
      "heading": "Rural employment guarantee (Thozhilurappu)",
-     "body": "**MGNREGA (2005-2026)**\n- The **National Rural Employment Guarantee Act** was passed in **2005**; the scheme began on **2 February 2006** in **200 districts**, launched at **Anantapur (Andhra Pradesh)**. It was renamed after Mahatma Gandhi in 2009.\n- In Kerala the first phase covered **Palakkad and Wayanad**; all districts were covered by 2008.\n- It guaranteed **100 days** of unskilled manual work a year to every rural household whose adults volunteered, with wages within 15 days and an unemployment allowance if work was not given.\n- At least one-third of workers were to be women; in Kerala the vast majority of Thozhilurappu (തൊഴിലുറപ്പ്) workers are women.\n- **Gram Sabhas** conducted **social audits**; grama panchayats implemented most works.\n\n**VB-G RAM G Act (from 1 July 2026)**\n- Parliament passed the **Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025** in December 2025. It **repealed MGNREGA** and came into force on **1 July 2026**.\n- It guarantees **125 days** of wage employment per rural household a year (up from 100).\n- Wages are paid weekly or within 15 days by direct benefit transfer; delayed wages carry compensation.\n- Priority works: **water security, core rural infrastructure, livelihood infrastructure and works for extreme weather events**.\n- Workers get **Gramin Rozgar Guarantee Cards**; attendance is recorded through the National Mobile Monitoring System.\n\n**Urban employment in Kerala:** the **Ayyankali Urban Employment Guarantee Scheme** (2010) offers 100 days of work to households in municipalities and corporations; Kerala was a pioneer in urban employment guarantee."
+     "body": "**MGNREGA (2005-2026)**\n- The **National Rural Employment Guarantee Act** was passed in **2005**; the scheme began on **2 February 2006** in **200 districts**, launched at **Anantapur (Andhra Pradesh)**. It was renamed after Mahatma Gandhi in 2009.\n- In Kerala the first phase covered **Palakkad and Wayanad**; all districts were covered by 2008.\n- It guaranteed **100 days** of unskilled manual work a year to every rural household whose adults volunteered, with wages within 15 days and an unemployment allowance if work was not given.\n- At least one-third of workers were to be women; in Kerala the vast majority of Thozhilurappu (തൊഴിലുറപ്പ്) workers are women.\n- **Gram Sabhas** conducted **social audits**; grama panchayats implemented most works.\n\n**VB-G RAM G Act (from 1 July 2026)**\n- Parliament passed the **Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025** in December 2025. It **repealed MGNREGA** and came into force on **1 July 2026**.\n- It guarantees **125 days** of wage employment per rural household a year (up from 100).\n- Wages are paid weekly or within 15 days by direct benefit transfer; delayed wages carry compensation.\n- Priority works: **water security, core rural infrastructure, livelihood infrastructure and works for extreme weather events**.\n- Workers get **Gramin Rozgar Guarantee Cards**; attendance is recorded through the National Mobile Monitoring System.\n\n**Urban employment in Kerala:** the **Ayyankali Urban Employment Guarantee Scheme** (2010) is a **state scheme** that offers 100 days of mainly **unskilled manual work** to households in municipalities and corporations. It is implemented through the **Directorate of Urban Affairs**; Kerala was a pioneer in urban employment guarantee."
     },
     {
      "heading": "Nava Kerala missions: LIFE, Haritha Keralam, Aardram",
@@ -697,6 +1007,42 @@
      ],
      "answer": "D",
      "explanation": "Kerala announced India's first State Policy for Transgenders in 2015. Kochi Metro later became the first public enterprise to employ a large group of transgender persons (2017)."
+    },
+    {
+     "type": "mcq",
+     "q": "നവകേരള മിഷൻ ഉദ്ഘാടനം ചെയ്തത് എന്ന്?\n\n*When was the Nava Kerala Mission launched?*",
+     "options": [
+      "2016 ഡിസംബർ 8 (8 December 2016)",
+      "2016 നവംബർ 10 (10 November 2016)",
+      "2018 ഓഗസ്റ്റ് 15 (15 August 2018)",
+      "1998 മേയ് 17 (17 May 1998)"
+     ],
+     "answer": "B",
+     "explanation": "The Nava Kerala Mission (നവകേരള മിഷൻ) was launched on 10 November 2016 by Governor P. Sathasivam, with LIFE, Haritha Keralam, Aardram and the public education mission. 8 December 2016 was the launch of Haritha Keralam itself."
+    },
+    {
+     "type": "mcq",
+     "q": "'മന്ദഹാസം' പദ്ധതി വഴി ബി.പി.എൽ. വിഭാഗത്തിലെ വയോജനങ്ങൾക്ക് സൗജന്യമായി നൽകുന്നത്?\n\n*What does the 'Mandahasam' scheme provide free to elderly people from BPL families?*",
+     "options": [
+      "ഗ്ലൂക്കോമീറ്റർ (Glucometers)",
+      "കേൾവി സഹായി (Hearing aids)",
+      "കൃത്രിമ ദന്തങ്ങൾ (Dentures)",
+      "കണ്ണടകൾ (Spectacles)"
+     ],
+     "answer": "C",
+     "explanation": "Mandahasam (മന്ദഹാസം, 'smile') gives free dentures to elderly people from BPL families. Vayomadhuram gives free glucometers to elderly diabetics, and Vayomithram provides health care for the urban elderly."
+    },
+    {
+     "type": "mcq",
+     "q": "കുടുംബശ്രീ ഉദ്ഘാടനം ചെയ്യപ്പെട്ടത് ഏതു ജില്ലയിലാണ്?\n\n*In which district was Kudumbashree launched?*",
+     "options": [
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "ആലപ്പുഴ (Alappuzha)",
+      "പാലക്കാട് (Palakkad)",
+      "മലപ്പുറം (Malappuram)"
+     ],
+     "answer": "D",
+     "explanation": "Kudumbashree (കുടുംബശ്രീ), the State Poverty Eradication Mission, was launched at Malappuram on 17 May 1998 by Prime Minister A.B. Vajpayee. Its three tiers are Neighbourhood Groups, Area Development Societies and Community Development Societies."
     }
    ],
    "pyqs": [
@@ -744,6 +1090,21 @@
      "year": 2024,
      "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024 M (26-10-2024); final key 147-24M",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഏതാണ് അയ്യങ്കാളി നഗര തൊഴിലുറപ്പ് പദ്ധതിയുമായി ബന്ധപ്പെട്ടത്?\ni) നഗരവാസികളുടെ ഉപജീവന സുരക്ഷ വർധിപ്പിക്കുന്നതിനുള്ള ഒരു കേന്ദ്രാവിഷ്കൃത പദ്ധതി.\nii) കേരള സർക്കാരിന്റെ നഗരകാര്യ ഡയറക്ടറേറ്റ് നടപ്പിലാക്കുന്നത്.\niii) ഒരു സാമ്പത്തിക വർഷത്തിൽ 150 ദിവസത്തെ വേതന തൊഴിൽ.\niv) പ്രധാനമായും അവിദഗ്ധ കായിക തൊഴിലുമായി ബന്ധപ്പെട്ട ജോലികൾ.\n\n*Which of the following are related to the Ayyankali Urban Employment Guarantee Scheme? i) A centrally sponsored scheme for enhancing livelihood security of urban people. ii) Implemented by the Directorate of Urban Affairs, Government of Kerala. iii) 150 days of wage employment in a financial year. iv) Primarily jobs related to unskilled manual work.*",
+     "options": [
+      "ii ഉം iv ഉം മാത്രം (Only ii & iv)",
+      "ii ഉം iii ഉം മാത്രം (Only ii & iii)",
+      "i ഉം iv ഉം മാത്രം (Only i & iv)",
+      "മുകളിൽ പറഞ്ഞവയെല്ലാം (All of the above: i, ii, iii & iv)"
+     ],
+     "answer": "A",
+     "explanation": "The Ayyankali Urban Employment Guarantee Scheme (അയ്യങ്കാളി നഗര തൊഴിലുറപ്പ് പദ്ധതി) is Kerala's own scheme, not a centrally sponsored one, and offers 100 days (not 150) of mainly unskilled manual work. It is implemented through the Directorate of Urban Affairs, so only ii and iv are correct.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
     }
    ]
   },
@@ -759,7 +1120,7 @@
    "sections": [
     {
      "heading": "Disaster management framework",
-     "body": "The **Disaster Management Act, 2005** created a three-level system:\n\n| Body | Chairperson |\n|---|---|\n| National Disaster Management Authority (NDMA) | **Prime Minister** |\n| **Kerala State Disaster Management Authority** (KSDMA, സംസ്ഥാന ദുരന്ത നിവാരണ അതോറിറ്റി) | **Chief Minister** |\n| District Disaster Management Authority (DDMA) | **District Collector** (the elected president of the district panchayat is co-chairperson) |\n\n- **KSDMA** was constituted in **2007** under the Act and is based in Thiruvananthapuram. The **State Emergency Operations Centre** runs round-the-clock monitoring and warnings.\n- The **National Disaster Response Force (NDRF)** and the State Disaster Response Force handle rescue; funds come from the **State Disaster Response Fund**.\n- The Finance Commission allots disaster funds to states.\n\n**State-specific disasters:** the DM Act lets a state notify local hazards. Kerala has declared, among others:\n- **Heat wave, sunburn and sunstroke** (2019);\n- **Human-wildlife conflict** (**March 2024**), the first state to do so, so that disaster management powers and funds can be used against wild animal attacks.\n\n**Kerala's main hazards:** floods, landslides (especially in the Western Ghats districts), coastal erosion, lightning, strong winds, cyclones and drought.\n\n**How PSC asks it:** \"Who is the chairman of KSDMA?\" (Chief Minister), \"Who chairs the DDMA?\" (District Collector), \"In which year was the Disaster Management Act passed?\" (2005)."
+     "body": "The **Disaster Management Act, 2005** created a three-level system:\n\n| Body | Chairperson |\n|---|---|\n| National Disaster Management Authority (NDMA) | **Prime Minister** |\n| **Kerala State Disaster Management Authority** (KSDMA, സംസ്ഥാന ദുരന്ത നിവാരണ അതോറിറ്റി) | **Chief Minister** |\n| District Disaster Management Authority (DDMA) | **District Collector** (the elected president of the district panchayat is co-chairperson) |\n\n- **KSDMA** was constituted in **2007** under the Act and is based in Thiruvananthapuram. It is a statutory body chaired by the Chief Minister, and the **Chief Secretary** is its **Chief Executive Officer**. The **State Emergency Operations Centre** runs round-the-clock monitoring and warnings.\n- The **National Disaster Response Force (NDRF)** and the State Disaster Response Force handle rescue; funds come from the **State Disaster Response Fund**.\n- The Finance Commission allots disaster funds to states.\n\n**State-specific disasters:** the DM Act lets a state notify local hazards. Kerala has declared, among others:\n- **Heat wave, sunburn and sunstroke** (2019);\n- **Human-wildlife conflict** (**March 2024**), the first state to do so, so that disaster management powers and funds can be used against wild animal attacks.\n\n**Kerala's main hazards:** floods, landslides (especially in the Western Ghats districts), coastal erosion, lightning, strong winds, cyclones and drought.\n\n**How PSC asks it:** \"Who is the chairman of KSDMA?\" (Chief Minister), \"Who chairs the DDMA?\" (District Collector), \"In which year was the Disaster Management Act passed?\" (2005)."
     },
     {
      "heading": "Major disasters in Kerala",
@@ -950,6 +1311,42 @@
      ],
      "answer": "B",
      "explanation": "The Kerala Shops and Commercial Establishments (Amendment) Act, 2018 gave shop and retail workers the right to sit (ഇരിക്കാനുള്ള അവകാശം) during work, after protests by women sales staff."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക തണ്ണീർത്തട ദിനം ആചരിക്കുന്നത് എന്ന്?\n\n*When is World Wetlands Day observed?*",
+     "options": [
+      "ഫെബ്രുവരി 2 (2 February)",
+      "ജൂൺ 5 (5 June)",
+      "മാർച്ച് 22 (22 March)",
+      "ഏപ്രിൽ 22 (22 April)"
+     ],
+     "answer": "A",
+     "explanation": "World Wetlands Day (ലോക തണ്ണീർത്തട ദിനം) is on 2 February, the date the Ramsar Convention was signed in Iran in 1971. 5 June is World Environment Day and 22 March is World Water Day."
+    },
+    {
+     "type": "mcq",
+     "q": "2020-ലെ പെട്ടിമുടി ഉരുൾപൊട്ടൽ നടന്നത് ഏതു ജില്ലയിലാണ്?\n\n*In which district did the Pettimudi landslide of 2020 occur?*",
+     "options": [
+      "വയനാട് (Wayanad)",
+      "ഇടുക്കി (Idukki)",
+      "മലപ്പുറം (Malappuram)",
+      "കോഴിക്കോട് (Kozhikode)"
+     ],
+     "answer": "B",
+     "explanation": "The Pettimudi landslide (ഉരുൾപൊട്ടൽ) of 6 August 2020 buried tea estate workers' lines near Munnar in Idukki. Kavalappara (2019) was in Malappuram, and the 2024 Mundakkai-Chooralmala landslides were in Wayanad."
+    },
+    {
+     "type": "mcq",
+     "q": "അതിഥി തൊഴിലാളികൾക്കായുള്ള 'അപ്നാ ഘർ' ഹോസ്റ്റൽ സ്ഥിതി ചെയ്യുന്നത്?\n\n*Where is the 'Apna Ghar' hostel for migrant workers located?*",
+     "options": [
+      "കളമശ്ശേരി, എറണാകുളം (Kalamassery, Ernakulam)",
+      "പെരുമ്പാവൂർ, എറണാകുളം (Perumbavoor, Ernakulam)",
+      "കഞ്ചിക്കോട്, പാലക്കാട് (Kanjikode, Palakkad)",
+      "ചവറ, കൊല്ലം (Chavara, Kollam)"
+     ],
+     "answer": "C",
+     "explanation": "Apna Ghar, a hostel for migrant (guest) workers (അതിഥി തൊഴിലാളികൾ), is at the Kanjikode industrial area in Palakkad. Kerala also runs the Aawaz health insurance scheme (2017) for migrant workers."
     }
    ],
    "pyqs": [
@@ -967,6 +1364,21 @@
      "year": 2024,
      "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024 M (26-10-2024); final key 147-24M",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഏതാണ് കേരള സംസ്ഥാന ദുരന്ത നിവാരണ അതോറിറ്റിയുമായി ബന്ധപ്പെട്ടത്?\ni) സ്റ്റാറ്റ്യൂട്ടറി നോൺ-ഓട്ടോണമസ് ബോഡി\nii) മുഖ്യമന്ത്രിയാണ് ചെയർമാൻ\niii) പത്ത് അംഗങ്ങൾ അടങ്ങുന്നതാണ്\niv) ചീഫ് സെക്രട്ടറിയാണ് ചീഫ് എക്സിക്യൂട്ടീവ് ഓഫീസർ\n\n*Which of the following are related to the Kerala State Disaster Management Authority? i) Statutory non-autonomous body ii) Chief Minister is the Chairman iii) Composed of ten members iv) Chief Secretary is the Chief Executive Officer*",
+     "options": [
+      "ii ഉം iii ഉം മാത്രം (Only ii & iii)",
+      "i ഉം ii ഉം മാത്രം (Only i & ii)",
+      "i ഉം iv ഉം മാത്രം (Only i & iv)",
+      "മുകളിൽ പറഞ്ഞവയെല്ലാം (All the above: i, ii, iii & iv)"
+     ],
+     "answer": "D",
+     "explanation": "The Kerala State Disaster Management Authority (സംസ്ഥാന ദുരന്ത നിവാരണ അതോറിറ്റി) was set up under the Disaster Management Act, 2005, so it is a statutory body. It is chaired by the Chief Minister, and the Chief Secretary is its Chief Executive Officer; the answer key accepts all four statements.",
+     "year": 2026,
+     "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
     }
    ]
   }
