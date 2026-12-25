@@ -490,7 +490,7 @@ class _SubjectCard extends StatelessWidget {
             child: Text(e.title,
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
-                style: const TextStyle(fontSize: 14.5, height: 1.2, fontWeight: FontWeight.w600, letterSpacing: -0.2)),
+                style: const TextStyle(fontSize: 15, height: 1.2, fontWeight: FontWeight.w700, letterSpacing: -0.2)),
           ),
           const SizedBox(height: 4),
           Row(children: [
