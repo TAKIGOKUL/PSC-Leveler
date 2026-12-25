@@ -125,7 +125,7 @@ class TtsService extends ChangeNotifier {
     _init();
   }
 
-  double get speed => _app?.settings.speed ?? 0.9;
+  double get speed => _app?.settings.speed ?? 1.1;
 
   int get sentenceCount => _items.length;
 
@@ -587,7 +587,7 @@ class TtsService extends ChangeNotifier {
       await _tts.stop();
     } catch (_) {}
     // The web engine updates its state asynchronously after cancel.
-    await Future<void>.delayed(const Duration(milliseconds: 200));
+    await Future<void>.delayed(Duration(milliseconds: kIsWeb ? 200 : 60));
   }
 
   Future<void> _run() async {

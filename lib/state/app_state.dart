@@ -33,7 +33,7 @@ class Settings {
     Map<String, DateTime>? examDates,
     this.selectedExam,
     this.pyqMinutes = 5,
-    this.speed = 0.9,
+    this.speed = 1.1,
     this.voiceName,
     this.voiceLocale,
     this.textScale = 1.0,
@@ -53,6 +53,7 @@ class Settings {
         'palette': palette,
         'voiceSetup': voiceSetupDone,
         'pv': 2,
+        'sv': 2,
       };
 
   factory Settings.fromJson(Map<String, dynamic> j) => Settings(
@@ -63,7 +64,10 @@ class Settings {
             e.key.toString(): ?DateTime.tryParse(e.value.toString()),
         },
         pyqMinutes: (j['pyqMin'] as num?)?.toInt() == 10 ? 10 : 5,
-        speed: ((j['speed'] as num?)?.toDouble() ?? 0.9).clamp(0.5, 2.0),
+        // Speed version 2 made 1.1 the default; the old 0.9 default moves up.
+        speed: j['sv'] == null && ((j['speed'] as num?)?.toDouble() ?? 0.9) == 0.9
+            ? 1.1
+            : ((j['speed'] as num?)?.toDouble() ?? 1.1).clamp(0.5, 2.0),
         voiceName: j['voice'] as String?,
         voiceLocale: j['voiceLocale'] as String?,
         textScale: ((j['scale'] as num?)?.toDouble() ?? 1.0).clamp(0.8, 2.0),

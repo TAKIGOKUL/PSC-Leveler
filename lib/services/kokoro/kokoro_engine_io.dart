@@ -225,10 +225,10 @@ class _KokoroAndroid extends KokoroEngine {
         unawaited(_audioFor(upcoming, sid, speed));
       }
       if (path == null || gen != _gen) return gen != _gen;
-      await _player.setFilePath(path);
+      final length = await _player.setFilePath(path);
       if (gen != _gen) return true;
       onStart?.call();
-      await _player.play(); // completes when playback ends or is stopped
+      await _playToEnd(gen, length);
       if (kept == null) {
         try {
           File(path).deleteSync();
@@ -237,6 +237,32 @@ class _KokoroAndroid extends KokoroEngine {
       return true;
     } catch (_) {
       return false;
+    }
+  }
+
+  /// Plays the loaded file and returns only when it has finished (or was
+  /// stopped). just_audio stays in its playing state after a file ends, so a
+  /// plain play() on the next file returns at once and the reader's highlight
+  /// ran ahead of the voice. Pausing at the end clears that state.
+  Future<void> _playToEnd(int gen, Duration? length) async {
+    final done = Completer<void>();
+    var started = false;
+    final sub = _player.playerStateStream.listen((s) {
+      if (s.playing && (s.processingState == ProcessingState.ready || s.processingState == ProcessingState.buffering)) {
+        started = true;
+      }
+      if (gen != _gen || (started && s.processingState == ProcessingState.completed)) {
+        if (!done.isCompleted) done.complete();
+      }
+    });
+    unawaited(_player.play());
+    final limit = (length ?? const Duration(seconds: 20)) + const Duration(seconds: 3);
+    await done.future.timeout(limit, onTimeout: () {});
+    await sub.cancel();
+    if (gen == _gen) {
+      try {
+        await _player.pause();
+      } catch (_) {}
     }
   }
 
