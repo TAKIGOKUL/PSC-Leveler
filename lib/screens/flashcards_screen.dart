@@ -348,12 +348,37 @@ class _FlashcardSessionScreenState extends State<FlashcardSessionScreen> with Ti
             padding: pagePadding(context).copyWith(top: 4, bottom: 8),
             child: CenteredColumn(
               maxWidth: 620,
-              child: Row(
-                children: [
-                  Text('${_queue.length} left', style: TextStyle(color: c.muted)),
-                  const Spacer(),
-                  if (_repeats > 0) Text('$_repeats to repeat', style: TextStyle(color: c.muted)),
-                ],
+              // The Repeat / Mastered tag shows here, above the card, while
+              // the card is dragged, so it never covers the question.
+              child: SizedBox(
+                height: 32,
+                child: Stack(
+                  alignment: Alignment.center,
+                  children: [
+                    Row(
+                      children: [
+                        Text('${_queue.length} left', style: TextStyle(color: c.muted)),
+                        const Spacer(),
+                        if (_repeats > 0) Text('$_repeats to repeat', style: TextStyle(color: c.muted)),
+                      ],
+                    ),
+                    AnimatedBuilder(
+                      animation: _drag,
+                      builder: (context, _) {
+                        final hint = (_drag.value / (w * 0.22)).clamp(-1.0, 1.0);
+                        final label = hint.abs() > 0.35 ? (hint > 0 ? rightLabel : leftLabel) : null;
+                        if (label == null) return const SizedBox.shrink();
+                        final good = label == 'Mastered';
+                        return Pill(
+                          label,
+                          key: const ValueKey('swipe-tag'),
+                          icon: good ? Icons.check_rounded : Icons.replay_rounded,
+                          foreground: good ? c.correct : c.cool,
+                        );
+                      },
+                    ),
+                  ],
+                ),
               ),
             ),
           ),
@@ -388,7 +413,6 @@ class _FlashcardSessionScreenState extends State<FlashcardSessionScreen> with Ti
                             card: card,
                             shown: _shown,
                             tint: tint,
-                            label: hint.abs() > 0.35 ? (hint > 0 ? rightLabel : leftLabel) : null,
                           ),
                         ),
                       );
@@ -479,8 +503,7 @@ class _CardFace extends StatefulWidget {
   final Flashcard card;
   final bool shown;
   final Color? tint;
-  final String? label;
-  const _CardFace({required this.card, required this.shown, this.tint, this.label});
+  const _CardFace({required this.card, required this.shown, this.tint});
 
   @override
   State<_CardFace> createState() => _CardFaceState();
@@ -492,7 +515,6 @@ class _CardFaceState extends State<_CardFace> {
   Flashcard get card => widget.card;
   bool get shown => widget.shown;
   Color? get tint => widget.tint;
-  String? get label => widget.label;
 
   @override
   void didUpdateWidget(_CardFace old) {
@@ -540,7 +562,6 @@ class _CardFaceState extends State<_CardFace> {
                   isQuestion ? 'Missed question${card.questionType == null ? '' : ' · ${card.questionType}'}' : 'Key point',
                   style: TextStyle(color: c.muted, fontSize: 13),
                 ),
-                if (label != null) Pill(label!, foreground: c.warmText),
               ],
             ),
             const SizedBox(height: 16),
