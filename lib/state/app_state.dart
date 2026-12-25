@@ -25,7 +25,7 @@ class Settings {
   double textScale; // 0.8 – 2.0
   String palette; // AppPalette id
 
-  /// The first-launch voice step (download Kokoro) has been shown.
+  /// The first-launch voice step (download the natural voice) has been shown.
   bool voiceSetupDone;
 
   Settings({
@@ -51,7 +51,7 @@ class Settings {
         'voiceLocale': voiceLocale,
         'scale': textScale,
         'palette': palette,
-        'voiceSetup': voiceSetupDone,
+        'voiceSetup3': voiceSetupDone,
         'pv': 2,
         'sv': 2,
       };
@@ -68,12 +68,13 @@ class Settings {
         speed: j['sv'] == null && ((j['speed'] as num?)?.toDouble() ?? 0.9) == 0.9
             ? 1.1
             : ((j['speed'] as num?)?.toDouble() ?? 1.1).clamp(0.5, 2.0),
-        voiceName: j['voice'] as String?,
+        // Kokoro voices are gone: those readers get the new natural voice.
+        voiceName: '${j['voice']}'.startsWith('kokoro:') ? null : j['voice'] as String?,
         voiceLocale: j['voiceLocale'] as String?,
         textScale: ((j['scale'] as num?)?.toDouble() ?? 1.0).clamp(0.8, 2.0),
         // Build 3 briefly defaulted to Ember glow; settings saved before the
         // palette version existed move to the Soft sage default.
-        voiceSetupDone: j['voiceSetup'] == true,
+        voiceSetupDone: j['voiceSetup3'] == true,
         palette: j['pv'] == null && j['palette'] == 'ember' ? 'sage' : (j['palette'] as String?) ?? 'sage',
       );
 }

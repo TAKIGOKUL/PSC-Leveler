@@ -44,4 +44,4 @@ Study material is plain JSON in `assets/content/`:
 
 Exams (short name, questions per paper, minutes, negative mark) are listed in `lib/config/exams.dart`. Exam dates are set by the learner in Settings.
 
-Malayalam text uses the bundled Noto Sans Malayalam font (OFL, see `assets/fonts/licenses/`). Read-aloud speaks English with the English voice and Malayalam with a Malayalam system voice when the device has one; the on-device Kokoro voice (Android) reads English only.
+Malayalam text uses the bundled Noto Sans Malayalam font (OFL, see `assets/fonts/licenses/`). Read-aloud speaks English with the English voice and Malayalam with a Malayalam system voice when the device has one; the on-device natural voice (Android) reads English only. That voice is [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) by Supertone Inc., run with sherpa-onnx and downloaded once on the phone. Its speech is computer-generated.

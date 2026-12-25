@@ -1,43 +1,43 @@
 import 'dart:async';
 
-import '../services/kokoro/kokoro_engine.dart';
+import '../services/natural_voice/natural_voice.dart';
 import '../state/app_state.dart';
 import '../theme.dart';
 import '../ui.dart';
 
-/// First launch: asks the learner to download the Kokoro voice, so notes are
-/// read with it from the start. Shown once, only where Kokoro runs (Android)
+/// First launch: asks the learner to download the natural voice, so notes are
+/// read with it from the start. Shown once, only where it runs (Android)
 /// and only while it isn't on the device yet.
 Future<void> maybeShowVoiceSetup(BuildContext context) async {
   final app = AppScope.read(context);
   if (app.settings.voiceSetupDone) return;
-  final k = app.tts.kokoro;
-  if (k.state != KokoroState.downloading) await k.init();
+  final k = app.tts.natural;
+  if (k.state != NaturalVoiceState.downloading) await k.init();
   if (!context.mounted) return;
-  if (!k.supported || k.ready || k.state == KokoroState.downloading) {
+  if (!k.supported || k.ready || k.state == NaturalVoiceState.downloading) {
     app.updateSettings((s) => s.voiceSetupDone = true);
     return;
   }
   await showDialog<void>(
     context: context,
     barrierDismissible: false,
-    builder: (_) => _VoiceSetupDialog(kokoro: k),
+    builder: (_) => _VoiceSetupDialog(natural: k),
   );
   app.updateSettings((s) => s.voiceSetupDone = true);
 }
 
 class _VoiceSetupDialog extends StatelessWidget {
-  final KokoroEngine kokoro;
-  const _VoiceSetupDialog({required this.kokoro});
+  final NaturalVoice natural;
+  const _VoiceSetupDialog({required this.natural});
 
   @override
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
     return ListenableBuilder(
-      listenable: kokoro,
+      listenable: natural,
       builder: (context, _) {
-        final k = kokoro;
-        final started = k.state == KokoroState.downloading || k.ready;
+        final k = natural;
+        final started = k.state == NaturalVoiceState.downloading || k.ready;
         return AlertDialog(
           icon: Icon(k.ready ? Icons.check_circle_rounded : Icons.record_voice_over_rounded, size: 32),
           title: Text(k.ready ? 'Voice ready' : 'Download the reading voice'),
@@ -47,11 +47,11 @@ class _VoiceSetupDialog extends StatelessWidget {
             children: [
               Text(
                 k.ready
-                    ? 'Your notes will be read with the Kokoro voice. You can change it any time in Settings.'
-                    : 'PSC Blaster reads your notes aloud. Kokoro is a natural voice that works offline after one '
-                        'download of about ${KokoroEngine.downloadMb} MB. Wi-Fi is best.',
+                    ? 'Your notes will be read with the natural voice. You can change it any time in Settings.'
+                    : 'PSC Blaster reads your notes aloud. The natural voice works offline after one '
+                        'download of about ${NaturalVoice.downloadMb} MB. Wi-Fi is best.',
               ),
-              if (k.state == KokoroState.downloading) ...[
+              if (k.state == NaturalVoiceState.downloading) ...[
                 const SizedBox(height: 18),
                 Text(k.progress >= 0.99 ? 'Unpacking…' : 'Downloading · ${(k.progress * 100).round()}%',
                     style: TextStyle(color: c.muted)),
@@ -61,7 +61,7 @@ class _VoiceSetupDialog extends StatelessWidget {
                 Text('You can keep studying. The download carries on in the background.',
                     style: TextStyle(color: c.muted, fontSize: 13)),
               ],
-              if (k.state == KokoroState.failed && k.error != null) ...[
+              if (k.state == NaturalVoiceState.failed && k.error != null) ...[
                 const SizedBox(height: 14),
                 Text(k.error!, style: TextStyle(color: Theme.of(context).colorScheme.error)),
               ],
@@ -74,7 +74,7 @@ class _VoiceSetupDialog extends StatelessWidget {
               FilledButton.icon(
                 onPressed: () => unawaited(k.download()),
                 icon: const Icon(Icons.download_rounded),
-                label: Text(k.state == KokoroState.failed ? 'Try again' : 'Download'),
+                label: Text(k.state == NaturalVoiceState.failed ? 'Try again' : 'Download'),
               ),
             if (started)
               FilledButton(

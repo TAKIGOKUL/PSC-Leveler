@@ -63,6 +63,14 @@ android {
     }
 }
 
+// Phones are ARM. Plugins still bring x86 copies of their libraries (about
+// 31 MB), which could never run without Flutter's own x86 build.
+androidComponents {
+    onVariants(selector().withBuildType("release")) { v ->
+        v.packaging.jniLibs.excludes.addAll(listOf("lib/x86_64/**", "lib/x86/**"))
+    }
+}
+
 kotlin {
     compilerOptions {
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17

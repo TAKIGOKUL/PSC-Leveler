@@ -3,11 +3,11 @@
 /// Notes are English with Malayalam terms in brackets; questions are
 /// Malayalam with an English line. Each sentence is spoken in one language:
 ///  * mostly English: bracketed Malayalam (and any stray Malayalam word) is
-///    removed, and the English voice (or Kokoro) reads the rest;
+///    removed, and the English voice (or the natural voice) reads the rest;
 ///  * mostly Malayalam script: a Malayalam (ml-IN) system voice reads it,
 ///    with bracketed English glosses removed; with no such voice it is
 ///    skipped silently.
-/// Kokoro is English only and must never be given Malayalam.
+/// The natural voice is used for English only and must never be given Malayalam.
 library;
 
 enum SpeechLang { english, malayalam, none }

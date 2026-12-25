@@ -10,7 +10,7 @@ import '../utils/sentences.dart';
 import '../utils/speech_lang.dart';
 import '../utils/text_utils.dart' show chunkForSpeech;
 import 'net_probe.dart';
-import 'kokoro/kokoro_engine.dart';
+import 'natural_voice/natural_voice.dart';
 
 class TtsVoice {
   final String name;
@@ -48,6 +48,9 @@ class SpeechItem {
   const SpeechItem(this.chunks, {this.section = 0, required this.chars, this.lang});
 
   bool get silent => lang == SpeechLang.none || chunks.isEmpty;
+
+  /// The whole sentence, up to its full stop.
+  String get text => chunks.join(' ');
 }
 
 /// Decides the language of a sentence and filters its text (see
@@ -70,8 +73,8 @@ SpeechItem prepareSpeech(SpeechItem item) {
 class TtsService extends ChangeNotifier {
   final FlutterTts _tts = FlutterTts();
 
-  /// On-device Kokoro voice (Android). The browser voice is used on the web.
-  final KokoroEngine kokoro = KokoroEngine();
+  /// On-device natural voice (Android). The browser voice is used on the web.
+  final NaturalVoice natural = NaturalVoice();
   AppState? _app;
 
   List<TtsVoice> voices = [];
@@ -96,6 +99,9 @@ class TtsService extends ChangeNotifier {
   /// never starts. Null when reading aloud works or has not been tried.
   String? noVoice;
   int _fails = 0;
+
+  /// Said when a voice is previewed.
+  static const sampleText = 'Hello, this is how your notes will sound.';
 
   static const _noVoiceText = 'This browser has no voice for reading aloud. Open the page in Chrome to hear it.';
 
@@ -135,8 +141,8 @@ class TtsService extends ChangeNotifier {
   bool get isActive => state != SpeakState.idle;
 
   Future<void> _init() async {
-    kokoro.addListener(_kokoroChanged);
-    unawaited(kokoro.init());
+    natural.addListener(_naturalChanged);
+    unawaited(natural.init());
     if (kIsWeb && !webSpeechSupported) {
       noVoice = _noVoiceText;
       voicesLoaded = true;
@@ -161,73 +167,53 @@ class TtsService extends ChangeNotifier {
     await _loadVoices();
   }
 
-  KokoroState? _lastKokoroState;
+  NaturalVoiceState? _lastNaturalVoiceState;
 
-  void _kokoroChanged() {
-    final s = kokoro.state;
+  void _naturalChanged() {
+    final s = natural.state;
     // Just downloaded: load the model now so the first read starts quickly.
-    if (s == KokoroState.ready && _lastKokoroState == KokoroState.downloading) warmUp();
-    _lastKokoroState = s;
+    if (s == NaturalVoiceState.ready && _lastNaturalVoiceState == NaturalVoiceState.downloading) warmUp();
+    _lastNaturalVoiceState = s;
     if (!_disposed) notifyListeners();
   }
 
-  /// Loads Kokoro ahead of time (called when a topic opens), so pressing play
+  /// Loads the natural voice ahead of time (called when a topic opens), so pressing play
   /// doesn't wait for the model to load.
   void warmUp() {
-    if (usingKokoro) unawaited(kokoro.warmUp());
+    if (usingNatural) unawaited(natural.warmUp());
   }
 
-  /// Chunk index from which playback (re)started; the first Kokoro chunk
-  /// after a start is cut short so audio begins sooner.
-  bool _fresh = false;
+  static const naturalPrefix = 'natural:';
 
-  /// Splits [text] into a short opening part and the rest, at a comma or
-  /// a word break, so Kokoro has less to generate before it can speak.
-  static List<String> splitForQuickStart(String text, {int max = 70}) {
-    final t = text.trim();
-    if (t.length <= max + 20) return [t];
-    final clause = RegExp(r'[,;:]\s');
-    for (final m in clause.allMatches(t)) {
-      if (m.start >= 20 && m.start <= max) {
-        return [t.substring(0, m.start + 1).trim(), t.substring(m.end).trim()];
-      }
-    }
-    var cut = t.lastIndexOf(' ', max);
-    if (cut < 20) return [t];
-    return [t.substring(0, cut).trim(), t.substring(cut + 1).trim()];
-  }
-
-  static const kokoroPrefix = 'kokoro:';
-
-  /// True when sentences are spoken by Kokoro: it is downloaded and either
+  /// True when sentences are spoken by the natural voice: it is downloaded and either
   /// chosen, or the voice is on Automatic.
-  bool get usingKokoro {
-    if (!kokoro.ready) return false;
+  bool get usingNatural {
+    if (!natural.ready) return false;
     final n = _app?.settings.voiceName;
-    return n == null || n.startsWith(kokoroPrefix);
+    return n == null || n.startsWith(naturalPrefix);
   }
 
-  bool get kokoroChosen => (_app?.settings.voiceName ?? '').startsWith(kokoroPrefix);
+  bool get naturalChosen => (_app?.settings.voiceName ?? '').startsWith(naturalPrefix);
 
-  KokoroVoice get kokoroVoice {
+  NaturalSpeaker get naturalSpeaker {
     final n = _app?.settings.voiceName;
-    return kokoroVoiceById(n != null && n.startsWith(kokoroPrefix) ? n.substring(kokoroPrefix.length) : null);
+    return naturalSpeakerById(n != null && n.startsWith(naturalPrefix) ? n.substring(naturalPrefix.length) : null);
   }
 
   /// Short name of the voice that will read, for settings and the reader.
   String get voiceLabel {
-    if (usingKokoro) return 'Kokoro · ${kokoroVoice.name} (${kokoroVoice.accent})';
-    if (_app?.settings.voiceName == null || kokoroChosen) {
+    if (usingNatural) return 'Natural · ${naturalSpeaker.name}';
+    if (_app?.settings.voiceName == null || naturalChosen) {
       return bestVoice?.label ?? (voicesLoaded ? 'system default' : 'loading…');
     }
     return voice?.label ?? _app!.settings.voiceName!;
   }
 
-  Future<void> setKokoroVoice(KokoroVoice v) async {
+  Future<void> setNaturalSpeaker(NaturalSpeaker v) async {
     final app = _app;
     if (app == null) return;
     app.updateSettings((s) {
-      s.voiceName = '$kokoroPrefix${v.id}';
+      s.voiceName = '$naturalPrefix${v.id}';
       s.voiceLocale = null;
     });
     notifyListeners();
@@ -449,7 +435,7 @@ class TtsService extends ChangeNotifier {
     if (state == SpeakState.playing) _restartCurrent();
   }
 
-  /// True while a Kokoro sample is being made (a few seconds the first time).
+  /// True while a voice sample is being made (a few seconds the first time).
   bool get preparingPreview => _preparing;
   bool _preparing = false;
   int _previews = 0;
@@ -462,14 +448,14 @@ class TtsService extends ChangeNotifier {
 
   Future<void> preview() async {
     final mine = ++_previews;
-    if (usingKokoro) _setPreparing(true);
+    if (usingNatural) _setPreparing(true);
     await stop();
     if (mine != _previews) return; // a newer tap took over
-    const sample = 'Hello, this is how your notes will sound.';
-    if (usingKokoro) {
+    const sample = sampleText;
+    if (usingNatural) {
       final gen = ++_gen;
       _setPreparing(true);
-      final spoken = await kokoro.speak(sample, sid: kokoroVoice.sid, speed: speed, sample: true, onStart: () {
+      final spoken = await natural.speakSample(sample, sid: naturalSpeaker.sid, speed: speed, onStart: () {
         if (gen == _gen) _setPreparing(false);
       });
       if (gen != _gen) return;
@@ -581,7 +567,7 @@ class TtsService extends ChangeNotifier {
     _clock.stop();
     _complete();
     try {
-      await kokoro.stop();
+      await natural.stop();
     } catch (_) {}
     try {
       await _tts.stop();
@@ -592,52 +578,34 @@ class TtsService extends ChangeNotifier {
 
   Future<void> _run() async {
     final gen = ++_gen;
-    _fresh = true;
     state = SpeakState.playing;
     _clock.start();
     notifyListeners();
+    var naturalFailed = false;
     while (gen == _gen && sentence >= 0 && sentence < _items.length) {
-      var item = _items[sentence];
+      // The natural voice reads English only; Malayalam goes to the system voice.
+      if (usingNatural && !naturalFailed && _items[sentence].lang == SpeechLang.english) {
+        final spoken = await _runNatural(gen);
+        if (gen != _gen) return;
+        if (sentence >= _items.length) break;
+        // It could not make this sentence: the system voice reads it.
+        naturalFailed = !spoken;
+        continue;
+      }
+      naturalFailed = false;
+      final item = _items[sentence];
       if (_chunk == 0) timeline.start(sentence, _clock.elapsed);
       final malayalam = item.lang == SpeechLang.malayalam;
       // Nothing to say (only Malayalam with no Malayalam voice, or only
       // brackets): the highlight passes over it without a sound.
       var skip = item.silent || (malayalam && !canSpeakMalayalam);
-      if (!skip && (malayalam || !usingKokoro)) {
+      if (!skip) {
         skip = !await _useLanguage(malayalam ? SpeechLang.malayalam : SpeechLang.english);
         if (gen != _gen) return;
       }
       if (skip) _chunk = item.chunks.length;
       while (gen == _gen && _chunk < item.chunks.length) {
-        var text = item.chunks[_chunk];
-        // Kokoro reads English only; Malayalam goes to the system voice.
-        if (usingKokoro && !malayalam) {
-          if (_fresh) {
-            _fresh = false;
-            final parts = splitForQuickStart(text);
-            if (parts.length == 2) {
-              final chunks = [...item.chunks]..replaceRange(_chunk, _chunk + 1, parts);
-              item = _items[sentence] = SpeechItem(chunks, section: item.section, chars: item.chars, lang: item.lang);
-              text = parts.first;
-            }
-          }
-          String? upcoming;
-          if (_chunk + 1 < item.chunks.length) {
-            upcoming = item.chunks[_chunk + 1];
-          } else if (sentence + 1 < _items.length) {
-            final nextItem = _items[sentence + 1];
-            if (nextItem.lang != SpeechLang.malayalam && nextItem.chunks.isNotEmpty) upcoming = nextItem.chunks.first;
-          }
-          final spoken = await kokoro.speak(text, sid: kokoroVoice.sid, speed: speed, upcoming: upcoming);
-          if (gen != _gen) return;
-          if (spoken) {
-            _chunk++;
-            continue;
-          }
-          // Kokoro failed on this sentence: read it with the system voice.
-          await _useLanguage(SpeechLang.english);
-          if (gen != _gen) return;
-        }
+        final text = item.chunks[_chunk];
         var ok = await _speakChunk(text, gen);
         if (gen != _gen) return;
         if (!ok && malayalam) {
@@ -664,7 +632,7 @@ class TtsService extends ChangeNotifier {
         }
         if (ok) {
           _fails = 0;
-        } else if (++_fails >= 2 && !usingKokoro) {
+        } else if (++_fails >= 2 && !usingNatural) {
           // Speech never started twice in a row: stop instead of moving the
           // highlight along in silence, and say why.
           _fails = 0;
@@ -701,6 +669,34 @@ class TtsService extends ChangeNotifier {
     }
   }
 
+  /// Reads on with the natural voice from the current sentence up to the next one that
+  /// needs the Malayalam voice, moving the highlight as each is heard. Leaves
+  /// [sentence] at the first one not read; false when it failed on it.
+  Future<bool> _runNatural(int gen) async {
+    final at = <int>[];
+    var end = sentence;
+    for (; end < _items.length; end++) {
+      final item = _items[end];
+      if (item.lang == SpeechLang.malayalam && canSpeakMalayalam) break;
+      if (item.lang == SpeechLang.english) at.add(end);
+    }
+    final spoken = await natural.speakAll([for (final i in at) _items[i].text], sid: naturalSpeaker.sid, speed: speed, onSentence: (k) {
+      if (gen != _gen) return;
+      if (k > 0) timeline.finish(at[k - 1], _clock.elapsed);
+      timeline.start(at[k], _clock.elapsed);
+      if (sentence != at[k]) {
+        sentence = at[k];
+        notifyListeners();
+      }
+    });
+    if (gen != _gen) return true;
+    if (spoken > 0) timeline.finish(at[spoken - 1], _clock.elapsed);
+    sentence = spoken < at.length ? at[spoken] : end;
+    _chunk = 0;
+    if (sentence < _items.length) notifyListeners();
+    return spoken == at.length;
+  }
+
   /// Speaks one chunk and waits for it to finish. Returns false when the
   /// engine never started speaking.
   Future<bool> _speakChunk(String text, int gen) async {
@@ -734,8 +730,8 @@ class TtsService extends ChangeNotifier {
     try {
       _tts.stop();
     } catch (_) {}
-    kokoro.removeListener(_kokoroChanged);
-    kokoro.dispose();
+    natural.removeListener(_naturalChanged);
+    natural.dispose();
     super.dispose();
   }
 }

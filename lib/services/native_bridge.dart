@@ -41,4 +41,11 @@ class NativeBridge {
 
   /// Asks the system to dismiss the keyguard (the user unlocks as usual).
   static Future<void> dismissKeyguard() => _call<void>('dismissKeyguard');
+
+  /// Build number of the installed app.
+  static Future<int?> appBuild() => _call<int>('appBuild');
+
+  /// Opens Android's installer for a downloaded APK. False when the learner
+  /// must first allow installs; the system page for that is opened instead.
+  static Future<bool> installApk(String path) async => await _call<bool>('installApk', {'path': path}) ?? false;
 }
