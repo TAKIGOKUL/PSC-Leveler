@@ -361,6 +361,51 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "സൗരയൂഥത്തിൽ നിന്ന് പുറത്തായ ഗ്രഹം ഏതാണ്?\n\n*Which body lost its place as a planet?*",
+     "options": [
+      "ബുധൻ (Mercury)",
+      "വ്യാഴം (Jupiter)",
+      "നെപ്റ്റ്യൂൺ (Neptune)",
+      "പ്ലൂട്ടോ (Pluto)"
+     ],
+     "answer": "D",
+     "explanation": "The International Astronomical Union called it a dwarf planet in 2006.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നഗ്ന നേത്രങ്ങൾ കൊണ്ട് കാണാൻ സാധിക്കാത്ത ഗ്രഹം:\n\n*Which planet can't be seen with the naked eye?*",
+     "options": [
+      "ചൊവ്വ (Mars)",
+      "വ്യാഴം (Jupiter)",
+      "യുറാനസ് (Uranus)",
+      "ശനി (Saturn)"
+     ],
+     "answer": "C",
+     "explanation": "William Herschel found Uranus with a telescope in 1781.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'വേട്ടക്കാരൻ' എന്നറിയപ്പെടുന്ന നക്ഷത്ര ഗണം ഏത്?\n\n*Which constellation is called the Hunter?*",
+     "options": [
+      "ഓറിയോൺ (Orion)",
+      "സപ്തർഷികൾ (Saptarshi)",
+      "കാസിയോപ്പിയ (Cassiopeia)",
+      "സിറിയസ് (Sirius)"
+     ],
+     "answer": "A",
+     "explanation": "Sirius is the brightest star of the night sky, not a constellation.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
     }
    ]
   },
@@ -1026,6 +1071,36 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂവൽക്കത്തിൽ ഏറ്റവും കൂടുതലായി കാണപ്പെടുന്ന മൂലകമാണ്:\n\n*The most common element in the Earth's crust:*",
+     "options": [
+      "നൈട്രജൻ (Nitrogen)",
+      "ഹൈഡ്രജൻ (Hydrogen)",
+      "ഓക്സിജൻ (Oxygen)",
+      "ഹീലിയം (Helium)"
+     ],
+     "answer": "C",
+     "explanation": "Oxygen, then silicon and aluminium. Hydrogen is most common in the universe and nitrogen in air.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അന്തരീക്ഷ വായുവിൽ അടങ്ങിയിരിക്കുന്ന നൈട്രജന്റെ അളവ് എത്ര?\n\n*How much of the air is nitrogen?*",
+     "options": [
+      "64%",
+      "17.3%",
+      "78%",
+      "20.9%"
+     ],
+     "answer": "C",
+     "explanation": "Oxygen is about 20.9% and argon 0.9%.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage I, Q.P. 141/2023-M (test 05-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cooly_worker__malayalam.pdf"
     }
    ]
   },
@@ -1400,6 +1475,66 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇരുമ്പിന്റെ അയിരുകൾ ഏതെല്ലാം?\n\n*Which are ores of iron?*",
+     "options": [
+      "ബോക്സൈറ്റ്, ഹെമറ്റൈറ്റ് (Bauxite, haematite)",
+      "മാഗ്നറ്റൈറ്റ്, കലാമിൻ (Magnetite, calamine)",
+      "സിങ്ക്ബ്ലെൻഡ്, ബോക്സൈറ്റ് (Zinc blende, bauxite)",
+      "ഹെമറ്റൈറ്റ്, മാഗ്നറ്റൈറ്റ് (Haematite, magnetite)"
+     ],
+     "answer": "D",
+     "explanation": "Bauxite is aluminium ore; calamine and zinc blende are zinc ores.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സിങ്ക് ബ്ലെൻഡിന്റെ സാന്ദ്രണത്തിന് ഉപയോഗിക്കുന്ന മാർഗ്ഗം:\n\n*The method used to concentrate zinc blende:*",
+     "options": [
+      "കാന്തിക വിഭജനം (Magnetic separation)",
+      "ജലപ്രവാഹത്തിൽ കഴുകൽ (Washing in water)",
+      "പ്ലവന പ്രക്രിയ (Froth flotation)",
+      "ലീച്ചിങ് (Leaching)"
+     ],
+     "answer": "C",
+     "explanation": "Zinc blende is a sulphide ore (ZnS), and froth flotation is used for sulphide ores.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'ബോക്സൈറ്റ്' എന്നത് ഏത് ലോഹത്തിന്റെ അയിരാണ്?\n\n*Bauxite is the ore of which metal?*",
+     "options": [
+      "അലുമിനിയം (Aluminium)",
+      "ചെമ്പ് (Copper)",
+      "ഇരുമ്പ് (Iron)",
+      "സിങ്ക് (Zinc)"
+     ],
+     "answer": "A",
+     "explanation": "It is concentrated by leaching, and the metal is got by electrolysis.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അയിരുകളെയും ധാതുക്കളെയും സംബന്ധിച്ച് ശരിയായവ:  \n(i) എല്ലാ അയിരുകളും ധാതുക്കളാണ്  \n(ii) എല്ലാ ധാതുക്കളും അയിരുകളല്ല\n\n*Ores and minerals – which are right?  \n(i) All ores are minerals  \n(ii) Not all minerals are ores*",
+     "options": [
+      "(i), (ii)",
+      "(i) മാത്രം (only)",
+      "(ii) മാത്രം (only)",
+      "ഇവയൊന്നുമല്ല (None)"
+     ],
+     "answer": "A",
+     "explanation": "An ore is a mineral from which metal can be got easily and cheaply.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
     }
    ]
   },
@@ -2094,6 +2229,141 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അസമിലെ കാസിരംഗ ദേശീയോദ്യാനം ഏതു മൃഗത്തിന് പ്രസിദ്ധമാണ്?\n\n*For which animal is Kaziranga in Assam famous?*",
+     "options": [
+      "കാട്ടുകഴുത (Wild ass)",
+      "ഒറ്റക്കൊമ്പൻ കാണ്ടാമൃഗം (One-horned rhinoceros)",
+      "ഹിപ്പോപ്പൊട്ടാമസ് (Hippopotamus)",
+      "സിംഹം (Lion)"
+     ],
+     "answer": "B",
+     "explanation": "Gir in Gujarat is for lions and the Rann of Kutch for the wild ass.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഏറ്റവും ഉയരത്തിലുള്ള ദേശീയോദ്യാനം?\n\n*India's highest national park (among these):*",
+     "options": [
+      "മാനസ് ദേശീയോദ്യാനം (Manas)",
+      "കാഞ്ചൻ ജംഗ ദേശീയോദ്യാനം (Khangchendzonga)",
+      "ജൽദപ്പാറ ദേശീയോദ്യാനം (Jaldapara)",
+      "ഡച്ചിഗാം നാഷണൽ പാർക്ക് (Dachigam)"
+     ],
+     "answer": "B",
+     "explanation": "It is in Sikkim and became a World Heritage Site in 2016.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭക്ഷ്യശൃംഖലയിലെ പ്രാഥമിക ഉപഭോക്താക്കൾ ആണ്:\n\n*The primary consumers in a food chain are:*",
+     "options": [
+      "പ്രാഥമിക മാംസഭുക്ക് (Primary carnivores)",
+      "സസ്യങ്ങൾ (Plants)",
+      "സസ്യഭുക്ക് (Herbivores)",
+      "സസ്യപ്ലവകങ്ങൾ (Phytoplankton)"
+     ],
+     "answer": "C",
+     "explanation": "Plants are producers and bacteria and fungi decomposers.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അസറ്റോബാക്ടർ ബാക്ടീരിയ അന്തരീക്ഷത്തിലെ ഏത് വാതകവുമായി പ്രവർത്തിച്ചാണ് നൈട്രേറ്റ് ഉണ്ടാക്കുന്നത്?\n\n*Azotobacter makes nitrates from which gas in the air?*",
+     "options": [
+      "കാർബൺ ഡയോക്സൈഡ് (Carbon dioxide)",
+      "ആർഗൺ (Argon)",
+      "നൈട്രജൻ (Nitrogen)",
+      "നിയോൺ (Neon)"
+     ],
+     "answer": "C",
+     "explanation": "Air is about 78% nitrogen, but plants can't use it directly.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വിഘാടകർ എന്ന വിഭാഗത്തിൽ പെടുന്നതിനെ കണ്ടെത്തുക.\n\n*Which of these is a decomposer?*",
+     "options": [
+      "തവള (Frog)",
+      "താമര (Lotus)",
+      "ഞണ്ട് (Crab)",
+      "ബാക്ടീരിയ (Bacteria)"
+     ],
+     "answer": "D",
+     "explanation": "Decomposers break down dead matter and return nutrients to the soil.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വാസസ്ഥലത്തിനായി മാത്രം മറ്റ് സസ്യങ്ങളെ ആശ്രയിക്കുന്ന സസ്യങ്ങൾ ഏത് വിഭാഗത്തിൽപ്പെടുന്നു?\n\n*Plants that depend on other plants only for a place to live are:*",
+     "options": [
+      "പരാദസസ്യങ്ങൾ (Parasites)",
+      "എപ്പിഫൈറ്റുകൾ (Epiphytes)",
+      "ശവോപജീവികൾ (Saprophytes)",
+      "ആരോഹികൾ (Climbers)"
+     ],
+     "answer": "B",
+     "explanation": "Vanda and other tree orchids are epiphytes. Parasites also take food from the host.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂകാണ്ഡത്തിന് ഉദാഹരണമാണ്:\n\n*Which is an underground stem?*",
+     "options": [
+      "ഉരുളക്കിഴങ്ങ് (Potato)",
+      "മധുരക്കിഴങ്ങ് (Sweet potato)",
+      "മരച്ചീനി (Tapioca)",
+      "കാരറ്റ് (Carrot)"
+     ],
+     "answer": "A",
+     "explanation": "Ginger and onion are stems too. The other three are roots.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭക്ഷ്യ ശൃംഖലയിലെ ആദ്യകണ്ണി:\n\n*The first link in a food chain is:*",
+     "options": [
+      "വിഘാടകർ (Decomposers)",
+      "ഹരിതസസ്യങ്ങൾ (Green plants)",
+      "മാംസഭോജികൾ (Carnivores)",
+      "മിശ്രഭോജികൾ (Omnivores)"
+     ],
+     "answer": "B",
+     "explanation": "Plants make food by photosynthesis, so they are the producers.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മണ്ണിന്റെ ജൈവാംശം തിരിച്ചറിയാൻ ഉപയോഗിക്കുന്ന രാസവസ്തു ഏത്?\n\n*Which chemical is used to test soil for organic matter?*",
+     "options": [
+      "മഗ്നീഷ്യം ഓക്സൈഡ് (Magnesium oxide)",
+      "കാൽസ്യം കാർബണേറ്റ് (Calcium carbonate)",
+      "ഹൈഡ്രജൻ പെറോക്സൈഡ് (Hydrogen peroxide)",
+      "നൈട്രജൻ ഡൈഓക്സൈഡ് (Nitrogen dioxide)"
+     ],
+     "answer": "C",
+     "explanation": "It bubbles when there is humus in the soil.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage I, Q.P. 141/2023-M (test 05-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cooly_worker__malayalam.pdf"
     }
    ]
   }

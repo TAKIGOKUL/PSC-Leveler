@@ -374,6 +374,171 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ദൂരം : കിലോമീറ്റർ :: കോൺ :\n\n*Distance : kilometre :: angle :*",
+     "options": [
+      "ചാപം (Arc)",
+      "ഡിഗ്രി (Degree)",
+      "ത്രികോണം (Triangle)",
+      "പ്രൊട്രാക്ടർ (Protractor)"
+     ],
+     "answer": "B",
+     "explanation": "The second word is the unit of the first.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അടുത്ത സംഖ്യ: 7, 11, 19, 31, 47, ——\n\n*Next number: 7, 11, 19, 31, 47, ——*",
+     "options": [
+      "57",
+      "78",
+      "59",
+      "67"
+     ],
+     "answer": "D",
+     "explanation": "The gaps are 4, 8, 12, 16, then 20.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "27 : 3 :: 1000 :",
+     "options": [
+      "10",
+      "5",
+      "100",
+      "90"
+     ],
+     "answer": "A",
+     "explanation": "The second number is the cube root of the first.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "5, 12, 31, 68, —— എന്ന ശ്രേണിയിലെ അടുത്ത പദം ഏത്?\n\n*Next number: 5, 12, 31, 68, ——*",
+     "options": [
+      "110",
+      "125",
+      "116",
+      "129"
+     ],
+     "answer": "D",
+     "explanation": "The rule is n³ + 4: 1+4, 8+4, 27+4, 64+4, 125+4.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏത്? 1, 2, 4, 7, 11, ——\n\n*Next number: 1, 2, 4, 7, 11, ——*",
+     "options": [
+      "12",
+      "15",
+      "14",
+      "16"
+     ],
+     "answer": "D",
+     "explanation": "The gaps are 1, 2, 3, 4, then 5.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചെറുത് : വലുത് :: ഉദയം :\n\n*Small : big :: sunrise :*",
+     "options": [
+      "കടൽ (Sea)",
+      "സൂര്യൻ (Sun)",
+      "മഞ്ഞ് (Mist)",
+      "അസ്തമയം (Sunset)"
+     ],
+     "answer": "D",
+     "explanation": "Each pair is a word and its opposite.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "0, 1/4, 1/2, 3/4, 1, __ ഈ ശ്രേണിയുടെ അടുത്ത പദമേത്?\n\n*Next in the series: 0, 1/4, 1/2, 3/4, 1, __*",
+     "options": [
+      "3/2",
+      "5/2",
+      "5/4",
+      "2/3"
+     ],
+     "answer": "C",
+     "explanation": "Add 1/4 each time.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "26 : 63 :: 124 : x ആയാൽ x ന്റെ വില എത്ര?\n\n*26 : 63 :: 124 : x. Find x.*",
+     "options": [
+      "241",
+      "225",
+      "215",
+      "218"
+     ],
+     "answer": "C",
+     "explanation": "3³ − 1, 4³ − 1, 5³ − 1, 6³ − 1 = 215.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "7 : 342 :: 8 : __",
+     "options": [
+      "511",
+      "384",
+      "512",
+      "256"
+     ],
+     "answer": "A",
+     "explanation": "7³ − 1 = 342 and 8³ − 1 = 511.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1, 2, 5, 16, 65, … അടുത്ത പദം ഏത്?\n\n*Next number: 1, 2, 5, 16, 65, …*",
+     "options": [
+      "266",
+      "391",
+      "136",
+      "326"
+     ],
+     "answer": "D",
+     "explanation": "×1+1, ×2+1, ×3+1, ×4+1, then 65 × 5 + 1.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അടുത്തപദം ഏത്? 1, 1, 2, 3, 5, __\n\n*Next number: 1, 1, 2, 3, 5, __*",
+     "options": [
+      "6",
+      "8",
+      "5",
+      "7"
+     ],
+     "answer": "B",
+     "explanation": "Each is the sum of the two before it: the Fibonacci series.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
     }
    ]
   },
@@ -719,6 +884,111 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "SAD = 814, CAT = 317, EAR = 519 ആയാൽ DEAR നെ സൂചിപ്പിക്കുന്ന സംഖ്യ ഏത്?\n\n*If SAD = 814, CAT = 317 and EAR = 519, what is DEAR?*",
+     "options": [
+      "8147",
+      "4519",
+      "4187",
+      "5419"
+     ],
+     "answer": "B",
+     "explanation": "D = 4, E = 5, A = 1, R = 9.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "$ = ×, @ = −, # = +, % = ÷ ആയാൽ 23 $ 25 % 5 # 10 @ 3 =\n\n*If $ is ×, @ is −, # is + and % is ÷, then 23 $ 25 % 5 # 10 @ 3 =*",
+     "options": [
+      "122",
+      "124",
+      "114",
+      "285"
+     ],
+     "answer": "A",
+     "explanation": "23 × 25 ÷ 5 + 10 − 3 = 115 + 7 = 122.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "+ എന്നാൽ ×, − എന്നാൽ ÷, × എന്നാൽ +, ÷ എന്നാൽ − ആയാൽ 12 − 3 × 4 + 2 ÷ 5 ന്റെ വില:\n\n*If + means ×, − means ÷, × means + and ÷ means −, find 12 − 3 × 4 + 2 ÷ 5:*",
+     "options": [
+      "7",
+      "7.6",
+      "0.4",
+      "1.2"
+     ],
+     "answer": "A",
+     "explanation": "12 ÷ 3 + 4 × 2 − 5 = 4 + 8 − 5 = 7.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "BEST എന്നതിനെ @ % # ? എന്നും SOAP എന്നതിനെ # * ÷ & എന്നും കോഡ് നൽകിയാൽ PAST എങ്ങനെ കോഡ് ചെയ്യാം?\n\n*BEST is @ % # ? and SOAP is # * ÷ &. What is the code for PAST?*",
+     "options": [
+      "& ? ÷ #",
+      "& ÷ # ?",
+      "& ÷ ? #",
+      "& # ÷ ?"
+     ],
+     "answer": "B",
+     "explanation": "P = &, A = ÷, S = #, T = ?.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "MATHS = 61, THINK = 62 ആയാൽ ABILITY =\n\n*If MATHS = 61 and THINK = 62, ABILITY =*",
+     "options": [
+      "63",
+      "73",
+      "78",
+      "69"
+     ],
+     "answer": "C",
+     "explanation": "Add the letters' places: 1 + 2 + 9 + 12 + 9 + 20 + 25 = 78.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'+' എന്നാൽ '×', '−' എന്നാൽ '÷' ആയാൽ 10 + 18 − 6 എത്ര?\n\n*If + means × and − means ÷, what is 10 + 18 − 6?*",
+     "options": [
+      "20",
+      "24",
+      "36",
+      "30"
+     ],
+     "answer": "D",
+     "explanation": "10 × 18 ÷ 6 = 30.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചിഹ്നങ്ങൾ പൂരിപ്പിക്കുക: (4 ? 4) ? 4 = 5\n\n*Choose the signs: (4 ? 4) ? 4 = 5*",
+     "options": [
+      "+, −",
+      "×, +",
+      "÷, +",
+      "+, ÷"
+     ],
+     "answer": "C",
+     "explanation": "4 ÷ 4 = 1, and 1 + 4 = 5.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
     }
    ]
   },
@@ -1047,6 +1317,96 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "സരളയുടെ റാങ്ക് മുകളിൽ നിന്ന് 9 ഉം താഴെ നിന്ന് 38 ഉം ആണെങ്കിൽ ക്ലാസ്സിൽ ആകെ എത്ര കുട്ടികൾ ഉണ്ട്?\n\n*Sarala is 9th from the top and 38th from the bottom. How many pupils are in the class?*",
+     "options": [
+      "45",
+      "46",
+      "47",
+      "44"
+     ],
+     "answer": "B",
+     "explanation": "9 + 38 − 1 = 46.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഫോട്ടോയിലെ പുരുഷനെ ചൂണ്ടിക്കൊണ്ട് ഒരു സ്ത്രീ പറഞ്ഞു \"അയാളുടെ സഹോദരന്റെ അച്ഛൻ എന്റെ മുത്തശ്ശന്റെ ഒരേ ഒരു മകനാണ്\". ഫോട്ടോയിലെ പുരുഷൻ സ്ത്രീയുടെ ആരാണ്?\n\n*A woman points to a man in a photo: 'His brother's father is my grandfather's only son.' How is the man related to her?*",
+     "options": [
+      "പുത്രൻ (Son)",
+      "പുത്രി (Daughter)",
+      "സഹോദരൻ (Brother)",
+      "അച്ഛൻ (Father)"
+     ],
+     "answer": "C",
+     "explanation": "Her grandfather's only son is her father. So the man is also her father's son.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അപ്പു P എന്ന സ്ഥലത്ത് നിന്ന് 2/3 Km കിഴക്കോട്ട് സഞ്ചരിച്ച ശേഷം 1 5/7 Km പടിഞ്ഞാറോട്ട് സഞ്ചരിച്ചു. എങ്കിൽ P യിൽ നിന്ന് ഇപ്പോൾ എത്ര ദൂരെയാണ്?\n\n*Appu goes 2/3 km east from P and then 1 5/7 km west. How far from P is Appu now?*",
+     "options": [
+      "1 5/7 Km കിഴക്ക് (1 5/7 km east)",
+      "1 1/21 Km പടിഞ്ഞാറ് (1 1/21 km west)",
+      "1 1/21 Km കിഴക്ക് (1 1/21 km east)",
+      "1 5/7 Km പടിഞ്ഞാറ് (1 5/7 km west)"
+     ],
+     "answer": "B",
+     "explanation": "12/7 − 2/3 = 36/21 − 14/21 = 22/21 = 1 1/21 km west.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "40 കുട്ടികൾ ഉള്ള ക്ലാസ്സിൽ ലതയുടെ റാങ്ക് മുന്നിൽ നിന്ന് 15-ാമതാണ്. അവസാനത്തുനിന്നും റാങ്ക് എത്ര?\n\n*In a class of 40, Latha is 15th from the top. What is the rank from the bottom?*",
+     "options": [
+      "25",
+      "20",
+      "24",
+      "26"
+     ],
+     "answer": "D",
+     "explanation": "40 − 15 + 1 = 26.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു നിരയിൽ X മുന്നിൽ നിന്നും ഒൻപതാം സ്ഥാനത്തും Y പിന്നിൽ നിന്നും നാലാം സ്ഥാനത്തുമാണ്. X ൽ നിന്നും മൂന്നാം സ്ഥാനം പിന്നിലാണ് Y എങ്കിൽ ആകെ എത്ര പേരുണ്ട്?\n\n*X is 9th from the front and Y 4th from the back. Y is 3 places behind X. How many are in the row?*",
+     "options": [
+      "15",
+      "13",
+      "14",
+      "16"
+     ],
+     "answer": "A",
+     "explanation": "Y is 12th from the front with 3 behind: 12 + 3 = 15.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "45 കുട്ടികളെ വരിയായി നിർത്തിയപ്പോൾ അനു ഇടത്തു നിന്നും 22-ാമതും വിനു വലത്തുനിന്ന് 25-ാമതും ആണ്. ഇവരുടെ ഇടയ്ക്കുള്ള കുട്ടികളുടെ എണ്ണമെത്ര?\n\n*In a row of 45, Anu is 22nd from the left and Vinu 25th from the right. How many are between them?*",
+     "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+     ],
+     "answer": "C",
+     "explanation": "Vinu is 45 − 25 + 1 = 21st from the left, right next to Anu.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
     }
    ]
   },
@@ -1469,6 +1829,51 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ക്ലോക്കിലെ സമയം 3 : 15 ആണെങ്കിൽ മിനുട്ട് സൂചിയും മണിക്കൂർ സൂചിയും തമ്മിലുള്ള കോണളവ്:\n\n*The angle between the clock hands at 3:15:*",
+     "options": [
+      "0°",
+      "15°",
+      "22½°",
+      "7½°"
+     ],
+     "answer": "D",
+     "explanation": "30 × 3 − 5.5 × 15 = 90 − 82.5 = 7.5°.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കലണ്ടറിലെ ഒരു തീയ്യതിയും, തൊട്ടടുത്ത തീയ്യതിയും ഇതേ തീയ്യതികളുടെ രണ്ടാഴ്ചക്ക് ശേഷമുള്ള തീയ്യതികളുടെയും തുക 62 ആണെങ്കിൽ ഇതിലെ ആദ്യ ദിനം ഈ മാസത്തിലെ എത്രാമത്തെ ദിവസമാണ്?\n\n*A date, the next date, and the same two dates two weeks later add up to 62. What is the first date?*",
+     "options": [
+      "9",
+      "8",
+      "7",
+      "10"
+     ],
+     "answer": "B",
+     "explanation": "x + (x+1) + (x+14) + (x+15) = 4x + 30 = 62, so x = 8.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു മാസത്തിലെ 3-ാം തീയ്യതി വെള്ളിയാഴ്ച ആണെങ്കിൽ ആ മാസത്തിലെ 21-ാം തീയ്യതിക്ക് ശേഷമുള്ള 4-ാം ദിവസം ഏതാണ്?\n\n*The 3rd of a month is a Friday. What day is the 4th day after the 21st?*",
+     "options": [
+      "ശനി (Saturday)",
+      "ബുധൻ (Wednesday)",
+      "വെള്ളി (Friday)",
+      "തിങ്കൾ (Monday)"
+     ],
+     "answer": "A",
+     "explanation": "That is the 25th. 25 − 3 = 22 days = 3 weeks and 1 day, so Saturday.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
     }
    ]
   },
@@ -1723,6 +2128,36 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സംഖ്യകൾ അവരോഹണക്രമത്തിൽ തരംതിരിച്ചാൽ മൂന്നാമത്തേത് ഏത്? 325, 425, 225, 125, 525\n\n*Put these from largest to smallest. Which is third? 325, 425, 225, 125, 525*",
+     "options": [
+      "325",
+      "425",
+      "125",
+      "225"
+     ],
+     "answer": "A",
+     "explanation": "525, 425, 325, 225, 125.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വാക്കുകൾ ഡിക്ഷണറിയിൽ നിരത്തുമ്പോൾ മൂന്നാമത് വരുന്ന വാക്ക് ഏത്?\n\n*Which word comes third in dictionary order?*",
+     "options": [
+      "regular",
+      "region",
+      "register",
+      "regime"
+     ],
+     "answer": "C",
+     "explanation": "regime, region, register, regular.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
     }
    ]
   },
@@ -2027,6 +2462,111 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "കൂട്ടത്തിൽ പെടാത്ത സംഖ്യ ഏത്?\n\n*Which number does not belong?*",
+     "options": [
+      "36",
+      "100",
+      "125",
+      "9"
+     ],
+     "answer": "C",
+     "explanation": "125 is a cube. The others are squares.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായ രീതിയിൽ (ഭക്ഷ്യശൃംഖല) ക്രമീകരിച്ചത് ഏത്?\n\n*Which is in the right order (food chain)?*",
+     "options": [
+      "പരുന്ത്, പുല്ല്, തവള, പുൽച്ചാടി, പാമ്പ് (Eagle, grass, frog, grasshopper, snake)",
+      "പാമ്പ്, പരുന്ത്, പുല്ല്, തവള, പുൽച്ചാടി (Snake, eagle, grass, frog, grasshopper)",
+      "പുല്ല്, പുൽച്ചാടി, തവള, പാമ്പ്, പരുന്ത് (Grass, grasshopper, frog, snake, eagle)",
+      "തവള, പുൽച്ചാടി, പരുന്ത്, പുല്ല്, പാമ്പ് (Frog, grasshopper, eagle, grass, snake)"
+     ],
+     "answer": "C",
+     "explanation": "Each one is eaten by the next.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒറ്റയാനെ കണ്ടെത്തുക: ACE, KMO, GHJ, RTV\n\n*Find the odd one: ACE, KMO, GHJ, RTV*",
+     "options": [
+      "KMO",
+      "GHJ",
+      "ACE",
+      "RTV"
+     ],
+     "answer": "B",
+     "explanation": "The others skip one letter each time. G and H are next to each other.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വേറിട്ടു നിൽക്കുന്നത് ഏതാണ്?\n\n*Which is different?*",
+     "options": [
+      "ത്രികോണം (Triangle)",
+      "ചതുരം (Rectangle)",
+      "സാമാന്തരികം (Parallelogram)",
+      "സമചതുരം (Square)"
+     ],
+     "answer": "A",
+     "explanation": "The others have four sides.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒറ്റയാനെ തിരിച്ചറിയുക.\n\n*Find the odd one.*",
+     "options": [
+      "64",
+      "81",
+      "9",
+      "24"
+     ],
+     "answer": "D",
+     "explanation": "The others are squares.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒറ്റയാനെ കണ്ടെത്തുക: 91, 93, 95, 97, 99\n\n*Find the odd one: 91, 93, 95, 97, 99*",
+     "options": [
+      "91",
+      "93",
+      "95",
+      "97"
+     ],
+     "answer": "D",
+     "explanation": "97 is prime. 91 = 7 × 13.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒറ്റയാനെ കണ്ടുപിടിക്കുക: 3, 11, 19, 27\n\n*Find the odd one: 3, 11, 19, 27*",
+     "options": [
+      "3",
+      "11",
+      "19",
+      "27"
+     ],
+     "answer": "D",
+     "explanation": "The others are prime.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
     }
    ]
   }

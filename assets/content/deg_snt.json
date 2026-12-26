@@ -1154,6 +1154,36 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'പ്രഗ്യാൻ റോവർ' വിക്ഷേപിച്ചത് എന്ന്?\n\n*When was the Pragyan rover (Chandrayaan-2) launched?*",
+     "options": [
+      "20 ജൂൺ 2019 (20 June 2019)",
+      "14 ജൂലൈ 2019 (14 July 2019)",
+      "22 ജൂലൈ 2019 (22 July 2019)",
+      "14 ജൂൺ 2019 (14 June 2019)"
+     ],
+     "answer": "C",
+     "explanation": "The Chandrayaan-3 rover, launched on 14 July 2023, had the same name and landed safely.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ റോക്കറ്റ് വിക്ഷേപണ കേന്ദ്രം:\n\n*India's first rocket launching station:*",
+     "options": [
+      "ശ്രീഹരിക്കോട്ട (Sriharikota)",
+      "ബാംഗ്ലൂരു (Bengaluru)",
+      "തുമ്പ (Thumba)",
+      "ഹൈദരാബാദ് (Hyderabad)"
+     ],
+     "answer": "C",
+     "explanation": "The first rocket went up on 21 November 1963. Thumba is near the magnetic equator.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage I, Q.P. 141/2023-M (test 05-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cooly_worker__malayalam.pdf"
     }
    ]
   },
@@ -1456,6 +1486,96 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭാവിയിലെ ഇന്ധനം:\n\n*The fuel of the future:*",
+     "options": [
+      "കാർബൺ ഡൈ ഓക്സൈഡ് (Carbon dioxide)",
+      "നൈട്രജൻ (Nitrogen)",
+      "ഓക്സിജൻ (Oxygen)",
+      "ഹൈഡ്രജൻ (Hydrogen)"
+     ],
+     "answer": "D",
+     "explanation": "Hydrogen has the highest energy per kilogram, and burning it gives only water.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ഭൗമതാപോർജ്ജ പ്ലാന്റ് സ്ഥിതി ചെയ്യുന്ന പ്രദേശം:\n\n*Where is India's geothermal energy plant?*",
+     "options": [
+      "മണികരൺ (Manikaran)",
+      "റാഞ്ചി (Ranchi)",
+      "ടിഗ് ബോയ് (Digboi)",
+      "താരാപൂർ (Tarapur)"
+     ],
+     "answer": "A",
+     "explanation": "Manikaran has hot springs. It is in Himachal Pradesh.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ആദ്യമായി തിരമാലകളിൽ നിന്ന് ഊർജ്ജം ഉല്പാദിപ്പിക്കുന്നതിനുള്ള പ്ലാന്റ് സ്ഥാപിക്കപ്പെട്ടത് എവിടെ?\n\n*Where was India's first wave energy plant set up?*",
+     "options": [
+      "കൊച്ചി (Kochi)",
+      "കോഴിക്കോട് (Kozhikode)",
+      "മുംബൈ (Mumbai)",
+      "വിഴിഞ്ഞം (Vizhinjam)"
+     ],
+     "answer": "D",
+     "explanation": "Vizhinjam is in Thiruvananthapuram, and also has a deep-water port.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കർണ്ണാടകത്തിലെ പ്രധാന ആണവോർജ നിലയം?\n\n*The nuclear power station in Karnataka:*",
+     "options": [
+      "കൽപ്പാക്കം (Kalpakkam)",
+      "കാക്രാപാറ (Kakrapar)",
+      "നറോറ (Narora)",
+      "കൈഗ (Kaiga)"
+     ],
+     "answer": "D",
+     "explanation": "Kalpakkam – Tamil Nadu, Kakrapar – Gujarat, Narora – Uttar Pradesh.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കൂട്ടത്തിൽ പെടാത്തത് കണ്ടെത്തുക:\n\n*Which does not belong?*",
+     "options": [
+      "സൗരോർജ്ജം (Solar)",
+      "കാറ്റ് (Wind)",
+      "തിരമാല (Waves)",
+      "കൽക്കരി (Coal)"
+     ],
+     "answer": "D",
+     "explanation": "Coal runs out. The others are renewable.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'ഊർജ്ജയാനം' പദ്ധതിയുടെ ഭാഗമായി പ്രഖ്യാപിക്കപ്പെട്ട ഇന്ത്യയിലെ ആദ്യത്തെ ഫിലമെന്റ് ബൾബ് ഫ്രീ പഞ്ചായത്ത്:\n\n*India's first panchayat free of filament bulbs:*",
+     "options": [
+      "പീലിക്കോട് (Pilicode)",
+      "ആലക്കോട് (Alakode)",
+      "അന്തിക്കാട് (Anthikkad)",
+      "ചോറോട് (Chorode)"
+     ],
+     "answer": "A",
+     "explanation": "Pilicode is in Kasaragod. LED bulbs use much less power.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
     }
    ]
   },
@@ -1834,6 +1954,81 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "അന്തരീക്ഷത്തിലേക്ക് എത്തുന്ന കാർബൺ മോണോക്സൈഡിന്റെ പ്രധാന ഉറവിടം ഏത്?\n\n*The main source of carbon monoxide in the air:*",
+     "options": [
+      "വാഹനങ്ങളിൽ നിന്നുള്ള പുക (Vehicle smoke)",
+      "ഫാക്ടറികളിൽ നിന്നുള്ള പുക (Factory smoke)",
+      "കീടനാശിനി പ്രയോഗം (Pesticides)",
+      "വളപ്രയോഗം (Fertilisers)"
+     ],
+     "answer": "A",
+     "explanation": "Carbon monoxide joins haemoglobin and stops it carrying oxygen.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായ പ്രസ്താവനകൾ:  \n(i) കാർബൺ ഡൈ ഓക്സൈഡ് ആഗോള താപനത്തിനു കാരണമാകുന്നു  \n(ii) കാർബൺ ഡൈ ഓക്സൈഡ് ഹീമോഗ്ലോബിനുമായി ചേർന്ന് കാർബോക്സി ഹീമോഗ്ലോബിൻ ഉണ്ടാക്കുന്നു  \n(iii) ഫോസിൽ ഇന്ധനങ്ങൾ കത്തുന്നതുവഴി കാർബൺ ഡൈ ഓക്സൈഡ് ഉണ്ടാകുന്നു\n\n*Which are right?  \n(i) Carbon dioxide causes global warming  \n(ii) Carbon dioxide forms carboxyhaemoglobin in blood  \n(iii) Burning fossil fuels gives carbon dioxide*",
+     "options": [
+      "(i), (iii)",
+      "(i), (ii)",
+      "(ii), (iii)",
+      "(i), (ii), (iii)"
+     ],
+     "answer": "A",
+     "explanation": "Carbon monoxide makes carboxyhaemoglobin.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായവ:  \n(i) ലൈക്കനുകളെ വായുമലിനീകരണത്തിന്റെ സൂചകങ്ങളായി കണക്കാക്കാം  \n(ii) \"കാറ്റലിറ്റിക് കൺവർട്ടർ\" ഉള്ള വാഹനങ്ങളിൽ ലെഡ് ഇല്ലാത്ത പെട്രോൾ ആണ് ഉപയോഗിക്കേണ്ടത്  \n(iii) അതിൽ ഉൽപ്രേരകമായി ഉപയോഗിക്കുന്ന ലോഹമാണ് മെർക്കുറി\n\n*Which are right?  \n(i) Lichens show air pollution  \n(ii) Cars with a catalytic converter must use unleaded petrol  \n(iii) Its catalyst is mercury*",
+     "options": [
+      "(i), (iii)",
+      "(ii), (iii)",
+      "(i), (ii)",
+      "(i), (ii), (iii)"
+     ],
+     "answer": "C",
+     "explanation": "The catalysts are platinum, palladium and rhodium.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഹരിതഗൃഹ പ്രഭാവത്തിന് കാരണമല്ലാത്ത വാതകം ഏത്?\n\n*Which gas is NOT a greenhouse gas?*",
+     "options": [
+      "മീഥെയ്ൻ (Methane)",
+      "ഓസോൺ (Ozone)",
+      "കാർബൺഡൈ ഓക്സൈഡ് (Carbon dioxide)",
+      "കാർബൺ മോണോക്സൈഡ് (Carbon monoxide)"
+     ],
+     "answer": "D",
+     "explanation": "Carbon monoxide is a poison, but it traps almost no heat itself.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഗംഗ ശുദ്ധീകരണ പദ്ധതിയുടെ പേരെന്ത്?\n\n*What is the programme to clean the Ganga called?*",
+     "options": [
+      "സേവ് ഗംഗ പദ്ധതി (Save Ganga)",
+      "മിഷൻ ഗംഗ പദ്ധതി (Mission Ganga)",
+      "മിഷൻ ക്ലീൻ ഗംഗ (Mission Clean Ganga)",
+      "നമാമി ഗംഗ (Namami Gange)"
+     ],
+     "answer": "D",
+     "explanation": "It began in 2014. The Ganga Action Plan was in 1986.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage I, Q.P. 141/2023-M (test 05-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cooly_worker__malayalam.pdf"
     }
    ]
   },

@@ -2010,6 +2010,96 @@
      "year": 2026,
      "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക ഓസോൺ ദിനം എന്നാണ്?\n\n*When is World Ozone Day?*",
+     "options": [
+      "ജൂൺ 16 (16 June)",
+      "ജൂൺ 5 (5 June)",
+      "നവംബർ 5 (5 November)",
+      "സെപ്റ്റംബർ 16 (16 September)"
+     ],
+     "answer": "D",
+     "explanation": "The Montreal Protocol was signed on 16 September 1987.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അന്താരാഷ്ട്ര ജൈവ വൈവിധ്യദിനമായി ആചരിക്കുന്നത്:\n\n*International Day for Biological Diversity:*",
+     "options": [
+      "ഏപ്രിൽ 22 (22 April)",
+      "സെപ്റ്റംബർ 16 (16 September)",
+      "മാർച്ച് 21 (21 March)",
+      "മെയ് 22 (22 May)"
+     ],
+     "answer": "D",
+     "explanation": "21 March is World Forest Day.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആരുടെ ജന്മശതാബ്ദിയുടെ സ്മരണാർത്ഥം ആണ് ഇന്ത്യൻ ധനമന്ത്രാലയം നൂറുരൂപാ നാണയം പുറത്തിറക്കിയത്?\n\n*For whose birth centenary was this ₹100 coin issued (2020)?*",
+     "options": [
+      "വിജയരാജ സിന്ധ്യ (Vijaya Raje Scindia)",
+      "ഡോ. രാജേന്ദ്ര പ്രസാദ് (Dr. Rajendra Prasad)",
+      "അടൽ ബിഹാരി വാജ്പേയി (A.B. Vajpayee)",
+      "ഡോ. ബി. ആർ. അംബേദ്കർ (Dr. B.R. Ambedkar)"
+     ],
+     "answer": "A",
+     "explanation": "She was called the Rajmata of Gwalior.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "2023 ഏത് അന്താരാഷ്ട്ര വർഷമായാണ് യു. എൻ. പ്രഖ്യാപിച്ചത്?\n\n*The UN declared 2023 the International Year of:*",
+     "options": [
+      "മണ്ണ് (Soils)",
+      "മില്ലറ്റ് (Millets)",
+      "സസ്യം (Plant Health)",
+      "പയർ വർഗ്ഗം (Pulses)"
+     ],
+     "answer": "B",
+     "explanation": "India proposed it. Soils was 2015, Pulses 2016 and Plant Health 2020.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആരുടെ ജന്മദിനമാണ് ദേശീയ വിദ്യാഭ്യാസ ദിനമായി ആചരിക്കുന്നത്?\n\n*Whose birthday is National Education Day?*",
+     "options": [
+      "ഡോ. എസ്. രാധാകൃഷ്ണൻ (Dr. S. Radhakrishnan)",
+      "മൗലാനാ അബ്ദുൾ കലാം ആസാദ് (Maulana Abul Kalam Azad)",
+      "APJ അബ്ദുൾ കലാം (A.P.J. Abdul Kalam)",
+      "ഡോ. സക്കീർ ഹുസൈൻ (Dr. Zakir Husain)"
+     ],
+     "answer": "B",
+     "explanation": "11 November. Azad was India's first education minister.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക വനദിനമായി ആചരിക്കുന്നത് എന്ന്?\n\n*When is World Forest Day?*",
+     "options": [
+      "മാർച്ച് 21 (21 March)",
+      "ഫെബ്രുവരി 21 (21 February)",
+      "ഡിസംബർ 11 (11 December)",
+      "സെപ്റ്റംബർ 26 (26 September)"
+     ],
+     "answer": "A",
+     "explanation": "11 December is Mountain Day and 21 February Mother Language Day.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage I, Q.P. 141/2023-M (test 05-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cooly_worker__malayalam.pdf"
     }
    ]
   }

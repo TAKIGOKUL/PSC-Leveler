@@ -402,6 +402,126 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചുറ്റുപാടുകളെ അപേക്ഷിച്ച് ഒരു വസ്തുവിനുണ്ടാകുന്ന സ്ഥാനമാറ്റം:\n\n*A change of position compared with the surroundings:*",
+     "options": [
+      "സ്ഥാനാന്തരം (Displacement)",
+      "ചലനം (Motion)",
+      "സ്ഥിതികോർജ്ജം (Potential energy)",
+      "കൊഹിഷൻ (Cohesion)"
+     ],
+     "answer": "B",
+     "explanation": "If the position does not change, the object is at rest.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1 ന്യൂട്ടൺ (N) = ………… Dyne.",
+     "options": [
+      "100",
+      "10⁵",
+      "98",
+      "102"
+     ],
+     "answer": "B",
+     "explanation": "Newton is the SI unit of force and dyne the CGS unit.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ദോലനത്തിനുദാഹരണം ഏത്?\n\n*Which is an example of oscillation?*",
+     "options": [
+      "ഊഞ്ഞാലിന്റെ ചലനം (A swing)",
+      "ഭൂമി സൂര്യനുചുറ്റും തിരിയുന്നത് (Earth going round the Sun)",
+      "ചക്രം തിരിയുന്നു (A turning wheel)",
+      "ലിഫ്റ്റ് ഉയരുന്നതും താഴുന്നതും (A lift going up and down)"
+     ],
+     "answer": "A",
+     "explanation": "It is to-and-fro motion about a middle point, as in a pendulum.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഊർജ്ജത്തിന്റെ ഡൈമെൻഷണൽ സമവാക്യം എന്താണ്?\n\n*The dimensional formula of energy:*",
+     "options": [
+      "[MLT⁻²]",
+      "[ML²T⁻²]",
+      "[ML²T⁻³]",
+      "[LT⁻²]"
+     ],
+     "answer": "B",
+     "explanation": "[MLT⁻²] is force, [ML²T⁻³] power and [LT⁻²] acceleration.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നിശ്ചലാവസ്ഥയിലുള്ള ഒരു ലോറിയുടെ പ്രവേഗം 5 സെക്കന്റ് കൊണ്ട് 30 m/s ആയാൽ ത്വരണം എത്ര?\n\n*A lorry at rest reaches 30 m/s in 5 seconds. What is its acceleration?*",
+     "options": [
+      "5 m/s²",
+      "8 m/s²",
+      "150 m/s²",
+      "6 m/s²"
+     ],
+     "answer": "D",
+     "explanation": "(30 − 0) ÷ 5 = 6.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വസ്തു ഒരു തുലനസ്ഥാനത്തെ ആസ്പദമാക്കി ഇരുവശങ്ങളിലേക്കും ചലിക്കുന്നതാണ്:\n\n*An object moving to both sides of a rest position is in:*",
+     "options": [
+      "ഭ്രമണം (Rotation)",
+      "ദോലനം (Oscillation)",
+      "നേർരേഖാ ചലനം (Straight-line motion)",
+      "വർത്തുള ചലനം (Circular motion)"
+     ],
+     "answer": "B",
+     "explanation": "Rotation is turning about its own axis.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ദ്രുത ഗതിയിലുള്ള ദോലന ചലനങ്ങൾ അറിയപ്പെടുന്നത്:\n\n*Very fast oscillation is called:*",
+     "options": [
+      "ഭ്രമണം (Rotation)",
+      "പരിക്രമണം (Revolution)",
+      "വർത്തുള ചലനം (Circular motion)",
+      "കമ്പനം (Vibration)"
+     ],
+     "answer": "D",
+     "explanation": "A plucked veena string vibrates and makes sound.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വേഗതയെ സംബന്ധിച്ച് ശരിയല്ലാത്ത സമവാക്യം ഏത്?\n\n*Which equation about speed is wrong?*",
+     "options": [
+      "ദൂരം = വേഗത × സമയം (Distance = speed × time)",
+      "വേഗത = ദൂരം ÷ സമയം (Speed = distance ÷ time)",
+      "വേഗത = ദൂരം × സമയം (Speed = distance × time)",
+      "സമയം = ദൂരം ÷ വേഗത (Time = distance ÷ speed)"
+     ],
+     "answer": "C",
+     "explanation": "The SI unit of speed is m/s.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage I, Q.P. 141/2023-M (test 05-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cooly_worker__malayalam.pdf"
     }
    ]
   },
@@ -922,6 +1042,81 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കോൺകേവ് ദർപ്പണത്തിൽ പ്രകാശരശ്മി പതിക്കുമ്പോൾ 30° പതനകോൺ ഉണ്ടാകുന്നു എങ്കിൽ പ്രതിപതന കോണിന്റെ അളവ്:\n\n*Light hits a concave mirror at an angle of incidence of 30°. The angle of reflection is:*",
+     "options": [
+      "60°",
+      "30°",
+      "90°",
+      "180°"
+     ],
+     "answer": "B",
+     "explanation": "The two angles are always equal, on curved mirrors too.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യന്റെ ശ്രവണപരിധി:\n\n*The range of human hearing:*",
+     "options": [
+      "2 Hz – 20 kHz",
+      "20 Hz – 2000 Hz",
+      "2 Hz – 200 kHz",
+      "20 Hz – 20000 Hz"
+     ],
+     "answer": "D",
+     "explanation": "Below it is infrasonic, above it ultrasonic.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ഗോളീയ ദർപ്പണത്തിന്റെ വക്രതാ ആരം 30 cm ആണ്. ഫോക്കസ് ദൂരം എത്ര?\n\n*A spherical mirror has a radius of curvature of 30 cm. What is its focal length?*",
+     "options": [
+      "30 cm",
+      "45 cm",
+      "15 cm",
+      "60 cm"
+     ],
+     "answer": "C",
+     "explanation": "f = R/2.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായവ:  \n(i) ഭൂകമ്പങ്ങൾ ഉണ്ടാകുമ്പോൾ ഇൻഫ്രാസോണിക് തരംഗങ്ങൾ ഉണ്ടാകുന്നു  \n(ii) വവ്വാലുകൾക്ക് അൾട്രാസോണിക് തരംഗങ്ങൾ ഉണ്ടാക്കാനും കേൾക്കാനും സാധിക്കും  \n(iii) SONAR-ൽ ഇൻഫ്രാസോണിക് തരംഗങ്ങൾ ഉപയോഗിക്കുന്നു\n\n*Which are right?  \n(i) Earthquakes make infrasonic waves  \n(ii) Bats can make and hear ultrasonic waves  \n(iii) SONAR uses infrasonic waves*",
+     "options": [
+      "(i), (iii)",
+      "(i), (ii)",
+      "(ii), (iii)",
+      "(i), (ii), (iii)"
+     ],
+     "answer": "B",
+     "explanation": "SONAR uses ultrasonic waves to find depth and objects under water.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ലെൻസിന്റെ ഫോക്കസ് ദൂരവും (f) പവറും (p) തമ്മിൽ ബന്ധിപ്പിക്കുന്ന സമവാക്യം:\n\n*How are the focal length (f) and power (p) of a lens related?*",
+     "options": [
+      "p = 1/f",
+      "p = f",
+      "p = f/2",
+      "p = 2f"
+     ],
+     "answer": "A",
+     "explanation": "The unit is dioptre, with f in metres. Convex lenses have positive power.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage I, Q.P. 141/2023-M (test 05-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cooly_worker__malayalam.pdf"
     }
    ]
   },
@@ -1268,6 +1463,21 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "മഴത്തുള്ളികളുടെ ഗോളാകൃതിയ്ക്കു കാരണമായ ബലം:\n\n*The force that makes raindrops round:*",
+     "options": [
+      "പ്രതല ബലം (Surface tension)",
+      "വിസ്കസ് ബലം (Viscous force)",
+      "ഘർഷണ ബലം (Friction)",
+      "ഭൂഗുരുത്വ ബലം (Gravity)"
+     ],
+     "answer": "A",
+     "explanation": "A sphere has the least surface for its volume. Insects walk on water for the same reason.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
     }
    ]
   },
@@ -1670,6 +1880,111 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തെർമോമീറ്റർ അളക്കുന്ന ഭൗതിക അളവ്:\n\n*A thermometer measures:*",
+     "options": [
+      "താപം (Heat)",
+      "ഊഷ്മാവ് (Temperature)",
+      "മർദ്ദം (Pressure)",
+      "ആർദ്രത (Humidity)"
+     ],
+     "answer": "B",
+     "explanation": "A calorimeter measures heat and a hygrometer humidity.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വസ്തുവിൽ ഭൂമി പ്രയോഗിക്കുന്ന ആകർഷണ ബലം ആണ്:\n\n*The pull of the Earth on an object is its:*",
+     "options": [
+      "സാന്ദ്രത (Density)",
+      "പിണ്ഡം (Mass)",
+      "ഭാരം (Weight)",
+      "ഇവയൊന്നുമല്ല (None)"
+     ],
+     "answer": "C",
+     "explanation": "W = mg. A freely falling object feels weightless.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഫാരൻഹീറ്റ് താപനില സ്കെയിലിൽ ജലത്തിന്റെ തിളനില എത്ര?\n\n*The boiling point of water in Fahrenheit:*",
+     "options": [
+      "212°F",
+      "202°F",
+      "180°F",
+      "222°F"
+     ],
+     "answer": "A",
+     "explanation": "Water freezes at 32°F. F = 9C/5 + 32.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഏറ്റവും കൂടുതൽ വിശിഷ്ട താപധാരിതയുള്ളത് തിരഞ്ഞെടുക്കുക:\n\n*Which has the highest specific heat capacity?*",
+     "options": [
+      "വായു (Air)",
+      "മെർക്കുറി (Mercury)",
+      "ജലം (Water)",
+      "മെഥനോൾ (Methanol)"
+     ],
+     "answer": "C",
+     "explanation": "About 4,200 J/kg K. So water is used as a coolant in radiators.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രകൃതിയിലെ അടിസ്ഥാന ബലങ്ങളിൽ ഏറ്റവും ശക്തി കുറഞ്ഞത്:\n\n*The weakest of the basic forces of nature:*",
+     "options": [
+      "ഗുരുത്വബലം (Gravity)",
+      "ക്ഷീണ ആണവബലം (Weak nuclear force)",
+      "പ്രബല ആണവബലം (Strong nuclear force)",
+      "വൈദ്യുത കാന്തികബലം (Electromagnetic force)"
+     ],
+     "answer": "A",
+     "explanation": "The strong nuclear force is the strongest.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കരക്കാറ്റിനും കടൽക്കാറ്റിനും കാരണമായ താപപ്രേഷണം ഏത്?\n\n*Which kind of heat transfer causes land and sea breezes?*",
+     "options": [
+      "വിസരണം (Scattering)",
+      "വികിരണം (Radiation)",
+      "സംവഹനം (Convection)",
+      "ചാലനം (Conduction)"
+     ],
+     "answer": "C",
+     "explanation": "Sea breeze blows by day and land breeze by night.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യന്റെ ശരാശരി ശരീര ഊഷ്മാവ് എത്ര ഡിഗ്രി സെൽഷ്യസ് ആണ്?\n\n*Normal human body temperature:*",
+     "options": [
+      "38°C",
+      "37°C",
+      "39°C",
+      "40°C"
+     ],
+     "answer": "B",
+     "explanation": "It is 98.6°F, or about 310 K.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage I, Q.P. 141/2023-M (test 05-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cooly_worker__malayalam.pdf"
     }
    ]
   },
@@ -1976,6 +2291,81 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചലിച്ചുകൊണ്ടിരിക്കുന്ന ഒരു വസ്തുവിന്റെ പ്രവേഗം ഇരട്ടിയായി വർദ്ധിപ്പിച്ചാൽ അതിന്റെ ഗതികോർജ്ജത്തിന് എന്ത് മാറ്റം സംഭവിക്കും?\n\n*If the velocity of a moving object is doubled, its kinetic energy:*",
+     "options": [
+      "രണ്ടിരട്ടിയാകും (Doubles)",
+      "നാലിരട്ടിയാകും (Becomes four times)",
+      "ഗതികോർജ്ജം പൂജ്യം ആകും (Becomes zero)",
+      "മാറ്റമൊന്നും സംഭവിക്കില്ല (Doesn't change)"
+     ],
+     "answer": "B",
+     "explanation": "KE = ½mv², and 2² = 4.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മാസ് പകുതിയാകുകയും പ്രവേഗം ഇരട്ടിയാകുകയും ചെയ്താൽ വസ്തുവിന്റെ ഗതികോർജ്ജം:\n\n*If the mass is halved and the velocity doubled, the kinetic energy:*",
+     "options": [
+      "മാറുന്നില്ല (Doesn't change)",
+      "ഇരട്ടിയാകുന്നു (Doubles)",
+      "നാലിരട്ടിയാകുന്നു (Becomes four times)",
+      "പകുതിയാകുന്നു (Halves)"
+     ],
+     "answer": "B",
+     "explanation": "½ × 2² = 2 times.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നെഗറ്റീവ് പ്രവൃത്തി:  \n(i) വസ്തു താഴേയ്ക്ക് വീഴുമ്പോൾ ഗുരുത്വാകർഷണബലം ചെയ്യുന്നത്  \n(ii) വസ്തു ഉയർത്തുമ്പോൾ ഗുരുത്വാകർഷണബലം ചെയ്യുന്നത്  \n(iii) ചരിവുതലത്തിലൂടെ താഴേയ്ക്ക് നീങ്ങുമ്പോൾ ഘർഷണബലം ചെയ്യുന്നത്\n\n*Which are negative work?  \n(i) By gravity on a falling object  \n(ii) By gravity on an object being lifted  \n(iii) By friction on an object sliding down a slope*",
+     "options": [
+      "(i), (ii)",
+      "(i), (iii)",
+      "(ii), (iii)",
+      "(i), (ii), (iii)"
+     ],
+     "answer": "C",
+     "explanation": "Work is negative when the force is opposite to the movement.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രവൃത്തിയുടെ യൂണിറ്റ്?\n\n*The unit of work:*",
+     "options": [
+      "ജൂൾ (Joule)",
+      "ന്യൂട്ടൺ (Newton)",
+      "വാട്ട് (Watt)",
+      "മീറ്റർ (Metre)"
+     ],
+     "answer": "A",
+     "explanation": "Energy has the same unit. Watt is for power.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒന്നാം വർഗ്ഗ ഉത്തോലകത്തിന് ഉദാഹരണം:\n\n*Which is a first-class lever?*",
+     "options": [
+      "പാക്ക്‌വെട്ടി (Arecanut cutter)",
+      "ചവണ (Tongs)",
+      "നാരങ്ങാ ഞെക്കി (Lemon squeezer)",
+      "കത്രിക (Scissors)"
+     ],
+     "answer": "D",
+     "explanation": "The fulcrum is in the middle. Cutter and squeezer are second class, tongs third.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
     }
    ]
   },

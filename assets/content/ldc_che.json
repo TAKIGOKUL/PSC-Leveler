@@ -370,6 +370,171 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു മൂലകത്തിന്റെ രാസപ്രവർത്തനത്തിൽ നിർണ്ണായക പങ്കു വഹിക്കുന്ന ആറ്റോമിക കണികകളേവ?\n\n*Which particles decide how an element reacts?*",
+     "options": [
+      "ഇലക്ട്രോൺ (Electrons)",
+      "ന്യൂട്രോൺ (Neutrons)",
+      "പ്രോട്ടോൺ (Protons)",
+      "പോസിട്രോൺ (Positrons)"
+     ],
+     "answer": "A",
+     "explanation": "Only the outermost, or valence, electrons take part in bonds.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിട്ടുള്ളവയിൽ ഏതാണ് ഏകാറ്റോമികം?\n\n*Which of these is monatomic?*",
+     "options": [
+      "ഹീലിയം (Helium)",
+      "ക്ലോറിൻ (Chlorine)",
+      "വെള്ളം (Water)",
+      "ഫ്ലൂറിൻ (Fluorine)"
+     ],
+     "answer": "A",
+     "explanation": "Noble gases stay as single atoms. Chlorine and fluorine are diatomic.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തെറ്റായത് കണ്ടെത്തുക: 1. നെഗറ്റീവ് ചാർജ്ജുള്ള കണമാണ് ഇലക്ട്രോൺ 2. ന്യൂക്ലിയോണുകളുടെ എണ്ണമാണ് മാസ് നമ്പർ 3. ന്യൂക്ലിയസ് കണ്ടെത്തിയത് റൂഥർഫോർഡ് 4. ഒരേ ആറ്റോമിക നമ്പറും വ്യത്യസ്ത മാസ് നമ്പറും ഉള്ള ആറ്റങ്ങളാണ് ഐസോബാറുകൾ\n\n*Which is wrong? 1. The electron has negative charge 2. Mass number is the number of nucleons 3. Rutherford found the nucleus 4. Isobars have the same atomic number and different mass numbers*",
+     "options": [
+      "1, 2",
+      "2, 4",
+      "2, 3",
+      "4 മാത്രം (only)"
+     ],
+     "answer": "D",
+     "explanation": "Statement 4 describes isotopes. Isobars have the same mass number.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഡ്യൂട്ടീരിയത്തിലുള്ള ന്യൂട്രോണുകളുടെ എണ്ണം:\n\n*The number of neutrons in deuterium:*",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "B",
+     "explanation": "Protium has 0, deuterium 1 and tritium 2.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ തന്നിരിക്കുന്ന ജോഡികളിൽ ഐസോടോപ്പുകൾ:  \n(i) ³₁H, ³₂He  \n(ii) ¹²₆C, ¹³₆C  \n(iii) ²₁H, ⁴₂He  \n(iv) ²₁H, ³₁H\n\n*Which pairs are isotopes?  \n(i) ³₁H, ³₂He  \n(ii) ¹²₆C, ¹³₆C  \n(iii) ²₁H, ⁴₂He  \n(iv) ²₁H, ³₁H*",
+     "options": [
+      "(iii) മാത്രം (only)",
+      "(ii), (iv)",
+      "(i) മാത്രം (only)",
+      "(i), (iii)"
+     ],
+     "answer": "B",
+     "explanation": "Isotopes have the same atomic number (the lower number). Pair (i) are isobars.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ജല തന്മാത്രയിലെ ആകെ ആറ്റങ്ങളുടെ എണ്ണം:\n\n*The total number of atoms in a water molecule:*",
+     "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+     ],
+     "answer": "C",
+     "explanation": "H₂O: two hydrogen and one oxygen.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തെറ്റായ ജോഡി ഏത്? (സംയുക്തം – ആറ്റങ്ങൾ)\n\n*Which pair of compound and elements is wrong?*",
+     "options": [
+      "അലക്കുകാരം – സോഡിയം, കാർബൺ, ഓക്സിജൻ (Washing soda – sodium, carbon, oxygen)",
+      "വിറ്റാമിൻ സി – കാർബൺ, ക്ലോറിൻ, ഹൈഡ്രജൻ (Vitamin C – carbon, chlorine, hydrogen)",
+      "പഞ്ചസാര – കാർബൺ, ഹൈഡ്രജൻ, ഓക്സിജൻ (Sugar – carbon, hydrogen, oxygen)",
+      "കാർബൺഡൈഓക്സൈഡ് – കാർബൺ, ഓക്സിജൻ (Carbon dioxide – carbon, oxygen)"
+     ],
+     "answer": "B",
+     "explanation": "Vitamin C is C₆H₈O₆: it has oxygen, not chlorine.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആറ്റത്തിലെ ചാർജില്ലാത്ത കണമായ ന്യൂട്രോണിനെ കണ്ടെത്തിയ ശാസ്ത്രജ്ഞൻ ആരാണ്?\n\n*Who discovered the neutron?*",
+     "options": [
+      "ജെ.ജെ. തോംസൺ (J.J. Thomson)",
+      "ഏണസ്റ്റ് റൂഥർഫോർഡ് (Ernest Rutherford)",
+      "ജെയിംസ് ചാഡ്മിക്ക് (James Chadwick)",
+      "ജെയിംസ് ക്ലാർക്ക് മാക്സ്‌വെൽ (James Clerk Maxwell)"
+     ],
+     "answer": "C",
+     "explanation": "1932. Thomson found the electron and Rutherford the proton.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ജലതൻമാത്രയിലെ ഹൈഡ്രജനും ഓക്‌സിജനും തമ്മിൽ മാസിലുള്ള അനുപാതം എത്രയാണ്?\n\n*The ratio of hydrogen to oxygen by mass in water:*",
+     "options": [
+      "1 : 6",
+      "1 : 8",
+      "2 : 1",
+      "2 : 5"
+     ],
+     "answer": "B",
+     "explanation": "2 × 1 : 16 = 1 : 8. By number of atoms it is 2 : 1.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അറ്റോമിക സിദ്ധാന്തത്തിന്റെ ഉപജ്ഞാതാവ് ആര്?\n\n*Who gave the atomic theory?*",
+     "options": [
+      "റൂഥർ ഫോർഡ് (Rutherford)",
+      "ജോസഫ് പ്രീസ്റ്റ്‌ലി (Joseph Priestley)",
+      "ജോൺ ഡാൽട്ടൻ (John Dalton)",
+      "കാൾ ഷീലെ (Carl Scheele)"
+     ],
+     "answer": "C",
+     "explanation": "1808. Dalton thought atoms could not be divided.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഹൈഡ്രജന്റെ ഐസോടോപ്പ് അല്ലാത്തത് ഏത്?\n\n*Which is NOT an isotope of hydrogen?*",
+     "options": [
+      "ടെലൂറിയം (Tellurium)",
+      "പ്രോട്ടിയം (Protium)",
+      "ട്രിഷിയം (Tritium)",
+      "ഡ്യൂട്ടീരിയം (Deuterium)"
+     ],
+     "answer": "A",
+     "explanation": "Tellurium is an element of its own, number 52. Tritium is radioactive.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
     }
    ]
   },
@@ -729,6 +894,96 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കാൽസ്യത്തിന്റെ (₂₀Ca) ബാഹ്യതമ ഷെല്ലിന്റെ നമ്പറെത്ര?\n\n*What is the number of the outermost shell of calcium (₂₀Ca)?*",
+     "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+     ],
+     "answer": "A",
+     "explanation": "2, 8, 8, 2: four shells, so it is in period 4 and group 2.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആധുനിക പീരിയോഡിക് നിയമം ആവിഷ്കരിച്ച ശാസ്ത്രജ്ഞൻ ആര്?\n\n*Who gave the modern periodic law?*",
+     "options": [
+      "ഡൊബെറൈനർ (Döbereiner)",
+      "ന്യൂലാൻഡ്സ് (Newlands)",
+      "മെൻഡലിയേഫ് (Mendeleev)",
+      "മോസ്‌ലി (Moseley)"
+     ],
+     "answer": "D",
+     "explanation": "It says that the properties of elements depend on atomic number.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ഉപലോഹങ്ങൾ ഏത്?\n\n*Which are metalloids?*",
+     "options": [
+      "Na, Al, Mg",
+      "Li, Ga, Pb",
+      "Be, K, Ba",
+      "Ge, Si, As"
+     ],
+     "answer": "D",
+     "explanation": "Germanium, silicon and arsenic. Silicon and germanium are semiconductors.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പരസ്പര ബന്ധമില്ലാത്തത്:  \n(i) സോഡിയം – ആൽക്കലി ലോഹം  \n(ii) കാൽസ്യം – സംക്രമണ ലോഹം  \n(iii) അലൂമിനിയം – ബോറോൺ കുടുംബം  \n(iv) ക്ലോറിൻ – ഉൽകൃഷ്ട വാതകം\n\n*Which pairs are wrong?  \n(i) Sodium – alkali metal  \n(ii) Calcium – transition metal  \n(iii) Aluminium – boron family  \n(iv) Chlorine – noble gas*",
+     "options": [
+      "(i), (ii)",
+      "(ii) മാത്രം (only)",
+      "(ii), (iii)",
+      "(ii), (iv)"
+     ],
+     "answer": "D",
+     "explanation": "Calcium is an alkaline earth metal and chlorine a halogen.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആൽക്കലി ലോഹം അല്ലാത്തത് ഏത്?\n\n*Which is NOT an alkali metal?*",
+     "options": [
+      "ലിഥിയം (Lithium)",
+      "സോഡിയം (Sodium)",
+      "പൊട്ടാസ്യം (Potassium)",
+      "അലൂമിനിയം (Aluminium)"
+     ],
+     "answer": "D",
+     "explanation": "Alkali metals are in group 1. Aluminium is in group 13.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage II, Q.P. 154/2023-M (test 19-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കാലാവസ്ഥാ ബലൂണുകളിൽ നിറയ്ക്കുന്നതിനായി ഉപയോഗിക്കുന്ന ഉത്കൃഷ്ട വാതകം ഏതാണ്?\n\n*Which noble gas fills weather balloons?*",
+     "options": [
+      "ഹീലിയം (Helium)",
+      "നിയോൺ (Neon)",
+      "ആർഗോൺ (Argon)",
+      "ക്രിപ്റ്റോൺ (Krypton)"
+     ],
+     "answer": "A",
+     "explanation": "It is light and does not burn. Neon is used in signs.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage I, Q.P. 141/2023-M (test 05-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cooly_worker__malayalam.pdf"
     }
    ]
   },
@@ -1035,6 +1290,21 @@
      "year": 2026,
      "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ലെസ്സൈൻസ് പരീക്ഷണത്തിലൂടെ തിരിച്ചറിയുന്നതിന് സാധിക്കാത്ത മൂലകം ഏത്?\n\n*Which element can NOT be found with Lassaigne's test?*",
+     "options": [
+      "നൈട്രജൻ (Nitrogen)",
+      "ക്ലോറിൻ (Chlorine)",
+      "ഓക്സിജൻ (Oxygen)",
+      "സൾഫർ (Sulphur)"
+     ],
+     "answer": "C",
+     "explanation": "The test melts an organic compound with sodium. It shows nitrogen, sulphur and halogens.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
     }
    ]
   },
@@ -1374,6 +1644,36 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'അൽനിക്കോ' എന്ന ലോഹസങ്കരത്തിൽ ഉൾപ്പെടാത്ത ലോഹം ഏത്?\n\n*Which metal is NOT in Alnico?*",
+     "options": [
+      "മഗ്നീഷ്യം (Magnesium)",
+      "ഇരുമ്പ് (Iron)",
+      "അലുമിനിയം (Aluminium)",
+      "കൊബാൾട്ട് (Cobalt)"
+     ],
+     "answer": "A",
+     "explanation": "Al + Ni + Co with iron. It is used for permanent magnets.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വാഹനങ്ങളിലെ ബാറ്ററിയിൽ ഉപയോഗിക്കുന്ന ആസിഡ് ഏതാണ്?\n\n*Which acid is in vehicle batteries?*",
+     "options": [
+      "ഹൈഡ്രോക്ലോറിക് ആസിഡ് (Hydrochloric)",
+      "നൈട്രിക് ആസിഡ് (Nitric)",
+      "സൾഫ്യൂരിക് ആസിഡ് (Sulphuric)",
+      "ഫോസ്ഫോറിക് ആസിഡ് (Phosphoric)"
+     ],
+     "answer": "C",
+     "explanation": "It is called the king of chemicals, and is made by the contact process.",
+     "year": 2023,
+     "paper": "LGS Preliminary Exam, Stage I, Q.P. 141/2023-M (test 05-08-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-08/qp__cooly_worker__malayalam.pdf"
     }
    ]
   },
@@ -1702,6 +2002,96 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ബാത്തിങ് സോപ്പ് നിർമ്മാണത്തിന് ഉപയോഗിക്കുന്ന പൊട്ടാസ്യം സംയുക്തം:\n\n*The potassium compound used to make bathing soap:*",
+     "options": [
+      "പൊട്ടാസ്യം ക്ലോറൈഡ് (Potassium chloride)",
+      "പൊട്ടാസ്യം സൾഫേറ്റ് (Potassium sulphate)",
+      "പൊട്ടാസ്യം ഹൈഡ്രോക്സൈഡ് (Potassium hydroxide)",
+      "പൊട്ടാസ്യം ബ്രോമൈറ്റ് (Potassium bromite)"
+     ],
+     "answer": "C",
+     "explanation": "KOH gives soft soap and NaOH hard washing soap.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പാൽ കേടാകാതെ സൂക്ഷിക്കാൻ ഉപയോഗിക്കുന്ന രീതിയെ പറയുന്ന പേരെന്ത്?\n\n*What is the method of keeping milk from spoiling called?*",
+     "options": [
+      "റിഫൈനിംഗ് (Refining)",
+      "പാസ്ചറൈസേഷൻ (Pasteurisation)",
+      "അനീലിംഗ് (Annealing)",
+      "വാൻആർക്കൽ പ്രവർത്തനം (Van Arkel process)"
+     ],
+     "answer": "B",
+     "explanation": "Milk is heated and quickly cooled to kill germs. It is named after Louis Pasteur.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭക്ഷണ പദാർത്ഥങ്ങൾ കേടുകൂടാതെ സൂക്ഷിക്കാൻ ചേർക്കുന്ന രാസവസ്തു:\n\n*The chemical added to stop food from spoiling:*",
+     "options": [
+      "സാക്കറിൻ (Saccharin)",
+      "സോഡിയം ബെൻസോയേറ്റ് (Sodium benzoate)",
+      "സോഡിയം ഹൈഡ്രോക്സൈഡ് (Sodium hydroxide)",
+      "സോഡിയം കാർബണേറ്റ് (Sodium carbonate)"
+     ],
+     "answer": "B",
+     "explanation": "Saccharin is an artificial sweetener.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യമായി നിർമ്മിക്കപ്പെട്ട കൃത്രിമ നൂൽത്തരം ഏതാണ്?\n\n*The first fully synthetic fibre:*",
+     "options": [
+      "നൈലോൺ (Nylon)",
+      "ബേക്കലൈറ്റ് (Bakelite)",
+      "പോളിത്തീൻ (Polythene)",
+      "പോളിവിനൈൽ ക്ലോറൈഡ് (PVC)"
+     ],
+     "answer": "A",
+     "explanation": "Wallace Carothers made nylon in 1935.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'ബേക്കിംഗ് സോഡ' എന്ന പദാർത്ഥത്തിന്റെ രാസസൂത്രം ഏതാണ്?\n\n*The formula of baking soda:*",
+     "options": [
+      "Na₂CO₃",
+      "NaHCO₃",
+      "NaNO₂",
+      "NaOH"
+     ],
+     "answer": "B",
+     "explanation": "It is sodium bicarbonate. Na₂CO₃·10H₂O is washing soda and NaOH caustic soda.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പഞ്ചസാരയിലെ ഘടക മൂലകങ്ങൾ ഏതൊക്കെയാണ്?\n\n*Which elements make up sugar?*",
+     "options": [
+      "കാർബൺ, ഹൈഡ്രജൻ, ഓക്‌സിജൻ (Carbon, hydrogen, oxygen)",
+      "നൈട്രജൻ, ഹൈഡ്രജൻ, ക്ലോറിൻ (Nitrogen, hydrogen, chlorine)",
+      "ഹൈഡ്രജൻ, ഓക്‌സിജൻ, ക്ലോറിൻ (Hydrogen, oxygen, chlorine)",
+      "കാർബൺ, ഹൈഡ്രജൻ, നൈട്രജൻ (Carbon, hydrogen, nitrogen)"
+     ],
+     "answer": "A",
+     "explanation": "Cane sugar is sucrose, C₁₂H₂₂O₁₁.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
     }
    ]
   }

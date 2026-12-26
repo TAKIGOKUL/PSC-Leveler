@@ -455,6 +455,216 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "400-നും 1100 നും ഇടയ്ക്ക് 6 ന്റെ എത്ര ഗുണിതങ്ങൾ ഉണ്ട്?\n\n*How many multiples of 6 are between 400 and 1100?*",
+     "options": [
+      "117",
+      "116",
+      "115",
+      "118"
+     ],
+     "answer": "A",
+     "explanation": "They run from 402 to 1098. (1098 − 402) ÷ 6 + 1 = 117.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്ത സംഖ്യകളിൽ 12-ന്റെ ഗുണിതം ഏത്?\n\n*Which of these is a multiple of 12?*",
+     "options": [
+      "3816",
+      "3247",
+      "3649",
+      "3347"
+     ],
+     "answer": "A",
+     "explanation": "It must divide by 3 and 4. 3+8+1+6 = 18, and 16 divides by 4.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "6²¹ ന്റെ ഒന്നിന്റെ സ്ഥാനത്തെ അക്കം:\n\n*The units digit of 6²¹:*",
+     "options": [
+      "6",
+      "2",
+      "4",
+      "8"
+     ],
+     "answer": "A",
+     "explanation": "Any power of 6 ends in 6. The same is true of 1 and 5.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "രണ്ടു സംഖ്യകളുടെ ല.സാ.ഗു. 7700 ഉം ഉ.സാ.ഘ. 11 ഉം ആണ്. അതിൽ ഒരു സംഖ്യ 275 ആണെങ്കിൽ മറ്റേ സംഖ്യ ഏത്?\n\n*The LCM of two numbers is 7700 and the HCF 11. One number is 275. What is the other?*",
+     "options": [
+      "279",
+      "283",
+      "308",
+      "318"
+     ],
+     "answer": "C",
+     "explanation": "LCM × HCF = product. 7700 × 11 ÷ 275 = 308.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചുവടെ കൊടുത്തിട്ടുള്ളവയിൽ അനഘ സംഖ്യ (Perfect Number) അല്ലാത്തത് ഏത്?\n\n*Which is NOT a perfect number?*",
+     "options": [
+      "6",
+      "28",
+      "(A) യും (B) യും (Both A and B)",
+      "4"
+     ],
+     "answer": "D",
+     "explanation": "A perfect number equals the sum of its smaller factors: 1+2+3 = 6 and 1+2+4+7+14 = 28.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "24 മീറ്ററും 16 മീറ്ററും നീളമുള്ള രണ്ട് PVC പൈപ്പുകൾ ഒരേ നീളത്തിലും പരമാവധി നീളത്തിലും മുറിക്കണം. ഓരോ കഷ്ണത്തിന്റെയും പരമാവധി നീളം എത്രയായിരിക്കും?\n\n*Pipes of 24 m and 16 m must be cut into equal pieces as long as possible. How long is each piece?*",
+     "options": [
+      "10 മീറ്റർ (10 m)",
+      "16 മീറ്റർ (16 m)",
+      "8 മീറ്റർ (8 m)",
+      "4 മീറ്റർ (4 m)"
+     ],
+     "answer": "C",
+     "explanation": "This is the HCF of 24 and 16.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മൂന്ന് ട്രാഫിക് ലൈറ്റുകൾ 60 സെക്കന്റിലും 120 സെക്കന്റിലും 24 സെക്കന്റിലും പച്ചയായി മാറുന്നു. രാവിലെ 7 മണിക്ക് എല്ലാം പച്ചയായിരുന്നു. എത്ര സമയം കഴിഞ്ഞ് മൂന്നും ഒരേ സമയം വീണ്ടും പച്ചയാകും?\n\n*Three traffic lights turn green every 60, 120 and 24 seconds. All were green at 7 am. After how long will all be green together again?*",
+     "options": [
+      "24 മണിക്കൂർ (24 hours)",
+      "12 മണിക്കൂർ (12 hours)",
+      "120 മിനിട്ട് (120 minutes)",
+      "2 മിനിട്ട് (2 minutes)"
+     ],
+     "answer": "D",
+     "explanation": "The LCM is 120 seconds = 2 minutes.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ലക്ഷത്തിൽ എത്ര 1000 ഉണ്ട്?\n\n*How many thousands are in one lakh?*",
+     "options": [
+      "10",
+      "100",
+      "1",
+      "1000"
+     ],
+     "answer": "B",
+     "explanation": "1,00,000 ÷ 1,000 = 100.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മൂന്നു ബൾബുകൾ യഥാക്രമം 3, 4, 5 മിനുട്ടുകൾ ഇടവിട്ട് പ്രകാശിക്കും. അവയെല്ലാം ഒരുമിച്ച് 8 A.M. ന് കത്തിയെങ്കിൽ, വീണ്ടും എപ്പോൾ ഒരുമിച്ച് പ്രകാശിക്കും?\n\n*Three bulbs flash every 3, 4 and 5 minutes. All flash together at 8 am. When do they next flash together?*",
+     "options": [
+      "8.30 A.M.",
+      "8.35 A.M.",
+      "9.15 A.M.",
+      "9 A.M."
+     ],
+     "answer": "D",
+     "explanation": "The LCM of 3, 4 and 5 is 60 minutes.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "2, 4, 6 എന്നീ സംഖ്യകളുടെ ഉ.സാ.ഘ. ഏത്?\n\n*The HCF of 2, 4 and 6:*",
+     "options": [
+      "2",
+      "4",
+      "6",
+      "1"
+     ],
+     "answer": "A",
+     "explanation": "2 is the largest number that divides all three. Their LCM is 12.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "3, 6, 2 ഈ സംഖ്യകളുടെ ല.സാ.ഗു എത്ര?\n\n*The LCM of 3, 6 and 2:*",
+     "options": [
+      "12",
+      "6",
+      "18",
+      "36"
+     ],
+     "answer": "B",
+     "explanation": "6 is the smallest number all three divide.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "243 ന് എത്ര ഘടകങ്ങൾ ഉണ്ട്?\n\n*How many factors does 243 have?*",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": "D",
+     "explanation": "243 = 3⁵, so 5 + 1 = 6: 1, 3, 9, 27, 81, 243.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "8, 9, 10, 15, 20 എന്നീ സംഖ്യകൾകൊണ്ട് ഹരിക്കുമ്പോൾ 5 ശിഷ്ടം വരുന്ന ഏറ്റവും ചെറിയ സംഖ്യ ഏത്?\n\n*The smallest number that leaves 5 when divided by 8, 9, 10, 15 and 20:*",
+     "options": [
+      "245",
+      "365",
+      "545",
+      "605"
+     ],
+     "answer": "B",
+     "explanation": "LCM = 360, then add 5.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു രണ്ടക്കസംഖ്യയുടെ അക്കങ്ങൾ പരസ്പരം മാറ്റിയെഴുതി ആദ്യസംഖ്യയോട് കൂട്ടിയാൽ, തുകയെ ഏത് കൊണ്ട് നിശ്ശേഷം ഹരിക്കാം?\n\n*A two-digit number is added to the number with its digits swapped. The sum always divides by:*",
+     "options": [
+      "3",
+      "5",
+      "9",
+      "11"
+     ],
+     "answer": "D",
+     "explanation": "(10a + b) + (10b + a) = 11(a + b).",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
     }
    ]
   },
@@ -904,6 +1114,291 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തുക കാണുക: 13.07, 21, 0.3, 1.25, 0.137, 26.546\n\n*Find the sum: 13.07, 21, 0.3, 1.25, 0.137, 26.546*",
+     "options": [
+      "61.203",
+      "62.303",
+      "61.303",
+      "ഇതൊന്നുമല്ല (None)"
+     ],
+     "answer": "B",
+     "explanation": "Write the decimal points in one line and add: 62.303.",
+     "year": 2021,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 029/2021-M (test 20-02-2021; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2021-03/malay.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1 + 1/2 + 1/4 + 1/8 + 1/16 + 1/32 =",
+     "options": [
+      "31/32",
+      "30/32",
+      "63/32",
+      "61/32"
+     ],
+     "answer": "C",
+     "explanation": "The sum is 2 − 1/32 = 63/32.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "13.01 + 14.032 − 10.43 =",
+     "options": [
+      "16.612",
+      "16.606",
+      "15.066",
+      "16.660"
+     ],
+     "answer": "A",
+     "explanation": "27.042 − 10.430 = 16.612.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "15625 എന്ന സംഖ്യയുടെ വർഗ്ഗമൂലം കാണുക:\n\n*Find the square root of 15625:*",
+     "options": [
+      "125",
+      "225",
+      "75",
+      "155"
+     ],
+     "answer": "A",
+     "explanation": "12 × 13 = 156, then 25: so 125.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1/2 + 1/4 + 1/8 + 1/16 ന്റെ ദശാംശ രൂപം ഏത്?\n\n*What is 1/2 + 1/4 + 1/8 + 1/16 as a decimal?*",
+     "options": [
+      "0.8375",
+      "0.7375",
+      "0.9375",
+      "0.6375"
+     ],
+     "answer": "C",
+     "explanation": "The sum is 15/16 = 0.9375.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "(1/2)² + (1/√4)² ന്റെ വില എത്ര?\n\n*What is (1/2)² + (1/√4)²?*",
+     "options": [
+      "1/8",
+      "2/8",
+      "1/4",
+      "1/2"
+     ],
+     "answer": "D",
+     "explanation": "√4 = 2, so it is 1/4 + 1/4 = 1/2.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "40 − 8 ÷ 2 × 3 =",
+     "options": [
+      "48",
+      "38",
+      "28",
+      "18"
+     ],
+     "answer": "C",
+     "explanation": "Divide and multiply first: 8 ÷ 2 × 3 = 12, and 40 − 12 = 28.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "18.793 നോട് ഏതു സംഖ്യ കൂട്ടിയാൽ 50 കിട്ടും?\n\n*What must be added to 18.793 to get 50?*",
+     "options": [
+      "31.702",
+      "32.107",
+      "31.207",
+      "31.027"
+     ],
+     "answer": "C",
+     "explanation": "50.000 − 18.793 = 31.207.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചുവടെ കൊടുത്തിട്ടുള്ള സംഖ്യകളിൽ പൂർണ്ണവർഗ്ഗസംഖ്യയാകാൻ സാധ്യത ഇല്ലാത്തത് ഏത്?\n\n*Which of these can't be a perfect square?*",
+     "options": [
+      "1225",
+      "2502",
+      "6724",
+      "3721"
+     ],
+     "answer": "B",
+     "explanation": "A square never ends in 2, 3, 7 or 8. The others are 35², 82² and 61².",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1/16 ന്റെ 2/3 മടങ്ങ് എത്ര?\n\n*What is 2/3 of 1/16?*",
+     "options": [
+      "1/24",
+      "2/16",
+      "3/24",
+      "4/24"
+     ],
+     "answer": "A",
+     "explanation": "2 ÷ 48 = 1/24.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1/2 + 1/2² + 1/2³ ന്റെ ദശാംശ രൂപം:\n\n*1/2 + 1/2² + 1/2³ as a decimal:*",
+     "options": [
+      "0.785",
+      "0.875",
+      "0.578",
+      "0.155"
+     ],
+     "answer": "B",
+     "explanation": "0.5 + 0.25 + 0.125 = 0.875.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "√1.4641 എത്ര?\n\n*What is √1.4641?*",
+     "options": [
+      "12.1",
+      "1.21",
+      "0.121",
+      "12.01"
+     ],
+     "answer": "B",
+     "explanation": "121² = 14641. Four decimal places become two.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ വലുത് ഏത്?\n\n*Which is the largest?*",
+     "options": [
+      "10.0765",
+      "10.1765",
+      "10.2765",
+      "10.7650"
+     ],
+     "answer": "D",
+     "explanation": "Compare the first decimal place: 0, 1, 2, 7.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചുവടെ കൊടുത്തിരിക്കുന്നവയിൽ പൂർണ വർഗം ഏത്?\n\n*Which is a perfect square?*",
+     "options": [
+      "25 × 10³",
+      "0.016",
+      "9 × 10² × 1",
+      "36 × 10⁵"
+     ],
+     "answer": "C",
+     "explanation": "900 = 30². An odd power of 10 does not give a perfect square here.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1/3, 5/7, 2/9 ആരോഹണക്രമത്തിൽ എഴുതിയാൽ:\n\n*Write 1/3, 5/7 and 2/9 from smallest to largest:*",
+     "options": [
+      "2/9, 1/3, 5/7",
+      "1/3, 2/9, 5/7",
+      "2/9, 5/7, 1/3",
+      "5/7, 1/3, 2/9"
+     ],
+     "answer": "A",
+     "explanation": "About 0.22, 0.33 and 0.71.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "2[2 + 29{39 − 2(17 + 2)}] =",
+     "options": [
+      "62",
+      "44",
+      "84",
+      "92"
+     ],
+     "answer": "A",
+     "explanation": "39 − 38 = 1. Then 2(2 + 29) = 62.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1 + 1/(1 − 1/2) =",
+     "options": [
+      "1/2",
+      "3",
+      "2",
+      "1"
+     ],
+     "answer": "B",
+     "explanation": "1 ÷ 1/2 = 2, and 1 + 2 = 3.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "300 − (5 − 0.2)/0.16 എത്ര?\n\n*What is 300 − (5 − 0.2)/0.16?*",
+     "options": [
+      "297",
+      "270",
+      "0",
+      "299.7"
+     ],
+     "answer": "B",
+     "explanation": "4.8 ÷ 0.16 = 30.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "√0.0081 എത്ര?\n\n*What is √0.0081?*",
+     "options": [
+      "0.09",
+      "0.9",
+      "0.91",
+      "0.009"
+     ],
+     "answer": "A",
+     "explanation": "0.09 × 0.09 = 0.0081.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
     }
    ]
   },
@@ -1352,6 +1847,81 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു മട്ടത്രികോണത്തിന്റെ ലംബവശങ്ങളുടെ നീളങ്ങൾ യഥാക്രമം 10 cm ഉം 8 cm ഉം ആണ്. ഈ വശങ്ങളുടെ നീളങ്ങൾ യഥാക്രമം 20% ഉം 25% വർദ്ധിപ്പിച്ചാൽ പരപ്പളവിലെ വർദ്ധനവ്:\n\n*The sides at the right angle of a triangle are 10 cm and 8 cm. If they grow by 20% and 25%, by how much does the area grow?*",
+     "options": [
+      "20%",
+      "25%",
+      "40%",
+      "50%"
+     ],
+     "answer": "D",
+     "explanation": "1.2 × 1.25 = 1.5, so the area grows by 50%.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 053/2022-M (test 15-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "500 രൂപ വിലയുള്ള കസേര 10% ഡിസ്കൗണ്ട് അനുവദിച്ചു വിറ്റാൽ നഷ്ടം എത്ര?\n\n*A ₹500 chair is sold at a 10% discount. How much less is received?*",
+     "options": [
+      "15 രൂപ (₹15)",
+      "40 രൂപ (₹40)",
+      "50 രൂപ (₹50)",
+      "60 രൂപ (₹60)"
+     ],
+     "answer": "C",
+     "explanation": "10% of 500 = 50.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സാത്വിക് 35 ലക്ഷം രൂപയ്ക്ക് ഒരു പഴയ വീട് വാങ്ങുകയും 3 ലക്ഷം രൂപ അറ്റകുറ്റ പണികൾക്കായി ചെലവഴിക്കുകയും ചെയ്തു. പിന്നെ അത് 5% ലാഭത്തിൽ വിറ്റു. എത്ര രൂപ കിട്ടി?\n\n*Sathwik bought a house for ₹35 lakh, spent ₹3 lakh on repairs, and sold it at 5% profit. How much was received?*",
+     "options": [
+      "36,75,000 രൂപ (₹36,75,000)",
+      "39,90,000 രൂപ (₹39,90,000)",
+      "36,90,000 രൂപ (₹36,90,000)",
+      "39,75,000 രൂപ (₹39,75,000)"
+     ],
+     "answer": "B",
+     "explanation": "Total cost 38 lakh. 5% is 1.9 lakh, so 39.9 lakh.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "750 രൂപയ്ക്ക് വാങ്ങിയ ഒരു സാധനം 14% ലാഭം കിട്ടണമെങ്കിൽ എത്ര രൂപയ്ക്ക് വിൽക്കണം?\n\n*An item is bought for ₹750. At what price must it be sold for 14% profit?*",
+     "options": [
+      "105",
+      "805",
+      "855",
+      "850"
+     ],
+     "answer": "C",
+     "explanation": "14% of 750 = 105, and 750 + 105 = 855.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "12,000 രൂപ വീതം രണ്ടു മേശ വിറ്റപ്പോൾ ഒന്നിന് 20% ലാഭവും രണ്ടാമത്തേതിന് 20% നഷ്ടവും വന്നാൽ ആകെ ലാഭനഷ്ടം:\n\n*Two tables are sold for ₹12,000 each, one at 20% profit and one at 20% loss. Overall there is:*",
+     "options": [
+      "ലാഭവുമില്ല, നഷ്ടവുമില്ല (No profit or loss)",
+      "10% ലാഭം (10% profit)",
+      "4% നഷ്ടം (4% loss)",
+      "15% നഷ്ടം (15% loss)"
+     ],
+     "answer": "C",
+     "explanation": "With the same selling price the loss is (20²/100)% = 4%. Cost was 10,000 + 15,000 = 25,000.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
     }
    ]
   },
@@ -2115,6 +2685,171 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അമ്മുവിന് കിട്ടിയ മാർക്കുകൾ 32, 45, 50, 28, 40 എന്നിവയാണ്. എങ്കിൽ ശരാശരി മാർക്കെത്ര?\n\n*Ammu's marks are 32, 45, 50, 28 and 40. What is the average?*",
+     "options": [
+      "77",
+      "68",
+      "39",
+      "40"
+     ],
+     "answer": "C",
+     "explanation": "195 ÷ 5 = 39.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "റാണിയുടെ വയസ്സിനേക്കാൾ 10 കൂടുതലാണ് രവിയുടെ വയസ്സ്. രവിയുടെ വയസ്സിനേക്കാൾ 8 കുറവാണ് സുമയുടെ വയസ്സ്. സുമയുടെ വയസ്സ് 64 ആണെങ്കിൽ റാണിയുടെ വയസ്സ് എത്ര?\n\n*Ravi is 10 years older than Rani. Suma is 8 years younger than Ravi. Suma is 64. How old is Rani?*",
+     "options": [
+      "82",
+      "66",
+      "56",
+      "62"
+     ],
+     "answer": "D",
+     "explanation": "Ravi = 64 + 8 = 72. Rani = 72 − 10 = 62.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ദിവസത്തെ ശരാശരി പാൽ വരുമാനം 150 രൂപയാണ്. ഇതേ രീതിയിൽ തുടർന്നാൽ ജൂൺ മാസത്തിൽ എത്ര രൂപ കിട്ടും?\n\n*Average milk income is ₹150 a day. At this rate, how much is earned in June?*",
+     "options": [
+      "4,650 രൂപ (₹4,650)",
+      "4,500 രൂപ (₹4,500)",
+      "4,560 രൂപ (₹4,560)",
+      "150 രൂപ (₹150)"
+     ],
+     "answer": "B",
+     "explanation": "June has 30 days: 150 × 30 = 4,500.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "15 ജോലിക്കാരിൽ നിന്നും 32 വയസ്സുള്ള ഒരാൾ സ്ഥലം മാറിപ്പോയി. പകരം മറ്റൊരാൾ വന്നപ്പോൾ ശരാശരി വയസ്സ് 1 കൂടി. പുതുതായി വന്ന ആളുടെ പ്രായം എത്ര?\n\n*One of 15 workers, aged 32, leaves. A new person joins and the average age rises by 1. How old is the new person?*",
+     "options": [
+      "50",
+      "48",
+      "49",
+      "47"
+     ],
+     "answer": "D",
+     "explanation": "The total rises by 15 × 1, so 32 + 15 = 47.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "2 കൊല്ലം മുമ്പ് അമ്മയ്ക്ക് മകളുടെ 4 മടങ്ങ് വയസ്സായിരുന്നു. 2 കൊല്ലം കഴിഞ്ഞാൽ 3 മടങ്ങ് വയസ്സാകും. മകളുടെ ഇപ്പോഴത്തെ വയസ്സ് എത്ര?\n\n*Two years ago a mother was 4 times as old as her daughter. In two years it will be 3 times. How old is the daughter now?*",
+     "options": [
+      "15",
+      "5",
+      "10",
+      "20"
+     ],
+     "answer": "C",
+     "explanation": "Two years ago: 8 and 32. In two years: 12 and 36.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "15 സെ.മീ. നീളമുള്ള വര AB യുടെ 2/3 ഭാഗം ആകുന്ന വിധത്തിൽ C അടയാളപ്പെടുത്തി. AC യുടെ 1/2 ഭാഗം ആകുന്ന വിധത്തിൽ D അടയാളപ്പെടുത്തിയാൽ, AB യുടെ എത്ര ഭാഗമാണ് AD?\n\n*AB is 15 cm. AC is 2/3 of AB, and AD is 1/2 of AC. What part of AB is AD?*",
+     "options": [
+      "1/2",
+      "1/3",
+      "1/5",
+      "1/6"
+     ],
+     "answer": "B",
+     "explanation": "1/2 × 2/3 = 1/3, which is 5 cm.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "5 കുട്ടികളുടെ ഇപ്പോഴത്തെ വയസ്സുകളുടെ തുക 48 ആണ്. 5 വർഷത്തിന് ശേഷം അവരുടെ ആകെ വയസ്സ് എത്ര?\n\n*The ages of 5 children add up to 48. What will they add up to in 5 years?*",
+     "options": [
+      "58",
+      "70",
+      "73",
+      "75"
+     ],
+     "answer": "C",
+     "explanation": "48 + 5 × 5 = 73.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അഞ്ച് വിഷയങ്ങൾക്കുള്ള ശരാശരി മാർക്ക് 89. ആറാമത്തെ വിഷയം കൂടി കിട്ടിയപ്പോൾ ശരാശരി 90 ആയാൽ, ആറാമത്തെ വിഷയത്തിന്റെ മാർക്ക് എത്ര?\n\n*The average of 5 subjects is 89. With the sixth it is 90. What is the sixth mark?*",
+     "options": [
+      "85",
+      "79",
+      "95",
+      "91"
+     ],
+     "answer": "C",
+     "explanation": "6 × 90 − 5 × 89 = 540 − 445 = 95.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അച്ഛന്റെയും മകന്റെയും വയസ് 7 : 3 എന്ന അനുപാതത്തിലാണ്. വ്യത്യാസം 36 ആയാൽ മകന്റെ വയസ്സ് എത്ര?\n\n*The ages of a father and son are in the ratio 7 : 3 and differ by 36. How old is the son?*",
+     "options": [
+      "21",
+      "27",
+      "24",
+      "18"
+     ],
+     "answer": "B",
+     "explanation": "4 parts = 36, so 1 part = 9 and 3 parts = 27.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "A : B = 2 : 3, B : C = 4 : 5 ആയാൽ C : A എത്ര?\n\n*If A : B = 2 : 3 and B : C = 4 : 5, what is C : A?*",
+     "options": [
+      "15 : 8",
+      "5 : 2",
+      "8 : 5",
+      "8 : 15"
+     ],
+     "answer": "A",
+     "explanation": "A : B : C = 8 : 12 : 15.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പേനയുടെയും പുസ്തകത്തിന്റെയും വിലകൾ 3 : 5 എന്ന അംശബന്ധത്തിലാണ്. പുസ്തകത്തിന് 12 രൂപ കൂടുതലാണ്. രണ്ടിനും കൂടി ആകെ വിലയെത്ര?\n\n*A pen and a book cost in the ratio 3 : 5. The book costs ₹12 more. What do both cost?*",
+     "options": [
+      "18",
+      "48",
+      "30",
+      "72"
+     ],
+     "answer": "B",
+     "explanation": "2 parts = 12, so 8 parts = 48.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
     }
    ]
   },
@@ -2464,6 +3199,81 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "240 മീറ്റർ നീളമുള്ള ഒരു ട്രെയിൻ ഒരു പോസ്റ്റ് കടന്നുപോകുന്നതിന് 24 സെക്കന്റ് വേണം. 750 മീറ്റർ നീളമുള്ള പ്ലാറ്റ്ഫോം കടന്നു പോകുന്നതിന് എത്ര സമയം വേണം?\n\n*A 240 m train passes a post in 24 seconds. How long does it take to pass a 750 m platform?*",
+     "options": [
+      "96 സെക്കന്റ് (96 s)",
+      "89 സെക്കന്റ് (89 s)",
+      "76 സെക്കന്റ് (76 s)",
+      "99 സെക്കന്റ് (99 s)"
+     ],
+     "answer": "D",
+     "explanation": "Speed = 10 m/s. Distance = 240 + 750 = 990 m, so 99 s.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage II, Q.P. 060/2022-M (test 28-05-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ബസ്‌യാത്രയുടെ ആദ്യത്തെ 120 Km ദൂരം ശരാശരി 30 Km/h വേഗത്തിലും അടുത്ത 120 Km ശരാശരി 20 Km/h വേഗത്തിലുമാണ് സഞ്ചരിച്ചത്. മുഴുവൻ യാത്രയിലെ ശരാശരി വേഗം എത്രയാണ്?\n\n*A bus goes 120 km at 30 km/h and the next 120 km at 20 km/h. What is its average speed?*",
+     "options": [
+      "25 Km/h",
+      "24 Km/h",
+      "20 Km/h",
+      "30 Km/h"
+     ],
+     "answer": "B",
+     "explanation": "240 km in 4 + 6 = 10 hours = 24 km/h.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 068/2022-M (test 11-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "120 മീറ്റർ നീളമുള്ള തീവണ്ടി 108 കി.മീ./മണിക്കൂർ വേഗത്തിൽ സഞ്ചരിക്കുന്നു. 180 മീറ്റർ നീളമുള്ള ഒരു പാലം കടന്നുപോകാൻ എത്ര സമയം എടുക്കും?\n\n*A 120 m train goes at 108 km/h. How long does it take to cross a 180 m bridge?*",
+     "options": [
+      "12 സെക്കന്റ് (12 s)",
+      "10 സെക്കന്റ് (10 s)",
+      "8 സെക്കന്റ് (8 s)",
+      "6 സെക്കന്റ് (6 s)"
+     ],
+     "answer": "B",
+     "explanation": "108 km/h = 30 m/s. (120 + 180) ÷ 30 = 10 s.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "120 കിലോമീറ്റർ/മണിക്കൂർ വേഗത്തിൽ ഓടുന്ന ഒരു വാഹനം ഒരു മിനിറ്റ് കൊണ്ട് എത്ര ദൂരം സഞ്ചരിക്കും?\n\n*A vehicle goes at 120 km/h. How far does it go in one minute?*",
+     "options": [
+      "1 കി.മീ. (1 km)",
+      "2 കി.മീ. (2 km)",
+      "3 കി.മീ. (3 km)",
+      "4 കി.മീ. (4 km)"
+     ],
+     "answer": "B",
+     "explanation": "120 ÷ 60 = 2.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 239/2023-M (test 09-12-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-12/239_2023_set_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരാൾ ഒരു മണിക്കൂറിൽ രണ്ടര കിലോമീറ്റർ നടക്കുമെങ്കിൽ, ഒരു കിലോമീറ്റർ നടക്കാൻ എത്ര മിനിറ്റ് വേണം?\n\n*A person walks 2½ km in an hour. How many minutes does 1 km take?*",
+     "options": [
+      "30 മിനിറ്റ് (30 minutes)",
+      "24 മിനിറ്റ് (24 minutes)",
+      "45 മിനിറ്റ് (45 minutes)",
+      "48 മിനിറ്റ് (48 minutes)"
+     ],
+     "answer": "B",
+     "explanation": "60 ÷ 2.5 = 24.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
     }
    ]
   },
@@ -2860,6 +3670,51 @@
      "year": 2023,
      "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നീളം 3 3/4 മീറ്ററും, വീതി 9 1/3 മീറ്ററും ആയ ചതുരത്തിന്റെ പരപ്പളവ് എത്ര ചതുരശ്രമീറ്ററാണ്?\n\n*A rectangle is 3 3/4 m by 9 1/3 m. What is its area in square metres?*",
+     "options": [
+      "35",
+      "27 1/4",
+      "30",
+      "35 1/4"
+     ],
+     "answer": "A",
+     "explanation": "15/4 × 28/3 = 35.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage IV, Q.P. 071/2022-M (test 19-06-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-06/071_2022_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സമചതുരാകൃതിയായ ഒരു സ്ഥലത്തിന് 9216 ചതുരശ്രമീറ്റർ പരപ്പളവാണുള്ളത്. ഇതിന്റെ ഒരു വശത്തിന് എത്ര മീറ്റർ നീളമുണ്ട്?\n\n*A square plot has an area of 9216 sq m. How long is one side in metres?*",
+     "options": [
+      "86",
+      "94",
+      "96",
+      "84"
+     ],
+     "answer": "C",
+     "explanation": "96² = 9216.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സംഖ്യാത്രയങ്ങളിൽ a² + b² = c² പാലിക്കാത്തത് ഏത്?\n\n*Which set does NOT follow a² + b² = c²?*",
+     "options": [
+      "5, 12, 13",
+      "6, 8, 10",
+      "3, 4, 5",
+      "6, 15, 17"
+     ],
+     "answer": "D",
+     "explanation": "36 + 225 = 261, but 17² = 289. It would work with 8, 15, 17.",
+     "year": 2022,
+     "paper": "10th Level Common Preliminary Exam, Stage V, Q.P. 076/2022-M (test 02-07-2022; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2022-07/qp_76-mlm.pdf"
     }
    ]
   }
