@@ -85,6 +85,10 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
   bool _transcript = false;
   /// The full-screen read-aloud player, opened from the headphones button.
   bool _player = false;
+
+  /// Show was tapped in the listening view: keep the notes up, even sideways,
+  /// until the phone is upright again or reading goes on.
+  bool _showingPyqs = false;
   // Read aloud follows the phone's tilt, and a short hint asks for it each
   // time listening starts in portrait.
   bool _sensorOn = false;
@@ -183,12 +187,13 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
   /// Phone held sideways: a clean transcript view for listening.
   bool _wantsTranscript() {
     final mq = MediaQuery.maybeOf(context);
-    if (mq == null) return false;
+    if (mq == null || _showingPyqs) return false;
     final mobile = defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS;
     return _player || (mobile && mq.orientation == Orientation.landscape && mq.size.shortestSide < 600);
   }
 
   void _checkMode() {
+    if (MediaQuery.maybeOrientationOf(context) == Orientation.portrait) _showingPyqs = false;
     final want = _wantsTranscript();
     _syncRotation();
     if (want == _transcript || _doc == null) return;
@@ -289,6 +294,7 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
         content: const Text('Previous year questions are ready at the end of the notes.'),
         action: SnackBarAction(label: 'Show', onPressed: _scrollToPyqs),
         duration: const Duration(seconds: 6),
+        persist: false, // it must not outlive this page
       ));
     }
   }
@@ -365,6 +371,12 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
     final t = _topic;
     if (t == null) return;
     final mine = tts.ownerId == t.id && tts.isActive;
+    if (_showingPyqs && mine && tts.state == SpeakState.playing) {
+      setState(() {
+        _showingPyqs = false;
+        _checkMode();
+      });
+    }
     if (mine != _ttsMine) {
       setState(() => _ttsMine = mine);
       _syncRotation();
@@ -463,11 +475,29 @@ class _ReaderScreenState extends State<ReaderScreen> with WidgetsBindingObserver
     return 0;
   }
 
-  void _scrollToPyqs() {
+  /// Goes to the first past question not tried yet. Reading stops first:
+  /// the page follows the voice and would scroll straight back to it.
+  Future<void> _scrollToPyqs() async {
+    if (_ttsMine && tts.state == SpeakState.playing) await tts.pause();
+    if (!mounted) return;
+    if (_transcript) {
+      // The listening view has no questions in it.
+      setState(() {
+        _player = false;
+        _showingPyqs = true;
+        _checkMode();
+      });
+    }
+    WidgetsBinding.instance.addPostFrameCallback((_) => _revealPyqs());
+    WidgetsBinding.instance.ensureVisualUpdate();
+  }
+
+  void _revealPyqs() {
     final t = _topic;
+    if (!mounted || t == null) return;
     BuildContext? ctx;
-    if (t != null && app.gateOpen(t.id)) {
-      // The first past question not tried yet; the section header if all are.
+    if (app.gateOpen(t.id)) {
+      // The section header if all have been tried.
       for (final q in t.pyqs) {
         if (!app.isAttempted(q.id)) {
           ctx = _pyqTileKeys[q.id]?.currentContext;
