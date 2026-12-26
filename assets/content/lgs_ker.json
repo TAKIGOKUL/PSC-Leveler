@@ -256,6 +256,96 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ചുരങ്ങൾ - ശരിയായത്:  \n(i) താമരശ്ശേരി ചുരം - കോഴിക്കോടിനെ മൈസൂരുമായി ബന്ധിപ്പിക്കുന്നു  \n(ii) നാടുകാണി ചുരം - നിലമ്പൂർ, ഗൂഡല്ലൂർ വഴി ഊട്ടിയിലേക്ക്  \n(iii) കമ്പം ചുരം - കട്ടപ്പന, നെടുങ്കണ്ടം പ്രദേശങ്ങളെ കമ്പം, മധുരയുമായി ബന്ധിപ്പിക്കുന്നു\n\n*Mountain passes – which are right?  \n(i) Thamarassery joins Kozhikode with Mysuru  \n(ii) Nadukani leads from Nilambur through Gudalur to Ooty  \n(iii) Kambam joins Kattappana and Nedumkandam with Kambam and Madurai*",
+     "options": [
+      "(i) മാത്രം (only)",
+      "(ii) മാത്രം (only)",
+      "(i), (ii)",
+      "എല്ലാം (All)"
+     ],
+     "answer": "D",
+     "explanation": "All three are correct. The Palakkad Gap is the widest pass.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പടിഞ്ഞാറൻ തീരസമതലത്തിന്റെ സവിശേഷതകൾ:  \n(i) ഉപദ്വീപീയ പീഠഭൂമിക്കും അറബിക്കടലിനുമിടയിൽ  \n(ii) ഉയർത്തപ്പെട്ട തീരസമതലം  \n(iii) കായലുകൾ കാണപ്പെടുന്നു  \n(iv) നദികൾ ഡെൽറ്റകൾ രൂപം കൊള്ളുന്നു\n\n*Features of the western coastal plain:  \n(i) Between the peninsular plateau and the Arabian Sea  \n(ii) A raised coast  \n(iii) Has backwaters  \n(iv) Rivers form deltas*",
+     "options": [
+      "(i), (ii)",
+      "(ii), (iii)",
+      "(iii), (iv)",
+      "(i), (iii)"
+     ],
+     "answer": "D",
+     "explanation": "The west coast is a sunken coast, and its short, fast rivers form estuaries, not deltas.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സഹ്യപർവ്വതം എന്നും അറിയപ്പെടുന്ന പർവ്വതനിരയേത്?\n\n*Which range is also called the Sahyadri?*",
+     "options": [
+      "പശ്ചിമഘട്ടം (Western Ghats)",
+      "പൂർവ്വഘട്ടം (Eastern Ghats)",
+      "നീലഗിരിക്കുന്നുകൾ (Nilgiris)",
+      "പളനിക്കുന്നുകൾ (Palani hills)"
+     ],
+     "answer": "A",
+     "explanation": "The Western Ghats run about 1,600 km and became a World Heritage Site in 2012.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പശ്ചിമഘട്ടത്തിലെ ഏറ്റവും ഉയരം കൂടിയ കൊടുമുടി:\n\n*The highest peak of the Western Ghats:*",
+     "options": [
+      "അഗസ്ത്യമല (Agasthyamala)",
+      "പൊൻമുടി (Ponmudi)",
+      "ആനമുടി (Anamudi)",
+      "ഏഴിമല (Ezhimala)"
+     ],
+     "answer": "C",
+     "explanation": "Anamudi, 2,695 m, is in Idukki and is the highest peak of south India.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ സ്ഫടികമണൽ സമ്പന്നമായ ജില്ല:\n\n*The Kerala district rich in silica (glass) sand:*",
+     "options": [
+      "തൃശ്ശൂർ (Thrissur)",
+      "കോട്ടയം (Kottayam)",
+      "പാലക്കാട് (Palakkad)",
+      "ആലപ്പുഴ (Alappuzha)"
+     ],
+     "answer": "D",
+     "explanation": "The Cherthala area has the best deposits.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ കറുത്ത മണ്ണ് കാണപ്പെടുന്ന ജില്ല:\n\n*The Kerala district with black soil:*",
+     "options": [
+      "മലപ്പുറം (Malappuram)",
+      "കോഴിക്കോട് (Kozhikode)",
+      "പാലക്കാട് (Palakkad)",
+      "കാസർഗോഡ് (Kasaragod)"
+     ],
+     "answer": "C",
+     "explanation": "It is found in Chittur taluk, where cotton is grown.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
     }
    ]
   },
@@ -287,6 +377,10 @@
     {
      "heading": "Freshwater lakes and Ramsar sites",
      "body": "| Lake | District | Fact |\n|---|---|---|\n| **Sasthamkotta (ശാസ്താംകോട്ട)** | Kollam | **Largest freshwater lake** in Kerala; drinking-water source for Kollam |\n| **Vellayani (വെള്ളായണി)** | Thiruvananthapuram | Largest freshwater lake of the district; Kerala Agricultural University's college is on its bank |\n| **Pookode (പൂക്കോട്)** | Wayanad | Natural freshwater lake near Vythiri; a stream from it feeds the Kabani system |\n| Chembra lake | Wayanad | Heart-shaped lake on Chembra peak |\n| Kuttanad / Kole wetlands | Alappuzha / Thrissur–Malappuram | Farming wetlands below or near sea level |\n\n**Ramsar sites (റാംസർ സൈറ്റുകൾ)**\nKerala has **three Ramsar wetlands**, all declared in **2002**:\n1. **Vembanad–Kol wetland** (includes the Thrissur–Ponnani Kole lands)\n2. **Ashtamudi**\n3. **Sasthamkotta**\n\nThe Ramsar Convention (1971) is named after **Ramsar in Iran**. **World Wetlands Day** is **2 February**.\n\n**Common PSC pairs**\n- Pookode – **Wayanad** (not Kannur)\n- Vellayani – **Thiruvananthapuram**\n- Ashtamudi and Sasthamkotta – **Kollam** (not Ernakulam)\n- Vembanad – Alappuzha, Kottayam, Ernakulam\n\nMemory hook: **\"Sasthamkotta is sweet, Vembanad is salty\"** – Sasthamkotta is fresh water; Vembanad and Ashtamudi are brackish."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Kautilya's Arthasastra calls the Periyar 'Choorni'. The Pamba was called Baris.\n- Palaruvi, near Aryankavu, is on the Kallada river in Kollam. Perunthenaruvi is in Pathanamthitta, Soochipara in Wayanad and Cheeyappara in Idukki."
     }
    ],
    "keyPoints": [
@@ -497,6 +591,30 @@
      ],
      "answer": "C",
      "explanation": "Manjeshwaram puzha (മഞ്ചേശ്വരം പുഴ), only about 16 km long, is both the shortest and the northernmost river of Kerala. Memory hook: the river at the top of the map is also the smallest."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രാചീന കാലത്ത് ചൂർണി എന്നറിയപ്പെട്ടിരുന്ന നദി?\n\n*Which river was called 'Choorni' in ancient times?*",
+     "options": [
+      "പെരിയാർ (Periyar)",
+      "പമ്പ (Pamba)",
+      "ഭാരതപ്പുഴ (Bharathappuzha)",
+      "ചാലിയാർ (Chaliyar)"
+     ],
+     "answer": "A",
+     "explanation": "Kautilya's Arthasastra calls the Periyar 'Choorni'. The Pamba was called Baris."
+    },
+    {
+     "type": "mcq",
+     "q": "പാലരുവി വെള്ളച്ചാട്ടം ഏത് ജില്ലയിലാണ്?\n\n*In which district is the Palaruvi waterfall?*",
+     "options": [
+      "പത്തനംതിട്ട (Pathanamthitta)",
+      "കൊല്ലം (Kollam)",
+      "വയനാട് (Wayanad)",
+      "ഇടുക്കി (Idukki)"
+     ],
+     "answer": "B",
+     "explanation": "Palaruvi, near Aryankavu, is on the Kallada river in Kollam. Perunthenaruvi is in Pathanamthitta, Soochipara in Wayanad and Cheeyappara in Idukki."
     }
    ],
    "pyqs": [
@@ -574,6 +692,111 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭാരതപ്പുഴ കേരളത്തിൽ ഒഴുകുന്ന ജില്ലകൾ:\n\n*The Kerala districts through which the Bharathappuzha flows:*",
+     "options": [
+      "പാലക്കാട്, മലപ്പുറം, തൃശ്ശൂർ (Palakkad, Malappuram, Thrissur)",
+      "മലപ്പുറം, കോഴിക്കോട് (Malappuram, Kozhikode)",
+      "കോഴിക്കോട്, മലപ്പുറം, തൃശ്ശൂർ (Kozhikode, Malappuram, Thrissur)",
+      "പാലക്കാട്, തൃശ്ശൂർ (Palakkad, Thrissur)"
+     ],
+     "answer": "A",
+     "explanation": "It is Kerala's second longest river (209 km), also called Nila.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു നദിയും നേരിട്ട് വന്നുചേരാത്ത കേരളത്തിലെ കായൽ ഏതാണ്?\n\n*Which Kerala lake has no river flowing straight into it?*",
+     "options": [
+      "കായംകുളം കായൽ (Kayamkulam)",
+      "ശാസ്താംകോട്ട തടാകം (Sasthamkotta)",
+      "വേമ്പനാട്ടു കായൽ (Vembanad)",
+      "അഞ്ചുതെങ്ങ് കായൽ (Anchuthengu)"
+     ],
+     "answer": "B",
+     "explanation": "It is fed by rain and springs, and is a Ramsar site.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ കിഴക്കോട്ടൊഴുകുന്ന നദി ഏതാണ്?\n\n*Which Kerala river flows east?*",
+     "options": [
+      "ചന്ദ്രഗിരിപ്പുഴ (Chandragiri)",
+      "ചാലിയാർ (Chaliyar)",
+      "പെരിയാർ (Periyar)",
+      "പാമ്പാർ (Pambar)"
+     ],
+     "answer": "D",
+     "explanation": "Kabani, Bhavani and Pambar flow east and join the Kaveri. The other 41 flow west.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "എറണാകുളം, ആലപ്പുഴ, കോട്ടയം ജില്ലകളിലായി വ്യാപിച്ചുകിടക്കുന്ന കായൽ ഏതാണ്?\n\n*Which lake spreads over Ernakulam, Alappuzha and Kottayam?*",
+     "options": [
+      "ശാസ്താംകോട്ടക്കായൽ (Sasthamkotta)",
+      "അഷ്ടമുടിക്കായൽ (Ashtamudi)",
+      "കായംകുളം കായൽ (Kayamkulam)",
+      "വേമ്പനാട്ടു കായൽ (Vembanad)"
+     ],
+     "answer": "D",
+     "explanation": "The Nehru Trophy boat race is held on Punnamada, a part of Vembanad.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ഏറ്റവും ചെറിയ നദി:\n\n*The shortest river of Kerala:*",
+     "options": [
+      "ഭാരതപ്പുഴ (Bharathappuzha)",
+      "മഞ്ചേശ്വരംപുഴ (Manjeswaram)",
+      "ചന്ദ്രഗിരിപ്പുഴ (Chandragiri)",
+      "ചിറ്റരിപ്പുഴ (Chittari)"
+     ],
+     "answer": "B",
+     "explanation": "The Manjeswaram river in Kasaragod is only 16 km long.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പൂക്കോട് തടാകം ഏത് ജില്ലയിലാണ്?\n\n*In which district is Pookode lake?*",
+     "options": [
+      "വയനാട് (Wayanad)",
+      "തൃശ്ശൂർ (Thrissur)",
+      "കണ്ണൂർ (Kannur)",
+      "കാസർഗോഡ് (Kasaragod)"
+     ],
+     "answer": "A",
+     "explanation": "It is Kerala's highest freshwater lake, and is shaped like the map of India.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തണ്ണീർമുക്കം ബണ്ട് ഏത് കായലിലാണ്?\n\n*On which lake is the Thanneermukkom bund?*",
+     "options": [
+      "പുന്നമട (Punnamada)",
+      "വേമ്പനാട് (Vembanad)",
+      "ശാസ്താംകോട്ട (Sasthamkotta)",
+      "അഷ്ടമുടിക്കായൽ (Ashtamudi)"
+     ],
+     "answer": "B",
+     "explanation": "It keeps salt water out of the rice fields of Kuttanad.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
     }
    ]
   },
@@ -858,6 +1081,51 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇടുക്കി ജലവൈദ്യുത പദ്ധതിയുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന ഏതാണ്?\n\n*Which statement on the Idukki project is right?*",
+     "options": [
+      "കേരളത്തിലെ ആദ്യത്തെ ജലവൈദ്യുത പദ്ധതിയായിരുന്നു (It was Kerala's first)",
+      "ഇടുക്കി, ചെറുതോണി, കുളമാവ് ഡാമുകൾ ഇതുമായി ബന്ധപ്പെട്ടതാണ് (Idukki, Cheruthoni and Kulamavu dams belong to it)",
+      "സ്വകാര്യ ആവശ്യത്തിനായി ആരംഭിച്ചതാണ് (It was begun for private use)",
+      "കേരളത്തിലെ രണ്ടാമത്തെ ജലവൈദ്യുത പദ്ധതിയാണിത് (It was Kerala's second)"
+     ],
+     "answer": "B",
+     "explanation": "The three dams hold one reservoir. The power house is at Moolamattom.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യത്തെ ജലവൈദ്യുത പദ്ധതി ഏത്?\n\n*Kerala's first hydroelectric project:*",
+     "options": [
+      "പള്ളിവാസൽ (Pallivasal)",
+      "കല്ലട (Kallada)",
+      "കായംകുളം (Kayamkulam)",
+      "കൽപ്പാക്കം (Kalpakkam)"
+     ],
+     "answer": "A",
+     "explanation": "Pallivasal, on the Muthirapuzha river in Idukki, began in 1940.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ഏറ്റവും വലിയ ജലസേചന പദ്ധതി:\n\n*Kerala's largest irrigation project:*",
+     "options": [
+      "കല്ലട (Kallada)",
+      "പീച്ചി (Peechi)",
+      "ഇടമലയാർ (Idamalayar)",
+      "ശാസ്താംകോട്ട (Sasthamkotta)"
+     ],
+     "answer": "A",
+     "explanation": "The dam is at Thenmala (Parappar), Kollam.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
     }
    ]
   },
@@ -889,6 +1157,10 @@
     {
      "heading": "Biosphere reserves and community reserve",
      "body": "A **biosphere reserve (ജൈവമണ്ഡല സംരക്ഷണ മേഖല)** protects a whole landscape with people living in its outer zones. India's are declared under UNESCO's **Man and the Biosphere (MAB)** idea.\n\n**Nilgiri Biosphere Reserve (നീലഗിരി)**\n- **1986** – the **first biosphere reserve in India**; in UNESCO's world network since 2000.\n- Shared by **Kerala, Tamil Nadu and Karnataka**.\n- Kerala parts: **Silent Valley**, **Wayanad**, **Nilambur** and **Attappadi** areas (Wayanad, Malappuram and Palakkad districts).\n- Periyar is **not** part of the Nilgiri reserve.\n\n**Agasthyamala Biosphere Reserve (അഗസ്ത്യമല)**\n- **2001**; added to UNESCO's world network in **2016**.\n- Shared by **Kerala and Tamil Nadu**.\n- Kerala parts: **Neyyar, Peppara and Shendurney** sanctuaries and the forests of **Thiruvananthapuram, Kollam and Pathanamthitta** – including **Konni, Thenmala and Achankovil**.\n- **Mannarkkad** (Palakkad) is **not** in it – it is near the Nilgiri reserve.\n- Agasthyarkoodam peak is home to the **Kani** tribe and many medicinal plants (the Arogyapacha plant used by the Kanis).\n\n**Community reserve**\n- **Kadalundi–Vallikkunnu Community Reserve (2007)** is **Kerala's first community reserve**, at the mouth of the Kadalundi river on the Malappuram–Kozhikode border. Local people help manage it.\n\n**Common trap:** In \"correct pair\" questions, Nilgiri is a **biosphere reserve**, Silent Valley a **national park**, and Kadalundi a **community reserve** – not the other way round.\n\nMemory hook: *\"Nilgiri – 1986 – three states; Agasthya – 2001 – two states.\"*"
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Nooranad in Alappuzha is the bird village. Thattekkad is the first bird sanctuary and Choolannur is for peafowl."
     }
    ],
    "keyPoints": [
@@ -1103,6 +1375,18 @@
      ],
      "answer": "A",
      "explanation": "The Nilgiri Biosphere Reserve (നീലഗിരി ജൈവമണ്ഡല സംരക്ഷണ കേന്ദ്രം), set up in 1986, was India's first; it spreads over Kerala, Tamil Nadu and Karnataka. Agasthyamala (2001) is the other biosphere reserve in Kerala."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ പക്ഷിഗ്രാമം എന്നറിയപ്പെടുന്നത്?\n\n*Which place is known as Kerala's bird village?*",
+     "options": [
+      "ചൂലന്നൂർ (Choolannur)",
+      "തട്ടേക്കാട് (Thattekkad)",
+      "നൂറനാട് (Nooranad)",
+      "കുമരകം (Kumarakom)"
+     ],
+     "answer": "C",
+     "explanation": "Nooranad in Alappuzha is the bird village. Thattekkad is the first bird sanctuary and Choolannur is for peafowl."
     }
    ],
    "pyqs": [
@@ -1210,6 +1494,51 @@
      "year": 2024,
      "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ഏറ്റവും ചെറിയ ദേശീയോദ്യാനം ഏതാണ്?\n\n*The smallest national park in Kerala:*",
+     "options": [
+      "പാമ്പാടുംചോല (Pampadum Shola)",
+      "ആനമുടിചോല (Anamudi Shola)",
+      "ഇരവികുളം (Eravikulam)",
+      "മതികെട്ടാൻ ചോല (Mathikettan Shola)"
+     ],
+     "answer": "A",
+     "explanation": "It covers about 1.3 sq km. Eravikulam was Kerala's first national park (1978).",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സിംഹവാലൻ കുരങ്ങുകൾക്ക് പ്രസിദ്ധമായ ദേശീയോദ്യാനം:\n\n*The national park famous for the lion-tailed macaque:*",
+     "options": [
+      "സൈലന്റ് വാലി (Silent Valley)",
+      "ആനമുടിച്ചോല (Anamudi Shola)",
+      "മതികെട്ടാൻ ചോല (Mathikettan Shola)",
+      "പാമ്പാടും ചോല (Pampadum Shola)"
+     ],
+     "answer": "A",
+     "explanation": "Silent Valley is in Palakkad. The Kunthi river flows through it.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വന്യജീവി സങ്കേതവും ജില്ലയും - ശരിയായ ജോഡികൾ:  \n(1) കരിമ്പുഴ - മലപ്പുറം  \n(2) ചിമ്മിനി - പാലക്കാട്  \n(3) ചെന്തരുണി - കൊല്ലം  \n(4) ചൂലന്നൂർ - തൃശ്ശൂർ\n\n*Sanctuary and district – correct pairs:  \n(1) Karimpuzha – Malappuram  \n(2) Chimmini – Palakkad  \n(3) Shendurney – Kollam  \n(4) Choolannur – Thrissur*",
+     "options": [
+      "(1), (3)",
+      "(2), (4)",
+      "(1), (4)",
+      "എല്ലാം (All)"
+     ],
+     "answer": "A",
+     "explanation": "Chimmini is in Thrissur and the Choolannur peacock sanctuary is in Palakkad.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
     }
    ]
   },
@@ -1237,6 +1566,10 @@
     {
      "heading": "Major crops of Kerala",
      "body": "Kerala grows mostly **cash crops (നാണ്യവിളകൾ)** rather than food grains. LGS Science asks crops and their regions.\n\n| Crop | Kerala's place / main area |\n|---|---|\n| **Coconut (തെങ്ങ്)** | Grown in every district; Kerala's state tree; \"Kalpavriksha\" |\n| **Rubber (റബ്ബർ)** | Kerala is India's largest producer; **Kottayam** (Rubber Board HQ) |\n| **Pepper (കുരുമുളക്)** | \"Black gold\"; **Idukki, Wayanad** |\n| **Cardamom (ഏലം)** | \"Queen of spices\"; **Idukki** (Cardamom Hills) |\n| **Tea (തേയില)** | **Munnar** (Idukki), Wayanad |\n| **Coffee (കാപ്പി)** | **Wayanad** grows most of Kerala's coffee |\n| **Cashew (കശുവണ്ടി)** | Processing centre **Kollam** |\n| **Rice (നെല്ല്)** | **Palakkad** grows the most; **Kuttanad** is the \"rice bowl of Kerala\" |\n| Tapioca (കപ്പ) | Midland districts; CTCRI Sreekariyam researches it |\n\n**Rice lands and special rices**\n- **Kuttanad** (Alappuzha): farming **below sea level**; a FAO Globally Important Agricultural Heritage System. The soil is acidic **kari** soil.\n- **Pokkali** (salt-tolerant, Ernakulam), **Kaipad** (Kannur), **Navara** (a medicinal rice used in Ayurveda) and **Palakkadan Matta** all have **Geographical Indication (GI)** tags.\n- The first high-yielding rice variety of Kerala, **Annapoorna**, came from the **Pattambi** Rice Research Station.\n\n**Farm milestones**\n- **Chingam 1** (the first day of the Malayalam year) is **Karshaka Dinam (Farmers' Day)** in Kerala.\n- **Krishi Bhavans (കൃഷിഭവൻ)** – an agriculture office in every panchayat – were started in **1987**.\n- **Kerala Agricultural University** is at **Vellanikkara, Thrissur**; the hybrid pepper **Panniyur-1** came from Panniyur (Kannur).\n\nFor the full list of research stations, see LDC Geography (Kerala)."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Vayalar in Alappuzha is the first coir village."
     }
    ],
    "keyPoints": [
@@ -1451,6 +1784,18 @@
      ],
      "answer": "D",
      "explanation": "Idukki (ഇടുക്കി), with its Cardamom Hills, produces most of Kerala's cardamom (ഏലം), the 'queen of spices'. Wayanad, by contrast, leads in coffee."
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ ആദ്യ കയർ ഗ്രാമം?\n\n*Which is Kerala's first coir village?*",
+     "options": [
+      "അരൂർ (Aroor)",
+      "വയലാർ (Vayalar)",
+      "പുനലൂർ (Punalur)",
+      "വാളയാർ (Walayar)"
+     ],
+     "answer": "B",
+     "explanation": "Vayalar in Alappuzha is the first coir village."
     }
    ],
    "pyqs": [
@@ -1498,6 +1843,111 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്തോ-നോർവീജിയൻ ഫിഷറീസ് പ്രൊജക്റ്റ് കേരളത്തിലെ ഏത് തുറമുഖത്താണ് ആദ്യമായി നടപ്പിലാക്കിയത്?\n\n*At which Kerala harbour was the Indo-Norwegian Fisheries Project first carried out?*",
+     "options": [
+      "വിഴിഞ്ഞം (Vizhinjam)",
+      "മുനമ്പം (Munambam)",
+      "നീണ്ടകര (Neendakara)",
+      "കായംകുളം (Kayamkulam)"
+     ],
+     "answer": "C",
+     "explanation": "Neendakara in Kollam. The project itself began in 1953, though this paper printed 1972.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'ആനക്കൊമ്പൻ' ഏത് കാർഷിക വിളയുടെ ഇനമാണ്?\n\n*'Anakkomban' is a variety of which crop?*",
+     "options": [
+      "പയർ (Beans)",
+      "വെണ്ട (Okra)",
+      "വെള്ളരി (Cucumber)",
+      "മരച്ചീനി (Tapioca)"
+     ],
+     "answer": "B",
+     "explanation": "The name, 'elephant's tusk', comes from its long curved pods.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭക്ഷ്യവിള – ഇനം, ശരിയായ ജോഡി:  \n(i) നെല്ല് – അക്ഷയ  \n(ii) മുളക് – ഉജ്വല  \n(iii) പയർ – പവിത്ര  \n(iv) തക്കാളി – ലോല\n\n*Crop and variety – which pair is right?  \n(i) Rice – Akshaya  \n(ii) Chilli – Ujwala  \n(iii) Beans – Pavithra  \n(iv) Tomato – Lola*",
+     "options": [
+      "(ii)",
+      "(iv)",
+      "(i), (iii)",
+      "(i), (iv)"
+     ],
+     "answer": "A",
+     "explanation": "Akshaya is a tomato, Pavithra a rice and Lola a yard-long bean.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ പ്രധാന ഖാരിഫ് വിളയേത്?\n\n*The main kharif crop of Kerala:*",
+     "options": [
+      "ഗോതമ്പ് (Wheat)",
+      "പുകയില (Tobacco)",
+      "നെല്ല് (Rice)",
+      "കടുക് (Mustard)"
+     ],
+     "answer": "C",
+     "explanation": "Kharif crops are sown with the monsoon in June. Wheat and mustard are rabi crops.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മത്സ്യബന്ധന തുറമുഖവും ജില്ലയും - ശരിയായവ:  \n(1) നീണ്ടകര - തിരുവനന്തപുരം  \n(2) അഴീക്കൽ - കണ്ണൂർ  \n(3) പൊന്നാനി - മലപ്പുറം  \n(4) കായംകുളം - എറണാകുളം\n\n*Fishing harbour and district – which are right?  \n(1) Neendakara – Thiruvananthapuram  \n(2) Azheekkal – Kannur  \n(3) Ponnani – Malappuram  \n(4) Kayamkulam – Ernakulam*",
+     "options": [
+      "(2), (3)",
+      "(1), (4)",
+      "(1), (3)",
+      "എല്ലാം (All)"
+     ],
+     "answer": "A",
+     "explanation": "Neendakara is in Kollam and Kayamkulam in Alappuzha.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മലയൻ ഡ്വാർഫ് ഏത് വിളയുടെ ഇനമാണ്?\n\n*Malayan Dwarf is a variety of which crop?*",
+     "options": [
+      "തെങ്ങ് (Coconut)",
+      "പപ്പായ (Papaya)",
+      "കവുങ്ങ് (Arecanut)",
+      "റബ്ബർ (Rubber)"
+     ],
+     "answer": "A",
+     "explanation": "T×D and D×T are hybrid coconuts made from tall and dwarf palms.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര തോട്ടവിള ഗവേഷണകേന്ദ്രം സ്ഥിതി ചെയ്യുന്ന സ്ഥലം ഏത്?\n\n*Where is the Central Plantation Crops Research Institute?*",
+     "options": [
+      "കോഴിക്കോട് (Kozhikode)",
+      "വെള്ളാനിക്കര (Vellanikkara)",
+      "ചാലക്കുടി (Chalakudy)",
+      "കാസർകോട് (Kasaragod)"
+     ],
+     "answer": "D",
+     "explanation": "CPCRI studies coconut, arecanut and cocoa. Kozhikode has the spices research institute.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -1790,6 +2240,21 @@
      "year": 2024,
      "paper": "Seaman (Port), Q.P. 104/2024-M, booklet A, test 07-08-2024 (answer from final key 104/2024)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തദ്ദേശസ്വയംഭരണ സ്ഥാപനങ്ങൾ പിരിക്കുന്ന നികുതിക്ക് ഉദാഹരണമേത്?\n\n*Which tax do local bodies collect?*",
+     "options": [
+      "വിനോദ നികുതി (Entertainment tax)",
+      "ഭൂനികുതി (Land tax)",
+      "കോർപ്പറേറ്റ് നികുതി (Corporate tax)",
+      "സ്റ്റാമ്പ് നികുതി (Stamp duty)"
+     ],
+     "answer": "A",
+     "explanation": "Property tax and profession tax are also local taxes. Land tax and stamp duty go to the State.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
     }
    ]
   },
@@ -1821,6 +2286,10 @@
     {
      "heading": "State symbols and quick facts",
      "body": "| Symbol | Kerala's choice |\n|---|---|\n| State animal | **Elephant (ആന)** |\n| State bird | **Great hornbill (മലമുഴക്കി വേഴാമ്പൽ)** |\n| State fish | **Karimeen – pearl spot (കരിമീൻ)** |\n| State tree | **Coconut palm (തെങ്ങ്)** |\n| State flower | **Kanikkonna – golden shower (കണിക്കൊന്ന)** |\n| State fruit | **Jackfruit (ചക്ക)** – declared 2018 |\n| State butterfly | **Malabar banded peacock – Buddha Mayoori (ബുദ്ധമയൂരി)** – declared 2018 |\n| State emblem | Two elephants guarding a conch, with the Ashoka lion capital above |\n\n**Quick facts**\n- Capital: **Thiruvananthapuram**.\n- Area: **38,863 sq km** (about 1.18% of India).\n- **Legislative Assembly: 140 seats**; Lok Sabha **20**; Rajya Sabha **9**.\n- Highest peak: **Anamudi (2,695 m)**.\n- Kerala was declared **fully literate on 18 April 1991**; **Kottayam** was the first fully literate town (1989) and **Ernakulam** the first fully literate district (1990).\n- State festival: **Onam**.\n\n**Common traps**\n- **Youngest district:** Kasaragod (1984), not Pathanamthitta (1982).\n- **Largest district (2026):** **Idukki**; older books say Palakkad.\n- The **great hornbill** was also the mascot (Ammu) of the 2015 National Games.\n\nMemory hook for the 1980s districts: **\"Wa-Pa-Ka – 80, 82, 84\"** (Wayanad, Pathanamthitta, Kasaragod)."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- O.M. Nambiar, P.T. Usha's coach, was among the first winners of the Dronacharya Award in 1985."
     }
    ],
    "keyPoints": [
@@ -2035,6 +2504,18 @@
      ],
      "answer": "B",
      "explanation": "Malappuram (മലപ്പുറം) has the largest population among Kerala's districts, and Wayanad the smallest. By area, Idukki is the largest and Alappuzha the smallest."
+    },
+    {
+     "type": "mcq",
+     "q": "ദ്രോണാചാര്യ അവാർഡ് നേടിയ ആദ്യ മലയാളി?\n\n*Who was the first Malayali to win the Dronacharya Award?*",
+     "options": [
+      "ഷൈനി വിൽസൺ (Shiny Wilson)",
+      "കെ.പി. തോമസ് (K.P. Thomas)",
+      "ഒ.എം. നമ്പ്യാർ (O.M. Nambiar)",
+      "പി.ടി. ഉഷ (P.T. Usha)"
+     ],
+     "answer": "C",
+     "explanation": "O.M. Nambiar, P.T. Usha's coach, was among the first winners of the Dronacharya Award in 1985."
     }
    ],
    "pyqs": [
@@ -2067,6 +2548,66 @@
      "year": 2024,
      "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024-M, booklet A, test 26-10-2024 (answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നെഹ്റു ട്രോഫി വള്ളംകളി - ശരിയായവ:  \n(i) വീയപുരം ചുണ്ടനാണ് നെഹ്റു ട്രോഫി നേടിയ ആദ്യ ചുണ്ടൻ  \n(ii) വീയപുരം ചുണ്ടനാണ് ഏറ്റവും കൂടുതൽ തവണ വിജയിച്ചത്  \n(iii) 71-ാമത് വള്ളംകളിയാണ് 2025-ൽ നടന്നത്\n\n*Nehru Trophy boat race – which are right?  \n(i) Veeyapuram Chundan was the first winner  \n(ii) Veeyapuram has the most wins  \n(iii) The 71st race was held in 2025*",
+     "options": [
+      "(i) മാത്രം (only)",
+      "(iii) മാത്രം (only)",
+      "(ii), (iii)",
+      "എല്ലാം (All)"
+     ],
+     "answer": "B",
+     "explanation": "Nadubhagom Chundan won the first race in 1952. Veeyapuram won in 2025.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കെ.സി. ഏലമ്മയെക്കുറിച്ച് ശരിയായത്:  \n(i) അർജ്ജുന അവാർഡ് നേടിയ ആദ്യ മലയാളി വനിത  \n(ii) വോളിബോൾ താരം  \n(iii) അർജ്ജുന അവാർഡ് നേടിയ രണ്ടാം മലയാളി വനിത\n\n*On K.C. Elamma:  \n(i) First Malayali woman to win the Arjuna Award  \n(ii) A volleyball player  \n(iii) Second Malayali woman to win it*",
+     "options": [
+      "(i) മാത്രം (only)",
+      "(i), (ii)",
+      "(i), (ii), (iii)",
+      "ഒന്നും ശരിയല്ല (None)"
+     ],
+     "answer": "B",
+     "explanation": "She got the award in 1975.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അർജ്ജുന അവാർഡ് നേടിയ ആദ്യ മലയാളി:\n\n*The first Malayali to win the Arjuna Award:*",
+     "options": [
+      "വിശ്വനാഥൻ ആനന്ദ് (Viswanathan Anand)",
+      "സി. ബാലകൃഷ്ണൻ (C. Balakrishnan)",
+      "പി.ആർ. ശ്രീജേഷ് (P.R. Sreejesh)",
+      "പി.ടി. ഉഷ (P.T. Usha)"
+     ],
+     "answer": "B",
+     "explanation": "He won it for mountaineering in 1965.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ കായികരംഗം - ശരിയായത്:  \n(1) കായിക കേരളത്തിന്റെ പിതാവ് ഗോദവർമ്മ രാജ  \n(2) ഒളിമ്പിക്സിൽ പങ്കെടുത്ത ആദ്യത്തെ മലയാളി വനിത പി.ടി. ഉഷ  \n(3) യൂറോപ്യൻ വോളിബോൾ ലീഗിൽ കളിച്ച ആദ്യത്തെ ഏഷ്യക്കാരൻ ജിമ്മി ജോർജ്ജ്\n\n*Kerala sports – which are right?  \n(1) G.V. Raja is the father of Kerala sports  \n(2) P.T. Usha was the first Malayali woman in the Olympics  \n(3) Jimmy George was the first Asian in European league volleyball*",
+     "options": [
+      "(1), (3)",
+      "(1), (2)",
+      "(2), (3)",
+      "എല്ലാം (All)"
+     ],
+     "answer": "D",
+     "explanation": "G.V. Raja's birthday, 13 October, is Kerala Sports Day.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
     }
    ]
   }

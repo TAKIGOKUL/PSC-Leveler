@@ -1445,6 +1445,10 @@
     {
      "heading": "Climate change and the COP meetings",
      "body": "The **greenhouse effect (ഹരിതഗൃഹ പ്രഭാവം)** keeps the Earth warm, but extra greenhouse gases cause **global warming**. The six gases under the Kyoto Protocol are CO₂, methane, nitrous oxide, HFCs, PFCs and SF₆. **Global Warming Potential (GWP)** compares the heat a gas traps with that of the same mass of **CO₂** (GWP = 1), usually over **100 years**; methane's GWP is many times higher.\n\nThe **IPCC** (1988, set up by WMO and UNEP) assesses climate science; it shared the 2007 Nobel Peace Prize with Al Gore.\n\nThe **UNFCCC** was adopted at the 1992 Rio Earth Summit and came into force in 1994. Its yearly meeting is the **Conference of the Parties (COP)**.\n\n| COP | Year, place | Outcome |\n|---|---|---|\n| COP1 | 1995, Berlin | first COP |\n| COP3 | 1997, Kyoto | **Kyoto Protocol** (in force 2005) |\n| **COP21** | 2015, Paris | **Paris Agreement**: keep warming well below 2 °C, aim for 1.5 °C; NDCs; in force 4 Nov 2016 |\n| COP26 | 2021, Glasgow | India's 'Panchamrit'; **net zero by 2070**; LiFE movement |\n| COP27 | 2022, Sharm el-Sheikh | loss and damage fund agreed |\n| **COP28** | 2023, **Dubai** | first Global Stocktake; call to 'transition away from fossil fuels' |\n| COP29 | 2024, Baku | new finance goal of at least US$300 billion a year by 2035 |\n| COP30 | 2025, Belém, Brazil | 'Global Mutirão' decision; tripling adaptation finance by 2035 |\n| **COP31** | 9-22 Nov 2026, **Antalya, Türkiye** | Türkiye presided (Murat Kurum) and Australia led negotiations; the 'Antalya Pact' cover decision failed, but the second Global Stocktake was launched |\n\n**COP32** (2027) is to be hosted by **Ethiopia**. The United States' second withdrawal from the Paris Agreement took effect in January 2026.\n\n**India's commitments**: the **National Action Plan on Climate Change** (2008) has eight missions. India's updated NDC (2022) promises to cut the emissions intensity of GDP by 45% from 2005 levels by 2030 and to have 50% of installed power from non-fossil sources by 2030 (reached in 2025)."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Carbon dioxide, methane, nitrous oxide, water vapour and CFCs trap heat. Nitrogen and oxygen don't."
     }
    ],
    "keyPoints": [
@@ -1651,6 +1655,18 @@
      ],
      "answer": "C",
      "explanation": "The Kigali Amendment (കിഗാലി ഭേദഗതി) added hydrofluorocarbons (HFCs) – ozone-safe but powerful greenhouse gases – to the Montreal Protocol. The protocol itself (1987) phases out ozone-depleting CFCs."
+    },
+    {
+     "type": "mcq",
+     "q": "ഹരിതഗൃഹ വാതകം അല്ലാത്തത് ഏത്?\n\n*Which is NOT a greenhouse gas?*",
+     "options": [
+      "നീരാവി (Water vapour)",
+      "മീഥെയ്ൻ (Methane)",
+      "കാർബൺ ഡൈ ഓക്സൈഡ് (Carbon dioxide)",
+      "നൈട്രജൻ (Nitrogen)"
+     ],
+     "answer": "D",
+     "explanation": "Carbon dioxide, methane, nitrous oxide, water vapour and CFCs trap heat. Nitrogen and oxygen don't."
     }
    ],
    "pyqs": [
@@ -1779,6 +1795,10 @@
     {
      "heading": "Artificial intelligence and emerging technologies",
      "body": "**Artificial intelligence (കൃത്രിമ ബുദ്ധി)** is the ability of machines to do tasks that need human-like thinking.\n- The term was coined by **John McCarthy** at the Dartmouth conference (**1956**); he is called the father of AI.\n- **Alan Turing** proposed the **Turing test** (1950) to judge whether a machine can think.\n- **Machine learning** lets computers learn from data; **deep learning** uses many-layered neural networks; **generative AI** creates text, images and code. **ChatGPT** (OpenAI, November 2022) is a large language model chatbot.\n\n**India's AI efforts**\n- **IndiaAI Mission** (March 2024) with an outlay of ₹10,371.92 crore, for computing power (GPUs), datasets, Indian foundation models and skills.\n- **India AI Impact Summit 2026** at **Bharat Mandapam, New Delhi** (16-20 February 2026), the first such summit in the Global South. It adopted the **New Delhi Declaration on AI Impact**, endorsed by 88 countries and organisations, with three 'sutras': **People, Planet and Progress**. Earlier summits were at Bletchley Park (UK, 2023), Seoul (2024) and Paris (2025).\n- In 2024 a school in Thiruvananthapuram introduced 'Iris', a generative-AI teacher robot.\n\n**Other emerging technologies**\n\n| Technology / mission | Fact |\n|---|---|\n| **National Quantum Mission** | approved April 2023; ₹6,003.65 crore, up to 2030-31 |\n| India Semiconductor Mission | 2021; chip fabrication and assembly units |\n| 5G | launched in India on 1 October 2022 |\n| Internet of Things (IoT) | everyday devices connected to the internet |\n| Blockchain | shared, tamper-proof digital ledger; basis of cryptocurrencies |\n| Large Hadron Collider | world's largest particle accelerator, at CERN, Geneva; confirmed the Higgs boson (2012) |\n\nExam tip: for 'father of' questions, McCarthy is AI, Feynman is nanotechnology, Charles Babbage is the computer and Tim Berners-Lee is the World Wide Web."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Chakrabarty made Pseudomonas putida that eats oil spills. A 1980 US Supreme Court ruling allowed the patent on this living organism."
     }
    ],
    "keyPoints": [
@@ -1989,6 +2009,18 @@
      ],
      "answer": "B",
      "explanation": "The Genetic Engineering Appraisal Committee (ജനിതക എഞ്ചിനീയറിംഗ് മൂല്യനിർണ്ണയ സമിതി, GEAC), under the environment ministry, approves GM crops such as Bt cotton and GM mustard DMH-11."
+    },
+    {
+     "type": "mcq",
+     "q": "'സൂപ്പർബഗ്' ബാക്ടീരിയയെ വികസിപ്പിച്ചെടുത്ത ശാസ്ത്രജ്ഞൻ?\n\n*Who developed the oil-eating 'superbug' bacterium?*",
+     "options": [
+      "ജഗദീഷ് ചന്ദ്ര ബോസ് (J.C. Bose)",
+      "ആനന്ദ മോഹൻ ചക്രബർത്തി (Ananda Mohan Chakrabarty)",
+      "ഹർ ഗോബിന്ദ് ഖൊരാന (Har Gobind Khorana)",
+      "എം.എസ്. സ്വാമിനാഥൻ (M.S. Swaminathan)"
+     ],
+     "answer": "B",
+     "explanation": "Chakrabarty made Pseudomonas putida that eats oil spills. A 1980 US Supreme Court ruling allowed the patent on this living organism."
     }
    ],
    "pyqs": [

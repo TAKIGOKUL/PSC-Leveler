@@ -335,6 +335,96 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "എണ്ണൽ സംഖ്യകളിൽ ആദ്യത്തെ 10 ഇരട്ടസംഖ്യകളുടെ തുക എത്ര?\n\n*The sum of the first 10 even numbers:*",
+     "options": [
+      "130",
+      "115",
+      "125",
+      "110"
+     ],
+     "answer": "D",
+     "explanation": "The sum of the first n even numbers is n(n + 1) = 10 × 11 = 110.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "24, 60 എന്നീ സംഖ്യകളുടെ ലസാഗു എത്ര?\n\n*The LCM of 24 and 60:*",
+     "options": [
+      "60",
+      "120",
+      "12",
+      "24"
+     ],
+     "answer": "B",
+     "explanation": "24 = 2³ × 3 and 60 = 2² × 3 × 5. LCM = 2³ × 3 × 5 = 120.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "60 നും 70 നും ഇടയിലുള്ള അഭാജ്യസംഖ്യകളുടെ തുക എത്ര?\n\n*The sum of the prime numbers between 60 and 70:*",
+     "options": [
+      "10",
+      "61",
+      "130",
+      "128"
+     ],
+     "answer": "D",
+     "explanation": "The primes are 61 and 67.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "100-നും 150-നും ഇടയിലുള്ള ഒറ്റ സംഖ്യകളുടെ തുക:\n\n*The sum of the odd numbers between 100 and 150:*",
+     "options": [
+      "3000",
+      "3225",
+      "3025",
+      "3125"
+     ],
+     "answer": "D",
+     "explanation": "101 to 149 has 25 odd numbers with average 125. 25 × 125 = 3125.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "7 കൊണ്ട് ഹരിക്കുമ്പോൾ ശിഷ്ടം 3 വരുന്ന മൂന്നക്കസംഖ്യകൾ എത്രയുണ്ട്?\n\n*How many three-digit numbers leave remainder 3 when divided by 7?*",
+     "options": [
+      "125",
+      "128",
+      "129",
+      "130"
+     ],
+     "answer": "C",
+     "explanation": "They run 101, 108, … 997. (997 − 101) ÷ 7 + 1 = 129.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "10⁴⁹⁹-ൽ എത്ര അക്കങ്ങൾ ഉണ്ട്?\n\n*How many digits does 10⁴⁹⁹ have?*",
+     "options": [
+      "499",
+      "500",
+      "501",
+      "498"
+     ],
+     "answer": "B",
+     "explanation": "It is 1 followed by 499 zeros.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -634,6 +724,81 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "15×6+120÷4−50 =",
+     "options": [
+      "80",
+      "20",
+      "50",
+      "70"
+     ],
+     "answer": "D",
+     "explanation": "Do × and ÷ first: 90 + 30 − 50 = 70.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "2¹⁰ നോട് എത്ര കൂട്ടിയാൽ 2¹¹ കിട്ടും?\n\n*What must be added to 2¹⁰ to get 2¹¹?*",
+     "options": [
+      "2⁰",
+      "2¹⁰",
+      "2¹",
+      "2¹¹"
+     ],
+     "answer": "B",
+     "explanation": "2¹¹ = 2 × 2¹⁰ = 2¹⁰ + 2¹⁰.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സംഖ്യയോട് 3 കൂട്ടിയതിന്റെ വർഗ്ഗം 64 ആയാൽ സംഖ്യ ഏത്?\n\n*The square of a number plus 3 is 64. What is the number?*",
+     "options": [
+      "6",
+      "7",
+      "5",
+      "12"
+     ],
+     "answer": "C",
+     "explanation": "(x + 3)² = 64, so x + 3 = 8 and x = 5.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "5^(1/3) × (125)^(2/3) =",
+     "options": [
+      "5^(3/5)",
+      "5",
+      "5^(2/5)",
+      "5^(7/3)"
+     ],
+     "answer": "D",
+     "explanation": "125^(2/3) = 5², and 1/3 + 2 = 7/3.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "√2-ന്റെ പകുതി √K എങ്കിൽ K-യുടെ വില എത്ര?\n\n*If half of √2 is √K, what is K?*",
+     "options": [
+      "2",
+      "1/2",
+      "4",
+      "√2"
+     ],
+     "answer": "B",
+     "explanation": "(√2 ÷ 2)² = 2/4 = 1/2.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -977,6 +1142,36 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വാച്ച് 20% നഷ്ടത്തിൽ 400 രൂപയ്ക്ക് വിറ്റു. വാങ്ങിയ വില എത്ര?\n\n*A watch was sold for ₹400 at a 20% loss. What was its cost?*",
+     "options": [
+      "450",
+      "600",
+      "800",
+      "500"
+     ],
+     "answer": "D",
+     "explanation": "80% of the cost is 400, so the cost is 400 ÷ 0.8 = 500.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സംഖ്യയുടെ 20% 36 ആയാൽ 30% എത്ര?\n\n*If 20% of a number is 36, what is 30% of it?*",
+     "options": [
+      "48",
+      "54",
+      "57",
+      "60"
+     ],
+     "answer": "B",
+     "explanation": "10% is 18, so 30% is 54.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -1259,6 +1454,36 @@
      "year": 2025,
      "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഹരിയും അനസും ഒരേ തുക 2 വർഷത്തേക്ക് നിക്ഷേപിച്ചു. ഹരി 10% സാധാരണ പലിശയ്ക്കും അനസ് 10% കൂട്ടുപലിശയ്ക്കും. അനസിന് ₹100 കൂടുതൽ കിട്ടിയെങ്കിൽ എത്ര രൂപ വീതമാണ് നിക്ഷേപിച്ചത്?\n\n*Hari and Anas each invest the same sum for 2 years at 10%: Hari at simple and Anas at compound interest. Anas gets ₹100 more. How much did each invest?*",
+     "options": [
+      "₹1000",
+      "₹5000",
+      "₹10,000",
+      "₹15,000"
+     ],
+     "answer": "C",
+     "explanation": "For 2 years the difference is P × (R/100)². P × 0.01 = 100, so P = 10,000.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു രൂപയ്ക്ക് ഒരു മാസം ഒരു പൈസ പലിശ. പലിശനിരക്ക് എത്ര?\n\n*Interest is 1 paisa a month on 1 rupee. What is the yearly rate?*",
+     "options": [
+      "12%",
+      "1%",
+      "100%",
+      "10%"
+     ],
+     "answer": "A",
+     "explanation": "1% a month is 12% a year.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -1575,6 +1800,66 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നാല് വ്യക്തികളുടെ ശരാശരി പ്രായം 40. പുതിയ ഒരാൾ കൂടി വന്നപ്പോൾ ശരാശരി 45 ആയി. പുതിയ ആളുടെ പ്രായം എത്ര?\n\n*Four people have an average age of 40. One more joins and it becomes 45. How old is the new person?*",
+     "options": [
+      "45",
+      "5",
+      "65",
+      "60"
+     ],
+     "answer": "C",
+     "explanation": "5 × 45 − 4 × 40 = 225 − 160 = 65.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "30 കുട്ടികളുടെ ശരാശരി ഭാരം 35 കി.ഗ്രാം. ടീച്ചറെയും ഉൾപ്പെടുത്തിയപ്പോൾ ശരാശരി 36 കി.ഗ്രാം. ടീച്ചറുടെ ഭാരം എത്ര?\n\n*30 pupils average 35 kg. With the teacher the average is 36 kg. What is the teacher's weight?*",
+     "options": [
+      "50",
+      "60",
+      "66",
+      "45"
+     ],
+     "answer": "C",
+     "explanation": "31 × 36 − 30 × 35 = 1116 − 1050 = 66 kg.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അച്ഛന്റെയും മകന്റെയും വയസ്സുകളുടെ അനുപാതം 5 : 1. 4 വർഷം കഴിഞ്ഞ് 4 : 1. അച്ഛന്റെ ഇപ്പോഴത്തെ വയസ്സ് എത്ര?\n\n*A father and son's ages are 5 : 1. In 4 years they will be 4 : 1. How old is the father?*",
+     "options": [
+      "60",
+      "50",
+      "40",
+      "65"
+     ],
+     "answer": "A",
+     "explanation": "5x + 4 = 4(x + 4) gives x = 12, so the father is 60.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "a : b = 2 : 7 ആയാൽ (a/b) : (b/a) =\n\n*If a : b = 2 : 7, then (a/b) : (b/a) =*",
+     "options": [
+      "4 : 49",
+      "49 : 4",
+      "2 : 7",
+      "7 : 2"
+     ],
+     "answer": "A",
+     "explanation": "It equals a² : b² = 4 : 49.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -1879,6 +2164,36 @@
      "year": 2025,
      "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരാൾ ഒരു ദിവസം കൊണ്ട് 2 മീ × 2 മീ × 2 മീ കുഴി നിർമ്മിക്കും. 3 പേർ ചേർന്ന് 4 മീ × 4 മീ × 4 മീ കുഴി നിർമ്മിക്കാൻ എത്ര ദിവസം വേണം?\n\n*One man digs a 2 m × 2 m × 2 m pit in a day. How many days do 3 men need for 4 m × 4 m × 4 m?*",
+     "options": [
+      "4",
+      "8/3",
+      "16/3",
+      "2"
+     ],
+     "answer": "B",
+     "explanation": "The big pit is 64 ÷ 8 = 8 times as large. 8 man-days ÷ 3 = 8/3 days.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "10 പൂച്ചകൾ 10 സെക്കന്റിൽ 10 എലികളെ തിന്നും. 100 സെക്കന്റിൽ 100 എലികളെ തിന്നാൻ എത്ര പൂച്ച വേണം?\n\n*10 cats eat 10 rats in 10 seconds. How many cats eat 100 rats in 100 seconds?*",
+     "options": [
+      "100",
+      "10",
+      "9",
+      "99"
+     ],
+     "answer": "B",
+     "explanation": "Ten cats eat one rat a second, so the same ten eat 100 in 100 seconds.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -2185,6 +2500,51 @@
      "year": 2026,
      "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "8, 11, 14, 17, 20, … ആദ്യത്തെ 20 പദങ്ങളുടെ തുക എത്ര?\n\n*The sum of the first 20 terms of 8, 11, 14, 17, 20, …*",
+     "options": [
+      "800",
+      "710",
+      "730",
+      "700"
+     ],
+     "answer": "C",
+     "explanation": "n/2 × [2a + (n − 1)d] = 10 × (16 + 57) = 730.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തുല്യവ്യാപ്തമുള്ള രണ്ടു വൃത്തസ്തൂപികകളുടെ ആരങ്ങൾ 4 : 5. ഉയരങ്ങളുടെ അംശബന്ധം എത്ര?\n\n*Two cones of equal volume have radii 4 : 5. What is the ratio of their heights?*",
+     "options": [
+      "25 : 16",
+      "16 : 25",
+      "8 : 10",
+      "12 : 15"
+     ],
+     "answer": "A",
+     "explanation": "r²h is equal, so the heights are in the reverse ratio of the squares: 25 : 16.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സമഷഡ്ഭുജത്തിന്റെ ബാഹ്യകോണുകളുടെ തുക എത്ര?\n\n*The sum of the outer angles of a regular hexagon:*",
+     "options": [
+      "360°",
+      "180°",
+      "300°",
+      "90°"
+     ],
+     "answer": "A",
+     "explanation": "It is 360° for every polygon. Each one here is 60°.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   }

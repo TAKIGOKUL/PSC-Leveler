@@ -27,6 +27,10 @@
     {
      "heading": "Sentence correctness: agreement, order and connectives",
      "body": "**1. ഓരോ takes a singular noun.** *ഓരോ* already means \"each\", so the noun after it must be singular: **ഓരോ കുട്ടിയും** വന്നു – not \"ഓരോ കുട്ടികളും\".\n\n**2. Negative-only words.** *യാതൊരു, ഒട്ടും, തീരെ, ഒരിക്കലും* go with a negative verb: **യാതൊരു കുഴപ്പവുമില്ല**, **ഒട്ടും സമയമില്ല**. \"യാതൊരു കുഴപ്പവുമുണ്ട്\" is wrong.\n\n**3. Two connectives doing the same job.** Do not combine *എങ്കിലും* with *എന്നാൽ*, or *കാരണം* with *-ആൽ*.\n- Wrong: അവൻ ദരിദ്രനാണെങ്കിലും എന്നാൽ സത്യസന്ധനാണ്.\n- Right: അവൻ ദരിദ്രനാണെങ്കിലും സത്യസന്ധനാണ്.\n\n**4. Word order and clarity.** In Malayalam the verb comes last, and a modifying phrase should stand next to the word it describes. PSC's 2024 LDC paper (code 041/2024) chose **\"പഠിക്കാത്തതിന് കുട്ടിയെ അധ്യാപകൻ ശകാരിച്ചു\"** as the correct order. Putting *പഠിക്കാത്തതിന്* right before *കുട്ടിയെ* makes it clear that the child, not the teacher, failed to study.\n\n**5. Reflexive താൻ.** When the owner is the subject of the same sentence, use *തന്റെ*: **രാമൻ തന്റെ പുസ്തകം എടുത്തു** (his own book). *അവന്റെ* here would suggest someone else's book.\n\n**6. Respect forms agree.** If the subject is honoured (മന്ത്രി, ഗുരു, അധ്യക്ഷൻ), keep the sentence formal throughout: **മുഖ്യമന്ത്രി ഉദ്ഘാടനം നിർവഹിച്ചു**.\n\n**Exam technique:** read each option aloud in your mind. The correct sentence is usually the shortest one that is clear, has no repeated idea and has a negative verb where a negative-only word demands it."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- ശരി: ഉദ്ബോധനം, ജ്യേഷ്ഠൻ, പീഡനം, പ്രതിച്ഛായ, അനുഗൃഹീതൻ. (Correct spellings PSC often asks.)\n- പ്രതി + ഛായ = പ്രതിച്ഛായ. (Pratichchaya, image.)"
     }
    ],
    "keyPoints": [
@@ -235,6 +239,30 @@
      ],
      "answer": "B",
      "explanation": "The correct word for an eye-witness is ദൃക്സാക്ഷി, from ദൃക് (sight) + സാക്ഷി (witness). ദൃഷ്ടസാക്ഷി is a common wrong form."
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായ രൂപം ഏത്?\n\n*Which spelling is correct?*",
+     "options": [
+      "ഉൽബോധനം",
+      "ഉദ്ബോദനം",
+      "ഉദ്ബോധനം",
+      "ഉത്ബോധനം"
+     ],
+     "answer": "C",
+     "explanation": "ശരി: ഉദ്ബോധനം, ജ്യേഷ്ഠൻ, പീഡനം, പ്രതിച്ഛായ, അനുഗൃഹീതൻ. (Correct spellings PSC often asks.)"
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായ പദമേത്?\n\n*Which spelling is correct?*",
+     "options": [
+      "പ്രതിശ്ചായ",
+      "പ്രതിച്ഛായ",
+      "പ്രതിഛായ",
+      "പ്രതിച്ചായ"
+     ],
+     "answer": "B",
+     "explanation": "പ്രതി + ഛായ = പ്രതിച്ഛായ. (Pratichchaya, image.)"
     }
    ],
    "pyqs": [
@@ -282,6 +310,21 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായ വാക്യം ഏത്?",
+     "options": [
+      "രാമനും രാജനും തമ്മിൽ പരസ്പരം കലഹമുണ്ടാക്കുന്നു",
+      "രാമനും രാജനും തമ്മിൽ പരസ്പരം കലഹിക്കാറുണ്ട്",
+      "രാമനും രാജനും തമ്മിൽ കലഹമുണ്ടാക്കുന്നു",
+      "രാമനും രാജനും തമ്മിൽ പരസ്പരം കലഹിക്കാമോ?"
+     ],
+     "answer": "C",
+     "explanation": "'തമ്മിൽ', 'പരസ്പരം' ഇവയ്ക്ക് ഒരേ അർഥം; ഒന്നു മതി. (The two words mean the same, so use only one.)",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -549,6 +592,36 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "\"A bird's eye view\" – എന്നതിനു തുല്യമായ മലയാള വാക്യം:",
+     "options": [
+      "ഒരു പക്ഷി വീക്ഷണം",
+      "ഒരു വിഹഗ വീക്ഷണം",
+      "ഒരു പക്ഷിയുടെ കാഴ്ച",
+      "പക്ഷിയുടെ കണ്ണിലൂടെ കാണുക"
+     ],
+     "answer": "B",
+     "explanation": "വിഹഗം എന്നാൽ പക്ഷി. ആകെക്കൂടിയുള്ള ഒരു നോട്ടം എന്നാണ് ആശയം.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'Home truth'-ന് തുല്യമായ അർത്ഥം ഏത്?",
+     "options": [
+      "ലോകസത്യം",
+      "അപ്രിയസത്യം",
+      "നഗ്നസത്യം",
+      "ദുഃഖസത്യം"
+     ],
+     "answer": "B",
+     "explanation": "കേൾക്കാൻ ഇഷ്ടമില്ലാത്ത സത്യമാണ് home truth. നഗ്നസത്യം എന്നത് naked truth ആണ്.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -578,6 +651,10 @@
     {
      "heading": "Similar words (സമാനപദം) and words with many meanings (നാനാർഥം)",
      "body": "**സമാനപദം** questions give a group of words with the same or nearly the same meaning and ask which one does not belong, or which word means the same as a given word. They work like synonym questions but often use everyday native words alongside Sanskrit ones.\n\n| Meaning | സമാനപദങ്ങൾ | Odd one often given |\n|---|---|---|\n| market | അങ്ങാടി, കമ്പോളം, ആപണം, ചന്ത | തെരുവ് (street) |\n| king | രാജാവ്, നൃപൻ, ഭൂപൻ, നരപതി | – |\n| enemy | ശത്രു, അരി, രിപു, വൈരി | മിത്രം (friend) |\n| friend | സുഹൃത്ത്, സഖാവ്, ചങ്ങാതി, മിത്രം | – |\n| body | ശരീരം, ദേഹം, ഗാത്രം, കായം | – |\n| world | ലോകം, ജഗത്ത്, ഭുവനം, വിശ്വം | – |\n| forest | കാട്, വനം, കാനനം, അടവി, ആരണ്യം | – |\n\nIn PSC's 2024 LDC paper, **തെരുവ്** was the word that did not belong with അങ്ങാടി, കമ്പോളം and ആപണം, all of which mean *market*.\n\n**നാനാർഥം** – one word, several meanings. These help you avoid traps when a word appears in two synonym lists.\n\n| Word | Meanings |\n|---|---|\n| അംബരം | ആകാശം, വസ്ത്രം |\n| കരം | കൈ, നികുതി, രശ്മി, ആനയുടെ തുമ്പിക്കൈ |\n| ദ്വിജൻ | ബ്രാഹ്മണൻ, പക്ഷി, പല്ല് |\n| ഗോ | പശു, ഭൂമി, രശ്മി, വാക്ക് |\n| പത്രം | ഇല, തൂവൽ, കത്ത് |\n| പക്ഷം | ചിറക്, ഭാഗം, പതിനഞ്ചു ദിവസം |\n| പദം | കാൽ, വാക്ക്, സ്ഥാനം |\n| ഹരി | വിഷ്ണു, സിംഹം, കുരങ്ങ് |\n| മിത്രൻ | സൂര്യൻ (മിത്രം = സുഹൃത്ത്) |\n| കല | അംശം, കലാവിദ്യ, പാട് |\n\n**Exam technique:** first decide the meaning shared by most of the options, then find the word that has a different meaning. Beware of നാനാർഥങ്ങൾ – for example അംബരം belongs in a list for ആകാശം *and* in one for വസ്ത്രം."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- വക്താവ്: പറയുന്ന ആൾ; ശ്രോതാവ്: കേൾക്കുന്ന ആൾ; പ്രേക്ഷകൻ: കാണുന്ന ആൾ."
     }
    ],
    "keyPoints": [
@@ -786,6 +863,18 @@
      ],
      "answer": "A",
      "explanation": "ശാശ്വതം means everlasting; its opposite (വിപരീതം) is നശ്വരം (perishable). നിത്യം, സ്ഥിരം and അനശ്വരം all mean nearly the same as ശാശ്വതം."
+    },
+    {
+     "type": "mcq",
+     "q": "പറയുന്ന ആൾ - ഒറ്റപ്പദം?\n\n*One word for 'a person who speaks':*",
+     "options": [
+      "താർക്കികൻ",
+      "ശ്രോതാവ്",
+      "പ്രേക്ഷകൻ",
+      "വക്താവ്"
+     ],
+     "answer": "D",
+     "explanation": "വക്താവ്: പറയുന്ന ആൾ; ശ്രോതാവ്: കേൾക്കുന്ന ആൾ; പ്രേക്ഷകൻ: കാണുന്ന ആൾ."
     }
    ],
    "pyqs": [
@@ -848,6 +937,36 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "\"നദി\" എന്നർത്ഥം വരുന്ന പദമേത്?",
+     "options": [
+      "വാരിധി",
+      "മേദിനി",
+      "തടിനി",
+      "പഞ്ചമി"
+     ],
+     "answer": "C",
+     "explanation": "വാരിധി: കടൽ; മേദിനി: ഭൂമി; തടിനി: നദി.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വിലമതിക്കാൻ വയ്യാത്തത് - ഒറ്റപ്പദം എഴുതുക:",
+     "options": [
+      "അമൂല്യം",
+      "മൂല്യമറ്റത്",
+      "മൂല്യം",
+      "സമൂലം"
+     ],
+     "answer": "A",
+     "explanation": "വില നിശ്ചയിക്കാൻ കഴിയാത്തത് അമൂല്യം. മൂല്യമറ്റത് എന്നാൽ വിലയില്ലാത്തത്.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -1130,6 +1249,36 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'ധനാശിപാടുക' എന്ന ശൈലിയുടെ അർത്ഥം വരുന്ന രൂപമേത്?",
+     "options": [
+      "അവസാനിക്കുക",
+      "തുടങ്ങുക",
+      "കൂലികൊടുക്കുക",
+      "പണത്തിന് പാടുക"
+     ],
+     "answer": "A",
+     "explanation": "കഥകളിയിൽ കളി അവസാനിക്കുമ്പോൾ പാടുന്ന ശ്ലോകമാണ് ധനാശി.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "Wash dirty linen in public എന്നതിന്റെ ഉചിതമായ മലയാളശൈലി കണ്ടെത്തുക.",
+     "options": [
+      "നനഞ്ഞിടം കുഴിക്കുക",
+      "കൈകഴുകുക",
+      "വിഴുപ്പലക്കുക",
+      "കുളിക്കാതെ ഈറൻ ചുമക്കുക"
+     ],
+     "answer": "C",
+     "explanation": "സ്വകാര്യ കാര്യങ്ങൾ പരസ്യമായി പറഞ്ഞ് വഴക്കിടുന്നതാണ് വിഴുപ്പലക്കൽ.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -1413,6 +1562,21 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സ്ത്രീലിംഗ ശബ്ദമേത്?",
+     "options": [
+      "മനുഷ്യൻ",
+      "പൊതുവാൾ",
+      "രാജ്ഞി",
+      "മകൻ"
+     ],
+     "answer": "C",
+     "explanation": "രാജാവ് എന്നതിന്റെ സ്ത്രീലിംഗമാണ് രാജ്ഞി. പൊതുവാളിന്റെ സ്ത്രീലിംഗം പൊതുവാൾസ്യാർ.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -1441,6 +1605,10 @@
     {
      "heading": "Compounds (സമാസം) and their parts (ഘടകപദം)",
      "body": "A **സമാസം** is a compound word formed by joining two or more words, dropping the case endings between them. Writing out the meaning in full is called **വിഗ്രഹം**, and the individual words are the **ഘടകപദങ്ങൾ**.\n\n| സമാസം | Feature | Example → വിഗ്രഹം |\n|---|---|---|\n| **അവ്യയീഭാവൻ** | first word (an indeclinable) dominates | അനുദിനം → ദിനം തോറും; യഥാശക്തി → ശക്തിക്കനുസരിച്ച് |\n| **തത്പുരുഷൻ** | second word dominates; a case relation links them | വിദ്യാലയം → വിദ്യയുടെ ആലയം; ദേശസ്നേഹം → ദേശത്തോടുള്ള സ്നേഹം; പൊൻകുടം → പൊന്നുകൊണ്ടുള്ള കുടം; കാട്ടുപോത്ത് → കാട്ടിലെ പോത്ത് |\n| **കർമധാരയൻ** | first word describes the second | നീലാകാശം → നീലയായ ആകാശം; മഹാരാജാവ് → മഹാനായ രാജാവ് |\n| **ദ്വിഗു** | first word is a number; a collection is meant | ത്രിലോകം → മൂന്നു ലോകങ്ങളുടെ സമാഹാരം; നവരത്നം → ഒമ്പതു രത്നങ്ങളുടെ സമാഹാരം |\n| **ബഹുവ്രീഹി** | the compound points to something outside its parts | മുക്കണ്ണൻ → മൂന്നു കണ്ണുള്ളവൻ (ശിവൻ); നീലകണ്ഠൻ → നീലയായ കണ്ഠത്തോടു കൂടിയവൻ (ശിവൻ); പീതാംബരൻ → പീതമായ അംബരത്തോടു കൂടിയവൻ (വിഷ്ണു) |\n| **ദ്വന്ദ്വൻ** | both words are equal, joined by \"and\" | രാപകൽ → രാവും പകലും; അച്ഛനമ്മമാർ → അച്ഛനും അമ്മയും; കൈകാലുകൾ → കൈയും കാലും |\n| **ഉപമിതൻ** | one word is compared to the other | തേന്മൊഴി → തേൻ പോലുള്ള മൊഴി |\n| **രൂപകം** | one thing is identified with the other | വിദ്യാധനം → വിദ്യയാകുന്ന ധനം; മുഖപത്മം → മുഖമാകുന്ന പത്മം |\n\n**Quick test for the type**\n- Can you say \"A *and* B\"? → ദ്വന്ദ്വൻ (രാവും പകലും).\n- Does it start with a number and mean a group? → ദ്വിഗു (ത്രിലോകം).\n- Does it describe a *person or thing* that is neither part, with \"-ഉള്ളവൻ / -ഉള്ളവൾ\"? → ബഹുവ്രീഹി (മുക്കണ്ണൻ = Shiva, not \"three eyes\").\n- Is the first word an adjective for the second? → കർമധാരയൻ (നീലാകാശം).\n- Is there a case link like -ന്റെ, -ഓട്, -കൊണ്ട്, -ഇൽ? → തത്പുരുഷൻ.\n\n**From the 2024 LDC paper:** \"കഞ്ജത്തോട് നേരായ മിഴിയുള്ളവൾ\" (she whose eyes are equal to a lotus) becomes **കഞ്ജനേർമിഴി**. Because it describes a woman outside the words themselves, it is a ബഹുവ്രീഹി-type compound."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- ഉത്തരപദത്തിന് പ്രാധാന്യമുള്ളത് തത്പുരുഷൻ. (Tatpurusha: the second word is the important one.)"
     }
    ],
    "keyPoints": [
@@ -1654,6 +1822,18 @@
      ],
      "answer": "C",
      "explanation": "നീലാകാശം = നീലയായ ആകാശം. The first word describes the second, so it is കർമധാരയൻ. Compare നീലകണ്ഠൻ (Shiva), which points to someone outside the words and is ബഹുവ്രീഹി."
+    },
+    {
+     "type": "mcq",
+     "q": "'കാടിന്റെ മക്കൾ' എന്നത് സമാസിക്കുമ്പോൾ ഏത് സമാസം?\n\n*'Kaadinte makkal' forms which compound?*",
+     "options": [
+      "ബഹുവ്രീഹി",
+      "തത്പുരുഷൻ",
+      "ദ്വന്ദ്വൻ",
+      "അവ്യയീഭാവൻ"
+     ],
+     "answer": "B",
+     "explanation": "ഉത്തരപദത്തിന് പ്രാധാന്യമുള്ളത് തത്പുരുഷൻ. (Tatpurusha: the second word is the important one.)"
     }
    ],
    "pyqs": [
@@ -1701,6 +1881,21 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചേർത്തെഴുതുക: എൻ + കിൽ",
+     "options": [
+      "എങ്കിൽ",
+      "എൻകിൽ",
+      "എന്നിൽ",
+      "എങ്കൽ"
+     ],
+     "answer": "A",
+     "explanation": "ൻ എന്നത് തുടർന്നുവരുന്ന ക-യുടെ വർഗ്ഗത്തിലെ അനുനാസികമായ ങ് ആകുന്നു: എങ്കിൽ.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -1733,6 +1928,10 @@
     {
      "heading": "Quick revision and exam strategy",
      "body": "Most questions from this topic are one-line identifications. Learn the endings; the names follow.\n\n| If you see… | Answer |\n|---|---|\n| no suffix (രാമൻ വന്നു) | നിർദ്ദേശിക |\n| -എ (രാമനെ) | പ്രതിഗ്രാഹിക |\n| -ഓട് (രാമനോട്) | സംയോജിക |\n| -ക്ക്, -ന് (കുട്ടിക്ക്, രാമന്) | ഉദ്ദേശിക |\n| -ആൽ (വടിയാൽ) | പ്രയോജിക |\n| -ന്റെ, -ഉടെ (രാമന്റെ) | സംബന്ധിക |\n| -ഇൽ, -കൽ (വീട്ടിൽ) | ആധാരിക |\n| -ഉന്നു / -ഇ, -തു / -ഉം | വർത്തമാനം / ഭൂതം / ഭാവി |\n| -ട്ടെ / -അണം / -ആം | നിയോജകം / വിധായകം / അനുജ്ഞായകം |\n| causative forms: ചെയ്യിക്കുന്നു, പഠിപ്പിക്കുന്നു, കേൾപ്പിക്കുന്നു | പ്രയോജകക്രിയ |\n| ഓട്ടം, ചാട്ടം | ക്രിയാനാമം |\n| സൗന്ദര്യം, മധുരം | ഗുണനാമം |\n\n**Common confusions**\n- **പ്രയോജിക** (a case ending, -ആൽ) is not the same as **പ്രയോജകക്രിയ** (a causative verb). Read the question carefully.\n- **സംയോജിക** (-ഓട്) vs **സംബന്ധിക** (-ന്റെ): 'സംയോജ' = joining with someone; 'സംബന്ധ' = belonging.\n- **പ്രഥമപുരുഷൻ** is the third person (അവൻ), not the first.\n\n**Exam habit:** when a sentence-correction option looks odd, check three things in order – the case ending, the tense against the time words, and the agreement of the verb with honorific or plural subjects."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- പരപ്രേരണയാൽ നടക്കുന്ന ക്രിയയാണ് പ്രയോജകം: ഓടിക്കുന്നു. സ്വയം നടക്കുന്നത് കേവലം: ഓടുന്നു. (Causative verbs show making someone do it.)\n- വിധായകം: പറയണം; നിയോജകം: പറയട്ടെ; അനുജ്ഞായകം: പറയാം; നിർദ്ദേശകം: പറയുന്നു. (The four moods of a verb.)"
     }
    ],
    "keyPoints": [
@@ -1906,9 +2105,64 @@
      ],
      "answer": "C",
      "explanation": "കേൾപ്പിക്കുന്നു means 'makes someone hear', so the subject causes another to act: a പ്രയോജകക്രിയ (causative). Its കേവലക്രിയ form is കേൾക്കുന്നു."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രയോജക ക്രിയ ഏത്?\n\n*Which is a causative verb (prayojaka kriya)?*",
+     "options": [
+      "വീഴുന്നു",
+      "ഓടിക്കുന്നു",
+      "നടക്കുന്നു",
+      "പറക്കുന്നു"
+     ],
+     "answer": "B",
+     "explanation": "പരപ്രേരണയാൽ നടക്കുന്ന ക്രിയയാണ് പ്രയോജകം: ഓടിക്കുന്നു. സ്വയം നടക്കുന്നത് കേവലം: ഓടുന്നു. (Causative verbs show making someone do it.)"
+    },
+    {
+     "type": "mcq",
+     "q": "വിധായക പ്രകാരത്തിന് ഉദാഹരണം?\n\n*Which is an example of vidhayaka prakaram (should/must)?*",
+     "options": [
+      "പറയണം",
+      "പറയട്ടെ",
+      "പറയാം",
+      "പറയുന്നു"
+     ],
+     "answer": "A",
+     "explanation": "വിധായകം: പറയണം; നിയോജകം: പറയട്ടെ; അനുജ്ഞായകം: പറയാം; നിർദ്ദേശകം: പറയുന്നു. (The four moods of a verb.)"
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്നതിൽ തദ്ധിതത്തിന് ഉദാഹരണമായി വരുന്ന പദം ഏത്?",
+     "options": [
+      "എണ്ണം",
+      "കള്ളം",
+      "മണ്ടത്തം",
+      "പിടിത്തം"
+     ],
+     "answer": "C",
+     "explanation": "നാമത്തിൽ നിന്നോ വിശേഷണത്തിൽ നിന്നോ ഉണ്ടാകുന്ന പദം തദ്ധിതം (മണ്ടൻ → മണ്ടത്തം). ക്രിയയിൽ നിന്നുണ്ടാകുന്നത് കൃത്ത് (പിടിക്കുക → പിടിത്തം).",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": ": തന്നിരിക്കുന്ന ചിഹ്നത്തിന്റെ പേരെന്ത്?",
+     "options": [
+      "വിക്ഷേപണി",
+      "വിശ്ലേഷണം",
+      "കാകു",
+      "ഭിത്തിക"
+     ],
+     "answer": "D",
+     "explanation": ": ഭിത്തിക (colon); ? കാകു; ! വിക്ഷേപണി; ' വിശ്ലേഷം.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    }
+   ]
   }
  ]
 }

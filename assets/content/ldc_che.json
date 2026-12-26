@@ -295,6 +295,51 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു നിശ്ചിതപാതയിലൂടെ ന്യൂക്ലിയസ്സിനെ ചുറ്റി സഞ്ചരിക്കുന്ന കണം:\n\n*The particle that moves around the nucleus:*",
+     "options": [
+      "പ്രോട്ടോൺ (Proton)",
+      "ഇലക്ട്രോൺ (Electron)",
+      "ന്യൂട്രോൺ (Neutron)",
+      "ഇവയൊന്നുമല്ല (None)"
+     ],
+     "answer": "B",
+     "explanation": "J.J. Thomson discovered the electron, Rutherford the proton and Chadwick the neutron.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ആറ്റത്തിന്റെ പ്ലം പുഡിങ് മാതൃക അവതരിപ്പിച്ചതാര്?\n\n*Who gave the plum pudding model of the atom?*",
+     "options": [
+      "ജെ.ജെ. തോംസൺ (J.J. Thomson)",
+      "ജെയിംസ് ചാഡ്‌വിക് (James Chadwick)",
+      "റൂഥർഫോർഡ് (Rutherford)",
+      "ഗോൾഡ്സ്റ്റൈൻ (Goldstein)"
+     ],
+     "answer": "A",
+     "explanation": "Rutherford's gold foil experiment later replaced it with the planetary model.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു മൂലകത്തിന്റെ ആറ്റോമിക ഭാരം പൂർണ്ണ സംഖ്യ ആകണമെന്നില്ല. കാരണം:\n\n*An element's atomic weight need not be a whole number because:*",
+     "options": [
+      "മൂലകങ്ങൾക്ക് ഐസോടോപ്പുകൾ ഉണ്ട് (Elements have isotopes)",
+      "മൂലകങ്ങൾക്ക് അലോട്രോപ്പുകൾ ഉണ്ട് (Elements have allotropes)",
+      "ആറ്റങ്ങൾക്ക് ഇലക്ട്രോണുകൾ ഉണ്ട് (Atoms have electrons)",
+      "ആറ്റങ്ങളെ വീണ്ടും വിഭജിക്കാം (Atoms can be split)"
+     ],
+     "answer": "A",
+     "explanation": "It is the average of the isotopes. Chlorine-35 and chlorine-37 give 35.5.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -594,6 +639,36 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പീരിയോഡിക് ടേബിളിലെ ഗ്രൂപ്പുകളുടെ എണ്ണം:\n\n*The number of groups in the periodic table:*",
+     "options": [
+      "14",
+      "7",
+      "18",
+      "10"
+     ],
+     "answer": "C",
+     "explanation": "There are 18 groups (columns) and 7 periods (rows).",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഏത് മൂലകത്തിന്റെ പ്രതീകമാണ് K?\n\n*K is the symbol of which element?*",
+     "options": [
+      "കാൽസ്യം (Calcium)",
+      "കാഡ്മിയം (Cadmium)",
+      "പൊട്ടാസ്യം (Potassium)",
+      "സോഡിയം (Sodium)"
+     ],
+     "answer": "C",
+     "explanation": "From its Latin name Kalium. Sodium is Na, from Natrium.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
     }
    ]
   },
@@ -870,6 +945,36 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സിങ്ക് ലോഹവും നേർപ്പിച്ച ഹൈഡ്രോക്ലോറിക് ആസിഡും തമ്മിൽ പ്രവർത്തിക്കുമ്പോൾ പുറത്തേക്കു വരുന്ന വാതകം ഏത്?\n\n*Which gas is given off when zinc reacts with dilute hydrochloric acid?*",
+     "options": [
+      "ഓക്സിജൻ (Oxygen)",
+      "ഹൈഡ്രജൻ (Hydrogen)",
+      "ക്ലോറിൻ (Chlorine)",
+      "കാർബൺ ഡയോക്സൈഡ് (Carbon dioxide)"
+     ],
+     "answer": "B",
+     "explanation": "This is the usual way to make hydrogen in a laboratory.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "N₂ + 3H₂ ⇌ 2NH₃; ΔH = –92.38 kJ/mol. ശരിയായത്:  \n(i) ഇത് ഒരു താപമോചക രാസപ്രവർത്തനമാണ്  \n(ii) ഉന്നത ഉഷ്മാവിൽ കൂടുതൽ NH₃ ഉണ്ടാകുന്നു  \n(iii) ഉയർന്ന മർദ്ദത്തിൽ കൂടുതൽ NH₃ ഉണ്ടാകുന്നു\n\n*For N₂ + 3H₂ ⇌ 2NH₃; ΔH = –92.38 kJ/mol:  \n(i) It gives out heat  \n(ii) High temperature gives more NH₃  \n(iii) High pressure gives more NH₃*",
+     "options": [
+      "എല്ലാം (All)",
+      "(i), (ii)",
+      "(i), (iii)",
+      "ഒന്നും ശരിയല്ല (None)"
+     ],
+     "answer": "C",
+     "explanation": "This is the Haber process. As it gives out heat, a higher temperature lowers the yield. Four molecules become two, so pressure helps.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -1164,6 +1269,36 @@
      "year": 2024,
      "paper": "Secretary, Local Self Government Institutions – Q.P. 155/2024-M (test 09-11-2024; answer from provisional key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-11/155-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മെറ്റൽ ഓക്സൈഡ് – സ്വഭാവ ജോഡിയിൽ തെറ്റായത് ഏത്?\n\n*Which metal oxide is wrongly paired?*",
+     "options": [
+      "MgO – ബേസിക് (basic)",
+      "Na₂O – അസിഡിക് (acidic)",
+      "Al₂O₃ – ആംഫോട്ടെറിക് (amphoteric)",
+      "ZnO – ആംഫോട്ടെറിക് (amphoteric)"
+     ],
+     "answer": "B",
+     "explanation": "Metal oxides such as Na₂O are basic. Amphoteric oxides react with both acids and bases.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ധാതുക്കളെയും അയിരുകളെയും സംബന്ധിച്ച് ശരിയായത് ഏത്?\n\n*Which statement on minerals and ores is right?*",
+     "options": [
+      "എല്ലാ ധാതുക്കളും അയിരുകളാണ്, എല്ലാ അയിരുകളും ധാതുക്കളല്ല (All minerals are ores, not all ores are minerals)",
+      "എല്ലാ അയിരുകളും ധാതുക്കളാണ്, എല്ലാ ധാതുക്കളും അയിരുകളല്ല (All ores are minerals, not all minerals are ores)",
+      "രണ്ടും ഒന്നു തന്നെ (Both are the same)",
+      "അയിരുകളിൽ ലോഹങ്ങൾ ഇല്ല (Ores have no metal)"
+     ],
+     "answer": "B",
+     "explanation": "An ore is a mineral from which metal can be taken easily and cheaply.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
     }
    ]
   },
@@ -1402,6 +1537,51 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "WHO റിപ്പോർട്ട് പ്രകാരം ഗുണനിലവാരമില്ലാത്ത കഫ് സിറപ്പിൽ അടങ്ങിയിട്ടുള്ള വിഷകരമായ സംയുക്തം:\n\n*The poisonous compound WHO reported in poor-quality cough syrups:*",
+     "options": [
+      "എഥനോൾ (Ethanol)",
+      "എഥനോയിക് ആസിഡ് (Ethanoic acid)",
+      "ഡൈക്ലോറോ എഥിലീൻ (Dichloroethylene)",
+      "ഡൈ എഥിലീൻ ഗ്ലൈക്കോൾ (Diethylene glycol)"
+     ],
+     "answer": "D",
+     "explanation": "It is an industrial solvent that damages the kidneys.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭക്ഷ്യപദാർത്ഥങ്ങൾക്ക് മഞ്ഞനിറം നൽകാൻ ഉപയോഗിക്കുന്ന രാസവസ്തു ഏത്?\n\n*Which chemical gives food a yellow colour?*",
+     "options": [
+      "ടാർട്രസിൻ (Tartrazine)",
+      "ഇൻഡിഗോ കാർമൈൻ (Indigo carmine)",
+      "എരിത്രോസിൻ (Erythrosine)",
+      "വാനിലിൻ (Vanillin)"
+     ],
+     "answer": "A",
+     "explanation": "Indigo carmine is blue, erythrosine is red and vanillin gives flavour.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഗ്ലാസ് നിർമാണത്തിനുപയോഗിക്കുന്ന പദാർത്ഥം:\n\n*The substance used to make glass:*",
+     "options": [
+      "സിമന്റ് (Cement)",
+      "സിലിക്ക (Silica)",
+      "ബേക്കലൈറ്റ് (Bakelite)",
+      "പോളിത്തീൻ (Polythene)"
+     ],
+     "answer": "B",
+     "explanation": "Silica (sand) is heated with soda and limestone.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   }

@@ -297,6 +297,81 @@
      "year": 2024,
      "paper": "Secretary, Local Self Government Institutions – Q.P. 155/2024-M (test 09-11-2024; answer from provisional key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-11/155-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മീറ്റർ, കിലോഗ്രാം, സെക്കന്റ് ഉപയോഗിച്ച് പവറിന്റെ യൂണിറ്റ് എഴുതിയാൽ ശരിയായത് ഏത്?\n\n*The unit of power in metres, kilograms and seconds:*",
+     "options": [
+      "kg m²/s³",
+      "kg m/s",
+      "kg m/s²",
+      "kg m²/s"
+     ],
+     "answer": "A",
+     "explanation": "Power = work ÷ time. Joule is kg m²/s², so watt is kg m²/s³.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സദിശ അളവ് കണ്ടെത്തുക:\n\n*Find the vector quantity:*",
+     "options": [
+      "ദൂരം (Distance)",
+      "വേഗം (Speed)",
+      "പ്രവേഗം (Velocity)",
+      "സമയം (Time)"
+     ],
+     "answer": "C",
+     "explanation": "A vector has size and direction. Force and displacement are vectors too.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മാസിന്റെ അടിസ്ഥാന യൂണിറ്റ് ഏതാണ്?\n\n*The base unit of mass:*",
+     "options": [
+      "mm",
+      "g",
+      "mg",
+      "kg"
+     ],
+     "answer": "D",
+     "explanation": "There are seven SI base units: metre, kilogram, second, ampere, kelvin, mole and candela.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭാരത്തിന്റെ അടിസ്ഥാന (S.I) യൂണിറ്റ് ഏതാണ്?\n\n*The SI unit of weight:*",
+     "options": [
+      "കിലോഗ്രാം (Kilogram)",
+      "ജൂൾ (Joule)",
+      "ന്യൂട്ടൻ (Newton)",
+      "പാസ്കൽ (Pascal)"
+     ],
+     "answer": "C",
+     "explanation": "Weight is a force, so it is in newtons. Mass is in kilograms.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "എല്ലാ പ്രവൃത്തിക്കും തുല്യവും വിപരീതവുമായ പ്രതിപ്രവൃത്തി ഉണ്ടായിരിക്കും. ന്യൂട്ടന്റെ എത്രാമത്തെ ചലനനിയമമാണിത്?\n\n*'Every action has an equal and opposite reaction.' Which law of Newton is this?*",
+     "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+     ],
+     "answer": "D",
+     "explanation": "Rockets work by the third law. The first law is about inertia and the second is F = ma.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -334,6 +409,10 @@
     {
      "heading": "Sound",
      "body": "**Sound (ശബ്ദം)** is a mechanical wave produced by vibrations. It needs a medium (solid, liquid or gas) and **cannot travel through vacuum** – astronauts on the Moon talk by radio. In air, sound travels as **longitudinal waves** (compressions and rarefactions).\n\n**Speed of sound**: about **340 m/s in air** (331 m/s at 0 °C, rising about 0.6 m/s per °C), about 1500 m/s in water and about 5000 m/s in steel – fastest in solids, slowest in gases. It increases with **temperature** and **humidity**, and does not change with pressure at constant temperature. That is why we see lightning before hearing thunder.\n\n| Range | Frequency | Examples |\n|---|---|---|\n| **Infrasonic** | Below 20 Hz | Earthquakes, elephants, whales |\n| **Audible** (ശ്രവണപരിധി) | 20 Hz – 20,000 Hz | Human hearing |\n| **Ultrasonic** | Above 20,000 Hz | Bats, dolphins; ultrasound scanning, SONAR, cleaning |\n\n**Characteristics**: **pitch** depends on frequency (a woman's voice usually has higher pitch); **loudness** depends on amplitude and is measured in **decibels (dB)**; **quality (timbre)** depends on the waveform and lets us tell instruments apart.\n\n**Echo (പ്രതിധ്വനി)**: reflected sound heard separately. Because the ear holds a sound for about 0.1 s, the reflecting surface must be at least about **17 m** away. Bats use echoes (**echolocation**); ships use **SONAR** to find sea depth. Repeated reflections in a hall cause **reverberation**.\n\n**Resonance (അനുരണനം)**: when a body is made to vibrate at its own natural frequency, it vibrates with large amplitude. Soldiers break step while crossing a bridge so that resonance does not damage it; tuning a radio is also resonance.\n\nA body faster than sound is **supersonic** (Mach number above 1) and produces a **sonic boom**. The **Doppler effect** is the change in pitch heard when a source such as an ambulance siren moves towards or away from us."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- A red flower reflects only red light. In green light it has nothing to reflect, so it looks black. A yellow flower would look green."
     }
    ],
    "keyPoints": [
@@ -544,6 +623,18 @@
      ],
      "answer": "C",
      "explanation": "Red has the longest wavelength in visible light, so it is scattered (വിസരണം) the least and can be seen from far away, even in fog. Blue scatters the most, which is why the sky looks blue."
+    },
+    {
+     "type": "mcq",
+     "q": "പച്ച പ്രകാശത്തിൽ ചുവന്ന പൂവിന്റെ നിറം?\n\n*What colour does a red flower look in green light?*",
+     "options": [
+      "പച്ച (Green)",
+      "കറുപ്പ് (Black)",
+      "വെളുപ്പ് (White)",
+      "ചുവപ്പ് (Red)"
+     ],
+     "answer": "B",
+     "explanation": "A red flower reflects only red light. In green light it has nothing to reflect, so it looks black. A yellow flower would look green."
     }
    ],
    "pyqs": [
@@ -606,6 +697,111 @@
      "year": 2024,
      "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രകാശം പ്രതലത്തിൽ പതിക്കുമ്പോൾ പതനകോണും പ്രതിഫലനകോണും തുല്യമാകുന്നത് എപ്പോൾ?\n\n*When are the angles of incidence and reflection equal?*",
+     "options": [
+      "എപ്പോഴും (Always)",
+      "ചിലപ്പോൾ (Sometimes)",
+      "ഒരിക്കലും തുല്യമല്ല (Never)",
+      "പ്രത്യേക സാഹചര്യങ്ങളിൽ (In special cases)"
+     ],
+     "answer": "A",
+     "explanation": "This is the law of reflection, and it holds on rough surfaces too.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വസ്തുവിന്റെ സ്വാഭാവിക ആവൃത്തിയെ സ്വാധീനിക്കാത്ത ഘടകമേത്?\n\n*What does NOT affect the natural frequency of an object?*",
+     "options": [
+      "നീളം (Length)",
+      "വലുപ്പം (Size)",
+      "ഇലാസ്തികത (Elasticity)",
+      "നിറം (Colour)"
+     ],
+     "answer": "D",
+     "explanation": "When a forced vibration matches the natural frequency, resonance happens.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വ്യാസം 20 സെന്റീമീറ്റർ ഉള്ള ദർപ്പണത്തിന്റെ ഫോക്കസ് ദൂരം എത്രയാണ്? (ഗോളത്തിന്റെ വ്യാസം)\n\n*The focal length of a mirror cut from a sphere of diameter 20 cm:*",
+     "options": [
+      "10 സെന്റീമീറ്റർ (10 cm)",
+      "10 മീറ്റർ (10 m)",
+      "5 സെന്റീമീറ്റർ (5 cm)",
+      "5 മീറ്റർ (5 m)"
+     ],
+     "answer": "C",
+     "explanation": "The radius is 10 cm and f = R/2 = 5 cm.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "25 സെന്റീമീറ്റർ ഫോക്കൽ ദൂരമുള്ള ഒരു കോൺവെക്സ് ലെൻസിന്റെ പവർ എത്ര?\n\n*The power of a convex lens of focal length 25 cm:*",
+     "options": [
+      "4 ഡയോപ്റ്റർ (4 D)",
+      "40 ഡയോപ്റ്റർ (40 D)",
+      "25 ഡയോപ്റ്റർ (25 D)",
+      "2.5 ഡയോപ്റ്റർ (2.5 D)"
+     ],
+     "answer": "A",
+     "explanation": "Power = 1 ÷ focal length in metres = 1 ÷ 0.25 = 4 D.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഏതു തരം മാധ്യമത്തിലൂടെയാണ് ശബ്ദം കൂടുതൽ വേഗത്തിൽ സഞ്ചരിക്കുന്നത്?\n\n*In which medium does sound travel fastest?*",
+     "options": [
+      "ഖരം (Solid)",
+      "ദ്രാവകം (Liquid)",
+      "വാതകം (Gas)",
+      "ശൂന്യത (Vacuum)"
+     ],
+     "answer": "A",
+     "explanation": "About 5,000 m/s in steel, 1,500 in water and 340 in air. Sound can't cross a vacuum.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശബ്ദത്തിന്റെ യൂണിറ്റ് ഏത്?\n\n*The unit of loudness of sound:*",
+     "options": [
+      "ഹെട്സ് (Hertz)",
+      "ജൂൾ (Joule)",
+      "ഡെസിബൽ (Decibel)",
+      "വാട്ട് (Watt)"
+     ],
+     "answer": "C",
+     "explanation": "Hertz is the unit of frequency.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "പാമ്പ് ഇരപിടിക്കാൻ ———— യുള്ള ശബ്ദപ്രേക്ഷണം പ്രയോജനപ്പെടുത്തുന്നു.\n\n*A snake uses sound carried through the ———— to catch prey.*",
+     "options": [
+      "തറയിലൂടെ (Ground)",
+      "വായുവിലൂടെ (Air)",
+      "ശൂന്യതയിലൂടെ (Vacuum)",
+      "ജലത്തിലൂടെ (Water)"
+     ],
+     "answer": "A",
+     "explanation": "A snake has no outer ear. Its jaw bones pick up vibrations from the ground.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
     }
    ]
   },
@@ -642,6 +838,10 @@
     {
      "heading": "Cohesion, adhesion, capillarity, surface tension and viscosity",
      "body": "**Cohesion (സംസക്തബലം)** is attraction between molecules of the **same** substance; **adhesion (അഭിലഗബലം)** is attraction between molecules of **different** substances.\n\n- Water **wets glass** because adhesion (water–glass) is greater than cohesion (water–water).\n- Mercury **does not wet glass** because its cohesion is greater than adhesion; mercury forms round drops.\n\n**Capillarity (കേശികത്വം)**: the rise or fall of a liquid in a narrow tube. **Water rises** in a glass capillary with a **concave** meniscus; **mercury falls** with a **convex** meniscus. The narrower the tube, the greater the rise. Examples: oil rising in a lamp **wick**, ink absorbed by blotting paper, a towel soaking up water, water moving up through soil, and helping water rise in plants.\n\n**Surface tension (പ്രതലബലം)**: the surface of a liquid behaves like a stretched elastic skin, because molecules at the surface are pulled inward. Unit: **N/m**.\n\n- **Raindrops and mercury drops are spherical** – a sphere has the least surface area.\n- Insects such as water striders walk on water; a greased needle can float.\n- **Soap and detergents lower** surface tension, so water spreads and cleans better; hot water also has lower surface tension, which is why hot soapy water washes well.\n- Oil spread on the sea calms waves; **camphor** pieces dance on water because they lower surface tension unevenly.\n\n**Viscosity (ശ്യാനത)** is the internal friction of a fluid that resists its flow. Honey, glycerine and engine oil are more viscous than water. For liquids viscosity **decreases** as temperature rises (warm honey flows easily); for gases it increases. Units: poise (CGS) and Pa s (SI).\n\n**Bernoulli's principle**: where a fluid flows faster, its pressure is lower. It explains the **lift on aeroplane wings**, roofs blown off in storms, a sprayer or atomiser, and why two boats moving side by side are drawn together."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Liquid pressure = hdg (depth × density × g). This is why dam walls are thicker at the bottom."
     }
    ],
    "keyPoints": [
@@ -844,6 +1044,18 @@
      ],
      "answer": "D",
      "explanation": "A hydrometer (ഹൈഡ്രോമീറ്റർ) floats in a liquid and shows its density or relative density; it works on Archimedes' principle. The lactometer is a special hydrometer for milk."
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ജലാശയത്തിന്റെ ആഴം കൂടുന്നതനുസരിച്ച് മർദ്ദം:\n\n*As we go deeper in water, the pressure:*",
+     "options": [
+      "കൂടുന്നു (Increases)",
+      "കുറയുന്നു (Decreases)",
+      "മാറ്റമില്ല (Stays the same)",
+      "പൂജ്യമാകുന്നു (Becomes zero)"
+     ],
+     "answer": "A",
+     "explanation": "Liquid pressure = hdg (depth × density × g). This is why dam walls are thicker at the bottom."
     }
    ],
    "pyqs": [
@@ -906,6 +1118,21 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായ പ്രസ്താവനകൾ:  \n(i) ഊഷ്മാവ് കൂടിയാൽ ദ്രാവകങ്ങളുടെ പ്രതലബലം കുറയുന്നു  \n(ii) ഒരേ തരം തന്മാത്രകൾ തമ്മിലുള്ള ആകർഷണമാണ് കൊഹിഷൻ  \n(iii) കാപ്പിലറി ട്യൂബിൽ വെള്ളം എടുത്താൽ കേശിക ഉയർച്ചയാണ് ഉണ്ടാകുന്നത്\n\n*Correct statements:  \n(i) Surface tension falls as temperature rises  \n(ii) Cohesion is the pull between molecules of the same kind  \n(iii) Water rises in a capillary tube*",
+     "options": [
+      "(i), (ii)",
+      "എല്ലാം (All)",
+      "(ii), (iii)",
+      "(i), (iii)"
+     ],
+     "answer": "B",
+     "explanation": "Mercury goes down in a capillary tube, because its cohesion is stronger than its adhesion to glass.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -938,6 +1165,10 @@
     {
      "heading": "Specific heat, latent heat, heat transfer and humidity",
      "body": "**Specific heat capacity** is the heat needed to raise the temperature of 1 kg of a substance by 1 K. **Water has a very high specific heat** (about 4186 J/kg K), so it heats and cools slowly. That is why water is used as a **coolant** in car radiators and why coastal places have milder climates.\n\n**Latent heat (ലീനതാപം)** is the heat absorbed or released during a change of state **without change of temperature**. Latent heat of fusion of ice ≈ 336 kJ/kg; of vaporisation of water ≈ 2260 kJ/kg. So **steam at 100 °C causes worse burns than boiling water** at 100 °C – it releases extra latent heat as it condenses. **Evaporation causes cooling**: sweating cools the body and water stays cool in an earthen pot.\n\nThe **boiling point falls at high altitude** (low pressure), so food cooks slowly on mountains; a **pressure cooker** raises the pressure and the boiling point (to about 120 °C), cooking food faster.\n\n**Heat transfer**\n\n| Mode | How | Examples |\n|---|---|---|\n| **Conduction (ചാലനം)** | Particle to particle, mainly in solids | Metal spoon gets hot; **silver** is the best conductor, then copper; wood and air are insulators |\n| **Convection (സംവഹനം)** | Movement of the heated fluid itself | **Sea breeze by day, land breeze by night**; boiling water; ventilators near the ceiling |\n| **Radiation (വികിരണം)** | Electromagnetic waves (infrared); **no medium needed** | Sun's heat reaching Earth; feeling heat near a fire |\n\nDark, rough surfaces absorb and emit radiation well; white, shiny ones reflect it – so light-coloured clothes are cooler in summer. A **thermos flask (Dewar flask)** reduces all three: vacuum stops conduction and convection, and silvered walls reduce radiation.\n\n**Humidity (ആർദ്രത)** is the amount of water vapour in the air. **Relative humidity** (%) compares it with the maximum the air can hold at that temperature. It is measured by a **hygrometer** (wet-and-dry bulb). High humidity makes us feel sticky because sweat cannot evaporate. The temperature at which vapour condenses into dew is the **dew point**."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Convection moves heat through liquids and gases. The Sun's heat reaches us by radiation, and a metal spoon heats up by conduction."
     }
    ],
    "keyPoints": [
@@ -1140,6 +1371,18 @@
      ],
      "answer": "C",
      "explanation": "A clinical thermometer (ക്ലിനിക്കൽ തെർമോമീറ്റർ) reads only from 35 °C to 42 °C because human body temperature stays in this range. It has a kink so the reading does not fall until it is shaken."
+    },
+    {
+     "type": "mcq",
+     "q": "കരക്കാറ്റിനും കടൽക്കാറ്റിനും കാരണമായ താപപ്രേഷണ രീതി?\n\n*Which kind of heat transfer causes land and sea breezes?*",
+     "options": [
+      "ചാലനം (Conduction)",
+      "വികിരണം (Radiation)",
+      "പ്രതിഫലനം (Reflection)",
+      "സംവഹനം (Convection)"
+     ],
+     "answer": "D",
+     "explanation": "Convection moves heat through liquids and gases. The Sun's heat reaches us by radiation, and a metal spoon heats up by conduction."
     }
    ],
    "pyqs": [
@@ -1202,6 +1445,51 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രസ്താവന: ഗുരുത്വാകർഷണം മൂലമുള്ള ത്വരണം ഭൂമദ്ധ്യരേഖയിൽ കുറവും ധ്രുവങ്ങളിൽ കൂടുതലും. കാരണം: ഭൂമദ്ധ്യരേഖയിൽ ഭൂമിയുടെ ആരം കൂടുതലും ധ്രുവങ്ങളിൽ കുറവുമാണ്.\n\n*Statement: g is least at the equator and most at the poles. Reason: The Earth's radius is larger at the equator than at the poles.*",
+     "options": [
+      "പ്രസ്താവന ശരി, കാരണം തെറ്റ് (Statement right, reason wrong)",
+      "കാരണം ശരി, പ്രസ്താവന തെറ്റ് (Reason right, statement wrong)",
+      "രണ്ടും ശരി, കാരണം വിശദീകരണമല്ല (Both right, not the explanation)",
+      "രണ്ടും ശരി, കാരണം ശരിയായ വിശദീകരണം (Both right, and it is the explanation)"
+     ],
+     "answer": "D",
+     "explanation": "g becomes smaller as the distance from the Earth's centre grows.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചന്ദ്രനിലെ ഗുരുത്വാകർഷണത്വരണം എത്രയായിരിക്കും?\n\n*The acceleration due to gravity on the Moon:*",
+     "options": [
+      "9.8 m/s²",
+      "8.9 m/s²",
+      "1.62 m/s²",
+      "3.26 m/s²"
+     ],
+     "answer": "C",
+     "explanation": "It is about one-sixth of the Earth's, so weight is one-sixth there. Mass doesn't change.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കലോറി എത്ര ജൂൾ ആണ്?\n\n*How many joules is one calorie?*",
+     "options": [
+      "100 ജൂൾ (100 J)",
+      "3.6 ജൂൾ (3.6 J)",
+      "4.2 ജൂൾ (4.2 J)",
+      "2.5 ജൂൾ (2.5 J)"
+     ],
+     "answer": "C",
+     "explanation": "It is the heat that warms 1 g of water by 1°C.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
     }
    ]
   },
@@ -1478,6 +1766,21 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കുതിരശക്തി (1 H.P) എന്നത് ———— വാട്ട് ആകുന്നു.\n\n*One horsepower is ———— watts.*",
+     "options": [
+      "1000",
+      "100",
+      "764",
+      "746"
+     ],
+     "answer": "D",
+     "explanation": "James Watt brought in the unit. The SI unit of power is named after him.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
     }
    ]
   },
@@ -1717,6 +2020,21 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ക്യാൻസർ ചികിത്സയ്ക്ക് ഉപയോഗിക്കുന്ന ഐസോടോപ്പ് ഏത്?\n\n*Which isotope is used to treat cancer?*",
+     "options": [
+      "കോബാൾട്ട്-60 (Cobalt-60)",
+      "യുറേനിയം-235 (Uranium-235)",
+      "സോഡിയം-24 (Sodium-24)",
+      "അയേൺ-59 (Iron-59)"
+     ],
+     "answer": "A",
+     "explanation": "Uranium-235 is a nuclear fuel, sodium-24 finds blood clots and iron-59 is used to study anaemia.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
     }
    ]
   }

@@ -300,6 +300,81 @@
      "year": 2026,
      "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following statements is not correct?",
+     "options": [
+      "Hundred rupees is not a big amount",
+      "The furniture was bought from Paris",
+      "Every School and College have a play ground",
+      "The children, as well as the teacher have left"
+     ],
+     "answer": "C",
+     "explanation": "'Every' takes a singular verb: every school and college has a playground.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Ten thousand rupees ________ a large sum. (supply appropriate verb)",
+     "options": [
+      "are",
+      "is",
+      "was",
+      "has"
+     ],
+     "answer": "B",
+     "explanation": "A sum of money is taken as one amount, so the verb is singular.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "The old man who lives in my neighbourhood is ________ university professor.",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "on"
+     ],
+     "answer": "A",
+     "explanation": "'University' begins with a 'yoo' sound, so it takes 'a'.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "Either Rajesh or his friends ________ come.",
+     "options": [
+      "was",
+      "is",
+      "have",
+      "do"
+     ],
+     "answer": "C",
+     "explanation": "The verb agrees with the nearer subject, 'friends'.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "The *high* price surprised him. The marked word is which part of speech?",
+     "options": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Pronoun"
+     ],
+     "answer": "A",
+     "explanation": "It describes the noun 'price'.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -587,6 +662,36 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Had I known this, ________.",
+     "options": [
+      "I would keep him at a distance",
+      "I would have keep him at a distance",
+      "I will have kept him at a distance",
+      "I would have kept him at a distance"
+     ],
+     "answer": "D",
+     "explanation": "Third conditional: had + past participle, then would have + past participle.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "Rakesh ________ an appointment to see the doctor. It is at 11 a.m. tomorrow.",
+     "options": [
+      "Has made",
+      "Make",
+      "Makes",
+      "Made"
+     ],
+     "answer": "A",
+     "explanation": "The present perfect shows a past act with a result that matters now.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -937,6 +1042,51 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Radhika will attain good marks, ________?",
+     "options": [
+      "Won't she?",
+      "Can't she?",
+      "Will she?",
+      "Can she?"
+     ],
+     "answer": "A",
+     "explanation": "A positive statement takes a negative tag.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "None of them attended the function, ________",
+     "options": [
+      "did they?",
+      "didn't they?",
+      "don't they?",
+      "do they?"
+     ],
+     "answer": "A",
+     "explanation": "'None' is negative, so the tag is positive.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "She sits ________ an arm-chair. (use appropriate preposition)",
+     "options": [
+      "on",
+      "under",
+      "with",
+      "in"
+     ],
+     "answer": "D",
+     "explanation": "We sit in an armchair but on a chair or bench.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -1240,6 +1390,51 @@
      "year": 2026,
      "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "The workers built a bridge. (change into passive voice)",
+     "options": [
+      "A bridge is built by the workers.",
+      "A bridge has been built by the workers.",
+      "A bridge was built by the workers.",
+      "A bridge is building by the workers."
+     ],
+     "answer": "C",
+     "explanation": "Past simple passive is was/were + past participle.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "Tom said, \"I am leaving for Madras tomorrow.\" (Report the sentence)",
+     "options": [
+      "Tom said to he was leaving for Madras the next day.",
+      "Tom said that he was leaving for Madras tomorrow.",
+      "Tom said he is leaving for Madras the previous day.",
+      "Tom said that he was leaving for Madras the next day."
+     ],
+     "answer": "D",
+     "explanation": "'Am leaving' becomes 'was leaving' and 'tomorrow' becomes 'the next day'.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "She speaks French very good. (Correct the sentence)",
+     "options": [
+      "She speak French very good.",
+      "She speaks French very well.",
+      "She will speak French very well.",
+      "She spoke French very good."
+     ],
+     "answer": "B",
+     "explanation": "A verb needs an adverb: 'well', not 'good'.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -1492,6 +1687,51 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "The weather was extremely bad. ________ the match was not cancelled.",
+     "options": [
+      "Therefore",
+      "Although",
+      "Nevertheless",
+      "Moreover"
+     ],
+     "answer": "C",
+     "explanation": "'Nevertheless' means 'in spite of that'. 'Although' can't stand alone before a full clause like this.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "My brother works in a large office, ________ I work on my own at home.",
+     "options": [
+      "moreover",
+      "firstly",
+      "whereas",
+      "actually"
+     ],
+     "answer": "C",
+     "explanation": "'Whereas' joins two facts that contrast.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "Ram and Shyam are friends. The former is short, but the ________ is very stout.",
+     "options": [
+      "later",
+      "latter",
+      "latest",
+      "last"
+     ],
+     "answer": "B",
+     "explanation": "'The former' is the first of two and 'the latter' the second. 'Later' is about time.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -1825,6 +2065,51 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following words is the antonym of \"Optimism\"?",
+     "options": [
+      "Scepticism",
+      "Pessimism",
+      "Fanaticism",
+      "Philanthropism"
+     ],
+     "answer": "B",
+     "explanation": "An optimist expects good things and a pessimist bad things.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Find out the correctly spelt word:",
+     "options": [
+      "Accomodation",
+      "Acommodation",
+      "Accommadation",
+      "Accommodation"
+     ],
+     "answer": "D",
+     "explanation": "It has two c's and two m's.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "A ________ of cattle is passing through the forest.",
+     "options": [
+      "team",
+      "herd",
+      "group",
+      "fleet"
+     ],
+     "answer": "B",
+     "explanation": "A herd of cattle, a fleet of ships, a team of players.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -2142,6 +2427,66 @@
      "year": 2026,
      "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which idiomatic expression has the meaning \"to reveal the secret\"?",
+     "options": [
+      "To spill the beans",
+      "At the drop of a hat",
+      "A bolt from the blue",
+      "Call a spade a spade"
+     ],
+     "answer": "A",
+     "explanation": "'A bolt from the blue' is a sudden surprise. 'At the drop of a hat' means at once.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "One who is devoted to the pleasure of eating and drinking:",
+     "options": [
+      "Fugitive",
+      "Cynic",
+      "Vagabond",
+      "Epicure"
+     ],
+     "answer": "D",
+     "explanation": "A fugitive is running from the law and a vagabond has no fixed home.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "I couldn't *tolerate* her behaviour. (Find the phrasal verb)",
+     "options": [
+      "Put out",
+      "Put down",
+      "Put off",
+      "Put up with"
+     ],
+     "answer": "D",
+     "explanation": "'Put off' means postpone and 'put out' means extinguish.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "She has *hit the nail on the head*, while speaking to her relatives. (meaning of the idiom)",
+     "options": [
+      "said exactly the right thing",
+      "tried to criticize",
+      "attempted to commit suicide",
+      "tried to do a job"
+     ],
+     "answer": "A",
+     "explanation": "It means to say or do exactly the right thing.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   }

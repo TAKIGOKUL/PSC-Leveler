@@ -277,6 +277,21 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രാഥമിക മേഖലയിൽ ഉൾപ്പെടാത്തത് ഏത്?\n\n*Which is NOT in the primary sector?*",
+     "options": [
+      "കൃഷി (Farming)",
+      "കന്നുകാലി വളർത്തൽ (Cattle rearing)",
+      "മത്സ്യബന്ധനം (Fishing)",
+      "ഗതാഗതം (Transport)"
+     ],
+     "answer": "D",
+     "explanation": "Transport is a service, so it is in the tertiary sector.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
     }
    ]
   },
@@ -583,6 +598,36 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മഹലാനോബിസുമായി ബന്ധമില്ലാത്ത പ്രസ്താവന ഏത്?\n\n*Which statement does NOT fit P.C. Mahalanobis?*",
+     "options": [
+      "ഇന്ത്യൻ ആസൂത്രണത്തിന്റെ ശില്പി (Architect of Indian planning)",
+      "എട്ടാം പഞ്ചവത്സര പദ്ധതിയിലാണ് അദ്ദേഹത്തിന്റെ നയം (His model was used in the Eighth Plan)",
+      "കൽക്കട്ടയിൽ ഇന്ത്യൻ സ്റ്റാറ്റിസ്റ്റിക്കൽ ഇൻസ്റ്റിറ്റ്യൂട്ട് സ്ഥാപിച്ചു (Founded the Indian Statistical Institute)",
+      "'സാംഖ്യ' ജേണൽ ആരംഭിച്ചു (Started the journal Sankhya)"
+     ],
+     "answer": "B",
+     "explanation": "His model was the base of the Second Plan. His birthday, 29 June, is National Statistics Day.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "2015 ജനുവരി 1 മുതൽ ആസൂത്രണ കമ്മീഷന് പകരമായി വന്ന സംവിധാനത്തിന്റെ പേരെന്ത്?\n\n*What replaced the Planning Commission on 1 January 2015?*",
+     "options": [
+      "നീതി നിർവഹൺ (Niti Nirvahan)",
+      "നീതി ആയോഗ് (NITI Aayog)",
+      "പ്ലാനിങ് അതോറിറ്റി (Planning Authority)",
+      "നീതി ആവേഗ് (Niti Aaveg)"
+     ],
+     "answer": "B",
+     "explanation": "NITI stands for National Institution for Transforming India. The Prime Minister chairs it.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -610,6 +655,10 @@
     {
      "heading": "Banks and financial institutions of Kerala",
      "body": "Kerala has a long banking history and some of India's best-known private banks.\n\n| Institution | Fact |\n|---|---|\n| **Nedungadi Bank** | First bank in Kerala, founded at **Kozhikode in 1899**; merged with Punjab National Bank in 2003 |\n| Catholic Syrian Bank (now CSB Bank) | 1920, Thrissur |\n| Dhanlaxmi Bank | 1927, Thrissur |\n| South Indian Bank | 1929, Thrissur |\n| Federal Bank | 1931 (as Travancore Federal Bank); HQ Aluva |\n| **KSFE** (Kerala State Financial Enterprises) | 1969, HQ Thrissur; state-owned chitty (chit fund) company |\n| **Kerala Bank** (Kerala State Co-operative Bank) | Formed on **29 November 2019** by merging the State Co-operative Bank with district co-operative banks; Malappuram DCB joined in 2022 |\n| Kerala Gramin Bank | Regional Rural Bank; HQ Malappuram |\n\nThrissur is called the **\"banking capital\" of Kerala** because several private banks began there.\n\n**Co-operative movement in Kerala:** Primary Agricultural Credit Societies (PACS) form the base of Kerala's co-operative credit network. Many social security pensions in Kerala are delivered at home through PACS agents.\n\n**How PSC asks it:** \"First bank in Kerala?\" (Nedungadi Bank), \"Headquarters of Federal Bank?\" (Aluva), \"When was Kerala Bank formed?\" (2019), \"KSFE headquarters?\" (Thrissur)."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- The RBI began in Kolkata in 1935 and moved to Mumbai in 1937. Its first Governor was Osborne Smith and the first Indian Governor C.D. Deshmukh.\n- The Malhotra Committee is on insurance, Narasimham on banking, Raja Chelliah on taxes and Lakdawala on poverty."
     }
    ],
    "keyPoints": [
@@ -819,6 +868,30 @@
      ],
      "answer": "B",
      "explanation": "Regional Rural Banks (റീജിയണൽ റൂറൽ ബാങ്കുകൾ) started on 2 October 1975; the first was Prathama Bank at Moradabad. NABARD, set up on 12 July 1982, now supervises them."
+    },
+    {
+     "type": "mcq",
+     "q": "റിസർവ് ബാങ്കിന്റെ ആസ്ഥാനം ആദ്യം എവിടെയായിരുന്നു?\n\n*Where was the RBI's head office at first?*",
+     "options": [
+      "ചെന്നൈ (Chennai)",
+      "കൊൽക്കത്ത (Kolkata)",
+      "ന്യൂഡൽഹി (New Delhi)",
+      "മുംബൈ (Mumbai)"
+     ],
+     "answer": "B",
+     "explanation": "The RBI began in Kolkata in 1935 and moved to Mumbai in 1937. Its first Governor was Osborne Smith and the first Indian Governor C.D. Deshmukh."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇൻഷുറൻസ് മേഖലയിലെ പരിഷ്കരണങ്ങൾ ശുപാർശ ചെയ്ത കമ്മിറ്റി?\n\n*Which committee recommended reforms in insurance?*",
+     "options": [
+      "നരസിംഹം കമ്മിറ്റി (Narasimham)",
+      "രാജാ ചെല്ലയ്യ കമ്മിറ്റി (Raja Chelliah)",
+      "മൽഹോത്ര കമ്മിറ്റി (Malhotra)",
+      "ലക്കടവാല കമ്മിറ്റി (Lakdawala)"
+     ],
+     "answer": "C",
+     "explanation": "The Malhotra Committee is on insurance, Narasimham on banking, Raja Chelliah on taxes and Lakdawala on poverty."
     }
    ],
    "pyqs": [
@@ -896,6 +969,51 @@
      "year": 2025,
      "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഉദാരവത്കരണവുമായി ബന്ധമില്ലാത്ത നയം ഏത്?\n\n*Which policy is NOT liberalisation?*",
+     "options": [
+      "ഇറക്കുമതി ചുങ്കനിരക്ക് കുറയ്ക്കുക (Lower import duty)",
+      "ചെറുകിട മേഖലയ്ക്കുള്ള ഉത്പന്ന സംവരണം ഇല്ലാതാക്കി (Ending items reserved for small industry)",
+      "പൊതുമേഖലാ സ്ഥാപനങ്ങൾ സ്വകാര്യമേഖലയ്ക്ക് വിൽക്കുക (Selling public sector units)",
+      "കമ്പനി നികുതി നിരക്ക് കുറച്ചു (Lower company tax)"
+     ],
+     "answer": "C",
+     "explanation": "Selling public units is privatisation. Together with globalisation, these make up LPG, the 1991 reforms.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ബാങ്കുകളുടെ ബാങ്ക് എന്നറിയപ്പെടുന്നത്:\n\n*Which is called the bankers' bank?*",
+     "options": [
+      "നബാർഡ് (NABARD)",
+      "എസ്.ബി.ഐ. (SBI)",
+      "റിസർവ് ബാങ്ക് (RBI)",
+      "യൂണിയൻ ബാങ്ക് (Union Bank)"
+     ],
+     "answer": "C",
+     "explanation": "The RBI began on 1 April 1935 and was nationalised in 1949.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "വാണിജ്യ ബാങ്കുകളുടെ ഗണത്തിൽ പെടാത്തത് ഏത്?\n\n*Which is NOT a commercial bank?*",
+     "options": [
+      "പൊതുമേഖലാ ബാങ്ക് (Public sector bank)",
+      "സഹകരണ ബാങ്ക് (Co-operative bank)",
+      "സ്വകാര്യമേഖലാ ബാങ്ക് (Private bank)",
+      "വിദേശ ബാങ്ക് (Foreign bank)"
+     ],
+     "answer": "B",
+     "explanation": "Co-operative banks are owned by their members and work to help them.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
     }
    ]
   },
@@ -928,6 +1046,10 @@
     {
      "heading": "Poverty and unemployment",
      "body": "**Poverty (ദാരിദ്ര്യം)** is measured by a **poverty line**, the income or spending needed for a minimum standard of living.\n\n| Committee / index | Fact |\n|---|---|\n| Dadabhai Naoroji | First to discuss a poverty line in India (*Poverty and Un-British Rule in India*) |\n| **Tendulkar Committee** (2009) | Official poverty line based on consumption spending |\n| **Rangarajan Committee** (2014) | Revised the poverty line estimate |\n| **Multidimensional Poverty Index (MPI)** | Measures deprivation in health, education and standard of living; NITI Aayog's national MPI ranks **Kerala** as the state with the **lowest** share of multidimensionally poor people |\n\nKerala declared itself **free of extreme poverty on 1 November 2025**. 'Garibi Hatao' was the slogan of the Fifth Plan.\n\n**Unemployment (തൊഴിലില്ലായ്മ)** means people willing and able to work at current wages cannot find work.\n\n| Type | Meaning |\n|---|---|\n| **Disguised unemployment (പ്രച്ഛന്ന തൊഴിലില്ലായ്മ)** | More people work than needed, so removing some does not reduce output; common in **agriculture** |\n| **Seasonal unemployment** | Work only in some seasons, e.g. farming, tourism |\n| **Structural unemployment** | Skills do not match the jobs available, or the economy changes |\n| **Frictional unemployment** | Short gap while changing jobs |\n| **Educated unemployment** | Educated people without suitable jobs; a big problem in **Kerala** |\n\n- Unemployment is measured by the **Periodic Labour Force Survey (PLFS)** of the National Statistics Office.\n- Major job schemes: **MGNREGA (2005)** guarantees 100 days of wage work to rural households; **Deendayal Antyodaya Yojana – National Rural Livelihood Mission (2011)** works through self-help groups (in Kerala through **Kudumbashree**); earlier schemes include IRDP (1978-80) and Jawahar Rozgar Yojana (1989).\n\n**How PSC asks it:** \"Disguised unemployment is mostly seen in?\" (agriculture), \"Which committee fixed the poverty line in 2009?\" (Tendulkar)."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- The first Finance Commission (1951) was chaired by K.C. Neogy. It is set up under Article 280 every five years."
     }
    ],
    "keyPoints": [
@@ -1106,6 +1228,18 @@
      ],
      "answer": "D",
      "explanation": "The Suresh Tendulkar Committee (2009) set the official poverty line (ദാരിദ്ര്യരേഖ) based on consumption spending; the Rangarajan Committee revised it in 2014. The Narasimham Committee dealt with banking reforms."
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യ ധനകാര്യ കമ്മീഷൻ ചെയർമാൻ?\n\n*Who chaired the first Finance Commission?*",
+     "options": [
+      "കെ.സി. നിയോഗി (K.C. Neogy)",
+      "ജോൺ മത്തായി (John Mathai)",
+      "സി.ഡി. ദേശ്മുഖ് (C.D. Deshmukh)",
+      "വി.പി. മേനോൻ (V.P. Menon)"
+     ],
+     "answer": "A",
+     "explanation": "The first Finance Commission (1951) was chaired by K.C. Neogy. It is set up under Article 280 every five years."
     }
    ],
    "pyqs": [
@@ -1426,6 +1560,36 @@
      "year": 2025,
      "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൂപരിഷ്കരണത്തിലെ 'ഭൂപരിധി നിശ്ചയിക്കൽ' - ശരിയായവ:  \n(i) ഭൂമിയിൽ അധ്വാനിക്കുന്നവരിൽ നിന്നും പാട്ടം ചുമത്തുക  \n(ii) കൈവശം വെക്കാവുന്ന ഭൂമിയുടെ പരമാവധി അളവ് നിശ്ചയിക്കുക  \n(iii) പ്രാദേശിക അസമത്വം വർദ്ധിപ്പിക്കുക  \n(iv) ഭൂഉടമസ്ഥത കുറച്ചുപേരിൽ കേന്ദ്രീകരിക്കുന്നത് ഒഴിവാക്കുക\n\n*Land ceiling means:  \n(i) Charging rent from those who work the land  \n(ii) Fixing the most land one person may hold  \n(iii) Raising regional inequality  \n(iv) Stopping land from being held by a few*",
+     "options": [
+      "(i), (ii)",
+      "(iii), (iv)",
+      "(i), (iii)",
+      "(ii), (iv)"
+     ],
+     "answer": "D",
+     "explanation": "Land above the limit is given to landless people.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'റാബി'യുടെ ശരിയായ വിളയിറക്കൽ കാലം:\n\n*The sowing time of rabi crops:*",
+     "options": [
+      "മാർച്ച് (March)",
+      "ജൂൺ (June)",
+      "നവംബർ മധ്യം (Mid-November)",
+      "ഡിസംബർ (December)"
+     ],
+     "answer": "C",
+     "explanation": "Wheat, mustard and gram are rabi crops, cut in March–April.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
     }
    ]
   }

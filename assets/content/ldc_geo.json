@@ -292,6 +292,51 @@
      "year": 2025,
      "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഓസോൺ സ്ഥിതിചെയ്യുന്ന അന്തരീക്ഷപാളി ഏത്?\n\n*In which layer of the atmosphere is ozone found?*",
+     "options": [
+      "ട്രോപോസ്ഫിയർ (Troposphere)",
+      "സ്ട്രാറ്റോസ്ഫിയർ (Stratosphere)",
+      "മെസോസ്ഫിയർ (Mesosphere)",
+      "തെർമോസ്ഫിയർ (Thermosphere)"
+     ],
+     "answer": "B",
+     "explanation": "Ozone stops harmful ultraviolet rays. World Ozone Day is 16 September.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അന്തരീക്ഷ മർദ്ദം അളക്കുന്നതിന് ഉപയോഗിക്കുന്ന ഉപകരണമേത്?\n\n*Which instrument measures atmospheric pressure?*",
+     "options": [
+      "അനിമോ മീറ്റർ (Anemometer)",
+      "തെർമോമീറ്റർ (Thermometer)",
+      "മെർക്കുറി ബാരോമീറ്റർ (Mercury barometer)",
+      "വിൻഡ് വെയിൻ (Wind vane)"
+     ],
+     "answer": "C",
+     "explanation": "Torricelli invented it. A sudden fall in the reading is a sign of a storm.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മൗസിം എന്ന അറബി പദത്തിന്റെ അർത്ഥം എന്താണ്?\n\n*What does the Arabic word 'mausim' mean?*",
+     "options": [
+      "കാറ്റുകൾ (Winds)",
+      "ഋതുക്കൾ (Seasons)",
+      "പ്രദേശം (Region)",
+      "ദിശ (Direction)"
+     ],
+     "answer": "B",
+     "explanation": "The word monsoon comes from it: winds that change direction with the season.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
     }
    ]
   },
@@ -325,6 +370,10 @@
     {
      "heading": "Mountains and landforms",
      "body": "**Types of mountains (പർവ്വതങ്ങൾ):**\n\n| Type | How formed | Examples |\n|---|---|---|\n| **Fold mountains** | Folding of rock layers when plates collide | Himalaya, Alps, Andes, Rockies (young); Aravalli (old) |\n| **Block mountains** | Land uplifted between faults (the sunken part is a **rift valley**) | Vosges (France), Black Forest (Germany); Satpura in India |\n| **Volcanic mountains** | Piling up of lava | Kilimanjaro, Fuji |\n| **Residual mountains** | Remains of old mountains worn down by erosion | Nilgiri hills, Aravalli |\n\n**Weathering (അപക്ഷയം)** is the breaking of rocks in place (physical, chemical and biological). **Erosion** is the wearing away and carrying of material by agents such as rivers, glaciers, wind and waves.\n\n| Agent | Erosional landforms | Depositional landforms |\n|---|---|---|\n| **River** | **V-shaped valley**, gorge, waterfall | **Meander**, **ox-bow lake**, flood plain, **delta** (Sundarbans) |\n| **Glacier** | **U-shaped valley**, **cirque**, horn | **Moraine** |\n| **Wind** (deserts) | **Mushroom rock**, deflation hollow | **Sand dunes**; crescent-shaped dunes are **barchans**; fine wind-blown dust deposits are **loess** |\n| **Sea waves** | Sea cliff, sea cave, sea **arch**, **stack** | Beach, spit, bar |\n| **Groundwater** (limestone, *karst* areas) | Caves, sinkholes | **Stalactites** (hang from the roof) and **stalagmites** (rise from the floor) |\n\nMemory hook: stalac**t**ites hold **t**ight to the ceiling; stalag**m**ites **m**ight reach them from the ground.\n\nThe highest peak on earth is **Mount Everest (8,849 m**, re-measured by Nepal and China in 2020). The study of landforms is called **geomorphology**."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- The Sun's surface, the photosphere, is about 5,500°C. The core is about 1.5 crore °C."
     }
    ],
    "keyPoints": [
@@ -495,6 +544,18 @@
      ],
      "answer": "D",
      "explanation": "Barchans (ബർക്കൻ) are crescent-shaped sand dunes built by wind in deserts. Loess is fine wind-blown dust, a cirque is a glacial hollow, and a meander is a bend in a river."
+    },
+    {
+     "type": "mcq",
+     "q": "സൂര്യന്റെ ഉപരിതലത്തിലെ ഏകദേശ താപനില?\n\n*About how hot is the surface of the Sun?*",
+     "options": [
+      "650°C",
+      "4800°C",
+      "15,000°C",
+      "5500°C"
+     ],
+     "answer": "D",
+     "explanation": "The Sun's surface, the photosphere, is about 5,500°C. The core is about 1.5 crore °C."
     }
    ],
    "pyqs": [
@@ -542,6 +603,21 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെത്തന്നിരിക്കുന്നവയിൽ അവശിഷ്ട പർവ്വതത്തിനുദാഹരണമാണ്:\n\n*An example of a residual (relict) mountain:*",
+     "options": [
+      "ഹിമാലയം (Himalaya)",
+      "ആരവല്ലി (Aravalli)",
+      "പശ്ചിമഘട്ടം (Western Ghats)",
+      "കാറക്കോറം (Karakoram)"
+     ],
+     "answer": "B",
+     "explanation": "The Aravallis are among the oldest mountains, worn down by erosion.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
     }
    ]
   },
@@ -892,6 +968,10 @@
     {
      "heading": "Soils, natural vegetation and protected areas",
      "body": "| Soil | Facts |\n|---|---|\n| **Alluvial** | Most widespread; northern plains; very fertile |\n| **Black (Regur)** | From Deccan basalt; holds moisture; best for **cotton** |\n| **Red** | Iron oxide gives the red colour; Tamil Nadu, Karnataka, Odisha |\n| **Laterite** | Formed by **leaching** in heavy rain and heat; Kerala, Karnataka; suits cashew, tea, coffee, rubber |\n| Arid, mountain, saline, peaty | Desert, hills, dry regions, marshes (e.g., Kuttanad) |\n\n| Vegetation | Where | Trees |\n|---|---|---|\n| **Tropical evergreen** | Western Ghats, North-East, Andamans (rain > 200 cm) | Ebony, mahogany, rosewood |\n| **Tropical deciduous (monsoon forests)** | Most widespread type | **Teak, sal**, sandalwood, bamboo |\n| Thorn forests | Rajasthan, dry Deccan | Acacia, babool, cactus |\n| Montane | Himalaya | Deodar, pine, fir |\n| **Mangroves** | Deltas, especially the **Sundarbans** | **Sundari** tree |\n\n**Protected areas:** **Jim Corbett** (Uttarakhand, 1936) is India's first national park; **Project Tiger** began there in **1973**. **Kaziranga** (Assam) – one-horned rhinoceros; **Gir** (Gujarat) – Asiatic lion; **Kuno** (Madhya Pradesh) – cheetahs reintroduced in 2022; **Keibul Lamjao** (Manipur) – floating national park; **Hemis** (Ladakh) – largest national park. The **Nilgiri Biosphere Reserve (1986)** was India's first biosphere reserve."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- The Ganga became the national river in November 2008. The Ganges river dolphin became the national aquatic animal in 2009–10."
     }
    ],
    "keyPoints": [
@@ -1102,6 +1182,18 @@
      ],
      "answer": "C",
      "explanation": "The Ten Degree Channel (പത്ത് ഡിഗ്രി ചാനൽ) separates the Andaman group from the Nicobar group in the Bay of Bengal. The Palk Strait separates India from Sri Lanka."
+    },
+    {
+     "type": "mcq",
+     "q": "ഗംഗയെ ദേശീയ നദിയായി പ്രഖ്യാപിച്ച വർഷം?\n\n*In which year was the Ganga declared the national river?*",
+     "options": [
+      "2004",
+      "2006",
+      "2008",
+      "2010"
+     ],
+     "answer": "C",
+     "explanation": "The Ganga became the national river in November 2008. The Ganges river dolphin became the national aquatic animal in 2009–10."
     }
    ],
    "pyqs": [
@@ -1194,6 +1286,141 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഉയർന്ന പർവ്വത ചരിവുകളിൽ കാണപ്പെടുന്ന വേനൽക്കാല പുൽമേടുകളായ 'ബുഗ്യാൽ' ഉൾപ്പെടുന്ന ഹിമാലയ മേഖല:\n\n*Summer meadows called 'bugyal' are found in which part of the Himalayas?*",
+     "options": [
+      "ഹിമാചൽ ഹിമാലയം (Himachal)",
+      "കാശ്മീർ ഹിമാലയം (Kashmir)",
+      "ഉത്തരാഖണ്ഡ് ഹിമാലയം (Uttarakhand)",
+      "കിഴക്കൻ ഹിമാലയം (Eastern)"
+     ],
+     "answer": "C",
+     "explanation": "The Bhotia herders take their animals to the bugyals in summer.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഉത്തരേന്ത്യൻ സമതലത്തിൽ കാണപ്പെടുന്ന പഴയ എക്കൽ നിക്ഷേപങ്ങൾ അറിയപ്പെടുന്നത്:\n\n*The old alluvial deposits of the northern plains are called:*",
+     "options": [
+      "ഭംഗർ (Bhangar)",
+      "ഭാബർ (Bhabar)",
+      "ഖാദർ (Khadar)",
+      "ദോബ് (Doab)"
+     ],
+     "answer": "A",
+     "explanation": "Khadar is the new alluvium. Bhabar is the pebble belt at the foot of the hills.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഥാർ മരുഭൂമിയുടെ കിഴക്കൻ ഭാഗത്തെ അർധ വരണ്ട സമതലം അറിയപ്പെടുന്നത്:\n\n*The semi-arid plain on the eastern side of the Thar desert is called:*",
+     "options": [
+      "മരുസ്ഥലി (Marusthali)",
+      "രാജസ്ഥാൻ ബാഗർ (Rajasthan Bagar)",
+      "ടെറായ് (Terai)",
+      "ധ്രിയാൻ (Dhrian)"
+     ],
+     "answer": "B",
+     "explanation": "Marusthali is the true sandy desert to the west. Dhrian are moving sand dunes.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഥാർ മരുഭൂമിയുടെ രൂപീകരണത്തിന് കാരണമായ പർവ്വതനിര ഏതാണ്?\n\n*Which range is a reason for the Thar desert?*",
+     "options": [
+      "അരാവലി നിരകൾ (Aravalli)",
+      "മൈക്കലാ നിരകൾ (Maikala)",
+      "വിന്ധ്യ നിരകൾ (Vindhya)",
+      "സാത്പുര നിരകൾ (Satpura)"
+     ],
+     "answer": "A",
+     "explanation": "The Aravallis run parallel to the Arabian Sea monsoon winds, so they don't make them rise and give rain.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഏറ്റവും നീളം കൂടിയ ഉപദ്വീപിയ നദിയേത്?\n\n*The longest river of peninsular India:*",
+     "options": [
+      "നർമ്മദ (Narmada)",
+      "മഹാനദി (Mahanadi)",
+      "ഗോദാവരി (Godavari)",
+      "കൃഷ്ണ (Krishna)"
+     ],
+     "answer": "C",
+     "explanation": "The Godavari is about 1,465 km long and starts at Trimbakeshwar, Nashik.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ബംഗാളിന്റെ ദുഃഖം എന്നറിയപ്പെടുന്ന നദി ഏത്?\n\n*Which river is called the 'sorrow of Bengal'?*",
+     "options": [
+      "ഗോദാവരി (Godavari)",
+      "ദാമോദർ (Damodar)",
+      "സോൺ (Son)",
+      "കോസി (Kosi)"
+     ],
+     "answer": "B",
+     "explanation": "The Kosi is the 'sorrow of Bihar'. The Damodar Valley Corporation (1948) was free India's first multipurpose project.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ഏറ്റവും വ്യാപകമായി കാണപ്പെടുന്ന വനവിഭാഗം ഏത്?\n\n*The most widespread type of forest in India:*",
+     "options": [
+      "ഉഷ്ണമേഖല ഇലപൊഴിയും വനങ്ങൾ (Tropical deciduous)",
+      "ഉഷ്ണമേഖല നിത്യഹരിത വനങ്ങൾ (Tropical evergreen)",
+      "ഉഷ്ണമേഖല മുൾക്കാടുകൾ (Tropical thorn)",
+      "പർവ്വത വനങ്ങൾ (Montane)"
+     ],
+     "answer": "A",
+     "explanation": "They are also called monsoon forests. Teak and sal are common.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സിന്ധു നദിയുടെ പോഷകനദികൾ ശരിയായത് ഏത്?\n\n*Which list has the correct tributaries of the Indus?*",
+     "options": [
+      "ഝലം, ചിനാബ്, രവി, ബിയാസ്, സത്‌ലജ് (Jhelum, Chenab, Ravi, Beas, Sutlej)",
+      "ഝലം, ചിനാബ്, കോസി, ബിയാസ്, സത്‌ലജ് (Jhelum, Chenab, Kosi, Beas, Sutlej)",
+      "ഝലം, ചിനാബ്, രവി, തിസ്ത, സത്‌ലജ് (Jhelum, Chenab, Ravi, Teesta, Sutlej)",
+      "ഝലം, സോൺ, രവി, ബിയാസ്, സത്‌ലജ് (Jhelum, Son, Ravi, Beas, Sutlej)"
+     ],
+     "answer": "A",
+     "explanation": "These five give Punjab its name. The Kosi and Son join the Ganga, and the Teesta the Brahmaputra.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നദീതീര പട്ടണങ്ങൾ - ശരിയായത്:  \n(1) അയോദ്ധ്യ സരയു തീരത്ത്  \n(2) അഹമ്മദാബാദ്, ഗാന്ധിനഗർ സബർമതി തീരത്ത്  \n(3) കൊൽക്കത്ത, ഹൗറ ഹൂഗ്ലി തീരത്ത്\n\n*Cities on rivers – which are right?  \n(1) Ayodhya on the Sarayu  \n(2) Ahmedabad and Gandhinagar on the Sabarmati  \n(3) Kolkata and Howrah on the Hooghly*",
+     "options": [
+      "(1), (3)",
+      "(2), (3)",
+      "(1), (2)",
+      "എല്ലാം (All)"
+     ],
+     "answer": "D",
+     "explanation": "All three are correct.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
     }
    ]
   },
@@ -1228,6 +1455,10 @@
     {
      "heading": "Transport",
      "body": "**Railways (റെയിൽവേ):** India's first passenger train ran on **16 April 1853** from **Bori Bunder (Mumbai) to Thane** (34 km). The **Konkan Railway** (1998) runs along the west coast. **Kolkata Metro (1984)** was India's first metro. The first **Vande Bharat Express** ran in 2019. The **Chenab Bridge** in Jammu and Kashmir, opened in 2025, is the world's highest railway arch bridge.\n\n**Roads:** The **National Highways Authority of India** was set up in 1988. **NH 44** (Srinagar–Kanyakumari) is the longest national highway. The **Golden Quadrilateral** links Delhi, Mumbai, Chennai and Kolkata; the **North–South** and **East–West** corridors cross it. **PMGSY** (2000) builds village roads.\n\n**Inland waterways** (Inland Waterways Authority of India, 1986):\n\n| National Waterway | Route |\n|---|---|\n| **NW 1** (longest) | Ganga: Prayagraj – Haldia |\n| NW 2 | Brahmaputra: Dhubri – Sadiya |\n| **NW 3** | **West Coast Canal, Kerala**: Kollam – Kottapuram (with Champakara and Udyogamandal canals) |\n\n**Major ports:** Kandla (Deendayal), Mumbai, **JNPT (Nhava Sheva – largest container port)**, Mormugao (iron ore), New Mangalore, **Kochi**, V.O. Chidambaranar (Tuticorin), Chennai, **Kamarajar (Ennore – first corporate port)**, **Visakhapatnam** (deepest landlocked harbour), Paradip and Kolkata (riverine port, with Haldia). Kerala's **Vizhinjam** deep-water transshipment port was commissioned in 2025.\n\n**Air:** **J.R.D. Tata** flew the first commercial flight (Karachi–Bombay, 1932) for Tata Airlines, which became **Air India**. **Cochin International Airport** was the first airport built under public–private partnership and became the world's first fully solar-powered airport (2015)."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Kandla in Gujarat was built after Karachi went to Pakistan. It is now named Deendayal Port.\n- The NDRI is at Karnal, Haryana. The National Dairy Development Board is at Anand, Gujarat."
     }
    ],
    "keyPoints": [
@@ -1434,6 +1665,30 @@
      ],
      "answer": "A",
      "explanation": "Jawaharlal Nehru Port (JNPT) at Nhava Sheva near Mumbai is India's largest container port. Kamarajar (Ennore) is the first corporate port, and Mormugao in Goa is known for iron ore exports."
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യാ വിഭജനത്തിന്റെ സന്തതി എന്നറിയപ്പെടുന്ന തുറമുഖം?\n\n*Which port is called the 'child of Partition'?*",
+     "options": [
+      "നവഷേവ (Nhava Sheva)",
+      "മുംബൈ (Mumbai)",
+      "കാണ്ട്ല (Kandla)",
+      "ഹാൽഡിയ (Haldia)"
+     ],
+     "answer": "C",
+     "explanation": "Kandla in Gujarat was built after Karachi went to Pakistan. It is now named Deendayal Port."
+    },
+    {
+     "type": "mcq",
+     "q": "നാഷണൽ ഡയറി റിസർച്ച് ഇൻസ്റ്റിറ്റ്യൂട്ട് സ്ഥിതി ചെയ്യുന്ന സംസ്ഥാനം?\n\n*In which state is the National Dairy Research Institute?*",
+     "options": [
+      "ഗുജറാത്ത് (Gujarat)",
+      "മഹാരാഷ്ട്ര (Maharashtra)",
+      "പഞ്ചാബ് (Punjab)",
+      "ഹരിയാന (Haryana)"
+     ],
+     "answer": "D",
+     "explanation": "The NDRI is at Karnal, Haryana. The National Dairy Development Board is at Anand, Gujarat."
     }
    ],
    "pyqs": [
@@ -1481,6 +1736,171 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഡൽഹി, കൊൽക്കത്ത, മുംബൈ, ചെന്നൈ എന്നിവയെ തമ്മിൽ ബന്ധിപ്പിക്കുന്ന ദേശീയപാതാ ശൃംഖല:\n\n*The highway network joining Delhi, Kolkata, Mumbai and Chennai:*",
+     "options": [
+      "വടക്ക്-തെക്ക് ഇടനാഴി (North-South corridor)",
+      "കിഴക്ക്-പടിഞ്ഞാറ് ഇടനാഴി (East-West corridor)",
+      "സുവർണ്ണ ചതുഷ്കോണം (Golden Quadrilateral)",
+      "ദേശീയപാത-66 (NH-66)"
+     ],
+     "answer": "C",
+     "explanation": "It is about 5,846 km long. The North-South corridor joins Srinagar and Kanyakumari.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കൃഷ്ണരാജസാഗർ നദീതട പദ്ധതി ഏത് നദിയിലാണ്?\n\n*On which river is the Krishnaraja Sagar project?*",
+     "options": [
+      "കാവേരി (Kaveri)",
+      "മഹാനദി (Mahanadi)",
+      "ഗോദാവരി (Godavari)",
+      "നർമ്മദ (Narmada)"
+     ],
+     "answer": "A",
+     "explanation": "It is in Mandya, Karnataka. M. Visvesvaraya was the chief engineer.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചുവടെ കൊടുത്തിരിക്കുന്നവയിൽ ഒരു അലോഹ ധാതുവാണ്:\n\n*Which of these is a non-metallic mineral?*",
+     "options": [
+      "മാഗ്നറ്റൈറ്റ് (Magnetite)",
+      "സിന്നബാർ (Cinnabar)",
+      "മൈക്ക (Mica)",
+      "ബോക്സൈറ്റ് (Bauxite)"
+     ],
+     "answer": "C",
+     "explanation": "Mica does not conduct electricity, so it is used in electrical goods.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ അണുശക്തി നിലയം സ്ഥാപിച്ചത് എവിടെ?\n\n*Where was India's first nuclear power station built?*",
+     "options": [
+      "കൽപ്പാക്കം (Kalpakkam)",
+      "നറോറ (Narora)",
+      "താരാപ്പൂർ (Tarapur)",
+      "കേരളം (Kerala)"
+     ],
+     "answer": "C",
+     "explanation": "Tarapur, Maharashtra, began in 1969 with American help.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആണവ നിലയങ്ങളിൽ ശരിയല്ലാത്തതേത്?\n\n*Which nuclear station is wrongly matched?*",
+     "options": [
+      "താരാപ്പൂർ – മഹാരാഷ്ട്ര (Tarapur – Maharashtra)",
+      "നറോറ – ഉത്തർപ്രദേശ് (Narora – Uttar Pradesh)",
+      "കൽപ്പാക്കം – കർണ്ണാടകം (Kalpakkam – Karnataka)",
+      "കൈഗാ – കർണ്ണാടകം (Kaiga – Karnataka)"
+     ],
+     "answer": "C",
+     "explanation": "Kalpakkam is in Tamil Nadu, and so is Kudankulam.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ ചണമില്ലുകൾ ഉള്ള സംസ്ഥാനം ഏത്?\n\n*Which state has the most jute mills?*",
+     "options": [
+      "ഉത്തർപ്രദേശ് (Uttar Pradesh)",
+      "പശ്ചിമബംഗാൾ (West Bengal)",
+      "തമിഴ്നാട് (Tamil Nadu)",
+      "മഹാരാഷ്ട്ര (Maharashtra)"
+     ],
+     "answer": "B",
+     "explanation": "Most stand along the Hooghly. Jute is called the golden fibre.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "'കോട്ടോണോപോളിസ്' എന്നു വിശേഷിപ്പിക്കുന്ന ഇന്ത്യൻ നഗരം:\n\n*Which Indian city is called 'Cottonopolis'?*",
+     "options": [
+      "കൽക്കട്ട (Calcutta)",
+      "ഡൽഹി (Delhi)",
+      "ഹൈദ്രാബാദ് (Hyderabad)",
+      "മുംബൈ (Mumbai)"
+     ],
+     "answer": "D",
+     "explanation": "Mumbai has many cotton mills. Ahmedabad is called the Manchester of India.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1959-ൽ ജർമ്മനിയുടെ സാങ്കേതിക സഹായത്തോടെ സ്ഥാപിതമായ ഇരുമ്പുരുക്കുശാല:\n\n*The steel plant set up in 1959 with German help:*",
+     "options": [
+      "ഹിന്ദുസ്ഥാൻ സ്റ്റീൽ, ഭിലായ് (Bhilai)",
+      "ഹിന്ദുസ്ഥാൻ സ്റ്റീൽ, റൂർക്കേല (Rourkela)",
+      "ഹിന്ദുസ്ഥാൻ സ്റ്റീൽ, ദുർഗാപൂർ (Durgapur)",
+      "ഹിന്ദുസ്ഥാൻ സ്റ്റീൽ, ബൊക്കാറോ (Bokaro)"
+     ],
+     "answer": "B",
+     "explanation": "Rourkela is in Odisha. Bhilai (Chhattisgarh) had Soviet help.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തമിഴ്നാട്ടിലെ നെയ്‌വേലിയിൽ നിന്നും ലഭിക്കുന്ന ഇന്ധനക്ഷമത കുറഞ്ഞ കൽക്കരി ഏത്?\n\n*The low-grade coal mined at Neyveli, Tamil Nadu:*",
+     "options": [
+      "പീറ്റ് (Peat)",
+      "ആന്ത്രസൈറ്റ് (Anthracite)",
+      "ബിറ്റുമിനസ് (Bituminous)",
+      "ലിഗ്നൈറ്റ് (Lignite)"
+     ],
+     "answer": "D",
+     "explanation": "Lignite is called brown coal. Anthracite is the best grade.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പരുത്തിക്കൃഷിക്ക് ഏറ്റവും അനുയോജ്യമായ മണ്ണിനമേത്?\n\n*The best soil for cotton:*",
+     "options": [
+      "എക്കൽ മണ്ണ് (Alluvial)",
+      "ലാറ്ററൈറ്റ് മണ്ണ് (Laterite)",
+      "കറുത്ത മണ്ണ് (Black)",
+      "ചെമ്മണ്ണ് (Red)"
+     ],
+     "answer": "C",
+     "explanation": "Black soil, also called regur, holds water well. It comes from the lava of the Deccan.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഏറ്റവും ആഴമുള്ള ട്രാൻസ്ഷിപ്മെന്റ് തുറമുഖം ഏത്?\n\n*India's deepest transshipment port:*",
+     "options": [
+      "വിശാഖപട്ടണം (Visakhapatnam)",
+      "കൊച്ചി (Kochi)",
+      "വിഴിഞ്ഞം (Vizhinjam)",
+      "മുംബൈ (Mumbai)"
+     ],
+     "answer": "C",
+     "explanation": "Vizhinjam in Thiruvananthapuram has a natural depth of about 20 m. It was commissioned on 2 May 2025.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
     }
    ]
   },
@@ -1523,6 +1943,10 @@
     {
      "heading": "Minerals, industries, energy and transport",
      "body": "**Minerals:** The beach sands of **Chavara and Neendakara** (Kollam) contain **ilmenite, rutile, zircon, monazite** and sillimanite. **China clay** is mined at **Kundara** (Kollam); bauxite near Nileswaram; gold traces in the Chaliyar valley (Nilambur).\n\n| Industry | Place |\n|---|---|\n| **FACT** (fertilisers, 1943) | **Udyogamandal (Eloor)**, Ernakulam |\n| **Kerala Minerals and Metals Ltd (KMML)** – titanium dioxide | **Chavara** |\n| Indian Rare Earths Ltd | Aluva, Chavara |\n| Travancore Titanium Products | Thiruvananthapuram |\n| **Cochin Shipyard** | Kochi |\n| BPCL Kochi Refinery | Ambalamugal |\n| HMT | Kalamassery |\n| Malabar Cements | Walayar (Palakkad) |\n| Newsprint (Kerala Paper Products) | Velloor (Kottayam) |\n| **Technopark** – India's first technology park (1990) | Thiruvananthapuram |\n\nTraditional industries: **coir** (Alappuzha), **cashew** (Kollam), **handloom** (Balaramapuram, Kannur), beedi.\n\n**Energy:** **Pallivasal (1940)** was Kerala's first hydroelectric project. **Idukki** is the largest hydroelectric project, with an **arch dam** between the Kuravanmala and Kurathimala hills and an underground power house at **Moolamattom**. Others: **Sabarigiri** (Pathanamthitta), **Kakkad** (Pathanamthitta), Sholayar, Poringalkuthu, Kuttiyadi. The **NTPC Rajiv Gandhi Combined Cycle Power Plant** is at **Kayamkulam**.\n\n**Transport:** Kerala's first railway line was **Beypore–Tirur (1861)**. **Kochi Metro** began in 2017 and the **Kochi Water Metro** (2023) is India's first water metro. **NH 66** is the longest national highway in Kerala. **National Waterway 3** runs from Kollam to Kottapuram. Airports: **Thiruvananthapuram, Kochi (Nedumbassery), Kozhikode (Karipur), Kannur (Mattannur, 2018)**. Ports: Kochi (major port), and **Vizhinjam International Seaport** (commissioned 2025), India's first deep-water container transshipment port."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- NH 544 joins Salem and Kochi through the Palakkad Gap. NH 766 goes over Thamarassery pass, NH 744 over Aryankavu and NH 85 joins Kochi and Munnar."
     }
    ],
    "keyPoints": [
@@ -1737,6 +2161,18 @@
      ],
      "answer": "D",
      "explanation": "Kerala's first railway line ran from Beypore to Tirur in 1861, in British Malabar. Hook: Kerala's railway story begins at Beypore, the old shipbuilding port at the mouth of the Chaliyar."
+    },
+    {
+     "type": "mcq",
+     "q": "പാലക്കാട് ചുരത്തിലൂടെ കടന്നു പോകുന്ന ദേശീയപാത?\n\n*Which national highway passes through the Palakkad Gap?*",
+     "options": [
+      "NH 766",
+      "NH 744",
+      "NH 85",
+      "NH 544"
+     ],
+     "answer": "D",
+     "explanation": "NH 544 joins Salem and Kochi through the Palakkad Gap. NH 766 goes over Thamarassery pass, NH 744 over Aryankavu and NH 85 joins Kochi and Munnar."
     }
    ],
    "pyqs": [
@@ -1844,6 +2280,51 @@
      "year": 2024,
      "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സമ്പൂർണ്ണമായി സൗരോർജ്ജം ഉപയോഗിച്ച് പ്രവർത്തിക്കുന്ന ലോകത്തിലെ ആദ്യത്തെ വിമാനത്താവളം:\n\n*The world's first airport run fully on solar power:*",
+     "options": [
+      "ജോൺ എഫ്. കെന്നഡി (JFK, New York)",
+      "കൊച്ചി അന്താരാഷ്ട്ര വിമാനത്താവളം (Cochin International)",
+      "ബീജിങ് ക്യാപിറ്റൽ (Beijing Capital)",
+      "ഇന്ദിരാഗാന്ധി (Indira Gandhi, Delhi)"
+     ],
+     "answer": "B",
+     "explanation": "Cochin airport went fully solar in August 2015. The UN gave it the Champions of the Earth award in 2018.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിന്റെ ഭൂപ്രകൃതി വിഭാഗത്തിൽ ഉൾപ്പെടാത്തത് ഏതാണ്?\n\n*Which is NOT a physical division of Kerala?*",
+     "options": [
+      "മലനാട് (Highland)",
+      "ഉത്തരമഹാസമതലം (Northern Great Plain)",
+      "തീരപ്രദേശങ്ങൾ (Coastal land)",
+      "ഇടനാട് (Midland)"
+     ],
+     "answer": "B",
+     "explanation": "Highland is about 48% of Kerala, midland 42% and the coast 10%.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിന്റെ ഏറ്റവും തെക്കേയറ്റത്തുള്ള നദി:\n\n*The southernmost river of Kerala:*",
+     "options": [
+      "നെയ്യാർ (Neyyar)",
+      "കരമനയാർ (Karamana)",
+      "പെരിയാർ (Periyar)",
+      "ചാലിയാർ (Chaliyar)"
+     ],
+     "answer": "A",
+     "explanation": "The northernmost is the Manjeswaram river.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   }

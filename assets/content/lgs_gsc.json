@@ -31,6 +31,10 @@
     {
      "heading": "India's missions to the Moon, Mars and the Sun",
      "body": "The LDC physics notes cover ISRO in general; for LGS, remember these headline missions of the **Indian Space Research Organisation (ISRO)**:\n\n| Mission | Launch (vehicle) | What to remember |\n|---|---|---|\n| Chandrayaan-1 | 22 Oct 2008 (PSLV-C11) | India's first Moon mission; its instruments confirmed water molecules on the Moon; carried the Moon Impact Probe |\n| Mangalyaan (Mars Orbiter Mission) | 5 Nov 2013 (PSLV-C25) | Entered Mars orbit on 24 Sep 2014; India became the first Asian country to reach Mars orbit and succeeded in its first attempt |\n| Chandrayaan-2 | 22 Jul 2019 (GSLV Mk III-M1) | Orbiter works; the Vikram lander crash-landed |\n| Chandrayaan-3 | 14 Jul 2023 (LVM3-M4) | Lander **Vikram** with rover **Pragyan** landed on 23 Aug 2023 near the lunar **south pole** |\n| Aditya-L1 | 2 Sep 2023 (PSLV-C57) | India's first solar observatory; placed in a halo orbit around the **L1 Lagrange point** (about 15 lakh km from Earth) on 6 Jan 2024 |\n\n**Chandrayaan-3 firsts:** India became the **fourth country** to soft-land on the Moon (after the USSR, USA and China) and the **first to land near the south pole**. The landing spot was named **Shiv Shakti Point**, and **23 August** is celebrated as **National Space Day** in India.\n\n**Why L1?** At the L1 point the gravity of the Sun and Earth balance, so a spacecraft there can watch the Sun continuously without being blocked by Earth or eclipses.\n\nISRO's headquarters is in Bengaluru, and its main launch centre is the **Satish Dhawan Space Centre, Sriharikota** (Andhra Pradesh). Kerala connection: the **Vikram Sarabhai Space Centre (VSSC)**, Thiruvananthapuram, develops ISRO's launch vehicles, and India's first rocket was launched from **Thumba** in 1963."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- The inner planets are Mercury, Venus, Earth and Mars. Earth is the largest and Mercury the smallest. Jupiter is the largest of all.\n- In a solar eclipse the Moon comes between the Sun and Earth, on a new moon day. In a lunar eclipse the Earth is in the middle, on a full moon day."
     }
    ],
    "keyPoints": [
@@ -241,6 +245,30 @@
      ],
      "answer": "A",
      "explanation": "Mars (ചൊവ്വ), the red planet, has two small moons, Phobos and Deimos. Io and Europa orbit Jupiter, Titan and Rhea orbit Saturn, and Triton orbits Neptune."
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൗമഗ്രഹങ്ങളിൽ (അന്തർഗ്രഹങ്ങൾ) ഏറ്റവും വലുത്?\n\n*Which is the largest of the inner planets?*",
+     "options": [
+      "ഭൂമി (Earth)",
+      "ശുക്രൻ (Venus)",
+      "ചൊവ്വ (Mars)",
+      "ബുധൻ (Mercury)"
+     ],
+     "answer": "A",
+     "explanation": "The inner planets are Mercury, Venus, Earth and Mars. Earth is the largest and Mercury the smallest. Jupiter is the largest of all."
+    },
+    {
+     "type": "mcq",
+     "q": "സൂര്യഗ്രഹണ സമയത്തെ ശരിയായ സ്ഥാനക്രമം?\n\n*What is the order during a solar eclipse?*",
+     "options": [
+      "ചന്ദ്രൻ – സൂര്യൻ – ഭൂമി (Moon – Sun – Earth)",
+      "സൂര്യൻ – ഭൂമി – ചന്ദ്രൻ (Sun – Earth – Moon)",
+      "സൂര്യൻ – ചന്ദ്രൻ – ഭൂമി (Sun – Moon – Earth)",
+      "ഭൂമി – സൂര്യൻ – ചന്ദ്രൻ (Earth – Sun – Moon)"
+     ],
+     "answer": "C",
+     "explanation": "In a solar eclipse the Moon comes between the Sun and Earth, on a new moon day. In a lunar eclipse the Earth is in the middle, on a full moon day."
     }
    ],
    "pyqs": [
@@ -288,6 +316,36 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സൗരയൂഥത്തിലെ ഗ്രഹങ്ങളുടെ എണ്ണം:\n\n*The number of planets in the solar system:*",
+     "options": [
+      "8",
+      "6",
+      "7",
+      "9"
+     ],
+     "answer": "A",
+     "explanation": "Pluto was made a dwarf planet in 2006.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ശുക്രനിൽ പര്യവേഷണങ്ങൾ നടത്തുന്നതിനായി ISRO തയ്യാറാക്കുന്ന ദൗത്യത്തിന്റെ പേര് എന്ത്?\n\n*ISRO's planned mission to Venus:*",
+     "options": [
+      "വെനീറ 1 (Venera 1)",
+      "വേഗ 1 (Vega 1)",
+      "മറൈനർ 1 (Mariner 1)",
+      "വീനസ് ഓർബിറ്റർ മിഷൻ (Venus Orbiter Mission)"
+     ],
+     "answer": "D",
+     "explanation": "The government approved it in September 2024, for launch in 2028.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
     }
    ]
   },
@@ -319,6 +377,10 @@
     {
      "heading": "Symbols, metals, non-metals and metalloids",
      "body": "**Chemical symbols (പ്രതീകങ്ങൾ)**\nThe Swedish chemist **J.J. Berzelius** introduced the modern system of one- or two-letter symbols. Most come from the English name (H, O, C, N), but several come from **Latin** names:\n\n| Element | Symbol | Latin name |\n|---|---|---|\n| Sodium | **Na** | Natrium |\n| Potassium | **K** | Kalium |\n| Iron | **Fe** | Ferrum |\n| Copper | **Cu** | Cuprum |\n| Silver | **Ag** | Argentum |\n| Gold | **Au** | Aurum |\n| Lead | **Pb** | Plumbum |\n| Mercury | **Hg** | Hydrargyrum |\n| Tin | **Sn** | Stannum |\n| Antimony | **Sb** | Stibium |\n| Tungsten | **W** | Wolfram (German) |\n\n**Metals, non-metals and metalloids**\n- **Metals (ലോഹങ്ങൾ)** are shiny, conduct heat and electricity, and can be beaten into sheets (**malleable**) and drawn into wires (**ductile**). **Gold** is the most malleable and ductile metal.\n- **Non-metals (അലോഹങ്ങൾ)** are dull and brittle and do not conduct, except **graphite**, a form of carbon that conducts electricity.\n- **Metalloids (ഉപലോഹങ്ങൾ)** have properties of both: **boron, silicon, germanium, arsenic, antimony**. Silicon is used in computer chips and solar cells.\n\n**Elements named after people and places**\n- Named after scientists: **einsteinium**, **fermium**, **curium** (Marie and Pierre Curie), **mendelevium**, **nobelium**.\n- Named after places: **polonium** (Poland, named by Marie Curie), **francium** (France), **germanium** (Germany), **americium** (America), **nihonium** (Japan).\n- The element named after the Sun is **helium** (Greek *helios*); it was found in the Sun's spectrum before it was found on Earth."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Hydrogen is like both the alkali metals (Group 1) and the halogens (Group 17)."
     }
    ],
    "keyPoints": [
@@ -493,6 +555,18 @@
      ],
      "answer": "A",
      "explanation": "Lead's symbol Pb comes from its Latin name plumbum (പ്രതീകം). Sn is tin (stannum) and Hg is mercury (hydrargyrum)."
+    },
+    {
+     "type": "mcq",
+     "q": "ആവർത്തനപ്പട്ടികയിൽ കൃത്യമായ സ്ഥാനം നൽകാൻ കഴിയാത്ത മൂലകം?\n\n*Which element has no fixed place in the periodic table?*",
+     "options": [
+      "ഹൈഡ്രജൻ (Hydrogen)",
+      "ടൈറ്റാനിയം (Titanium)",
+      "ഹീലിയം (Helium)",
+      "കാർബൺ (Carbon)"
+     ],
+     "answer": "A",
+     "explanation": "Hydrogen is like both the alkali metals (Group 1) and the halogens (Group 17)."
     }
    ],
    "pyqs": [
@@ -540,6 +614,36 @@
      "year": 2025,
      "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരാറ്റത്തിന്റെ മൂന്നാമത്തെ ഓർബിറ്റിൽ ഉൾക്കൊള്ളാവുന്ന പരമാവധി ഇലക്ട്രോൺ എത്ര?\n\n*The most electrons the third shell of an atom can hold:*",
+     "options": [
+      "10",
+      "3",
+      "18",
+      "9"
+     ],
+     "answer": "C",
+     "explanation": "The rule is 2n². For n = 3, 2 × 9 = 18.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഏതൊരു ആറ്റത്തിന്റെയും ബാഹ്യ ഓർബിറ്റിൽ ഉൾക്കൊള്ളാവുന്ന പരമാവധി ഇലക്ട്രോണുകളുടെ എണ്ണം എത്ര?\n\n*The most electrons the outermost shell of any atom can hold:*",
+     "options": [
+      "2",
+      "18",
+      "8",
+      "32"
+     ],
+     "answer": "C",
+     "explanation": "Eight electrons make the atom stable (octet rule). Helium is stable with two.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
     }
    ]
   },
@@ -832,6 +936,36 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശുദ്ധജലത്തിന് പരമാവധി സാന്ദ്രത ലഭിക്കുന്നത് ഏത് ഊഷ്മാവിൽ ആണ്?\n\n*At what temperature is pure water densest?*",
+     "options": [
+      "0°C",
+      "2°C",
+      "4°C",
+      "100°C"
+     ],
+     "answer": "C",
+     "explanation": "Colder water stays above, so lakes freeze from the top and fish live below.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഹൈഡ്രജൻ കണ്ടുപിടിച്ചതാര്?\n\n*Who discovered hydrogen?*",
+     "options": [
+      "ഹെൻട്രി കാവൻഡിഷ് (Henry Cavendish)",
+      "ഏണസ്റ്റ് റൂഥർഫോർഡ് (Ernest Rutherford)",
+      "ജോസഫ് പ്രിസ്റ്റ്ലി (Joseph Priestley)",
+      "ഐസക് ന്യൂട്ടൻ (Isaac Newton)"
+     ],
+     "answer": "A",
+     "explanation": "Cavendish, 1766. Lavoisier named it. Priestley found oxygen.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
     }
    ]
   },
@@ -1146,6 +1280,51 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അലുമിനിയത്തിന്റെ ധാതു ഏത്?\n\n*Which is a mineral of aluminium?*",
+     "options": [
+      "കലാമിൻ (Calamine)",
+      "കുപ്രൈറ്റ് (Cuprite)",
+      "ക്രയോലൈറ്റ് (Cryolite)",
+      "മാഗ്നറ്റൈറ്റ് (Magnetite)"
+     ],
+     "answer": "C",
+     "explanation": "Bauxite is the main ore. Cryolite lowers the melting point in making aluminium.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇരുമ്പിന്റെ പ്രധാന അയിരിന്റെ പേര്:\n\n*The main ore of iron:*",
+     "options": [
+      "ബോക്സൈറ്റ് (Bauxite)",
+      "സിങ്ക്ബ്ലൻഡ് (Zinc blende)",
+      "കോപ്പർ പൈറൈറ്റ്സ് (Copper pyrites)",
+      "ഹേമറ്റൈറ്റ് (Haematite)"
+     ],
+     "answer": "D",
+     "explanation": "Magnetite has the most iron, but haematite is used most.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഏത് ലോഹത്തിന്റെ അയിരാണ് കലാമിൻ?\n\n*Calamine is an ore of which metal?*",
+     "options": [
+      "അലുമിനിയം (Aluminium)",
+      "സിങ്ക് (Zinc)",
+      "ഇരുമ്പ് (Iron)",
+      "കോപ്പർ (Copper)"
+     ],
+     "answer": "B",
+     "explanation": "Calamine is zinc carbonate. It is used in skin lotion.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
     }
    ]
   },
@@ -1423,6 +1602,51 @@
      "year": 2025,
      "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രവർത്തിയുടെ അതേ യൂണിറ്റ് ഉള്ള അളവ് ഏത്?\n\n*Which quantity has the same unit as work?*",
+     "options": [
+      "പവർ (Power)",
+      "ഊർജ്ജം (Energy)",
+      "ബലം (Force)",
+      "സ്ഥാനാന്തരം (Displacement)"
+     ],
+     "answer": "B",
+     "explanation": "Both are measured in joules. Power is in watts and force in newtons.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സ്റ്റോറേജ് ബാറ്ററി ചാർജ്ജ് ചെയ്യുമ്പോൾ വൈദ്യുതിയുടെ ഏത് ഫലമാണ് പ്രയോജനപ്പെടുത്തുന്നത്?\n\n*Which effect of current is used to charge a battery?*",
+     "options": [
+      "താപഫലം (Heating)",
+      "രാസഫലം (Chemical)",
+      "കാന്തികഫലം (Magnetic)",
+      "പ്രകാശഫലം (Lighting)"
+     ],
+     "answer": "B",
+     "explanation": "Electroplating uses the chemical effect too. An iron box uses the heating effect.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചലിക്കും ചുരുൾ മൈക്രോഫോണിൽ നടക്കുന്ന ഊർജ്ജമാറ്റം ഏത്?\n\n*The energy change in a moving coil microphone:*",
+     "options": [
+      "വൈദ്യുതോർജ്ജം → ശബ്ദോർജ്ജം (Electrical to sound)",
+      "വൈദ്യുതോർജ്ജം → യാന്ത്രികോർജ്ജം (Electrical to mechanical)",
+      "ശബ്ദോർജ്ജം → വൈദ്യുതോർജ്ജം (Sound to electrical)",
+      "വൈദ്യുതോർജ്ജം → താപോർജ്ജം (Electrical to heat)"
+     ],
+     "answer": "C",
+     "explanation": "A loudspeaker does the opposite.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
     }
    ]
   },
@@ -1458,6 +1682,10 @@
     {
      "heading": "Climate change and global action",
      "body": "**Global warming (ആഗോളതാപനം)** is the rise in Earth's average temperature caused by **greenhouse gases (ഹരിതഗൃഹ വാതകങ്ങൾ)** that trap heat: **carbon dioxide (CO₂)**, **methane (CH₄)**, **nitrous oxide (N₂O)**, **chlorofluorocarbons (CFCs)** and water vapour. CO₂ from burning fossil fuels and cutting forests is the largest human contribution; methane comes from paddy fields, cattle and landfills.\n\n**Effects of climate change (കാലാവസ്ഥാ വ്യതിയാനം):** melting glaciers and polar ice, **sea-level rise** that threatens low-lying places like Kuttanad and the coast, more extreme rain and floods, droughts, heat waves, coral bleaching and crop loss.\n\n**Ozone depletion** is a different problem: CFCs destroy the ozone layer that blocks ultraviolet rays. The 'ozone hole' was found over **Antarctica**.\n\n**Global agreements and bodies:**\n\n| Event | Year | Key point |\n|---|---|---|\n| Stockholm Conference | 1972 | First UN conference on the human environment; UNEP set up; **5 June** became World Environment Day |\n| Montreal Protocol | 1987 | Phasing out ozone-depleting substances (CFCs) |\n| IPCC | 1988 | UN scientific panel on climate change |\n| Earth Summit, Rio de Janeiro | 1992 | UN climate convention (UNFCCC) and biodiversity convention |\n| Kyoto Protocol | 1997 | First binding emission cuts for developed countries |\n| **Paris Agreement** | **2015** | Keep warming **well below 2 °C**, aiming for **1.5 °C** above pre-industrial levels |\n\nThe yearly UN climate meetings are called **COPs** (Conference of the Parties); COP21 produced the Paris Agreement and **COP30** was held at **Belém, Brazil** in 2025.\n\n**India's laws and days:** **Environment (Protection) Act, 1986** (passed after the Bhopal gas tragedy of 1984); **Forest (Conservation) Act, 1980**; **Wildlife (Protection) Act, 1972**. Days: World Wetlands Day 2 February, World Forestry Day 21 March, World Water Day 22 March, Earth Day 22 April, World Environment Day 5 June, World Ozone Day 16 September.\n\n**What helps:** protecting forests and mangroves, renewable energy, public transport, saving electricity, reducing plastic and composting waste."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Photosynthesis works best in red light, then blue. Leaves reflect green light, so they look green."
     }
    ],
    "keyPoints": [
@@ -1672,6 +1900,18 @@
      ],
      "answer": "A",
      "explanation": "The Appiko movement (അപ്പിക്കോ പ്രസ്ഥാനം) of 1983 in Karnataka copied Chipko's tree-hugging protest; 'appiko' means 'to hug' in Kannada. Chipko (1973) began in the hills of present-day Uttarakhand."
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രകാശസംശ്ലേഷണത്തിന്റെ തോത് ഏറ്റവും കൂടിയ പ്രകാശം?\n\n*In which light is photosynthesis fastest?*",
+     "options": [
+      "പച്ച (Green)",
+      "മഞ്ഞ (Yellow)",
+      "ചുവപ്പ് (Red)",
+      "ഓറഞ്ച് (Orange)"
+     ],
+     "answer": "C",
+     "explanation": "Photosynthesis works best in red light, then blue. Leaves reflect green light, so they look green."
     }
    ],
    "pyqs": [

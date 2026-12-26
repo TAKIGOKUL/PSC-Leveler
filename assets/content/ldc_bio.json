@@ -31,6 +31,10 @@
     {
      "heading": "Endocrine glands and hormones",
      "body": "**Endocrine glands (അന്തഃസ്രാവി ഗ്രന്ഥികൾ)** pour **hormones (ഹോർമോണുകൾ)** directly into the blood; they have no ducts. Exocrine glands such as sweat and salivary glands use ducts. The **pancreas (ആഗ്നേയഗ്രന്ഥി)** is a mixed gland: it makes digestive juice and also hormones.\n\n| Gland | Hormone | Remember |\n|---|---|---|\n| Pituitary (പിറ്റ്യൂട്ടറി) | Growth hormone and many others | 'Master gland', at the base of the brain; excess growth hormone causes gigantism, too little causes dwarfism |\n| Thyroid (തൈറോയ്ഡ്) | Thyroxine | Needs iodine; deficiency causes goitre, and cretinism in children |\n| Parathyroid | Parathormone | Controls calcium in blood |\n| Adrenal (അഡ്രീനൽ) | Adrenaline | 'Emergency' or 'fight or flight' hormone |\n| Pancreas – islets of Langerhans | Insulin (beta cells), glucagon (alpha cells) | Insulin lowers blood sugar; lack causes diabetes |\n| Pineal | Melatonin | Sleep–wake rhythm |\n| Thymus | Thymosin | Immunity in children; shrinks in adults |\n| Testes / ovaries | Testosterone / oestrogen, progesterone | Sex characters |\n\n**Insulin** was discovered in 1921 by Frederick Banting and Charles Best. Hormones act slowly and over the long term, while nerves give quick responses; together they keep the body's internal balance (**homeostasis**)."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Inhaled air has about 21% oxygen and 0.04% carbon dioxide. Exhaled air has about 16% oxygen and 4% carbon dioxide.\n- Broca's area lets us speak, and Wernicke's area lets us understand words. The corpus callosum joins the two halves of the cerebrum.\n- Nerve cells can last a lifetime. A red blood cell lives about 120 days."
     }
    ],
    "keyPoints": [
@@ -241,6 +245,42 @@
      ],
      "answer": "A",
      "explanation": "The medulla oblongata (മെഡുല്ല ഒബ്ലോംഗേറ്റ) in the brain stem controls heartbeat, breathing, coughing and sneezing. The cerebellum keeps balance and the cerebrum handles thinking and memory."
+    },
+    {
+     "type": "mcq",
+     "q": "നിശ്വാസ വായുവിലെ ഓക്സിജന്റെ ഏകദേശ അളവ്?\n\n*About how much oxygen is in the air we breathe out?*",
+     "options": [
+      "21%",
+      "16%",
+      "4%",
+      "0.04%"
+     ],
+     "answer": "B",
+     "explanation": "Inhaled air has about 21% oxygen and 0.04% carbon dioxide. Exhaled air has about 16% oxygen and 4% carbon dioxide."
+    },
+    {
+     "type": "mcq",
+     "q": "സംസാരശേഷിയുമായി ബന്ധപ്പെട്ട സെറിബ്രത്തിലെ ഭാഗം?\n\n*Which area of the cerebrum controls speech?*",
+     "options": [
+      "വെർണിക്സ് ഏരിയ (Wernicke's area)",
+      "ബ്രോക്കാസ് ഏരിയ (Broca's area)",
+      "കോർപ്പസ് കലോസം (Corpus callosum)",
+      "ഹൈപ്പോതലാമസ് (Hypothalamus)"
+     ],
+     "answer": "B",
+     "explanation": "Broca's area lets us speak, and Wernicke's area lets us understand words. The corpus callosum joins the two halves of the cerebrum."
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യ ശരീരത്തിൽ ഏറ്റവും ആയുസ്സുള്ള കോശം?\n\n*Which cell lives longest in the human body?*",
+     "options": [
+      "അരുണരക്താണു (Red blood cell)",
+      "നാഡീകോശം (Nerve cell)",
+      "ത്വക്ക് കോശം (Skin cell)",
+      "ശ്വേതരക്താണു (White blood cell)"
+     ],
+     "answer": "B",
+     "explanation": "Nerve cells can last a lifetime. A red blood cell lives about 120 days."
     }
    ],
    "pyqs": [
@@ -333,6 +373,156 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "DNA-യിൽ ഉള്ളതും RNA-യിൽ ഇല്ലാത്തതുമായ നൈട്രജൻ ബേസ് ഏതാണ്?\n\n*Which nitrogen base is in DNA but not in RNA?*",
+     "options": [
+      "അഡിനിൻ (Adenine)",
+      "തൈമിൻ (Thymine)",
+      "ഗ്വാനിൻ (Guanine)",
+      "സൈറ്റോസിൻ (Cytosine)"
+     ],
+     "answer": "B",
+     "explanation": "RNA has uracil in its place.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പേശികളുടെ പ്രവർത്തനത്തെ ഏകോപിപ്പിക്കുകയും ശരീരത്തിന്റെ തുലനാവസ്ഥ നിലനിർത്തുകയും ചെയ്യുന്ന മസ്തിഷ്ക ഭാഗം:\n\n*The part of the brain that coordinates muscles and keeps balance:*",
+     "options": [
+      "സെറിബല്ലം (Cerebellum)",
+      "സെറിബ്രം (Cerebrum)",
+      "മെഡുല്ല ഒബ്ലോംഗേറ്റ (Medulla oblongata)",
+      "തലാമസ് (Thalamus)"
+     ],
+     "answer": "A",
+     "explanation": "The cerebellum is also called the little brain. Alcohol affects it first, so a drunk person can't walk straight.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ജൈവിക അഭിപ്രേരണയെ പ്രധാനമായും നിയന്ത്രിക്കുന്ന മസ്തിഷ്ക ഭാഗം ഏതാണ്?\n\n*Which part of the brain mainly controls biological drives such as hunger and thirst?*",
+     "options": [
+      "ഹൈപ്പോതലാമസ് (Hypothalamus)",
+      "സെറിബെല്ലം (Cerebellum)",
+      "പോൺസ് (Pons)",
+      "ഹിപ്പോകാമ്പസ് (Hippocampus)"
+     ],
+     "answer": "A",
+     "explanation": "It also controls body temperature and the pituitary gland.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഉദരാശയത്തെയും ഔരസാശയത്തെയും വേർതിരിക്കുന്ന പേശീനിർമ്മിതമായ ഭിത്തിയുടെ പേരെന്ത്?\n\n*The muscular wall between the chest and the abdomen:*",
+     "options": [
+      "പെരികാർഡിയം (Pericardium)",
+      "മെനിഞ്ജസ് (Meninges)",
+      "ഡയഫ്രം (Diaphragm)",
+      "ആൽവിയോളസ് (Alveolus)"
+     ],
+     "answer": "C",
+     "explanation": "It moves down when we breathe in. Pericardium covers the heart and meninges the brain.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചെറിയ മുറിവിൽ നിന്നുപോലും അമിതമായ രക്തനഷ്ടം ഉണ്ടാകുന്ന ജനിതക രോഗാവസ്ഥ ഏത്?\n\n*The genetic disease in which even a small cut bleeds heavily:*",
+     "options": [
+      "ഹീമോഫീലിയ (Haemophilia)",
+      "അനീമിയ (Anaemia)",
+      "കാൻസർ (Cancer)",
+      "പ്രമേഹം (Diabetes)"
+     ],
+     "answer": "A",
+     "explanation": "A clotting factor is missing. It is carried on the X chromosome, so mostly males have it.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അസ്ഥിയെ പൊതിഞ്ഞു കാണപ്പെടുന്ന സ്തരം:\n\n*The membrane covering a bone:*",
+     "options": [
+      "പ്ലൂറൽ സ്തരം (Pleura)",
+      "മയലിൻ ഉറ (Myelin sheath)",
+      "പെരിയോസ്റ്റിയം (Periosteum)",
+      "പെരികാർഡിയം (Pericardium)"
+     ],
+     "answer": "C",
+     "explanation": "Pleura covers the lungs and the myelin sheath covers nerve fibres.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അസ്ഥികൾക്ക് കാഠിന്യം നൽകുന്ന സംയുക്തം:\n\n*The compound that makes bones hard:*",
+     "options": [
+      "കാൽസ്യം ഹൈഡ്രോക്സൈഡ് (Calcium hydroxide)",
+      "സോഡിയം ഫോസ്ഫേറ്റ് (Sodium phosphate)",
+      "കാൽസ്യം ഫോസ്ഫേറ്റ് (Calcium phosphate)",
+      "സോഡിയം ഹൈഡ്രോക്സൈഡ് (Sodium hydroxide)"
+     ],
+     "answer": "C",
+     "explanation": "An adult has 206 bones. The femur is the longest and the stapes the smallest.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യ ശരീരത്തിലെ ഏറ്റവും വലിയ അവയവം ഏത്?\n\n*The largest organ of the human body:*",
+     "options": [
+      "ത്വക്ക് (Skin)",
+      "ആമാശയം (Stomach)",
+      "കരൾ (Liver)",
+      "മസ്തിഷ്കം (Brain)"
+     ],
+     "answer": "A",
+     "explanation": "The liver is the largest internal organ and the largest gland.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യ ശരീരത്തിലെ ഏറ്റവും വലിയ അന്തഃസ്രാവി ഗ്രന്ഥി ഏത്?\n\n*The largest endocrine gland:*",
+     "options": [
+      "പിറ്റ്യൂട്ടറി ഗ്രന്ഥി (Pituitary)",
+      "തൈറോയിഡ് ഗ്രന്ഥി (Thyroid)",
+      "അഡ്രിനൽ ഗ്രന്ഥി (Adrenal)",
+      "തൈമസ് ഗ്രന്ഥി (Thymus)"
+     ],
+     "answer": "B",
+     "explanation": "The thyroid needs iodine. Lack of it causes goitre.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "രോഗപ്രതിരോധശേഷി നൽകുന്ന രക്തത്തിലെ പ്രധാന ഘടകം ഏത്?\n\n*Which part of blood gives immunity?*",
+     "options": [
+      "ചുവന്ന രക്താണുക്കൾ (Red cells)",
+      "പ്ലേറ്റ്‌ലറ്റുകൾ (Platelets)",
+      "കൊളസ്റ്റിറോൾ (Cholesterol)",
+      "ശ്വേതരക്താണുക്കൾ (White cells)"
+     ],
+     "answer": "D",
+     "explanation": "Red cells carry oxygen and platelets help clotting.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -612,6 +802,66 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നാവികരുടെ പ്ലേഗ് എന്നറിയപ്പെടുന്ന രോഗം ഏത് ജീവകത്തിന്റെ കുറവ് മൂലമാണ്?\n\n*The 'plague of sailors' is caused by lack of which vitamin?*",
+     "options": [
+      "ജീവകം D (Vitamin D)",
+      "ജീവകം A (Vitamin A)",
+      "ജീവകം E (Vitamin E)",
+      "ജീവകം C (Vitamin C)"
+     ],
+     "answer": "D",
+     "explanation": "The disease is scurvy, with bleeding gums. Amla, guava and lemon are rich in vitamin C.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വൈറ്റമിൻ ബി 1 ന്റെ കുറവ് മൂലം ഉണ്ടാകുന്ന രോഗം ഏത്?\n\n*The disease caused by lack of vitamin B1:*",
+     "options": [
+      "പെല്ലഗ്ര (Pellagra)",
+      "ബെറിബെറി (Beriberi)",
+      "സ്കർവി (Scurvy)",
+      "വന്ധ്യത (Infertility)"
+     ],
+     "answer": "B",
+     "explanation": "B1 is thiamine. Pellagra is caused by lack of B3 (niacin).",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യശരീരത്തിന്റെ കുടൽ ഭിത്തിയിൽ വച്ച് ചില ബാക്ടീരിയകൾക്ക് നിർമ്മിക്കാനാവുന്ന ജീവകം ഏതാണ്?\n\n*Which vitamin can bacteria in our intestine make?*",
+     "options": [
+      "ജീവകം A (Vitamin A)",
+      "ജീവകം D (Vitamin D)",
+      "ജീവകം C (Vitamin C)",
+      "ജീവകം K (Vitamin K)"
+     ],
+     "answer": "D",
+     "explanation": "Vitamin K helps blood to clot.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സിറോഫ്താൽമിയ ഏത് വിറ്റാമിന്റെ തുടർച്ചയായ അഭാവം മൂലമാണ്?\n\n*Xerophthalmia is caused by a long lack of which vitamin?*",
+     "options": [
+      "വിറ്റാമിൻ B (Vitamin B)",
+      "വിറ്റാമിൻ A (Vitamin A)",
+      "വിറ്റാമിൻ C (Vitamin C)",
+      "വിറ്റാമിൻ K (Vitamin K)"
+     ],
+     "answer": "B",
+     "explanation": "The eye becomes dry and can go blind. Night blindness is the early sign.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
     }
    ]
   },
@@ -915,6 +1165,126 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പക്ഷിപ്പനിയ്ക്ക് കാരണമായ വൈറസ്:\n\n*The virus that causes bird flu:*",
+     "options": [
+      "H1N3",
+      "H5N1",
+      "NH",
+      "HN"
+     ],
+     "answer": "B",
+     "explanation": "H1N1 causes swine flu.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഷിക്ക് ടെസ്റ്റ് ഏത് രോഗനിർണ്ണയത്തിന് ഉപയോഗിക്കുന്നു?\n\n*The Schick test is used for which disease?*",
+     "options": [
+      "ഡിഫ്ത്തീരിയ (Diphtheria)",
+      "ടെറ്റനസ് (Tetanus)",
+      "ഇൻഫ്ലുവൻസ (Influenza)",
+      "കോളറ (Cholera)"
+     ],
+     "answer": "A",
+     "explanation": "Mantoux is for tuberculosis and Widal for typhoid.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "എലിപ്പനിയ്ക്ക് കാരണമായ ബാക്ടീരിയ ഏത്?\n\n*The bacterium that causes leptospirosis (rat fever):*",
+     "options": [
+      "കോർണിബാക്ടീരിയം ഡിഫ്ത്തീരിയ (Corynebacterium diphtheriae)",
+      "ലെപ്റ്റോസ്പൈറ (Leptospira)",
+      "മൈക്കോബാക്ടീരിയം ട്യൂബർകുലോസിസ് (Mycobacterium tuberculosis)",
+      "അനോഫിലസ് (Anopheles)"
+     ],
+     "answer": "B",
+     "explanation": "It spreads through water dirtied by rat urine. Doxycycline is given to prevent it.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ക്ഷയരോഗ ബാധയെ തടയുന്നതിന് ഉപയോഗിക്കുന്ന വാക്സിൻ ഏത്?\n\n*The vaccine against tuberculosis:*",
+     "options": [
+      "കോവാക്സിൻ (Covaxin)",
+      "ബി.സി.ജി. (BCG)",
+      "പോളിയോ വാക്സിൻ (Polio vaccine)",
+      "മീസിൽസ് റുബെല്ല (Measles-rubella)"
+     ],
+     "answer": "B",
+     "explanation": "BCG is given at birth. World TB Day is 24 March.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വായുജന്യരോഗം അല്ലാത്തത് ഏത്?\n\n*Which is NOT spread through air?*",
+     "options": [
+      "അഞ്ചാംപനി (Measles)",
+      "ടി.ബി. (TB)",
+      "മലേറിയ (Malaria)",
+      "കുഷ്ഠം (Leprosy)"
+     ],
+     "answer": "C",
+     "explanation": "Malaria is spread by the female Anopheles mosquito.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "DPT വാക്സിൻ ഫലപ്രദമല്ലാത്തത് ഏത് രോഗത്തിനാണ്?\n\n*DPT vaccine does NOT protect against:*",
+     "options": [
+      "ഡിഫ്ത്തീരിയ (Diphtheria)",
+      "പോളിയോ (Polio)",
+      "ടെറ്റനസ് (Tetanus)",
+      "വില്ലൻചുമ (Whooping cough)"
+     ],
+     "answer": "B",
+     "explanation": "D is diphtheria, P pertussis (whooping cough) and T tetanus.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "പേപ്പട്ടി വിഷബാധയ്ക്കെതിരെ ആദ്യത്തെ വാക്സിൻ വികസിപ്പിച്ചെടുത്ത ശാസ്ത്രജ്ഞൻ ആര്?\n\n*Who made the first rabies vaccine?*",
+     "options": [
+      "അലക്സാണ്ടർ ഫ്ലമിംഗ് (Alexander Fleming)",
+      "ലൂയി പാസ്റ്റർ (Louis Pasteur)",
+      "എഡ്വേർഡ് ജന്നർ (Edward Jenner)",
+      "റോബർട്ട് കോച്ച് (Robert Koch)"
+     ],
+     "answer": "B",
+     "explanation": "Pasteur, 1885. Jenner made the smallpox vaccine. World Rabies Day is 28 September.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "വൈറസ് രോഗം അല്ലാത്തത് ഏത്?\n\n*Which is NOT a viral disease?*",
+     "options": [
+      "എലിപ്പനി (Leptospirosis)",
+      "ചിക്കൻഗുനിയ (Chikungunya)",
+      "എയ്ഡ്സ് (AIDS)",
+      "ഡെങ്കിപ്പനി (Dengue)"
+     ],
+     "answer": "A",
+     "explanation": "Leptospirosis is bacterial.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
     }
    ]
   },
@@ -1186,6 +1556,51 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ജീവിതശൈലീ രോഗം അല്ലാത്തത് ഏതാണ്?\n\n*Which is NOT a lifestyle disease?*",
+     "options": [
+      "അമിത രക്തസമ്മർദ്ദം (High blood pressure)",
+      "പ്രമേഹം (Diabetes)",
+      "മലേറിയ (Malaria)",
+      "ഹൃദയാഘാതം (Heart attack)"
+     ],
+     "answer": "C",
+     "explanation": "Malaria is caused by the parasite Plasmodium.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കണ്ണിലെ ലെൻസിന് പ്രകാശം കടത്തിവിടാനുള്ള കഴിവ് നഷ്ടപ്പെടുന്ന രോഗം ഏത്?\n\n*The disease in which the lens of the eye stops letting light through:*",
+     "options": [
+      "തിമിരം (Cataract)",
+      "ഗ്ലോക്കോമ (Glaucoma)",
+      "ദീർഘദൃഷ്ടി (Long sight)",
+      "വർണ്ണാന്ധത (Colour blindness)"
+     ],
+     "answer": "A",
+     "explanation": "In glaucoma the pressure inside the eye goes up.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ശ്വാസകോശ രോഗമല്ലാത്തത് തിരഞ്ഞെടുക്കുക.\n\n*Which is NOT a lung disease?*",
+     "options": [
+      "ആസ്ത്മ (Asthma)",
+      "എംഫിസീമ (Emphysema)",
+      "നെഫ്രൈറ്റിസ് (Nephritis)",
+      "ബ്രോങ്കൈറ്റിസ് (Bronchitis)"
+     ],
+     "answer": "C",
+     "explanation": "Nephritis is swelling of the kidneys.",
+     "year": 2024,
+     "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
     }
    ]
   },
@@ -1481,6 +1896,96 @@
      "year": 2025,
      "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'അശ്വമേധം' പദ്ധതിയെക്കുറിച്ച് ശരിയായ പ്രസ്താവന ഏത്?\n\n*What is Kerala's 'Aswamedham' scheme for?*",
+     "options": [
+      "ഭക്ഷ്യസുരക്ഷ ഉറപ്പാക്കൽ (Food safety)",
+      "ഭിന്നശേഷി ക്ഷേമത്തിന് (Welfare of people with disabilities)",
+      "പകർച്ചവ്യാധി പ്രതിരോധം (Epidemic control)",
+      "കുഷ്ഠരോഗ നിർമ്മാർജ്ജനം (Removing leprosy)"
+     ],
+     "answer": "D",
+     "explanation": "Health workers go from house to house to find leprosy early.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'ആർദ്രം മിഷന്റെ' പ്രധാന ലക്ഷ്യം എന്താണ്?\n\n*The main aim of the Aardram Mission:*",
+     "options": [
+      "ഭവനരഹിതർക്ക് വീട് നൽകുക (Homes for the homeless)",
+      "റോഡ് സുരക്ഷ ഉറപ്പാക്കുക (Road safety)",
+      "സ്കൂളുകളിൽ ഡിജിറ്റൽ വിദ്യാഭ്യാസം (Digital education in schools)",
+      "പൊതുജനാരോഗ്യകേന്ദ്രങ്ങളെ ജനസൗഹൃദപരമാക്കുക (People-friendly public health centres)"
+     ],
+     "answer": "D",
+     "explanation": "Primary health centres are turned into family health centres. LIFE Mission gives homes.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പതിനെട്ടു വയസ്സിൽ താഴെയുള്ള കുട്ടികളുടെ സമഗ്ര ആരോഗ്യസംരക്ഷണത്തിനുള്ള കേരളത്തിലെ പദ്ധതി ഏത്?\n\n*Kerala's health scheme for everyone under 18:*",
+     "options": [
+      "കാരുണ്യ ആരോഗ്യ സുരക്ഷ പദ്ധതി (KASP)",
+      "വിദ്യാകിരണം (Vidyakiranam)",
+      "ശ്രുതിതരംഗം (Sruthitharangam)",
+      "ആരോഗ്യകിരണം (Arogyakiranam)"
+     ],
+     "answer": "D",
+     "explanation": "Sruthitharangam gives cochlear implants to children who can't hear.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ബിപിഎൽ വിഭാഗത്തിലെ പ്രായമായ പ്രമേഹരോഗികൾക്ക് സൗജന്യമായി ഗ്ലൂക്കോമീറ്റർ നൽകുന്ന പദ്ധതി ഏതാണ്?\n\n*Which scheme gives free glucometers to elderly BPL people with diabetes?*",
+     "options": [
+      "വയോമിത്രം (Vayomithram)",
+      "വയോമധുരം (Vayomadhuram)",
+      "മന്ദഹാസം (Mandahasam)",
+      "വയോഅമൃതം (Vayoamrutham)"
+     ],
+     "answer": "B",
+     "explanation": "Mandahasam gives free dentures and Vayomithram free care and medicine to older people.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാന ജൈവവൈവിധ്യ ബോർഡിന്റെ ആസ്ഥാനം:\n\n*The headquarters of the Kerala State Biodiversity Board:*",
+     "options": [
+      "വയനാട് (Wayanad)",
+      "കോഴിക്കോട് (Kozhikode)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "ആലപ്പുഴ (Alappuzha)"
+     ],
+     "answer": "C",
+     "explanation": "The National Biodiversity Authority is in Chennai.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ജലസ്രോതസുകളെ സംരക്ഷിക്കുന്നതിനുള്ള ഹരിതകേരളം മിഷൻ പദ്ധതി ഏത്?\n\n*The Haritha Keralam Mission project to save water bodies:*",
+     "options": [
+      "മാലിന്യമുക്തം നവകേരളം (Malinyamuktham Navakeralam)",
+      "തെളിനീരൊഴുകും നവകേരളം (Thelineerozhukum Navakeralam)",
+      "ഇനി ഞാൻ ഒഴുകട്ടെ (Ini Njan Ozhukatte)",
+      "ജൽജീവൻ മിഷൻ (Jal Jeevan Mission)"
+     ],
+     "answer": "C",
+     "explanation": "The name means 'Now let me flow'. It clears and revives streams.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
     }
    ]
   },
@@ -1511,6 +2016,10 @@
     {
      "heading": "Kerala's state symbols and conservationists",
      "body": "| State symbol | Kerala |\n|---|---|\n| Animal | **Indian elephant (ആന)** |\n| Bird | **Great hornbill (മലമുഴക്കി വേഴാമ്പൽ)** |\n| Fish | **Green chromide – Karimeen (കരിമീൻ)**, declared in 2010 |\n| Tree | **Coconut tree (തെങ്ങ്)** |\n| Flower | **Golden shower – Kanikonna (കണിക്കൊന്ന)** |\n| Fruit | **Jackfruit (ചക്ക)**, declared on 21 March 2018 |\n| Butterfly | **Malabar banded peacock (ബുദ്ധമയൂരി)** |\n\n**Special animals of Kerala's forests**\n\n- **Nilgiri tahr (വരയാട്)** – a mountain goat endemic to the Western Ghats; largest population at Eravikulam.\n- **Lion-tailed macaque** – an endangered monkey with a grey mane; symbol of the Silent Valley movement.\n- **Purple frog (പാതാളത്തവള)** – a burrowing frog described from Idukki in **2003**; it spends most of the year underground.\n- **Great hornbill** – helps spread seeds of forest trees, so it is called a 'farmer of the forest'.\n\n**Conservationists to know**\n\n- **Dr Salim Ali** – the 'Birdman of India'; Thattekkad bird sanctuary is named after him.\n- **Kallen Pokkudan** – planted and protected **mangroves (കണ്ടൽക്കാടുകൾ)** along the Kannur coast.\n- **Sugathakumari** – poet who led the **Save Silent Valley** campaign.\n\n**Sacred groves (കാവുകൾ)** are patches of forest protected for generations because of local worship; they keep rare plants, ponds and groundwater alive."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- Theophrastus – botany, Aristotle – biology and zoology, Linnaeus – taxonomy, Mendel – genetics."
     }
    ],
    "keyPoints": [
@@ -1689,6 +2198,18 @@
      ],
      "answer": "D",
      "explanation": "The Malabar banded peacock, Buddhamayoori (ബുദ്ധമയൂരി), is the state butterfly of Kerala. It is a swallowtail of the Western Ghats with a bright green-blue band on its wings."
+    },
+    {
+     "type": "mcq",
+     "q": "സസ്യശാസ്ത്രത്തിന്റെ പിതാവ്?\n\n*Who is the father of botany?*",
+     "options": [
+      "അരിസ്റ്റോട്ടിൽ (Aristotle)",
+      "ലിനേയസ് (Linnaeus)",
+      "തിയോഫ്രാസ്റ്റസ് (Theophrastus)",
+      "ഗ്രിഗർ മെൻഡൽ (Gregor Mendel)"
+     ],
+     "answer": "C",
+     "explanation": "Theophrastus – botany, Aristotle – biology and zoology, Linnaeus – taxonomy, Mendel – genetics."
     }
    ],
    "pyqs": [
@@ -1736,6 +2257,81 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "റേച്ചൽ കാഴ്സൺ രചിച്ച 'സൈലന്റ് സ്പ്രിംഗ്' എന്ന ഗ്രന്ഥത്തിന്റെ പ്രതിപാദ്യവിഷയം:\n\n*The subject of Rachel Carson's 'Silent Spring':*",
+     "options": [
+      "ഡി.ഡി.ടി. (DDT)",
+      "ആഗോളതാപനം (Global warming)",
+      "ഓസോൺ നാശനം (Ozone loss)",
+      "മെർക്കുറി മലിനീകരണം (Mercury pollution)"
+     ],
+     "answer": "A",
+     "explanation": "The 1962 book showed how DDT kills birds, and helped start the modern environment movement.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഏറ്റവും വലിയ സസ്യശാസ്ത്ര ഉദ്യാനം സ്ഥിതിചെയ്യുന്നത്:\n\n*India's largest botanical garden is at:*",
+     "options": [
+      "പാലോട് (Palode)",
+      "ഡാർജിലിംഗ് (Darjeeling)",
+      "കൊൽക്കത്ത (Kolkata)",
+      "ഊട്ടി (Ooty)"
+     ],
+     "answer": "C",
+     "explanation": "The Acharya Jagadish Chandra Bose garden at Shibpur, Howrah, is famous for its Great Banyan. PSC keys it as Kolkata.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'കണ്ടൽക്കാടുകൾക്കിടയിൽ എന്റെ ജീവിതം' എന്ന ആത്മകഥ ആരുടേതാണ്?\n\n*Whose autobiography is 'My Life Among the Mangroves'?*",
+     "options": [
+      "കല്ലേൻ പൊക്കുടൻ (Kallen Pokkudan)",
+      "വേങ്ങയിൽ കുഞ്ഞിരാമൻ നായനാർ (Vengayil Kunhiraman Nayanar)",
+      "ടി.പി. പത്മനാഭൻ (T.P. Padmanabhan)",
+      "ജോൺ സി. ജേക്കബ് (John C. Jacob)"
+     ],
+     "answer": "A",
+     "explanation": "Pokkudan of Kannur planted over one lakh mangroves.",
+     "year": 2025,
+     "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1977-ൽ ഗ്രീൻബെൽറ്റ് മൂവ്മെന്റ് എന്ന പരിസ്ഥിതി സംഘടന ആരംഭിച്ച വനിത ആര്?\n\n*Which woman started the Green Belt Movement in 1977?*",
+     "options": [
+      "റെയ്ചൽ കഴ്സൺ (Rachel Carson)",
+      "ജൂലിയ ഹിൽ (Julia Hill)",
+      "വൻഗാരി മാതായ് (Wangari Maathai)",
+      "സുനിത നരെയ്ൻ (Sunita Narain)"
+     ],
+     "answer": "C",
+     "explanation": "She was from Kenya and in 2004 became the first African woman to win the Nobel Peace Prize.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായ ജോഡി കണ്ടെത്തുക:\n\n*Find the correct pair:*",
+     "options": [
+      "ജൈവവൈവിധ്യം എന്ന പദം ആദ്യമായി ഉപയോഗിച്ചു – വാൾട്ടർ ജി റോസൻ (First used 'biodiversity' – Walter G. Rosen)",
+      "ജീവശാസ്ത്രത്തിന്റെ പിതാവ് – ജോൺ റേ (Father of biology – John Ray)",
+      "സ്പീഷിസ് എന്ന പദം ആദ്യമായി ഉപയോഗിച്ചു – അരിസ്റ്റോട്ടിൽ (First used 'species' – Aristotle)",
+      "വർഗ്ഗീകരണ ശാസ്ത്രത്തിന്റെ പിതാവ് – ചരകൻ (Father of taxonomy – Charaka)"
+     ],
+     "answer": "A",
+     "explanation": "Aristotle is the father of biology, John Ray first used 'species' and Linnaeus is the father of taxonomy.",
+     "year": 2025,
+     "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
     }
    ]
   }

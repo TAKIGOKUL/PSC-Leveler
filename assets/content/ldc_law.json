@@ -299,6 +299,96 @@
      "paper": "Sub Inspector of Police / Armed Police SI Main Exam, Q.P. 127/2024, 26-09-2024, booklet A (provisional key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/127-24M%20%28A%29.pdf",
      "answerKey": "https://www.keralapsc.gov.in/sites/default/files/2024-09/127-24m.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ സുരക്ഷയെ ബാധിക്കുന്ന വിവരങ്ങൾ നൽകേണ്ടതില്ല എന്ന് പറയുന്ന വിവരാവകാശ നിയമത്തിലെ വകുപ്പ് ഏതാണ്?\n\n*Which section of the RTI Act keeps back information that harms national security?*",
+     "options": [
+      "സെക്ഷൻ 7 (Section 7)",
+      "സെക്ഷൻ 18 (Section 18)",
+      "സെക്ഷൻ 8 (1) (a) (Section 8(1)(a))",
+      "സെക്ഷൻ 19 (Section 19)"
+     ],
+     "answer": "C",
+     "explanation": "Section 8 lists the exemptions. Section 7 is on time limits and Section 19 on appeals.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ വിവരാവകാശ നിയമം പ്രാബല്യത്തിൽ വന്നത് എന്നാണ്?\n\n*When did the RTI Act come into force?*",
+     "options": [
+      "നവംബർ 12, 2005 (12 November 2005)",
+      "ഡിസംബർ 10, 2005 (10 December 2005)",
+      "ആഗസ്റ്റ് 12, 2005 (12 August 2005)",
+      "ഒക്ടോബർ 12, 2005 (12 October 2005)"
+     ],
+     "answer": "D",
+     "explanation": "The President signed it on 15 June 2005. Sweden had the world's first such law (1766).",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ജീവനെയോ സ്വാതന്ത്ര്യത്തെയോ സംബന്ധിച്ച വിവരത്തിന് എത്ര സമയത്തിനുള്ളിൽ മറുപടി നൽകണം?\n\n*How soon must a reply be given when life or liberty is involved?*",
+     "options": [
+      "48 മണിക്കൂർ (48 hours)",
+      "24 മണിക്കൂർ (24 hours)",
+      "12 ദിവസം (12 days)",
+      "10 ദിവസം (10 days)"
+     ],
+     "answer": "A",
+     "explanation": "The normal limit is 30 days.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേന്ദ്ര വിവരാവകാശ കമ്മീഷന്റെ ആസ്ഥാനം എവിടെയാണ്?\n\n*Where is the Central Information Commission?*",
+     "options": [
+      "ന്യൂഡൽഹി (New Delhi)",
+      "മുംബൈ (Mumbai)",
+      "കൊൽക്കത്ത (Kolkata)",
+      "ചെന്നൈ (Chennai)"
+     ],
+     "answer": "A",
+     "explanation": "Wajahat Habibullah was the first Chief Information Commissioner.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മസ്ദൂർ കിസാൻ ശക്തി സംഘാതൻ ഏത് സംസ്ഥാനത്താണ് പ്രവർത്തിച്ചിരുന്നത്?\n\n*In which state did the Mazdoor Kisan Shakti Sangathan work?*",
+     "options": [
+      "ഗുജറാത്ത് (Gujarat)",
+      "മഹാരാഷ്ട്ര (Maharashtra)",
+      "രാജസ്ഥാൻ (Rajasthan)",
+      "ഹരിയാന (Haryana)"
+     ],
+     "answer": "C",
+     "explanation": "Its campaign, led by Aruna Roy and others, was the start of the RTI movement.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരാവകാശ നിയമത്തിന്റെ പരിധിയിൽ വരാത്തത് തിരിച്ചറിയുക:\n\n*Which does NOT come under the RTI Act?*",
+     "options": [
+      "സർക്കാർ പത്രകുറിപ്പുകൾ (Press releases)",
+      "കോടതിയുടെ പരിഗണനയിലുള്ള വിഷയങ്ങൾ (Matters before a court)",
+      "ഇലക്ട്രോണിക് രൂപത്തിലുള്ള വിവരങ്ങൾ (Electronic records)",
+      "ഗവണ്മെന്റ് സർക്കുലറുകൾ (Circulars)"
+     ],
+     "answer": "B",
+     "explanation": "Information a court has forbidden to publish is exempt under Section 8(1)(b).",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
     }
    ]
   },
@@ -841,6 +931,66 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ (NHRC) രൂപീകരിക്കപ്പെട്ട വർഷം ഏതാണ്?\n\n*In which year was the NHRC set up?*",
+     "options": [
+      "1992",
+      "1993",
+      "1996",
+      "1997"
+     ],
+     "answer": "B",
+     "explanation": "It was set up on 12 October 1993 under the Protection of Human Rights Act.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ആദ്യത്തെ ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ ചെയർമാൻ ആരായിരുന്നു?\n\n*Who was the first Chairperson of the NHRC?*",
+     "options": [
+      "ജസ്റ്റീസ് പി. രാമസുബ്രഹ്മണ്യൻ (V. Ramasubramanian)",
+      "ജസ്റ്റീസ് രംഗനാഥ മിശ്ര (Ranganath Misra)",
+      "ജസ്റ്റീസ് ജെ.എസ്. വർമ്മ (J.S. Verma)",
+      "ജസ്റ്റീസ് അരുൺ കുമാർ മിശ്ര (Arun Kumar Mishra)"
+     ],
+     "answer": "B",
+     "explanation": "M.M. Pareed Pillai was the first chairperson of Kerala's commission.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യാവകാശങ്ങളുടെ സാർവത്രിക പ്രഖ്യാപനത്തിൽ (UDHR) എത്ര അനുച്ഛേദങ്ങൾ ഉണ്ട്?\n\n*How many articles are in the Universal Declaration of Human Rights?*",
+     "options": [
+      "30",
+      "32",
+      "35",
+      "38"
+     ],
+     "answer": "A",
+     "explanation": "The UN adopted it on 10 December 1948.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യാവകാശ ദിനമായി ആചരിക്കുന്നത് എന്നാണ്?\n\n*When is Human Rights Day?*",
+     "options": [
+      "ജനുവരി 10 (10 January)",
+      "ഏപ്രിൽ 10 (10 April)",
+      "ഡിസംബർ 10 (10 December)",
+      "ജൂൺ 10 (10 June)"
+     ],
+     "answer": "C",
+     "explanation": "It marks the day of the Universal Declaration in 1948.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -1384,6 +1534,21 @@
      "year": 2024,
      "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കുട്ടികളുടെ അവകാശങ്ങളെപ്പറ്റി പ്രതിപാദിക്കുന്ന കരാർ ഏതാണ്?\n\n*Which treaty is on the rights of children?*",
+     "options": [
+      "CRC",
+      "UNFCCC",
+      "CEDAW",
+      "CAT"
+     ],
+     "answer": "A",
+     "explanation": "The Convention on the Rights of the Child is from 1989. CEDAW is on women, CAT on torture and UNFCCC on climate.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -1610,6 +1775,21 @@
      "year": 2024,
      "paper": "Secretary, Local Self Government Institutions – Q.P. 156/2024-M (test 09-11-2024; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/156-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ തൊഴിലുറപ്പുനിയമം പാർലമെന്റ് പാസ്സാക്കിയ വർഷം:\n\n*The year Parliament passed the National Rural Employment Guarantee Act:*",
+     "options": [
+      "2005",
+      "2006",
+      "2008",
+      "2003"
+     ],
+     "answer": "A",
+     "explanation": "It began on 2 February 2006 at Bandlapalli, Andhra Pradesh. Gandhi's name was added in 2009.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   }

@@ -299,6 +299,66 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അടുത്ത സംഖ്യ ഏത്? 10, 13, 17, 22, ——\n\n*Next number: 10, 13, 17, 22, ——*",
+     "options": [
+      "25",
+      "26",
+      "28",
+      "29"
+     ],
+     "answer": "C",
+     "explanation": "The gaps are 3, 4, 5, then 6.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "8 : 511 :: 10 : ——",
+     "options": [
+      "911",
+      "999",
+      "811",
+      "899"
+     ],
+     "answer": "B",
+     "explanation": "The rule is n³ − 1: 512 − 1 and 1000 − 1.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "2, 6, 12, 20, 30, —— അടുത്ത പദം എത്ര?\n\n*Next number: 2, 6, 12, 20, 30, ——*",
+     "options": [
+      "38",
+      "42",
+      "44",
+      "40"
+     ],
+     "answer": "B",
+     "explanation": "1×2, 2×3, 3×4, 4×5, 5×6, 6×7.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1, 2¼, 4, 6¼, … അടുത്ത സംഖ്യ ഏത്?\n\n*Next number: 1, 2¼, 4, 6¼, …*",
+     "options": [
+      "6½",
+      "10¼",
+      "8",
+      "9"
+     ],
+     "answer": "D",
+     "explanation": "They are squares of 1, 1½, 2, 2½, then 3² = 9.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -867,6 +927,21 @@
      "year": 2026,
      "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "രാജുവിന്റെ അമ്മയുടെ പ്രായം രാജുവിന്റേതിന്റെ ഒൻപതു മടങ്ങ്. ഒൻപതു വർഷം കഴിയുമ്പോൾ മൂന്നു മടങ്ങ്. രാജുവിന്റെ പ്രായം എത്ര?\n\n*Raju's mother is nine times his age. In nine years she will be three times his age. How old is Raju?*",
+     "options": [
+      "6",
+      "9",
+      "5",
+      "3"
+     ],
+     "answer": "D",
+     "explanation": "9x + 9 = 3(x + 9) gives x = 3.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -1169,6 +1244,51 @@
      "year": 2025,
      "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സമയം 7:30 ആകുമ്പോൾ മിനിട്ട് സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലെ കോണളവ്:\n\n*The angle between the clock hands at 7:30:*",
+     "options": [
+      "32°",
+      "43°",
+      "45°",
+      "46°"
+     ],
+     "answer": "C",
+     "explanation": "30 × 7 − 5.5 × 30 = 210 − 165 = 45°.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കലണ്ടറിൽ 4 തിയ്യതികൾ രൂപീകരിക്കുന്ന സമചതുരത്തിലെ തിയ്യതികളുടെ തുക 64. ഏറ്റവും ചെറിയ തിയ്യതി ഏത്?\n\n*Four dates forming a square on a calendar add up to 64. What is the smallest?*",
+     "options": [
+      "13",
+      "17",
+      "15",
+      "12"
+     ],
+     "answer": "D",
+     "explanation": "x + (x+1) + (x+7) + (x+8) = 4x + 16 = 64, so x = 12.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ക്ലോക്കിൽ 12 അടിക്കാൻ 22 സെക്കന്റ് എടുക്കും. 6 അടിക്കാൻ എത്ര സെക്കന്റ് വേണം?\n\n*A clock takes 22 seconds to strike 12. How long does it take to strike 6?*",
+     "options": [
+      "11",
+      "16",
+      "10",
+      "9"
+     ],
+     "answer": "C",
+     "explanation": "Twelve strikes have 11 gaps of 2 seconds. Six strikes have 5 gaps: 10 seconds.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -1667,6 +1787,51 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒറ്റയാനെ കണ്ടെത്തുക: 25, 9, 16, 42, 49, 64\n\n*Find the odd one out: 25, 9, 16, 42, 49, 64*",
+     "options": [
+      "25",
+      "9",
+      "42",
+      "49"
+     ],
+     "answer": "C",
+     "explanation": "The others are perfect squares.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒറ്റയാനെ കണ്ടെത്തുക:\n\n*Find the odd one out:*",
+     "options": [
+      "11",
+      "23",
+      "47",
+      "63"
+     ],
+     "answer": "D",
+     "explanation": "63 = 7 × 9. The others are prime.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "6 പേർ വീതമുള്ള രണ്ട് വോളിബോൾ ടീമംഗങ്ങൾ പരസ്പരം കൈ കൊടുത്താൽ ആകെ എത്ര ഷേയ്ക്ക്ഹാൻഡ്സ്?\n\n*Two volleyball teams of 6 shake hands with each other. How many handshakes?*",
+     "options": [
+      "30",
+      "36",
+      "15",
+      "12"
+     ],
+     "answer": "B",
+     "explanation": "Each of 6 shakes hands with 6: 36.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   }

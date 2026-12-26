@@ -277,6 +277,36 @@
      "year": 2026,
      "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "64-ാമത് കേരള സ്കൂൾ കലോത്സവത്തിൽ കിരീടം നേടിയ ജില്ല:\n\n*The district that won the 64th Kerala School Kalolsavam:*",
+     "options": [
+      "പാലക്കാട് (Palakkad)",
+      "കോഴിക്കോട് (Kozhikode)",
+      "കണ്ണൂർ (Kannur)",
+      "തൃശ്ശൂർ (Thrissur)"
+     ],
+     "answer": "C",
+     "explanation": "It was held in Thrissur in January 2026. Thrissur had won in 2025.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'ചങ്ങാതി' എന്ന പദ്ധതി ഏതു വിഭാഗത്തിന്റെ ഉന്നമനം ലക്ഷ്യമിട്ടുള്ളതാണ്?\n\n*Whom does the 'Changathi' scheme help?*",
+     "options": [
+      "പട്ടികജാതി വിഭാഗങ്ങൾക്കുള്ള സാക്ഷരത (Scheduled Caste literacy)",
+      "ട്രാൻസ്ജെൻഡറുകളുടെ തുടർവിദ്യാഭ്യാസം (Education of transgender people)",
+      "നാലാംതരം തുല്യതാ പരീക്ഷാ സഹായി (Fourth standard equivalency)",
+      "കുടിയേറ്റ തൊഴിലാളികൾക്കുള്ള സാക്ഷരത (Literacy for migrant workers)"
+     ],
+     "answer": "D",
+     "explanation": "The Literacy Mission teaches them Malayalam. Samanwaya is its scheme for transgender people.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
     }
    ]
   },
@@ -750,7 +780,53 @@
      "explanation": "The National Dental Commission replaced the Dental Council of India on 19 March 2026, and the Dentists Act, 1948 was repealed; Dr Sanjay Tewari is its first chairperson. The National Medical Commission had similarly replaced the Medical Council of India in 2020."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "2026-ലെ ലോക പരിസ്ഥിതി ദിനത്തിന്റെ ആതിഥേയ രാജ്യം:\n\n*The host country of World Environment Day 2026:*",
+     "options": [
+      "തുർക്മെനിസ്താൻ (Turkmenistan)",
+      "കസാക്കിസ്ഥാൻ (Kazakhstan)",
+      "ഉസ്ബെക്കിസ്ഥാൻ (Uzbekistan)",
+      "അസർബൈജാൻ (Azerbaijan)"
+     ],
+     "answer": "D",
+     "explanation": "World Environment Day is 5 June. The Republic of Korea was host in 2025.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നീതി ആയോഗിന്റെ ഭരണ പരിഷ്കരണ വിഭാഗം 2047-ലെ ———— എന്ന ലക്ഷ്യത്തിനായുള്ള പരിഷ്കാരങ്ങൾക്കായി 2025 ഏപ്രിൽ 3-ന് സ്ഥാപിതമായി.\n\n*NITI Aayog's governance reform division was set up on 3 April 2025 for the 2047 goal of ————.*",
+     "options": [
+      "വികസിത് ഭാരത് (Viksit Bharat)",
+      "പ്രതിരോധ ഭാരത് (Pratirodh Bharat)",
+      "കാർഷിക ഭാരത് (Karshik Bharat)",
+      "സേവന ഭാരത് (Sevana Bharat)"
+     ],
+     "answer": "A",
+     "explanation": "Viksit Bharat aims at a developed India by 2047, 100 years after independence.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "2030 ഓടെ കാർബൺ ബഹിർഗമനം കുറയ്ക്കുന്നതിനായി ഇന്ത്യ പ്രഖ്യാപിച്ച പദ്ധതി ഏത്?\n\n*India's announced plan to cut carbon emissions by 2030:*",
+     "options": [
+      "നെറ്റ് സീറോ എമിഷൻ (Net Zero Emission)",
+      "നാഷണലി ഡിറ്റർമിൻഡ് കോൺട്രിബ്യൂഷൻ (Nationally Determined Contribution)",
+      "ഗ്രീൻ ഇന്ത്യ മിഷൻ (Green India Mission)",
+      "ഹരിത കേരളം (Haritha Keralam)"
+     ],
+     "answer": "B",
+     "explanation": "NDCs are each country's targets under the Paris Agreement. India's net zero year is 2070.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "cur-world-2026",
@@ -1542,7 +1618,53 @@
      "explanation": "Feminichi Fathima was the Best Malayalam Film at the 72nd National Film Awards (announced 18 July 2026). Its lead, Shamla Hamza, had won the Kerala State Best Actress award for the same film."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "2025-ലെ ഓടക്കുഴൽ പുരസ്കാരം നേടിയ വ്യക്തി:\n\n*Who won the Odakkuzhal Award for 2025?*",
+     "options": [
+      "ഇ.വി. രാമകൃഷ്ണൻ (E.V. Ramakrishnan)",
+      "ഇ.പി. രാജഗോപാലൻ (E.P. Rajagopalan)",
+      "എൻ. പ്രഭാകരൻ (N. Prabhakaran)",
+      "അംബികാസുതൻ മാങ്ങാട് (Ambikasuthan Mangad)"
+     ],
+     "answer": "B",
+     "explanation": "G. Sankara Kurup began this award with money from his Jnanpith prize.",
+     "year": 2026,
+     "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "2025-ൽ പദ്മഭൂഷൺ ബഹുമതി ലഭിച്ച മലയാളിയായ കായികതാരം ആരാണ്?\n\n*Which Malayali sportsperson got the Padma Bhushan in 2025?*",
+     "options": [
+      "ഐ.എം. വിജയൻ (I.M. Vijayan)",
+      "സഞ്ജു സാംസൺ (Sanju Samson)",
+      "പി.ആർ. ശ്രീജേഷ് (P.R. Sreejesh)",
+      "സജൻ പ്രകാശ് (Sajan Prakash)"
+     ],
+     "answer": "C",
+     "explanation": "The hockey goalkeeper won Olympic bronze in 2020 and 2024. I.M. Vijayan got the Padma Shri in the same year.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയേത്?  \n(i) ബാനു മുഷ്താഖിന്റെ 'ഹാർട്ട് ലാംപ്' 2025-ലെ ഇന്റർനാഷണൽ ബുക്കർ നേടി  \n(ii) കെ.ആർ. മീരയുടെ 'കലാച്ചി' 2025-ലെ ജ്ഞാനപീഠം നേടി  \n(iii) ഇ. സന്തോഷ് കുമാറിന്റെ 'തപോമയിയുടെ അച്ഛൻ' 2025-ലെ വയലാർ പുരസ്കാരം നേടി  \n(iv) ആർ. രാജശ്രീയുടെ 'ആത്രേയകം' 2025-ലെ എഴുത്തച്ഛൻ പുരസ്കാരം നേടി\n\n*Which are right?  \n(i) Banu Mushtaq's 'Heart Lamp' won the 2025 International Booker  \n(ii) K.R. Meera's 'Kalachi' won the 2025 Jnanpith  \n(iii) E. Santhosh Kumar's 'Thapomayiyude Achan' won the 2025 Vayalar Award  \n(iv) R. Rajasree's 'Athreyakam' won the 2025 Ezhuthachan Puraskaram*",
+     "options": [
+      "(i), (ii)",
+      "(ii), (iii)",
+      "(i), (iii)",
+      "(i), (iv)"
+     ],
+     "answer": "C",
+     "explanation": "Heart Lamp is a set of Kannada stories translated by Deepa Bhasthi.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "cur-persons-places-days-2026",
@@ -1568,6 +1690,10 @@
     {
      "heading": "Important days and themes of 2026",
      "body": "| Date | Day / event | 2026 detail |\n|---|---|---|\n| 26 January | **77th Republic Day (റിപ്പബ്ലിക് ദിനം)** | Theme: **\"150 years of Vande Mataram\"**; chief guests: **António Costa** (President, European Council) and **Ursula von der Leyen** (President, European Commission); first-ever display of the Army's \"battle array\" format |\n| 5 June | **World Environment Day** | Hosted by **Azerbaijan**; focus on climate change |\n| 25 August | **'Keralam'** | The state's new official name came into force |\n| 1 November | **Kerala Piravi (കേരളപ്പിറവി)** | First Kerala Piravi under the name \"Keralam\"; Ezhuthachan Puraskaram announced around this day |\n| 10 December | Nobel Prize ceremony | Stockholm (Peace Prize in Oslo) |\n\n**UN International Years 2026:** Rangelands and Pastoralists; Volunteers for Sustainable Development; the Woman Farmer.\n\n**Why \"150 years of Vande Mataram\"?** Bankim Chandra Chattopadhyay wrote *Vande Mataram* in **1875** (it later appeared in his novel *Anandamath*, 1882). It is India's **national song**; the year-long commemoration of its 150th anniversary began in November 2025.\n\n**Anniversaries to remember in 2026**\n- 2026 marks **70 years of the formation of Kerala** (1 November 1956) – Kerala Piravi 2026 was the 70th.\n- Republic Day 2026 was the 77th (the first was in 1950).\n\n**Memory hook:** Republic Day chief guests 2026 came from the **EU**, matching the **India–EU FTA** concluded the next day, 27 January 2026."
+    },
+    {
+     "heading": "Often asked in practice quizzes",
+     "body": "- World Water Day is 22 March, Environment Day 5 June, Health Day 7 April and Human Rights Day 10 December.\n- 14 June is the birthday of Karl Landsteiner, who found the ABO blood groups. 12 June is the day against child labour, 20 June Refugee Day and 26 June Anti-Drug Day.\n- 14 December is Energy Conservation Day, 4 December Navy Day, 22 December Mathematics Day and 23 December Farmers' Day.\n- 12 November is the birthday of Salim Ali, the Birdman of India.\n- 16 October marks the founding of the FAO in 1945. 24 October is UN Day and 10 October Mental Health Day."
     }
    ],
    "keyPoints": [
@@ -1777,9 +1903,115 @@
      ],
      "answer": "A",
      "explanation": "Kerala was formed on 1 November 1956, so Kerala Piravi (കേരളപ്പിറവി) 2026 was the 70th. It was also the first Kerala Piravi under the new official name 'Keralam'."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക ജലദിനം എന്നാണ്?\n\n*When is World Water Day?*",
+     "options": [
+      "ജൂൺ 5 (5 June)",
+      "മാർച്ച് 22 (22 March)",
+      "ഡിസംബർ 10 (10 December)",
+      "ഏപ്രിൽ 7 (7 April)"
+     ],
+     "answer": "B",
+     "explanation": "World Water Day is 22 March, Environment Day 5 June, Health Day 7 April and Human Rights Day 10 December."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക രക്തദാന ദിനം?\n\n*When is World Blood Donor Day?*",
+     "options": [
+      "ജൂൺ 12 (12 June)",
+      "ജൂൺ 20 (20 June)",
+      "ജൂൺ 14 (14 June)",
+      "ജൂൺ 26 (26 June)"
+     ],
+     "answer": "C",
+     "explanation": "14 June is the birthday of Karl Landsteiner, who found the ABO blood groups. 12 June is the day against child labour, 20 June Refugee Day and 26 June Anti-Drug Day."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ ഊർജ്ജ സംരക്ഷണ ദിനം?\n\n*When is National Energy Conservation Day?*",
+     "options": [
+      "ഡിസംബർ 14 (14 December)",
+      "ഡിസംബർ 4 (4 December)",
+      "ഡിസംബർ 22 (22 December)",
+      "ഡിസംബർ 23 (23 December)"
+     ],
+     "answer": "A",
+     "explanation": "14 December is Energy Conservation Day, 4 December Navy Day, 22 December Mathematics Day and 23 December Farmers' Day."
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ പക്ഷിനിരീക്ഷണ ദിനം?\n\n*When is National Birdwatching Day?*",
+     "options": [
+      "ഒക്ടോബർ 12 (12 October)",
+      "ഡിസംബർ 12 (12 December)",
+      "നവംബർ 11 (11 November)",
+      "നവംബർ 12 (12 November)"
+     ],
+     "answer": "D",
+     "explanation": "12 November is the birthday of Salim Ali, the Birdman of India."
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക ഭക്ഷ്യ ദിനം?\n\n*When is World Food Day?*",
+     "options": [
+      "ഒക്ടോബർ 16 (16 October)",
+      "ഒക്ടോബർ 24 (24 October)",
+      "ഒക്ടോബർ 10 (10 October)",
+      "ഒക്ടോബർ 2 (2 October)"
+     ],
+     "answer": "A",
+     "explanation": "16 October marks the founding of the FAO in 1945. 24 October is UN Day and 10 October Mental Health Day."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "പുനർനാമകരണം ചെയ്യപ്പെട്ട കേരള ഗവർണ്ണരുടെ ഔദ്യോഗിക വസതി ഇപ്പോൾ അറിയപ്പെടുന്നത്:\n\n*The new name of the Kerala Governor's official residence:*",
+     "options": [
+      "രാജ്ഭവൻ (Raj Bhavan)",
+      "സൻസദ് ഭവൻ (Sansad Bhavan)",
+      "ലോക് ഭവൻ (Lok Bhavan)",
+      "സംവിധാൻ സദൻ (Samvidhan Sadan)"
+     ],
+     "answer": "C",
+     "explanation": "Raj Bhavans across India were renamed Lok Bhavan in late 2025. Samvidhan Sadan is the old Parliament building.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ലോക ഭൗമദിനം ആഘോഷിക്കുന്നത്:\n\n*World Earth Day is on:*",
+     "options": [
+      "ജൂൺ 5 (5 June)",
+      "മാർച്ച് 22 (22 March)",
+      "ഡിസംബർ 11 (11 December)",
+      "ഏപ്രിൽ 22 (22 April)"
+     ],
+     "answer": "D",
+     "explanation": "22 March is World Water Day and 11 December International Mountain Day.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "രാജ്യത്താദ്യമായി രൂപീകരിച്ച 'കേരള സംസ്ഥാന വയോജന കമ്മീഷന്റെ' ചെയർമാൻ ആരാണ്? (2026)\n\n*Who chairs the Kerala State Elderly Commission, the first in India? (asked in 2026)*",
+     "options": [
+      "ശ്രീ. കെ. സോമപ്രസാദ് (K. Somaprasad)",
+      "ജസ്റ്റിസ് അലക്സാണ്ടർ തോമസ് (Justice Alexander Thomas)",
+      "ശ്രീ. കെ.വി. മനോജ് കുമാർ (K.V. Manoj Kumar)",
+      "ശ്രീമതി പി. സതീദേവി (P. Sathidevi)"
+     ],
+     "answer": "A",
+     "explanation": "Kerala passed the Act in 2025. P. Sathidevi headed the Women's Commission.",
+     "year": 2026,
+     "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    }
+   ]
   }
  ]
 }
