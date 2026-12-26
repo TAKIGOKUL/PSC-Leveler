@@ -320,6 +320,21 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "രണ്ട് സംഖ്യകളുടെ ലസാഗു 240, ഉസാഘ 4 ആണ്. ഒന്നാമത്തെ സംഖ്യ 16 ആണെങ്കിൽ രണ്ടാമത്തെ സംഖ്യ എത്ര?\n\n*The LCM of two numbers is 240 and the HCF is 4. If one number is 16, what is the other?*",
+     "options": [
+      "15",
+      "30",
+      "60",
+      "64"
+     ],
+     "answer": "C",
+     "explanation": "Product of the numbers = LCM × HCF, so the other is 240 × 4 ÷ 16 = 60.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -529,7 +544,98 @@
      "explanation": "1. √0.25 = 0.5 and √0.64 = 0.8.\n2. 0.5 × 0.8 = 0.40 = 0.4."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "(1 − 1/2) × (1 − 1/3) × (1 − 1/4) × … × (1 − 1/100) =",
+     "options": [
+      "1/100",
+      "99/100",
+      "1/50",
+      "1/2"
+     ],
+     "answer": "A",
+     "explanation": "The product is 1/2 × 2/3 × 3/4 × … × 99/100. Everything cancels except 1/100.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "(√x − 1)(√x + 1) = 3 ആയാൽ 'x' ന്റെ വില എത്ര?\n\n*If (√x − 1)(√x + 1) = 3, what is x?*",
+     "options": [
+      "9",
+      "16",
+      "2",
+      "4"
+     ],
+     "answer": "D",
+     "explanation": "(a − b)(a + b) = a² − b², so x − 1 = 3 and x = 4.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "√0.09 + √0.81 + √1.44 എത്ര?\n\n*What is √0.09 + √0.81 + √1.44?*",
+     "options": [
+      "2.4",
+      "2.1",
+      "2.7",
+      "3"
+     ],
+     "answer": "A",
+     "explanation": "0.3 + 0.9 + 1.2 = 2.4.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "392 നെ ഏറ്റവും ചെറിയ ഏത് സംഖ്യ കൊണ്ട് ഗുണിച്ചാൽ പൂർണ്ണവർഗ്ഗം ലഭിക്കും?\n\n*What is the smallest number to multiply 392 by to get a perfect square?*",
+     "options": [
+      "7",
+      "3",
+      "2",
+      "4"
+     ],
+     "answer": "C",
+     "explanation": "392 = 2³ × 7². One more 2 is needed: 392 × 2 = 784 = 28².",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "(125/8)^(2/3) × (16/625)^(1/2) =",
+     "options": [
+      "1",
+      "4",
+      "8",
+      "25"
+     ],
+     "answer": "A",
+     "explanation": "(125/8)^(1/3) = 5/2, squared is 25/4. √(16/625) = 4/25. The product is 1.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തുടർച്ചയായ മൂന്ന് ഇരട്ടസംഖ്യകളുടെ തുക ആദ്യ സംഖ്യയേക്കാൾ 30 കൂടുതൽ ആണെങ്കിൽ മൂന്നാമത്തെ സംഖ്യ ഏത്?\n\n*The sum of three consecutive even numbers is 30 more than the first. What is the third number?*",
+     "options": [
+      "16",
+      "12",
+      "10",
+      "14"
+     ],
+     "answer": "A",
+     "explanation": "n + (n+2) + (n+4) = n + 30 gives 2n = 24, so n = 12. The numbers are 12, 14, 16.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "mat-percentage-profit",
@@ -841,6 +947,36 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കടക്കാരൻ ഒരു സാധനം 20% നഷ്ടത്തിൽ വിറ്റു. 60 രൂപ കൂട്ടി വിറ്റിരുന്നുവെങ്കിൽ 5% ലാഭം കിട്ടുമായിരുന്നു. എങ്കിൽ വാങ്ങിയ വില എത്ര?\n\n*A shopkeeper sold an item at a 20% loss. For ₹60 more, he would have made a 5% profit. What was the cost price?*",
+     "options": [
+      "300",
+      "250",
+      "200",
+      "240"
+     ],
+     "answer": "D",
+     "explanation": "From −20% to +5% is 25% of the cost. 25% = 60, so the cost is ₹240.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഗാന്ധിജയന്തിക്ക് 30% വിലക്കിഴിവ് അനുവദിച്ചപ്പോൾ ഒരാൾ 3,500 രൂപ കൊടുത്ത് ഖാദി വസ്ത്രങ്ങൾ വാങ്ങി. എത്ര രൂപ വിലയുള്ള വസ്ത്രങ്ങളാണ് അയാൾക്ക് കിട്ടിയത്?\n\n*With a 30% Gandhi Jayanti discount, a man paid ₹3,500 for khadi clothes. What was their full price?*",
+     "options": [
+      "5,000",
+      "5,500",
+      "6,000",
+      "4,800"
+     ],
+     "answer": "A",
+     "explanation": "He paid 70% of the price: 3500 ÷ 0.7 = ₹5,000.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
     }
    ]
   },
@@ -1108,6 +1244,21 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "A sum was put at simple interest at a rate for 5 years. If it was put at 2% higher rate, the amount that could have been earned additionally is ₹5000. Then the sum is",
+     "options": [
+      "5000",
+      "25000",
+      "50000",
+      "20000"
+     ],
+     "answer": "C",
+     "explanation": "The extra interest is 2% × 5 = 10% of the sum. 10% = 5000, so the sum is ₹50,000.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
     }
    ]
   },
@@ -1394,6 +1545,36 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "20 സംഖ്യകളുടെ ശരാശരി 35 ആണ്. ആദ്യത്തെ 10 സംഖ്യകളിൽ ഓരോന്നിനോടും 5 കൂട്ടി. അടുത്ത 10 സംഖ്യകളിൽ ഓരോന്നിനോടും 3 കുറച്ചാൽ പുതിയ ശരാശരി എത്ര?\n\n*The average of 20 numbers is 35. 5 is added to each of the first 10 and 3 is taken from each of the next 10. What is the new average?*",
+     "options": [
+      "35",
+      "36",
+      "34",
+      "37"
+     ],
+     "answer": "B",
+     "explanation": "The total changes by 50 − 30 = 20. Shared over 20 numbers, the average rises by 1 to 36.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "A യുടെയും B യുടെയും ഇപ്പോഴത്തെ വയസ്സുകളുടെ അംശബന്ധം 3 : 5, ആറു വർഷം കഴിയുമ്പോൾ അംശബന്ധം 5 : 7 ആകും. A യുടെ ഇപ്പോഴത്തെ വയസ്സ് എത്ര?\n\n*The ages of A and B are in the ratio 3 : 5. In six years it will be 5 : 7. How old is A now?*",
+     "options": [
+      "15",
+      "9",
+      "21",
+      "12"
+     ],
+     "answer": "B",
+     "explanation": "(3x + 6)/(5x + 6) = 5/7 gives 21x + 42 = 25x + 30, so x = 3 and A is 9.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -1683,6 +1864,21 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "40 persons can repair a bridge in 15 days working 8 hours a day. In how many days will 30 persons working 10 hours a day complete the work?",
+     "options": [
+      "15",
+      "16",
+      "10",
+      "12"
+     ],
+     "answer": "B",
+     "explanation": "Total work is 40 × 15 × 8 = 4800 person-hours. 4800 ÷ (30 × 10) = 16 days.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
     }
    ]
   },
@@ -1959,6 +2155,36 @@
      "year": 2024,
      "paper": "Woman Police Constable (Cat. 248/2023 and others), question code 078/2024, 29.06.2024",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ചതുരത്തിന്റെ ചുറ്റളവ് 26 സെ.മീ. ആണ്. ഈ ചതുരത്തിന്റെ നീളം രണ്ട് മടങ്ങും വീതി 3 മടങ്ങുമാക്കി മറ്റൊരു ചതുരം വരച്ചപ്പോൾ ചുറ്റളവ് 62 സെ.മീ. ആയി. ആദ്യത്തെ ചതുരത്തിന്റെ നീളം എത്ര?\n\n*A rectangle has perimeter 26 cm. With twice the length and three times the breadth, the perimeter is 62 cm. What was the first length?*",
+     "options": [
+      "16",
+      "13",
+      "10",
+      "8"
+     ],
+     "answer": "D",
+     "explanation": "l + b = 13 and 2l + 3b = 31. Subtracting twice the first gives b = 5, so l = 8 cm.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "If the 6th term of an arithmetic progression is 12, what is the sum of the first 11 terms of that AP?",
+     "options": [
+      "123",
+      "132",
+      "231",
+      "Data inadequate"
+     ],
+     "answer": "B",
+     "explanation": "With 11 terms, the 6th is the middle one and equals the average. 11 × 12 = 132.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
     }
    ]
   }

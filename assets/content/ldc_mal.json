@@ -252,6 +252,36 @@
      "year": 2024,
      "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായ വാക്യമേത്?",
+     "options": [
+      "യഥാസമയത്ത് എത്തിച്ചേർന്നു",
+      "ഓരോ വീടുതോറും കയറി പ്രചാരണം നടത്തി",
+      "ഇന്നലെ തുടങ്ങിയ മഴ ഇതുവരെ നിലച്ചിട്ടില്ല",
+      "ഒരു പക്ഷേ ഞാൻ വന്നെന്നു വരാം"
+     ],
+     "answer": "C",
+     "explanation": "മറ്റു വാക്യങ്ങളിൽ ആവർത്തനദോഷമുണ്ട്. 'യഥാസമയം' മതി; 'ഓരോ വീട്ടിലും' അല്ലെങ്കിൽ 'വീടുതോറും' മതി; 'ഒരു പക്ഷേ', 'വരാം' ഇവ ഒന്നിച്ചു വേണ്ട. (The other sentences say the same thing twice.)",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ശരിയായ പദം എഴുതുക:",
+     "options": [
+      "ഉത്ഘാടനം",
+      "ഉൽഘാടനം",
+      "ഉത്ഖാടനം",
+      "ഉദ്ഘാടനം"
+     ],
+     "answer": "D",
+     "explanation": "ഉദ് + ഘാടനം = ഉദ്ഘാടനം. (Udghatanam, inauguration, is spelt with ദ്.)",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -504,6 +534,21 @@
      "year": 2024,
      "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Proceedings – ശരിയായ മലയാള പരിഭാഷ ഏത്?",
+     "options": [
+      "ആജ്ഞാപത്രം",
+      "ഉത്തരവ്",
+      "ക്രമപ്പെടുത്തൽ",
+      "നടപടിക്രമം"
+     ],
+     "answer": "D",
+     "explanation": "Proceedings എന്നതിന് ഭരണഭാഷയിൽ നടപടിക്രമം എന്നു പറയുന്നു. ഉത്തരവ് എന്നത് order ആണ്.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -788,6 +833,21 @@
      "year": 2024,
      "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കുടിക്കാൻ ആഗ്രഹിക്കുന്ന ആൾ - ഒറ്റപദം ഏത്?",
+     "options": [
+      "ജിജ്ഞാസു",
+      "പിപഠിഷു",
+      "ബുഭുക്ഷു",
+      "പിപാസു"
+     ],
+     "answer": "D",
+     "explanation": "പിപാസു: കുടിക്കാൻ ആഗ്രഹിക്കുന്നയാൾ. ജിജ്ഞാസു: അറിയാൻ; പിപഠിഷു: പഠിക്കാൻ; ബുഭുക്ഷു: ഭക്ഷിക്കാൻ.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -1040,6 +1100,36 @@
      "year": 2024,
      "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കലാശക്കൊട്ട് - ശൈലിയുടെ അർത്ഥം എന്ത്?",
+     "options": [
+      "അവസാനത്തെ പ്രവൃത്തി",
+      "ആദ്യത്തെ പ്രവൃത്തി",
+      "ബഹളം കൂട്ടുക",
+      "ഇവയൊന്നുമല്ല"
+     ],
+     "answer": "A",
+     "explanation": "കലാശം എന്നാൽ അവസാനം. തെരഞ്ഞെടുപ്പു പ്രചാരണത്തിന്റെ അവസാനത്തെ കലാശക്കൊട്ട് എന്നു വിളിക്കുന്നു.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'നിസ്സഹായന്മാരെ ഉപദ്രവിക്കരുത്' - എന്ന് അർത്ഥം വരുന്ന പഴഞ്ചൊല്ല് ഏത്?",
+     "options": [
+      "കുടിക്കുന്ന വെള്ളത്തിൽ കോലിട്ടിളക്കരുത്",
+      "പിടിച്ചിടത്ത് ഒടിക്കരുത്",
+      "ഉണ്ട ചോറ്റിൽ കല്ലിടരുത്",
+      "കുരുടന്മാരോടരുത്"
+     ],
+     "answer": "D",
+     "explanation": "കുരുടന്മാർ ഇവിടെ നിസ്സഹായരെ സൂചിപ്പിക്കുന്നു. 'ഉണ്ട ചോറ്റിൽ കല്ലിടരുത്' എന്നത് നന്ദികേട് അരുത് എന്ന അർഥത്തിലാണ്.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
     }
    ]
   },
@@ -1293,6 +1383,36 @@
      "year": 2024,
      "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അലിംഗ ബഹുവചനത്തിന് ഉദാഹരണമെഴുതുക:",
+     "options": [
+      "മിടുക്കർ",
+      "അമ്മമാർ",
+      "പിതാക്കൾ",
+      "ഭട്ടർ"
+     ],
+     "answer": "A",
+     "explanation": "മിടുക്കർ എന്നത് മിടുക്കന്മാർക്കും മിടുക്കികൾക്കും ഒരുപോലെ ചേരും; അതിനാൽ അലിംഗ ബഹുവചനം.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പൂജകബഹുവചനം ഏത്?",
+     "options": [
+      "വേലക്കാർ",
+      "മിടുക്കർ",
+      "ജനങ്ങൾ",
+      "ആചാര്യർ"
+     ],
+     "answer": "D",
+     "explanation": "ഒരാളെ ബഹുമാനിക്കാൻ ബഹുവചനരൂപം ഉപയോഗിക്കുന്നതാണ് പൂജകബഹുവചനം. ഉദാ: ആചാര്യർ, സ്വാമികൾ.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -1566,6 +1686,21 @@
      "year": 2024,
      "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വാക് + മയം - ചേർത്തെഴുതുക:",
+     "options": [
+      "വാക്മയം",
+      "വാഗ്മയം",
+      "വാങ്മയം",
+      "ഇവയൊന്നുമല്ല"
+     ],
+     "answer": "C",
+     "explanation": "ക് എന്ന ഖരത്തിനു ശേഷം മ എന്ന അനുനാസികം വരുമ്പോൾ ക് അതേ വർഗ്ഗത്തിലെ അനുനാസികമായ ങ് ആകുന്നു.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },

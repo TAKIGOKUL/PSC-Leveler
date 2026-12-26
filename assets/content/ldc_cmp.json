@@ -264,6 +264,51 @@
      "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
      "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കംപ്യൂട്ടറിന്റെ ഔട്ട്പുട്ട് ഉപകരണങ്ങളിൽ പെടാത്തത് ഏത്?\n\n*Which is NOT an output device?*",
+     "options": [
+      "ഹെഡ്ഫോൺ (Headphone)",
+      "സ്പീക്കർ (Speaker)",
+      "സൗണ്ട് കാർഡ് (Sound card)",
+      "മൈക്രോഫോൺ (Microphone)"
+     ],
+     "answer": "D",
+     "explanation": "A microphone sends sound into the computer, so it is an input device.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following memory cells requires a refreshing circuit to retain the data?",
+     "options": [
+      "Static Random Access Memory",
+      "Stochastic Random Access Memory",
+      "Dynamic Random Access Memory",
+      "Dual Random Access Memory"
+     ],
+     "answer": "C",
+     "explanation": "DRAM stores each bit as charge in a capacitor, which leaks and must be refreshed. SRAM doesn't need this and is faster.",
+     "year": 2024,
+     "paper": "Assistant / Cashier, LD Clerk (co-operative bodies), Q.P. 44/2024 (test 23-04-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-04/44-24%20QP.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which memory unit is the fastest and closest to the CPU in the memory hierarchy?",
+     "options": [
+      "Cache Memory",
+      "Flash Memory",
+      "Main Memory (RAM)",
+      "Secondary Memory"
+     ],
+     "answer": "A",
+     "explanation": "Of these, cache is the fastest. Only the CPU's own registers are faster.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
     }
    ]
   },
@@ -529,6 +574,21 @@
      "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
      "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is an open-source operating system?",
+     "options": [
+      "iOS",
+      "Linux",
+      "MS DOS",
+      "Windows"
+     ],
+     "answer": "B",
+     "explanation": "Anyone can read and change Linux's source code. Linus Torvalds released it in 1991.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
     }
    ]
   },
@@ -788,6 +848,51 @@
      "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
      "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകത്തിലെ ഏറ്റവും വലിയ കമ്പ്യൂട്ടർ നെറ്റ്‌വർക്ക്:\n\n*The world's largest kind of computer network:*",
+     "options": [
+      "ലാൻ (LAN)",
+      "മാൻ (MAN)",
+      "പാൻ (PAN)",
+      "വാൻ (WAN)"
+     ],
+     "answer": "D",
+     "explanation": "A WAN covers countries and continents. The Internet is the largest WAN.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "The network device which connects two dissimilar types of networks",
+     "options": [
+      "Gateway",
+      "Bridge",
+      "Hub",
+      "Switch"
+     ],
+     "answer": "A",
+     "explanation": "A gateway translates between networks that use different protocols.",
+     "year": 2024,
+     "paper": "Assistant / Cashier, LD Clerk (co-operative bodies), Q.P. 44/2024 (test 23-04-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-04/44-24%20QP.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which transmission medium is the most suitable for long-distance and high-bandwidth network communication?",
+     "options": [
+      "Coaxial cable",
+      "Microwave",
+      "Optical fiber",
+      "Twisted pair cable"
+     ],
+     "answer": "C",
+     "explanation": "Optical fibre carries data as light, so there is little loss and no electrical interference.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
     }
    ]
   },
@@ -1118,6 +1223,21 @@
      "year": 2024,
      "paper": "Secretary, Local Self Government Institutions – Q.P. 156/2024-M (test 09-11-2024; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/156-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ തന്നിട്ടുള്ളതിൽ വെബ് ബ്രൗസറിന് ഉദാഹരണം ഏത്?\n\n*Which is an example of a web browser?*",
+     "options": [
+      "സഫാരി (Safari)",
+      "കുക്കി (Cookie)",
+      "ടോക്കൺ (Token)",
+      "മൈക്രോ (Micro)"
+     ],
+     "answer": "A",
+     "explanation": "Safari is Apple's browser. A cookie is a small file that a website saves in the browser.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -1409,6 +1529,21 @@
      "paper": "Sub Inspector of Police / Armed Police SI Main Exam, Q.P. 127/2024, 26-09-2024, booklet A (provisional key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/127-24M%20%28A%29.pdf",
      "answerKey": "https://www.keralapsc.gov.in/sites/default/files/2024-09/127-24m.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വിവരസാങ്കേതിക നിയമത്തിലെ വകുപ്പ് 66 A ബന്ധപ്പെട്ടിരിക്കുന്ന വിഷയം:\n\n*Section 66A of the IT Act dealt with:*",
+     "options": [
+      "ഹാക്കിംഗ് (Hacking)",
+      "ആശയവിനിമയ സേവനങ്ങളിലൂടെ അപമാനകരമായ സന്ദേശങ്ങൾ അയയ്ക്കൽ (Sending offensive messages through communication services)",
+      "കമ്പ്യൂട്ടർ സോഴ്സ് ഡോക്യുമെന്റുകൾ ടാമ്പർ ചെയ്യൽ (Tampering with computer source documents)",
+      "തിരിച്ചറിയൽ മോഷണം (Identity theft)"
+     ],
+     "answer": "B",
+     "explanation": "The Supreme Court struck down Section 66A in 2015, in the Shreya Singhal case. Identity theft is Section 66C.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
     }
    ]
   },
@@ -1612,7 +1747,53 @@
      "explanation": "Digital University Kerala (ഡിജിറ്റൽ സർവകലാശാല), set up in 2020 at Technocity, Thiruvananthapuram, by upgrading IIITM-K, is India's first digital university."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "IOT എന്നത്:\n\n*IoT stands for:*",
+     "options": [
+      "ഇൻഫർമേഷൻ ഓഫ് തിങ്ങ്സ് (Information of Things)",
+      "ഇൻഫർമേഷൻ ഓഫ് ടെക്നോളജി (Information of Technology)",
+      "ഇന്റർനെറ്റ് ഓഫ് തിങ്ങ്സ് (Internet of Things)",
+      "ഇന്റർനെറ്റ് ഓഫ് ടെക്നോളജി (Internet of Technology)"
+     ],
+     "answer": "C",
+     "explanation": "IoT means everyday devices, such as meters and lights, that send and receive data over the Internet.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "PDF-ന്റെ പൂർണ്ണരൂപം:\n\n*The full form of PDF:*",
+     "options": [
+      "പർച്ചേയ്സ് ഡാറ്റാ ഫോർമാറ്റ് (Purchase Data Format)",
+      "പെർമനന്റ് ഡോക്യുമെന്റ് ഫയൽ (Permanent Document File)",
+      "പോർട്ടബിൾ ഡോക്യുമെന്റ് ഫോർമാറ്റ് (Portable Document Format)",
+      "പെർമനന്റ് ഡോക്യുമെന്റ് ഫോർമാറ്റ് (Permanent Document Format)"
+     ],
+     "answer": "C",
+     "explanation": "Adobe created it in 1993. A PDF looks the same on every device.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഗൂഗിളിന്റെ പുതിയ എ ഐ സംവിധാനം:\n\n*Google's AI system:*",
+     "options": [
+      "ചാറ്റ് ജി പി റ്റി (ChatGPT)",
+      "ജമിനി (Gemini)",
+      "മെറ്റാ എ ഐ (Meta AI)",
+      "കോപൈലറ്റ് (Copilot)"
+     ],
+     "answer": "B",
+     "explanation": "ChatGPT is from OpenAI, Copilot from Microsoft and Meta AI from Meta.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    }
+   ]
   }
  ]
 }

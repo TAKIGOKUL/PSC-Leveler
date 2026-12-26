@@ -289,6 +289,51 @@
      "year": 2024,
      "paper": "Seaman (Port), Qn. 104/2024-M, 07-08-2024 (provisional key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആധുനിക തിരുവിതാംകൂറിന്റെ സ്ഥാപകൻ:\n\n*The founder of modern Travancore:*",
+     "options": [
+      "മാർത്താണ്ഡവർമ്മ (Marthanda Varma)",
+      "ശക്തൻ തമ്പുരാൻ (Sakthan Thampuran)",
+      "പഴശ്ശിരാജ (Pazhassi Raja)",
+      "സ്വാതി തിരുനാൾ (Swathi Thirunal)"
+     ],
+     "answer": "A",
+     "explanation": "Marthanda Varma (1729–1758) joined the small southern kingdoms to form Travancore and defeated the Dutch at Colachel in 1741.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which European power was defeated by Marthanda Varma in the Battle of Colachel?",
+     "options": [
+      "The British",
+      "The French",
+      "The Dutch",
+      "The Portuguese"
+     ],
+     "answer": "C",
+     "explanation": "At Colachel in 1741 the Dutch were beaten and their captain De Lannoy was captured. He later trained the Travancore army.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct statements:  \n(i) De Lannoy was appointed Commander-in-Chief of the Travancore forces by Marthanda Varma.  \n(ii) The Pandarapattam Proclamation of 1865 was issued during the reign of Ayilyam Thirunal.  \n(iii) C.P. Ramaswamy Iyer was the Dewan of Travancore when the Temple Entry Proclamation was made in 1936.",
+     "options": [
+      "(i) only",
+      "(i) and (ii) only",
+      "(ii) and (iii) only",
+      "All of the above"
+     ],
+     "answer": "D",
+     "explanation": "All three are correct. The Pandarapattam Proclamation gave tenants ownership rights over government land and is called the Magna Carta of Travancore's farmers.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
     }
    ]
   },
@@ -516,6 +561,36 @@
      "year": 2026,
      "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കാലക്രമമനുസരിച്ച് എഴുതുക (മലയാള പത്രങ്ങൾ):\n\n*Arrange these early Malayalam periodicals in chronological order:*",
+     "options": [
+      "പശ്ചിമോദയം, രാജ്യസമാചാരം, പശ്ചിമതാരക, കേരളമിത്രം (Paschimodayam, Rajyasamacharam, Paschimatharaka, Keralamitram)",
+      "രാജ്യസമാചാരം, പശ്ചിമോദയം, കേരളമിത്രം, പശ്ചിമതാരക (Rajyasamacharam, Paschimodayam, Keralamitram, Paschimatharaka)",
+      "രാജ്യസമാചാരം, പശ്ചിമോദയം, പശ്ചിമതാരക, കേരളമിത്രം (Rajyasamacharam, Paschimodayam, Paschimatharaka, Keralamitram)",
+      "പശ്ചിമോദയം, പശ്ചിമതാരക, കേരളമിത്രം, രാജ്യസമാചാരം (Paschimodayam, Paschimatharaka, Keralamitram, Rajyasamacharam)"
+     ],
+     "answer": "C",
+     "explanation": "Rajyasamacharam (June 1847) and Paschimodayam (October 1847) came from Gundert's Basel Mission. Paschimatharaka followed in the 1860s and Keralamitram in 1881.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യത്തെ മലയാളപത്രമായ രാജ്യസമാചാരം പ്രസിദ്ധീകരിച്ച സ്ഥലം ഏതാണ്?\n\n*Where was Rajyasamacharam, the first Malayalam newspaper, published?*",
+     "options": [
+      "ചെറുതുരുത്തി (Cheruthuruthy)",
+      "ഇല്ലിക്കുന്ന് (Illikkunnu)",
+      "പയ്യന്നൂർ (Payyannur)",
+      "കോഴിക്കോട് (Kozhikode)"
+     ],
+     "answer": "B",
+     "explanation": "Hermann Gundert brought it out in 1847 from Illikkunnu near Thalassery.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -758,7 +833,158 @@
      "explanation": "The Malayali Memorial (മലയാളി മെമ്മോറിയൽ) was submitted to Sree Moolam Thirunal in 1891 against outsiders holding most government jobs in Travancore. The Ezhava Memorial led by Dr. Palpu followed in 1896. Hook: Malayali first (1891), Ezhava five years later (1896)."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "വില്ലുവണ്ടി സമരത്തിനു നേതൃത്വം നൽകിയ സാമൂഹികപരിഷ്കർത്താവാര്?\n\n*Which social reformer led the Villuvandi (bullock-cart) agitation?*",
+     "options": [
+      "അയ്യങ്കാളി (Ayyankali)",
+      "ശ്രീനാരായണഗുരു (Sree Narayana Guru)",
+      "ചട്ടമ്പിസ്വാമികൾ (Chattampi Swamikal)",
+      "വാഗ്ഭടാനന്ദൻ (Vagbhatananda)"
+     ],
+     "answer": "A",
+     "explanation": "In 1893 Ayyankali rode a bullock cart on public roads closed to Dalits. It was a direct claim to the freedom to travel.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചുവടെ തന്നിട്ടുള്ള സംഭവങ്ങളെ കാലഗണന ക്രമത്തിൽ ആക്കുക:  \n(i) ഗുരുവായൂർ സത്യാഗ്രഹം  \n(ii) ഈഴവ മെമ്മോറിയൽ  \n(iii) പാലിയം സത്യാഗ്രഹം  \n(iv) വൈക്കം സത്യാഗ്രഹം\n\n*Arrange in chronological order:  \n(i) Guruvayur Satyagraha  \n(ii) Ezhava Memorial  \n(iii) Paliyam Satyagraha  \n(iv) Vaikom Satyagraha*",
+     "options": [
+      "(ii), (i), (iii), (iv)",
+      "(ii), (iv), (i), (iii)",
+      "(iii), (ii), (i), (iv)",
+      "(iii), (i), (ii), (iv)"
+     ],
+     "answer": "B",
+     "explanation": "Ezhava Memorial 1896, Vaikom 1924–25, Guruvayur 1931–32, Paliyam 1947–48.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ സമത്വ സമാജം സ്ഥാപിച്ചതാര്?\n\n*Who founded the Samathwa Samajam in Kerala?*",
+     "options": [
+      "ചട്ടമ്പി സ്വാമികൾ (Chattampi Swamikal)",
+      "കുമാരനാശാൻ (Kumaran Asan)",
+      "സഹോദരൻ അയ്യപ്പൻ (Sahodaran Ayyappan)",
+      "വൈകുണ്ഠ സ്വാമികൾ (Vaikunda Swamikal)"
+     ],
+     "answer": "D",
+     "explanation": "Vaikunda Swamikal founded the Samathwa Samajam in 1836. It is usually counted as the first social reform organisation in Kerala.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വൈക്കം സത്യാഗ്രഹവുമായി ബന്ധപ്പെട്ട് സവർണ്ണജാഥ സംഘടിപ്പിച്ചത് ഇവരിൽ ആര്?\n\n*Who organised the Savarna Jatha in connection with the Vaikom Satyagraha?*",
+     "options": [
+      "എ.കെ. ഗോപാലൻ (A.K. Gopalan)",
+      "കെ. കേളപ്പൻ (K. Kelappan)",
+      "മന്നത്ത് പത്മനാഭൻ (Mannathu Padmanabhan)",
+      "സി.പി. കുഞ്ഞിരാമൻ (C.P. Kunhiraman)"
+     ],
+     "answer": "C",
+     "explanation": "Mannathu Padmanabhan led the Savarna Jatha from Vaikom to Thiruvananthapuram in 1924, showing upper-caste support for opening the roads.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആദിഭാഷ എന്ന കൃതി രചിച്ചത് ആര്?\n\n*Who wrote the work 'Adibhasha'?*",
+     "options": [
+      "വൈകുണ്ഠ സ്വാമികൾ (Vaikunda Swamikal)",
+      "ശങ്കരാചാര്യർ (Sankaracharya)",
+      "ചട്ടമ്പി സ്വാമികൾ (Chattampi Swamikal)",
+      "വാഗ്ഭടാനന്ദൻ (Vagbhatananda)"
+     ],
+     "answer": "C",
+     "explanation": "Adibhasha is Chattampi Swamikal's work on language. His other works include Pracheena Malayalam and Vedadhikara Nirupanam.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആരുടെ ആത്മകഥയാണ് കണ്ണീരും കിനാവും?\n\n*Whose autobiography is 'Kanneerum Kinavum' (Tears and Dreams)?*",
+     "options": [
+      "വി.ടി. ഭട്ടതിരിപ്പാട് (V.T. Bhattathiripad)",
+      "സഹോദരൻ അയ്യപ്പൻ (Sahodaran Ayyappan)",
+      "സ്വദേശാഭിമാനി കെ. രാമകൃഷ്ണപിള്ള (Swadeshabhimani K. Ramakrishna Pillai)",
+      "കുമാരനാശാൻ (Kumaran Asan)"
+     ],
+     "answer": "A",
+     "explanation": "V.T. Bhattathiripad, the reformer of the Namboothiri community, also wrote the play Adukkalayil Ninnu Arangathekku.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആത്മവിദ്യാസംഘവുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ തെരഞ്ഞെടുത്തെഴുതുക:  \n(i) ഊരാളുങ്കൽ ഐക്യനാണയസംഘം ആരംഭിച്ചു  \n(ii) ബ്രഹ്മാനന്ദ ശിവയോഗിയുടെ നേതൃത്വത്തിൽ പ്രവർത്തിച്ചു  \n(iii) അഭിനവകേരളം മുഖപത്രം തുടങ്ങി  \n(iv) ക്ഷേത്രപ്രതിഷ്ഠകളെ പ്രോത്സാഹിപ്പിച്ചു\n\n*Which statements about the Atmavidya Sangham are correct?  \n(i) It began the Uralungal Aikya Nanaya Sangham  \n(ii) It worked under Brahmananda Sivayogi  \n(iii) It started the journal Abhinava Keralam  \n(iv) It encouraged temple consecrations*",
+     "options": [
+      "(i), (iii)",
+      "(ii), (iii)",
+      "(i), (ii)",
+      "എല്ലാം ശരി (All)"
+     ],
+     "answer": "A",
+     "explanation": "Vagbhatananda founded the Atmavidya Sangham in 1917. It opposed idol worship. Its Uralungal mutual society grew into today's ULCCS.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "രവീന്ദ്രനാഥ ടാഗോർ 'കേരളത്തിന്റെ രാജാറാം മോഹൻറോയ്' എന്നു വിശേഷിപ്പിച്ചത്\n\n*Whom did Rabindranath Tagore describe as the 'Raja Ram Mohan Roy of Kerala'?*",
+     "options": [
+      "ഡോ. അയ്യത്താൻ ഗോപാലൻ (Dr. Ayyathan Gopalan)",
+      "ബ്രഹ്മാനന്ദ ശിവയോഗി (Brahmananda Sivayogi)",
+      "വാഗ്ഭടാനന്ദൻ (Vagbhatananda)",
+      "ചട്ടമ്പി സ്വാമികൾ (Chattampi Swamikal)"
+     ],
+     "answer": "A",
+     "explanation": "Dr. Ayyathan Gopalan brought the Brahmo Samaj to Kerala, opening its branch in Kozhikode in 1898.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Date of the Temple Entry Proclamation issued by Sree Chithira Thirunal is:",
+     "options": [
+      "October 12, 1936",
+      "November 12, 1936",
+      "August 12, 1936",
+      "December 12, 1936"
+     ],
+     "answer": "B",
+     "explanation": "The Temple Entry Proclamation of 12 November 1936 opened government temples in Travancore to all Hindus.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Find out the correct statements about the 'Malayali Memorial'.  \nI. It was submitted on January 1, 1891.  \nII. It is a mass memorandum signed by 10037 persons of the Ezhava community.  \nIII. K.P. Sankara Menon, C.V. Raman Pillai and C. Krishna Pillai worked hard for preparing this memorandum.  \nIV. It was presented to ensure jobs for the educated common people in top posts in the Travancore Government.",
+     "options": [
+      "I, II, IV",
+      "I, II, III",
+      "I, III, IV",
+      "II, III, IV"
+     ],
+     "answer": "C",
+     "explanation": "Statement II is wrong: people of many communities signed it. The memorial of the Ezhava community alone came later, in 1896.",
+     "year": 2024,
+     "paper": "Assistant / Cashier, LD Clerk (co-operative bodies), Q.P. 44/2024 (test 23-04-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-04/44-24%20QP.pdf"
+    }
+   ]
   },
   {
    "id": "his-kerala-national-movement",
@@ -1036,6 +1262,66 @@
      "year": 2026,
      "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'മലബാർ ഗോഖലെ' എന്ന പേരിൽ അറിയപ്പെട്ടത് ഇവരിൽ ആരാണ്?\n\n*Who was known as the 'Gokhale of Malabar'?*",
+     "options": [
+      "വി. കരുണാകരൻ നായർ (V. Karunakaran Nair)",
+      "മങ്കട കൃഷ്ണവർമ്മ രാജ (Mankada Krishna Varma Raja)",
+      "മഞ്ചേരി രാമയ്യർ (Manjeri Ramaiyer)",
+      "രാമകൃഷ്ണ പിള്ള (Ramakrishna Pillai)"
+     ],
+     "answer": "B",
+     "explanation": "Mankada Krishna Varma Raja spoke for tenants' rights in the Madras legislature and was called the Gokhale of Malabar.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിൽ ഉപ്പു സത്യാഗ്രഹത്തിന് നേതൃത്വം നൽകിയത് ഇവരിൽ ആരാണ്?\n\n*Who led the Salt Satyagraha in Kerala?*",
+     "options": [
+      "ടി.കെ. മാധവൻ (T.K. Madhavan)",
+      "കെ.പി. കേശവമേനോൻ (K.P. Kesava Menon)",
+      "പി. കൃഷ്ണപിള്ള (P. Krishna Pillai)",
+      "കെ. കേളപ്പൻ (K. Kelappan)"
+     ],
+     "answer": "D",
+     "explanation": "K. Kelappan led the march from Kozhikode to Payyannur in April 1930. He is known as Kerala Gandhi.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ക്വിറ്റ് ഇന്ത്യാ സമരവുമായി ബന്ധപ്പെട്ട് കേരളത്തിൽ നടന്ന പ്രധാനപ്പെട്ട സംഭവം:\n\n*An important event in Kerala connected with the Quit India movement:*",
+     "options": [
+      "വാഗൻ ട്രാജഡി (Wagon Tragedy)",
+      "കീഴരിയൂർ ബോംബ് കേസ് (Keezhariyur Bomb Case)",
+      "പുന്നപ്ര വയലാർ സമരം (Punnapra-Vayalar struggle)",
+      "കയ്യൂർ കലാപം (Kayyur revolt)"
+     ],
+     "answer": "B",
+     "explanation": "The Keezhariyur bomb case of November 1942 is the main Quit India event in Kerala. K.B. Menon was the first accused.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഗാന്ധിജിയുടെ കേരള സന്ദർശനവുമായി ബന്ധപ്പെട്ട 'ശബരി ആശ്രമം' സ്ഥിതി ചെയ്യുന്ന ജില്ല\n\n*The Sabari Ashram, connected with Gandhi's visit to Kerala, is in which district?*",
+     "options": [
+      "കോഴിക്കോട് (Kozhikode)",
+      "കണ്ണൂർ (Kannur)",
+      "പാലക്കാട് (Palakkad)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)"
+     ],
+     "answer": "C",
+     "explanation": "Sabari Ashram at Akathethara, Palakkad, was started by T.R. Krishnaswamy Iyer. Gandhi visited it.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
     }
    ]
   },
@@ -1339,6 +1625,66 @@
      "year": 2024,
      "paper": "Seaman (Port), Qn. 104/2024-M, 07-08-2024 (provisional key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "\"പരുത്തി നെയ്ത്തുകാരുടെ എല്ലുകൾ ഇന്ത്യൻ സമതലങ്ങളെ വെളുപ്പിക്കുന്നു.\" ആരുടെ പ്രസ്താവന?\n\n*\"The bones of the cotton weavers are bleaching the plains of India.\" Whose statement is this?*",
+     "options": [
+      "ഡൽഹൗസി പ്രഭു (Lord Dalhousie)",
+      "ലിട്ടൺ പ്രഭു (Lord Lytton)",
+      "വില്യം ബെന്റിക് പ്രഭു (Lord William Bentinck)",
+      "മൗണ്ട് ബാറ്റൺ പ്രഭു (Lord Mountbatten)"
+     ],
+     "answer": "C",
+     "explanation": "Lord William Bentinck, Governor-General, is credited with this line on the ruin of Indian weavers by British machine-made cloth.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ദാദാഭായ് നവറോജി 'ചോർച്ചാ സിദ്ധാന്തം' അവതരിപ്പിച്ച പുസ്തകം\n\n*In which book did Dadabhai Naoroji present the 'Drain Theory'?*",
+     "options": [
+      "ഇന്ത്യൻ അൺറെസ്റ്റ് (Indian Unrest)",
+      "ദി വണ്ടർ ദാറ്റ് വാസ് ഇന്ത്യ (The Wonder That Was India)",
+      "ഇന്ത്യൻ സ്ട്രഗിൾ (The Indian Struggle)",
+      "പോവർട്ടി ആന്റ് അൺ ബ്രിട്ടീഷ് റൂൾ ഇൻ ഇന്ത്യ (Poverty and Un-British Rule in India)"
+     ],
+     "answer": "D",
+     "explanation": "Poverty and Un-British Rule in India (1901) explained how India's wealth was drained to Britain.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "രാജാറാം മോഹൻറോയ് തുടക്കം കുറിച്ച പത്രങ്ങൾ:  \nI. അമൃത് ബസാർ പത്രിക  \nII. സ്വദേശിചിത്രം  \nIII. മിറാത്-ഉൽ-അക്ബർ  \nIV. സംബാദ് കൗമുദി\n\n*Newspapers started by Raja Ram Mohan Roy:  \nI. Amrita Bazar Patrika  \nII. Swadeshi Chitram  \nIII. Mirat-ul-Akbar  \nIV. Sambad Kaumudi*",
+     "options": [
+      "I, II",
+      "III, IV",
+      "I, IV",
+      "II, III"
+     ],
+     "answer": "B",
+     "explanation": "Roy started Sambad Kaumudi in Bengali (1821) and Mirat-ul-Akbar in Persian (1822).",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചേരുംപടി ചേർക്കുക:  \n(i) തിയോസഫിക്കൽ സൊസൈറ്റി  \n(ii) സ്വാഭിമാന പ്രസ്ഥാനം  \n(iii) ഹിതകാരിണി സമാജം  \n(iv) പ്രാർത്ഥന സമാജം — (1) ആത്മാറാം പാണ്ഡുരംഗ് (2) വീരേശലിംഗം പന്തലു (3) കേണൽ ഓൽകോട്ട് (4) ഇ.വി. രാമസ്വാമി നായ്ക്കർ\n\n*Match:  \n(i) Theosophical Society  \n(ii) Self-Respect Movement  \n(iii) Hitakarini Samajam  \n(iv) Prarthana Samaj — (1) Atmaram Pandurang (2) Veeresalingam Pantulu (3) Colonel Olcott (4) E.V. Ramaswamy Naicker*",
+     "options": [
+      "(i)-(1), (ii)-(2), (iii)-(4), (iv)-(3)",
+      "(i)-(3), (ii)-(4), (iii)-(2), (iv)-(1)",
+      "(i)-(2), (ii)-(1), (iii)-(4), (iv)-(3)",
+      "(i)-(4), (ii)-(3), (iii)-(1), (iv)-(2)"
+     ],
+     "answer": "B",
+     "explanation": "Olcott and Blavatsky founded the Theosophical Society, Periyar the Self-Respect Movement, Veeresalingam the Hitakarini Samajam and Atmaram Pandurang the Prarthana Samaj.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -1709,6 +2055,51 @@
      "year": 2026,
      "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "1917-ൽ ഗാന്ധിജി ആരെ പിന്തുണയ്ക്കുന്നതിന് വേണ്ടിയാണ് ഗുജറാത്തിൽ ഖേദ സത്യാഗ്രഹം സംഘടിപ്പിച്ചത്?\n\n*Whom did Gandhi support through the Kheda Satyagraha in Gujarat?*",
+     "options": [
+      "തുണിമിൽ തൊഴിലാളികളെ (Textile mill workers)",
+      "വിദ്യാർത്ഥികളെ (Students)",
+      "കർഷകരെ (Farmers)",
+      "വ്യാപാരികളെ (Traders)"
+     ],
+     "answer": "C",
+     "explanation": "Kheda's farmers had lost their crop and asked for tax relief. The mill workers' strike was the separate Ahmedabad struggle of 1918.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഖിലാഫത്ത് പ്രസ്ഥാനത്തിന്റെ നേതാക്കളിൽ ശരിയായവ ഏത്?\n\n*Which pair led the Khilafat movement?*",
+     "options": [
+      "മുഹമ്മദലി & ഷൗക്കത്ത് അലി (Muhammad Ali & Shaukat Ali)",
+      "മോത്തിലാൽ നെഹ്റു & സി.ആർ. ദാസ് (Motilal Nehru & C.R. Das)",
+      "ലാലാ ലജ്പത്റായ് & ബാലഗംഗാധരതിലകൻ (Lala Lajpat Rai & Bal Gangadhar Tilak)",
+      "രവീന്ദ്രനാഥ ടാഗോർ & സുഭാഷ് ചന്ദ്രബോസ് (Rabindranath Tagore & Subhas Chandra Bose)"
+     ],
+     "answer": "A",
+     "explanation": "The Ali brothers led the Khilafat movement (1919–1924). Motilal Nehru and C.R. Das founded the Swaraj Party.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Who formulated the detailed National Scheme for Basic Education known as Nai Talim under Gandhiji's Wardha Scheme (1937)?",
+     "options": [
+      "Acharya Vinoba Bhave",
+      "J.C. Kumarappa",
+      "E.M. Aryanayakam",
+      "Dr. Zakir Hussain"
+     ],
+     "answer": "D",
+     "explanation": "The committee led by Dr. Zakir Husain drew up the scheme, built on learning through craft work.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
     }
    ]
   },
@@ -1987,6 +2378,51 @@
      "year": 2026,
      "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'ഫ്രഞ്ചുവിപ്ലവത്തിന്റെ പ്രവാചകൻ' എന്നറിയപ്പെടുന്നത് ആര്?\n\n*Who is known as the 'prophet of the French Revolution'?*",
+     "options": [
+      "വോൾട്ടയർ (Voltaire)",
+      "റൂസ്സോ (Rousseau)",
+      "മൊണ്ടസ്ക്യൂ (Montesquieu)",
+      "ലൂയി പതിനാലാമൻ (Louis XIV)"
+     ],
+     "answer": "B",
+     "explanation": "Rousseau's The Social Contract argued that power belongs to the people. Its opening line says man is born free but is everywhere in chains.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Match the events and movements: a) Stamp Act b) Tennis Court Oath c) Bill of Rights d) Treaty of Brest-Litovsk — i) Great Revolution of England ii) American Revolution iii) Russian Revolution iv) French Revolution",
+     "options": [
+      "a–ii, b–iv, c–iii, d–i",
+      "a–ii, b–iii, c–iv, d–i",
+      "a–iv, b–i, c–ii, d–iii",
+      "a–ii, b–iv, c–i, d–iii"
+     ],
+     "answer": "D",
+     "explanation": "Stamp Act 1765 (America), Tennis Court Oath 1789 (France), Bill of Rights 1689 (England), Brest-Litovsk 1918 (Russia).",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "The Paris Commune was established in:",
+     "options": [
+      "1878",
+      "1871",
+      "1971",
+      "1918"
+     ],
+     "answer": "B",
+     "explanation": "Workers of Paris set up the Commune in March 1871, after France lost the Franco-Prussian War. It lasted about two months.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
     }
    ]
   }

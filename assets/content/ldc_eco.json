@@ -232,7 +232,53 @@
      "explanation": "Ernakulam (എറണാകുളം) has both the highest district income and the highest per capita income (ആളോഹരി വരുമാനം) in Kerala as per the Economic Review 2025; Thrissur and Thiruvananthapuram follow. Malappuram and Wayanad have the lowest per capita income."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "Which among the following is the best measure to evaluate the welfare impact of economic growth?",
+     "options": [
+      "Nominal GDP",
+      "Real GDP",
+      "HDI",
+      "PCI"
+     ],
+     "answer": "C",
+     "explanation": "The Human Development Index counts health and education as well as income.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "An increase in per capita income without an improvement in income distribution indicates",
+     "options": [
+      "Increase in overall welfare",
+      "No impact on welfare",
+      "Widening income inequality",
+      "Reduction in poverty"
+     ],
+     "answer": "C",
+     "explanation": "The average can rise while most of the gain goes to a few people.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പാലിന്റെയും പയർ വർഗ്ഗങ്ങളുടെയും ഉൽപ്പാദന കാര്യത്തിൽ നിലവിൽ ഇന്ത്യയ്ക്ക് എത്രാമത്തെ സ്ഥാനമാണ്?\n\n*What is India's rank in the production of milk and pulses?*",
+     "options": [
+      "ഒന്നാം സ്ഥാനം (First)",
+      "രണ്ടാം സ്ഥാനം (Second)",
+      "മൂന്നാം സ്ഥാനം (Third)",
+      "നാലാം സ്ഥാനം (Fourth)"
+     ],
+     "answer": "A",
+     "explanation": "India is the largest producer of both milk and pulses.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "eco-planning-niti",
@@ -522,6 +568,21 @@
      "year": 2026,
      "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിൽ ആസൂത്രണ കമ്മീഷൻ നിലവിൽ വന്ന വർഷം:\n\n*The year the Planning Commission was set up:*",
+     "options": [
+      "1949",
+      "1950",
+      "1951",
+      "1952"
+     ],
+     "answer": "B",
+     "explanation": "It was set up on 15 March 1950 with Nehru as chairman. NITI Aayog replaced it on 1 January 2015.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -805,6 +866,36 @@
      "year": 2024,
      "paper": "Sales Assistant Gr II, Q.P. 102/2024 M (06-08-2024); final key 102-24M",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "WTO നിലവിൽ വന്ന വർഷം:\n\n*The year the WTO came into being:*",
+     "options": [
+      "1948",
+      "1995",
+      "1991",
+      "1998"
+     ],
+     "answer": "B",
+     "explanation": "The World Trade Organization replaced GATT (1948) on 1 January 1995. It is based in Geneva.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "The RBI's decision to reduce the Cash Reserve Ratio (CRR) primarily aims at",
+     "options": [
+      "Curtailing inflation",
+      "Reducing fiscal deficit",
+      "Increasing liquidity",
+      "Strengthening rupee value"
+     ],
+     "answer": "C",
+     "explanation": "With a lower CRR, banks keep less with the RBI and can lend more.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
     }
    ]
   },
@@ -1017,7 +1108,53 @@
      "explanation": "The Suresh Tendulkar Committee (2009) set the official poverty line (ദാരിദ്ര്യരേഖ) based on consumption spending; the Rangarajan Committee revised it in 2014. The Narasimham Committee dealt with banking reforms."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "The excess of fiscal deficit over the payment of interest is called:",
+     "options": [
+      "Budget deficit",
+      "Revenue deficit",
+      "Primary deficit",
+      "Monetised deficit"
+     ],
+     "answer": "C",
+     "explanation": "Primary deficit = fiscal deficit − interest payments. It shows new borrowing apart from the cost of old loans.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which measure of money stock represents the highest form of liquidity?",
+     "options": [
+      "M1",
+      "M3",
+      "M2",
+      "Both (A) and (C)"
+     ],
+     "answer": "A",
+     "explanation": "M1 is cash and demand deposits, which can be spent at once.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "A simultaneous rise in GDP and fiscal deficit suggests",
+     "options": [
+      "Government is reducing expenditure",
+      "Government is following expansionary fiscal policy",
+      "Private sector contraction",
+      "Monetary tightening"
+     ],
+     "answer": "B",
+     "explanation": "The government is spending more than it earns, which raises demand and output.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    }
+   ]
   },
   {
    "id": "eco-agriculture-minerals",
@@ -1259,6 +1396,36 @@
      "year": 2024,
      "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024 M (26-10-2024); final key 147-24M",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഹരിതവിപ്ലവവുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന ഏത്?  \n(i) ഡോ. എം.എസ്. സ്വാമിനാഥൻ ഇന്ത്യൻ ഹരിത വിപ്ലവത്തിന്റെ പിതാവ്  \n(ii) ഹരിതവിപ്ലവം ഗോതമ്പ് വിപ്ലവം എന്നറിയപ്പെടുന്നു  \n(iii) ധനിക കർഷകരും ദരിദ്ര കർഷകരും തമ്മിലുള്ള വിടവ് വർദ്ധിപ്പിച്ചു  \n(iv) ഭക്ഷ്യധാന്യങ്ങളുടെ കാര്യത്തിൽ ഇന്ത്യ സ്വയം പര്യാപ്തത നേടി\n\n*Correct statements on the Green Revolution:  \n(i) M.S. Swaminathan is its father in India  \n(ii) It is also called the wheat revolution  \n(iii) It widened the gap between rich and poor farmers  \n(iv) India became self-sufficient in food grains*",
+     "options": [
+      "(i), (iv) മാത്രം (only)",
+      "(ii) മാത്രം (only)",
+      "(iii), (iv)",
+      "എല്ലാം ശരിയാണ് (All correct)"
+     ],
+     "answer": "D",
+     "explanation": "Wheat gained most at first. Larger farmers could afford the seeds, water and fertiliser, so the gap grew.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the first fully organic state in India?",
+     "options": [
+      "Punjab",
+      "Haryana",
+      "Sikkim",
+      "Kerala"
+     ],
+     "answer": "C",
+     "explanation": "Sikkim was declared fully organic in January 2016.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
     }
    ]
   }

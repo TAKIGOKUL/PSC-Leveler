@@ -287,6 +287,21 @@
      "year": 2025,
      "paper": "Computer Operator/Analyst (Kerala Water Authority), Q.P. Code 060/2025-M, 9 June 2025",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-06/60-25%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കാളി-ദാരിക യുദ്ധം പ്രമേയമായ പ്രാചീന കലാരൂപം:\n\n*The ancient art form on the battle of Kali and Darika:*",
+     "options": [
+      "കണ്യാർകളി (Kanyarkali)",
+      "മുടിയേറ്റ് (Mudiyettu)",
+      "ഗദ്ദിക (Gaddika)",
+      "കുമ്മാട്ടി (Kummatti)"
+     ],
+     "answer": "B",
+     "explanation": "Mudiyettu is performed in Bhadrakali temples. It is on UNESCO's intangible heritage list (2010).",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -492,7 +507,38 @@
      "explanation": "Deepavali (ദീപാവലി) was inscribed on 10 December 2025 during the UNESCO committee meeting held at the Red Fort, New Delhi, becoming India's 16th intangible heritage element. Garba was added in 2023."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "'ഹോൺബിൽ' ഫെസ്റ്റിവൽ ആഘോഷിക്കുന്നത് ഏത് സംസ്ഥാനത്താണ്?\n\n*In which state is the Hornbill Festival held?*",
+     "options": [
+      "ഉത്തർപ്രദേശ് (Uttar Pradesh)",
+      "നാഗാലാന്റ് (Nagaland)",
+      "ബീഹാർ (Bihar)",
+      "ഒഡീഷ (Odisha)"
+     ],
+     "answer": "B",
+     "explanation": "It is held at Kisama near Kohima from 1 to 10 December and shows the culture of the Naga tribes.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which Buddhist art form is made using a fixed grid called \"sor\", where the drawing and coloring must follow set rules without any changes?",
+     "options": [
+      "Madhubani",
+      "Thangka",
+      "Pattachitra",
+      "Kalamkari"
+     ],
+     "answer": "B",
+     "explanation": "Thangka is Tibetan Buddhist scroll painting on cloth. Madhubani is from Bihar and Pattachitra from Odisha.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    }
+   ]
   },
   {
    "id": "art-sportspersons-awards",
@@ -752,6 +798,21 @@
      "year": 2025,
      "paper": "Computer Operator/Analyst (Kerala Water Authority), Q.P. Code 060/2025-M, 9 June 2025",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-06/60-25%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒളിമ്പിക്സിൽ വ്യക്തിഗത സ്വർണ്ണം നേടിയ ആദ്യ ഇന്ത്യക്കാരൻ:\n\n*The first Indian to win an individual Olympic gold:*",
+     "options": [
+      "നീരജ് ചോപ്ര (Neeraj Chopra)",
+      "സുശീൽ കുമാർ (Sushil Kumar)",
+      "അഭിനവ് ബിന്ദ്ര (Abhinav Bindra)",
+      "രാജ്യവർധൻസിംഗ് റാഥോഡ് (Rajyavardhan Singh Rathore)"
+     ],
+     "answer": "C",
+     "explanation": "Bindra won the 10 m air rifle at Beijing 2008. Neeraj Chopra won the javelin at Tokyo 2020.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
     }
    ]
   },
@@ -1042,6 +1103,21 @@
      "year": 2025,
      "paper": "Graduate Level Preliminary Exam (SI of Police, RFO, Excise Inspector etc.), Q.P. Code 056/2025-M, 24 May 2025",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "In which sport is the term \"bogey\" used?",
+     "options": [
+      "Golf",
+      "Badminton",
+      "Tennis",
+      "Cricket"
+     ],
+     "answer": "A",
+     "explanation": "A bogey is one stroke over par on a hole. A birdie is one under.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
     }
    ]
   },
@@ -1333,6 +1409,21 @@
      "year": 2025,
      "paper": "Sub Inspector of Police (Main Exam), Q.P. Code 109/2025-M, 30 August 2025",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2025-08/109-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'നന്തനാർ' എന്ന തൂലികാനാമത്തിൽ അറിയപ്പെടുന്ന സാഹിത്യകാരൻ:\n\n*The writer known by the pen name 'Nanthanar':*",
+     "options": [
+      "ടി.സി. ജോസഫ് (T.C. Joseph)",
+      "പി.കെ. നാരായണൻ (P.K. Narayanan)",
+      "എം.കെ. മേനോൻ (M.K. Menon)",
+      "പി.സി. ഗോപാലൻ (P.C. Gopalan)"
+     ],
+     "answer": "D",
+     "explanation": "P.C. Gopalan wrote army stories and the Unnikuttan books. M.K. Menon's pen name is Vilasini.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
     }
    ]
   },
@@ -1586,6 +1677,21 @@
      "year": 2025,
      "paper": "Graduate Level Preliminary Exam (SI of Police, RFO, Excise Inspector etc.), Q.P. Code 056/2025-M, 24 May 2025",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള സംസ്ഥാന ചലച്ചിത്ര അക്കാദമി സ്ഥാപിതമായ വർഷം:\n\n*The year the Kerala State Chalachitra Academy was founded:*",
+     "options": [
+      "1998",
+      "1989",
+      "1994",
+      "1984"
+     ],
+     "answer": "A",
+     "explanation": "It was set up in August 1998 and runs the International Film Festival of Kerala.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
     }
    ]
   },
@@ -1839,6 +1945,21 @@
      "year": 2025,
      "paper": "Graduate Level Preliminary Exam (SI of Police, RFO, Excise Inspector etc.), Q.P. Code 056/2025-M, 24 May 2025",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രസിദ്ധമായ സൂര്യക്ഷേത്രം സ്ഥിതിചെയ്യുന്നത് എവിടെയാണ്?\n\n*Where is the famous Sun Temple?*",
+     "options": [
+      "സാഞ്ചി (Sanchi)",
+      "സാരനാഥ് (Sarnath)",
+      "മഹാബലിപുരം (Mahabalipuram)",
+      "കൊണാർക്ക് (Konark)"
+     ],
+     "answer": "D",
+     "explanation": "The 13th-century temple at Konark, Odisha, is shaped like the Sun's chariot. It was built by Narasimhadeva I.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   }

@@ -541,6 +541,21 @@
      "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
      "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഉപഭോക്തൃ സംരക്ഷണ നിയമപ്രകാരം ജില്ലാ കമ്മീഷന്റെ അധികാര പരിധി എത്രയാണ്?\n\n*Up to what value can a District Commission hear consumer cases?*",
+     "options": [
+      "10 കോടി രൂപ വരെ (Up to ₹10 crore)",
+      "50 ലക്ഷം രൂപ വരെ (Up to ₹50 lakh)",
+      "1 കോടി രൂപ വരെ (Up to ₹1 crore)",
+      "20 ലക്ഷം രൂപ വരെ (Up to ₹20 lakh)"
+     ],
+     "answer": "B",
+     "explanation": "The 2019 Act said ₹1 crore, but the 2021 rules cut it to ₹50 lakh. State Commissions hear up to ₹2 crore.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -781,7 +796,53 @@
      "explanation": "Justice M.M. Pareed Pillay was the first chairperson of the Kerala State Human Rights Commission (മനുഷ്യാവകാശ കമ്മീഷൻ), formed on 11 December 1998. Justice Ranganath Misra was the first NHRC chairperson."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഇതിൽ ഏതാണ് ഒരു ഭരണഘടനാ സ്ഥാപനം?\n\n*Which of these is a constitutional body?*",
+     "options": [
+      "ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ (National Human Rights Commission)",
+      "ദേശീയ പട്ടിക ജാതി കമ്മീഷൻ (National Commission for Scheduled Castes)",
+      "ദേശീയ വനിതാ കമ്മീഷൻ (National Commission for Women)",
+      "ദേശീയ ന്യൂനപക്ഷ കമ്മീഷൻ (National Commission for Minorities)"
+     ],
+     "answer": "B",
+     "explanation": "The Commission for Scheduled Castes is under Article 338. The others were created by Acts of Parliament.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ മനുഷ്യാവകാശ കമ്മീഷനുമായി ബന്ധപ്പെട്ട് ശരിയായ പ്രസ്താവന ഏത്?  \n(i) കമ്മീഷന് ശിക്ഷ വിധിക്കാനുള്ള അധികാരമില്ല  \n(ii) ഗവണ്മെന്റിനോട് ശുപാർശ ചെയ്യാനുള്ള അവകാശം മാത്രമേ ഉള്ളൂ  \n(iii) അന്വേഷണത്തിന്റെ അടിസ്ഥാനത്തിൽ നടപടികൾ ആരംഭിക്കാൻ കോടതിയോട് ശുപാർശ നൽകാം\n\n*On the National Human Rights Commission:  \n(i) It can't pass sentences  \n(ii) It can only recommend action to the government  \n(iii) It can approach the court for action based on its inquiry*",
+     "options": [
+      "(i), (iii)",
+      "(ii), (iii)",
+      "(i), (ii)",
+      "എല്ലാം (All)"
+     ],
+     "answer": "D",
+     "explanation": "The NHRC, set up in 1993, inquires and recommends. Its recommendations are not binding.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വിവാഹ ബന്ധം വേർപ്പെടുത്തിയ മുസ്ലീം വനിതകൾക്ക് ജീവനാംശം നൽകുന്നതുമായി ബന്ധപ്പെട്ട കേസ് ഏത്?\n\n*Which case was about maintenance for divorced Muslim women?*",
+     "options": [
+      "മധുര കേസ് (Mathura case)",
+      "വിശാഖ കേസ് (Vishaka case)",
+      "ഷാബാനു കേസ് (Shah Bano case)",
+      "ഷയറാ ബാനു കേസ് (Shayara Bano case)"
+     ],
+     "answer": "C",
+     "explanation": "Shah Bano was decided in 1985. Shayara Bano (2017) ended instant triple talaq, and Vishaka (1997) was about workplace harassment.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "law-women",
@@ -1036,6 +1097,36 @@
      "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
      "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഗാർഹിക പീഡന നിരോധന നിയമപ്രകാരം മജിസ്ട്രേറ്റിനു പുറപ്പെടുവിക്കാവുന്ന ഉത്തരവുകൾ:  \n(i) സംരക്ഷണ ഉത്തരവ്  \n(ii) താമസ സൗകര്യത്തിനുള്ള ഉത്തരവ്  \n(iii) നഷ്ടപരിഹാരത്തിനുള്ള ഉത്തരവ്  \n(iv) കസ്റ്റഡി ഉത്തരവ്\n\n*Orders a Magistrate can issue under the Domestic Violence Act:  \n(i) Protection  \n(ii) Residence  \n(iii) Compensation  \n(iv) Custody*",
+     "options": [
+      "(i), (ii) മാത്രം (only)",
+      "(iii) മാത്രം (only)",
+      "ഇവയെല്ലാം (All)",
+      "(iv) മാത്രം (only)"
+     ],
+     "answer": "C",
+     "explanation": "Protection is Section 18, residence 19, money relief 20, custody 21 and compensation 22.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സ്ത്രീയുടെ നഗ്നചിത്രങ്ങൾ പകർത്തി പ്രചരിപ്പിക്കുന്നത് താഴെ പറയുന്നവയിൽ ഏത് കുറ്റകൃത്യമാണ്?\n\n*Secretly capturing and sharing private images of a woman is which offence?*",
+     "options": [
+      "വോയൂറിസം (Voyeurism)",
+      "ലൈംഗികാതിക്രമം (Sexual assault)",
+      "ലൈംഗികപീഡനം (Sexual harassment)",
+      "സ്റ്റോക്കിംഗ് (Stalking)"
+     ],
+     "answer": "A",
+     "explanation": "Voyeurism was made an offence in 2013 (IPC Section 354C, now Section 77 of the BNS).",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -1278,6 +1369,21 @@
      "paper": "Office Attender Grade II (Cat. No. 105/2022), Q.P. 134/2024-M, 08-10-2024, booklet A",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-10/134-2024-M-A.pdf",
      "answerKey": "https://keralapsc.gov.in/sites/default/files/2024-10/134-24M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പോക്സോ നിയമപ്രകാരം ശരിയല്ലാത്ത പ്രസ്താവനയേത്?\n\n*Which statement is NOT correct under the POCSO Act?*",
+     "options": [
+      "കേസുമായി ബന്ധപ്പെട്ട കുട്ടിയുടെ വ്യക്തിത്വം വെളിപ്പെടുത്താൻ പാടില്ല (The child's identity must not be revealed)",
+      "മൊഴിയെടുക്കുന്നതു കുട്ടിയുടെ താമസസ്ഥലത്തു വച്ചായിരിക്കണം (The statement should be taken at the child's home)",
+      "പോലീസ് മൊഴിയെടുക്കുമ്പോൾ യൂണിഫോമിൽ ആയിരിക്കണം (Police must be in uniform when taking the statement)",
+      "ഒരു കാരണവശാലും കുട്ടിയെ രാത്രി തടങ്കലിൽ വെക്കാൻ പാടില്ല (A child must never be kept at a police station at night)"
+     ],
+     "answer": "C",
+     "explanation": "Section 24 says the officer must NOT be in uniform, so that the child is not frightened.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
     }
    ]
   },

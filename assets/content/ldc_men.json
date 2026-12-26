@@ -254,6 +254,51 @@
      "year": 2024,
      "paper": "Woman Police Constable (Cat. 248/2023 and others), question code 078/2024, 29.06.2024",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "4, 9, 8, 18, 12, 27, 16, …. എന്ന ശ്രേണിയുടെ 21-ാമത്തെ പദം:\n\n*The 21st term of the series 4, 9, 8, 18, 12, 27, 16, …:*",
+     "options": [
+      "44",
+      "99",
+      "56",
+      "171"
+     ],
+     "answer": "A",
+     "explanation": "Two series are mixed. The odd places are multiples of 4, and the 21st term is the 11th of them: 44.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അടുത്ത പദം കണ്ടെത്തുക. BEG, JMO, RUW, ——\n\n*Find the next term: BEG, JMO, RUW, ——*",
+     "options": [
+      "YCE",
+      "ZCE",
+      "YBD",
+      "ZBD"
+     ],
+     "answer": "B",
+     "explanation": "Each letter moves 8 places. R→Z, U→C, W→E gives ZCE.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "132 : 156 :: 90 : ————",
+     "options": [
+      "110",
+      "190",
+      "120",
+      "180"
+     ],
+     "answer": "A",
+     "explanation": "132 = 11 × 12 and 156 = 12 × 13. 90 = 9 × 10, so the next is 10 × 11 = 110.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -524,6 +569,21 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കോഡ് ഭാഷയിൽ WHITE എന്ന വാക്കിനെ JUVGR എന്ന് എഴുതാമെങ്കിൽ BLACK എന്ന വാക്കിനെ എങ്ങനെ എഴുതാം?\n\n*If WHITE is coded as JUVGR, how is BLACK coded?*",
+     "options": [
+      "OYMXP",
+      "OYMPX",
+      "OYNPX",
+      "OXNPY"
+     ],
+     "answer": "C",
+     "explanation": "Each letter moves 13 places: B→O, L→Y, A→N, C→P, K→X.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -777,6 +837,36 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അനന്തുവിനെ ചൂണ്ടി അമൃത പറഞ്ഞു 'അവന്റെ അച്ഛൻ എന്റെ മുത്തശ്ശിയുടെ ഒരേ ഒരു മകനാണ്'. എങ്കിൽ അനന്തുവും അമൃതയും തമ്മിലുള്ള ബന്ധം:\n\n*Pointing to Ananthu, Amrita said, 'His father is my grandmother's only son.' How is Ananthu related to Amrita?*",
+     "options": [
+      "മകൻ (Son)",
+      "അച്ഛൻ (Father)",
+      "അമ്മാവൻ (Uncle)",
+      "സഹോദരൻ (Brother)"
+     ],
+     "answer": "D",
+     "explanation": "Her grandmother's only son is taken as Amrita's father, so Ananthu is her brother.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "A girl starts from point A, walks 4 m East, 3 m North, 4 m West and 3 m South. Where is she now?",
+     "options": [
+      "4 m East of A",
+      "At A",
+      "3 m North of A",
+      "1 m South of A"
+     ],
+     "answer": "B",
+     "explanation": "East 4 and West 4 cancel, North 3 and South 3 cancel. She is back at A.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
     }
    ]
   },
@@ -1049,6 +1139,36 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ക്ലോക്കിലെ സമയം 4.10 ആകുമ്പോൾ മണിക്കൂർ-മിനിട്ട് സൂചികൾക്കിടയിലെ കോണളവ് എത്രയായിരിക്കും?\n\n*What is the angle between the hands of a clock at 4.10?*",
+     "options": [
+      "60",
+      "65",
+      "70",
+      "75"
+     ],
+     "answer": "B",
+     "explanation": "Angle = 30 × 4 − 5.5 × 10 = 120 − 55 = 65°.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "If the reflection in a mirror of a 12-hour clock shows 2 : 35, what will be the original time?",
+     "options": [
+      "10 : 25",
+      "9 : 25",
+      "10 : 35",
+      "9 : 35"
+     ],
+     "answer": "B",
+     "explanation": "Subtract from 11:60. 11:60 − 2:35 = 9:25.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
     }
    ]
   },
@@ -1288,6 +1408,21 @@
      "year": 2024,
      "paper": "Junior Assistant / LDC / Senior Superintendent (Cat. 010/2023, 270/2023, 480/2023), question code 041/2024, 18.04.2024",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തന്നിരിക്കുന്ന പേരും മേൽവിലാസത്തോട് തുല്യമായത് ഏത്? Muhammed Anzil, Sania Manzil, Raurkela - 690732\n\n*Which is the same as the given name and address? Muhammed Anzil, Sania Manzil, Raurkela - 690732*",
+     "options": [
+      "Muhammed Anzil, Sania Mansil, Raurkela - 690732",
+      "Muhammed Anzil, Sania Manzil, Rourkela - 690732",
+      "Muhammed Anzil, Sania Manzil, Raurkela - 690732",
+      "Mohammed Anzil, Sania Manzil, Raurkela - 690732"
+     ],
+     "answer": "C",
+     "explanation": "Compare letter by letter: A has Mansil, B has Rourkela and D has Mohammed.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -1487,7 +1622,53 @@
      "explanation": "1. After the swap Rita is in Meena's old seat, which is 15th from the left and 12th from the right.\n2. Total = 15 + 12 − 1 = 26."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ശരിയായ ക്രമത്തിൽ ക്രമീകരിക്കുക:  \n(i) രോഗമുക്തി  \n(ii) ചികിത്സ  \n(iii) രോഗം  \n(iv) പരിശോധന  \n(v) ഡോക്ടർ\n\n*Arrange in the proper order:  \n(i) Recovery  \n(ii) Treatment  \n(iii) Illness  \n(iv) Examination  \n(v) Doctor*",
+     "options": [
+      "(v), (iii), (iv), (ii), (i)",
+      "(iii), (iv), (v), (ii), (i)",
+      "(iii), (v), (iv), (ii), (i)",
+      "(iii), (v), (ii), (iv), (i)"
+     ],
+     "answer": "C",
+     "explanation": "Illness, doctor, examination, treatment, recovery.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു നിരയിൽ P ഇടത്തുനിന്ന് 23-ാമത് ആണ്, Q വലത്തുനിന്ന് 18-ാമതാണ്. അവർ സ്ഥാനങ്ങൾ പരസ്പരം മാറ്റിയപ്പോൾ P ഇടത്തുനിന്ന് 32-ാമതായി. ആ നിരയിൽ ആകെ എത്ര പേർ ഉണ്ട്?\n\n*In a row P is 23rd from the left and Q is 18th from the right. After they swap, P is 32nd from the left. How many are in the row?*",
+     "options": [
+      "51",
+      "48",
+      "50",
+      "49"
+     ],
+     "answer": "D",
+     "explanation": "P now stands where Q was: 32nd from the left and 18th from the right. 32 + 18 − 1 = 49.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒറ്റയാനെ കണ്ടെത്തുക:\n\n*Find the odd one out:*",
+     "options": [
+      "6 : 38",
+      "9 : 85",
+      "11 : 123",
+      "15 : 227"
+     ],
+     "answer": "B",
+     "explanation": "The rule is n² + 2: 38, 123 and 227 fit. 9² + 2 is 83, not 85.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    }
+   ]
   }
  ]
 }

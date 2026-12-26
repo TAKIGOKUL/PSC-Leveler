@@ -288,6 +288,51 @@
      "year": 2026,
      "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഹൃദയസ്പന്ദനം, ശ്വാസോച്ഛ്വാസം, ചുമ, തുമ്മൽ മുതലായ അനൈച്ഛിക പ്രവർത്തനങ്ങളെ നിയന്ത്രിക്കുന്ന തലച്ചോറിന്റെ ഭാഗം:\n\n*The part of the brain that controls involuntary actions such as heartbeat, breathing, coughing and sneezing:*",
+     "options": [
+      "സെറിബ്രം (Cerebrum)",
+      "തലാമസ് (Thalamus)",
+      "മെഡുല ഒബ്ലോംഗേറ്റ (Medulla oblongata)",
+      "സെറിബെല്ലം (Cerebellum)"
+     ],
+     "answer": "C",
+     "explanation": "The cerebrum handles thought and memory, and the cerebellum balance.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്ന പ്ലാസ്മ പ്രോട്ടീൻ\n\n*The plasma protein that helps blood clot:*",
+     "options": [
+      "കെരാറ്റിൻ (Keratin)",
+      "ആൽബുമിൻ (Albumin)",
+      "ഫൈബ്രിനോജൻ (Fibrinogen)",
+      "ഗ്ലോബുലിൻ (Globulin)"
+     ],
+     "answer": "C",
+     "explanation": "Fibrinogen turns into threads of fibrin that trap blood cells. Vitamin K is also needed for clotting.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "എൻസൈമുകളില്ലാത്ത ദഹനരസം:\n\n*The digestive juice that has no enzymes:*",
+     "options": [
+      "ഉമിനീർ (Saliva)",
+      "ആമാശയരസം (Gastric juice)",
+      "ആഗ്നേയരസം (Pancreatic juice)",
+      "പിത്തരസം (Bile)"
+     ],
+     "answer": "D",
+     "explanation": "Bile, made in the liver, breaks fat into tiny drops but has no enzyme.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -552,6 +597,21 @@
      "year": 2024,
      "paper": "Secretary, Local Self Government Institutions – Q.P. 155/2024-M (test 09-11-2024; answer from provisional key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-11/155-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ജീവകങ്ങളും അപര്യാപ്തതാ രോഗങ്ങളും:  \n(i) A – നിശാന്ധത  \n(ii) B₁ – അനീമിയ  \n(iii) B₉ – ബെറിബെറി  \n(iv) D – റിക്കറ്റ്സ്. ശരിയായ ജോഡികൾ ഏവ?\n\n*Vitamins and deficiency diseases:  \n(i) A – night blindness  \n(ii) B₁ – anaemia  \n(iii) B₉ – beriberi  \n(iv) D – rickets. Which pairs are correct?*",
+     "options": [
+      "(i) മാത്രം (only)",
+      "(ii), (iii)",
+      "(i), (iv)",
+      "(ii), (iii), (iv)"
+     ],
+     "answer": "C",
+     "explanation": "B₁ and B₉ are swapped: lack of B₁ causes beriberi and lack of B₉ (folic acid) causes anaemia.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
     }
    ]
   },
@@ -810,6 +870,51 @@
      "year": 2026,
      "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'ഹാൻഡ് ഫൂട്ട് മൗത്ത് ഡിസീസി'ന് കാരണമായ രോഗാണു ഏതാണ്?  \n(i) ബാക്ടീരിയ  \n(ii) വൈറസ്  \n(iii) പ്രോട്ടോസോവ  \n(iv) ഫംഗസ്\n\n*What kind of germ causes hand, foot and mouth disease?  \n(i) Bacterium  \n(ii) Virus  \n(iii) Protozoan  \n(iv) Fungus*",
+     "options": [
+      "(i) മാത്രം (only)",
+      "(ii) മാത്രം (only)",
+      "(i), (iv)",
+      "(iv) മാത്രം (only)"
+     ],
+     "answer": "B",
+     "explanation": "It is mostly caused by coxsackievirus and is common in young children.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അമീബിക് മെനിഞ്ചോ എൻസഫലൈറ്റിസ് രോഗത്തിന്റെ രോഗകാരി ഏത്?\n\n*What causes amoebic meningoencephalitis?*",
+     "options": [
+      "എന്റമീബ ഹിസ്റ്റോളിറ്റിക്ക (Entamoeba histolytica)",
+      "നെഗ്ളേറിയ ഫൗലേറി (Naegleria fowleri)",
+      "ന്യൂമോകോക്കസ് (Pneumococcus)",
+      "മൈക്കോബാക്ടീരിയം (Mycobacterium)"
+     ],
+     "answer": "B",
+     "explanation": "Naegleria fowleri lives in warm fresh water and enters through the nose. Entamoeba histolytica causes amoebic dysentery.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മന്തുരോഗം ഉണ്ടാക്കുന്ന രോഗാണു ഏത്?\n\n*What causes elephantiasis (filariasis)?*",
+     "options": [
+      "ഫൈലേറിയൽ വിര (Filarial worm)",
+      "പ്ലാസ്മോഡിയം (Plasmodium)",
+      "ലെപ്റ്റോസ്പൈറ (Leptospira)",
+      "സാൽമൊണെല്ല (Salmonella)"
+     ],
+     "answer": "A",
+     "explanation": "The worm Wuchereria bancrofti is spread by Culex mosquitoes.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -1066,6 +1171,21 @@
      "year": 2026,
      "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കൊറോണറി ധമനികളിൽ കൊഴുപ്പടിഞ്ഞ് രക്തപ്രവാഹം തടസ്സപ്പെടുന്നതുമൂലം ഉണ്ടാകുന്ന രോഗം:\n\n*The illness caused when fat blocks blood flow in the coronary arteries:*",
+     "options": [
+      "പക്ഷാഘാതം (Stroke)",
+      "ഫാറ്റി ലിവർ (Fatty liver)",
+      "അമിത രക്തസമ്മർദ്ദം (High blood pressure)",
+      "ഹൃദയാഘാതം (Heart attack)"
+     ],
+     "answer": "D",
+     "explanation": "Coronary arteries feed the heart muscle. A stroke is caused by blocked or burst vessels in the brain.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -1331,6 +1451,36 @@
      "year": 2024,
      "paper": "Secretary, Local Self Government Institutions – Q.P. 155/2024-M (test 09-11-2024; answer from provisional key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-11/155-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രമേഹത്തിന്റെ കോംപ്ലിക്കേഷൻ ആയ ഡയബറ്റിക് റെറ്റിനോപ്പതി നിർണ്ണയിക്കുന്നതിനും ചികിത്സിക്കുന്നതിനും സംസ്ഥാന ആരോഗ്യവകുപ്പ് ആരംഭിച്ച പദ്ധതി ഏതാണ്?  \n(i) ശ്രുതിമധുരം  \n(ii) നയനാമൃതം പദ്ധതി  \n(iii) കരുതൽ ചൈൽഡ് കെയർ  \n(iv) അമൃതം ആരോഗ്യം\n\n*Which Kerala health scheme finds and treats diabetic retinopathy?  \n(i) Sruthimadhuram  \n(ii) Nayanamritham  \n(iii) Karuthal Child Care  \n(iv) Amrutham Arogyam*",
+     "options": [
+      "(iv) മാത്രം (only)",
+      "(ii) മാത്രം (only)",
+      "(ii), (iv)",
+      "(iii) മാത്രം (only)"
+     ],
+     "answer": "B",
+     "explanation": "Nayanam means eye. Amrutham Arogyam is the wider programme against lifestyle diseases.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "A scheme under the Govt. of Kerala for organ donation is:",
+     "options": [
+      "Jeevadayini",
+      "Sukritham",
+      "Bhoomika",
+      "Mrithasanjeevani"
+     ],
+     "answer": "D",
+     "explanation": "Mrithasanjeevani, started in 2012, shares out organs from deceased donors. Sukritham is for cancer care.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
     }
    ]
   },
@@ -1541,7 +1691,53 @@
      "explanation": "The Malabar banded peacock, Buddhamayoori (ബുദ്ധമയൂരി), is the state butterfly of Kerala. It is a swallowtail of the Western Ghats with a bright green-blue band on its wings."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "വംശനാശ ഭീഷണി നേരിടുന്ന ജീവജാലങ്ങളെ അവയുടെ സ്വാഭാവിക ആവാസവ്യവസ്ഥയിൽ നിന്നും മാറ്റി സുരക്ഷിതമായ സ്ഥലങ്ങളിൽ സംരക്ഷിക്കുന്ന രീതിയ്ക്ക് ഉദാഹരണം:\n\n*An example of protecting threatened species away from their natural habitat (ex-situ conservation):*",
+     "options": [
+      "ബയോസ്ഫിയർ റിസർവ്വ് (Biosphere reserve)",
+      "വന്യജീവി സങ്കേതം (Wildlife sanctuary)",
+      "ദേശീയ ഉദ്യാനം (National park)",
+      "ബൊട്ടാണിക്കൽ ഗാർഡൻ (Botanical garden)"
+     ],
+     "answer": "D",
+     "explanation": "Botanical gardens, zoos and gene banks are ex-situ. The other three protect species where they live (in-situ).",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'റെഡ് ഡാറ്റാ ബുക്ക്' പ്രസിദ്ധീകരിക്കുന്ന അന്തർദേശീയ പരിസ്ഥിതി സംഘടന ഏത്?\n\n*Which international body publishes the 'Red Data Book'?*",
+     "options": [
+      "IUCN",
+      "SPCA",
+      "WWF",
+      "UNEP"
+     ],
+     "answer": "A",
+     "explanation": "The IUCN, based in Gland, Switzerland, lists threatened species.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സുന്ദർലാൽ ബഹുഗുണയുമായി ബന്ധപ്പെട്ട പരിസ്ഥിതി പ്രസ്ഥാനം:\n\n*The environmental movement connected with Sunderlal Bahuguna:*",
+     "options": [
+      "ബിഷ്ണോയി പ്രസ്ഥാനം (Bishnoi movement)",
+      "ജംഗിൾ ബച്ചാവോ ആന്ദോളൻ (Jungle Bachao Andolan)",
+      "സൈലന്റ് വാലി പ്രസ്ഥാനം (Silent Valley movement)",
+      "ചിപ്കോ പ്രസ്ഥാനം (Chipko movement)"
+     ],
+     "answer": "D",
+     "explanation": "In the Chipko movement of the 1970s, villagers in today's Uttarakhand hugged trees to stop them being cut.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    }
+   ]
   }
  ]
 }

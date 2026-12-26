@@ -211,7 +211,53 @@
      "explanation": "Five districts – Idukki, Wayanad, Palakkad, Pathanamthitta and Kottayam – have no sea coast (കടൽത്തീരം); the other nine touch the Arabian Sea. Hook: I-W-P-P-K."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "Which two mountain ranges does the Palakkad Gap separate in the Western Ghats?",
+     "options": [
+      "Nilgiri Hill Ranges and Nelliyampathy Hill Ranges",
+      "Cardamom Hills and Palani Hills",
+      "Ponmudi Hills and Nilgiri Hill Ranges",
+      "Vindhya Ranges and Satpura Ranges"
+     ],
+     "answer": "A",
+     "explanation": "The gap is about 30 to 40 km wide. The Nilgiris are to its north and the Nelliyampathy hills to its south.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ചെമ്മണ്ണിന് ചുവപ്പ് നിറം നൽകുന്നത്\n\n*What gives red soil its colour?*",
+     "options": [
+      "ഇരുമ്പ് (Iron)",
+      "അലുമിനിയം (Aluminium)",
+      "സിങ്ക് (Zinc)",
+      "സൾഫർ (Sulphur)"
+     ],
+     "answer": "A",
+     "explanation": "Iron oxide, the same substance as rust, makes the soil red.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തെക്കേ ഇന്ത്യൻ മഹാസമുദ്രത്തിൽ മൺസൂൺ സീസണിൽ രൂപം കൊള്ളുന്നതും ഇന്ത്യയുടെ പടിഞ്ഞാറേ തീരസമതലത്തിൽ ഉയർന്ന മഴ ലഭിക്കാൻ കാരണമാകുന്നതുമായ ഉച്ചമർദ്ദമേഖല:\n\n*The high-pressure area in the southern Indian Ocean that brings heavy monsoon rain to India's west coast:*",
+     "options": [
+      "SOMALI JET",
+      "TIBETAN HIGH",
+      "MASCARENE HIGH",
+      "ഇവയൊന്നുമല്ല (None of these)"
+     ],
+     "answer": "C",
+     "explanation": "The Mascarene High lies near Madagascar. Winds blowing out from it cross the equator and become the south-west monsoon.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "ker-rivers-lakes",
@@ -498,6 +544,36 @@
      "year": 2024,
      "paper": "Seaman (Port), Q.P. 104/2024-M, booklet A, test 07-08-2024 (answer from final key 104/2024)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "F ആകൃതിയിലുള്ള കേരളത്തിലെ കായൽ\n\n*Which lake in Kerala is F-shaped?*",
+     "options": [
+      "അഷ്ടമുടി (Ashtamudi)",
+      "ശാസ്താംകോട്ട (Sasthamkotta)",
+      "വെള്ളായണി (Vellayani)",
+      "വേമ്പനാട് (Vembanad)"
+     ],
+     "answer": "B",
+     "explanation": "Sasthamkotta in Kollam is F-shaped and is Kerala's largest freshwater lake. Ashtamudi is shaped like an octopus.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരളത്തിലെ പ്രസിദ്ധ തീർത്ഥാടന കേന്ദ്രമായ വൈക്കം ക്ഷേത്രം ഏത് കായൽ തീരത്താണ് സ്ഥിതിചെയ്യുന്നത്?\n\n*The Vaikom temple stands on the shore of which lake?*",
+     "options": [
+      "വേമ്പനാട്ടു കായൽ (Vembanad)",
+      "അഷ്ടമുടി കായൽ (Ashtamudi)",
+      "ശാസ്താംകോട്ട കായൽ (Sasthamkotta)",
+      "കായംകുളം കായൽ (Kayamkulam)"
+     ],
+     "answer": "A",
+     "explanation": "Vembanad, Kerala's largest lake, spreads over Alappuzha, Kottayam and Ernakulam.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -752,6 +828,36 @@
      "year": 2024,
      "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024-M, booklet A, test 26-10-2024 (answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കാനഡ ഗവണ്മെന്റിന്റെ സാമ്പത്തിക, സാങ്കേതിക സഹകരണത്തോടെ കേരളത്തിൽ നിർമ്മിച്ച ജല വൈദ്യുത പദ്ധതി ഏതാണ്?\n\n*Which hydroelectric project in Kerala was built with financial and technical help from Canada?*",
+     "options": [
+      "പള്ളിവാസൽ (Pallivasal)",
+      "ഇടുക്കി (Idukki)",
+      "ശെങ്കുളം (Sengulam)",
+      "പെരിങ്ങൽകുത്ത് (Peringalkuthu)"
+     ],
+     "answer": "B",
+     "explanation": "Idukki was commissioned in 1976. Its arch dam stands on the Periyar. Pallivasal (1940) was Kerala's first hydroelectric project.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ജലസേചന പദ്ധതികൾ അവ സ്ഥിതിചെയ്യുന്ന ജില്ല എന്നിവ ശരിയായ രീതിയിൽ ക്രമീകരിക്കുക:  \n(i) കാരാപ്പുഴ  \n(ii) പോത്തുണ്ടി  \n(iii) ചിമ്മിണി  \n(iv) പെരിയാർ — (1) തൃശ്ശൂർ (2) ഇടുക്കി (3) വയനാട് (4) പാലക്കാട്\n\n*Match the irrigation projects and districts:  \n(i) Karapuzha  \n(ii) Pothundi  \n(iii) Chimmini  \n(iv) Periyar — (1) Thrissur (2) Idukki (3) Wayanad (4) Palakkad*",
+     "options": [
+      "(i)-(2), (ii)-(4), (iii)-(1), (iv)-(3)",
+      "(i)-(3), (ii)-(4), (iii)-(1), (iv)-(2)",
+      "(i)-(3), (ii)-(1), (iii)-(2), (iv)-(4)",
+      "(i)-(4), (ii)-(2), (iii)-(3), (iv)-(1)"
+     ],
+     "answer": "B",
+     "explanation": "Karapuzha is in Wayanad, Pothundi in Palakkad, Chimmini in Thrissur and Periyar in Idukki.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -1089,6 +1195,21 @@
      "year": 2024,
      "paper": "Seaman (Port), Q.P. 104/2024-M, booklet A, test 07-08-2024 (answer from final key 104/2024)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പാമ്പാടുംചോലയെ നാഷണൽ പാർക്കായി പ്രഖ്യാപിച്ച വർഷം\n\n*In which year was Pampadum Shola declared a national park?*",
+     "options": [
+      "2003",
+      "2002",
+      "2001",
+      "2004"
+     ],
+     "answer": "A",
+     "explanation": "Pampadum Shola in Idukki is Kerala's smallest national park, about 1.3 sq km.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
     }
    ]
   },
@@ -1347,6 +1468,36 @@
      "year": 2024,
      "paper": "Seaman (Port), Q.P. 104/2024-M, booklet A, test 07-08-2024 (answer from final key 104/2024)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-08/104-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നാഷണൽ ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് ഫിഷറീസ് അഡ്മിനിസ്ട്രേഷൻ (നിഫാം) സ്ഥിതിചെയ്യുന്നത് കേരളത്തിലെ ഏത് പട്ടണത്തിലാണ്?\n\n*In which town of Kerala is NIFAM, the National Institute of Fisheries Administration and Management?*",
+     "options": [
+      "ആലപ്പുഴ (Alappuzha)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)",
+      "ആലുവ (Aluva)",
+      "തൃശ്ശൂർ (Thrissur)"
+     ],
+     "answer": "C",
+     "explanation": "NIFAM is at Aluva in Ernakulam district and trains fisheries officers and fishers.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭൗമസൂചിക പദവി ലഭിച്ച ഒരു കാർഷിക ഉൽപന്നം:\n\n*An agricultural product with Geographical Indication (GI) status:*",
+     "options": [
+      "പാലക്കാടൻ മട്ട അരി (Palakkadan Matta rice)",
+      "നീല കാച്ചിൽ (Blue yam)",
+      "മൂവാണ്ടൻ മാങ്ങ (Moovandan mango)",
+      "പന്നിയൂർ 1 കുരുമുളക് (Panniyur 1 pepper)"
+     ],
+     "answer": "A",
+     "explanation": "Palakkadan Matta is one of several Kerala farm products with a GI tag. Pokkali and Wayanad Jeerakasala rice are others.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },

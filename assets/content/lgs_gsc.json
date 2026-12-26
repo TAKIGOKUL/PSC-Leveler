@@ -273,6 +273,21 @@
      "year": 2024,
      "paper": "Sales Assistant Gr II, Q.P. 102/2024-M, test 06-08-2024, booklet A; answer from final key (Q.41)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ ചന്ദ്രയാൻ-3 പേടകം ചന്ദ്രന്റെ ഏത് ഭാഗത്താണ് സോഫ്റ്റ് ലാന്റിംഗ് നടത്തിയത്?\n\n*On which part of the Moon did Chandrayaan-3 make its soft landing?*",
+     "options": [
+      "ഉത്തരധ്രുവം (North pole)",
+      "ദക്ഷിണധ്രുവം (South pole)",
+      "കാന്തിക ദക്ഷിണധ്രുവം (Magnetic south pole)",
+      "കാന്തിക ഉത്തരധ്രുവം (Magnetic north pole)"
+     ],
+     "answer": "B",
+     "explanation": "It landed near the south pole on 23 August 2023, now National Space Day. The landing site is named Shiv Shakti Point.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -480,7 +495,53 @@
      "explanation": "Lead's symbol Pb comes from its Latin name plumbum (പ്രതീകം). Sn is tin (stannum) and Hg is mercury (hydrargyrum)."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഹൈഡ്രജന്റെ ഐസോടോപ്പുകളിൽ റേഡിയോആക്ടീവ് ആയത് ഏത്?\n\n*Which isotope of hydrogen is radioactive?*",
+     "options": [
+      "പ്രോട്ടിയം (Protium)",
+      "ഡ്യൂട്ടീരിയം (Deuterium)",
+      "ട്രിഷിയം (Tritium)",
+      "ഇവ ഒന്നും അല്ല (None of these)"
+     ],
+     "answer": "C",
+     "explanation": "Tritium has one proton and two neutrons. Its half-life is about 12.3 years.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആറ്റത്തെക്കുറിച്ചുള്ള പ്രസ്താവനകൾ: 1. എല്ലാ ദ്രവ്യവും ആറ്റം എന്ന ചെറുകണങ്ങൾ കൊണ്ടാണ് 2. വിവിധ മൂലകങ്ങളുടെ ആറ്റങ്ങൾ വ്യത്യസ്ത മാസും ഗുണങ്ങളും കാണിക്കുന്നു 3. രാസപ്രവർത്തനത്തിൽ ഏർപ്പെടാൻ കഴിയുന്ന ഏറ്റവും ചെറിയ കണികയാണ് ആറ്റം 4. രാസപ്രവർത്തന വേളയിൽ ആറ്റം നിർമ്മിക്കപ്പെടുന്നില്ല, നശിപ്പിക്കപ്പെടുന്നില്ല\n\n*Statements on the atom: 1. All matter is made of atoms 2. Atoms of different elements differ in mass and properties 3. The atom is the smallest particle that takes part in a reaction 4. Atoms are not made or destroyed in a reaction*",
+     "options": [
+      "1, 3 മാത്രം (only)",
+      "2, 4 മാത്രം (only)",
+      "എല്ലാം ശരിയാണ് (All correct)",
+      "എല്ലാം തെറ്റാണ് (All wrong)"
+     ],
+     "answer": "C",
+     "explanation": "These are the main points of Dalton's atomic theory (1807).",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following shows the correct order of elements based on increasing atomic number?",
+     "options": [
+      "Sodium, Magnesium, Aluminium, Silicon, Phosphorous",
+      "Magnesium, Aluminium, Phosphorous, Sodium, Silicon",
+      "Sodium, Aluminium, Silicon, Phosphorous, Magnesium",
+      "Aluminium, Phosphorous, Silicon, Sodium, Magnesium"
+     ],
+     "answer": "A",
+     "explanation": "Na 11, Mg 12, Al 13, Si 14, P 15.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    }
+   ]
   },
   {
    "id": "gsc-hydrogen-oxygen-daily-chem",
@@ -756,6 +817,21 @@
      "year": 2024,
      "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024-M, test 26-10-2024, booklet A; answer from final key (Q.62)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'വാട്ടർ ഗ്യാസ്' എന്തിന്റെയൊക്കെ മിശ്രിതമാണ്?\n\n*'Water gas' is a mixture of:*",
+     "options": [
+      "CO, H₂",
+      "C₂, H₂",
+      "C, O₂",
+      "CO, H₂O"
+     ],
+     "answer": "A",
+     "explanation": "Steam passed over red-hot coke gives carbon monoxide and hydrogen. Producer gas is carbon monoxide with nitrogen.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -1055,6 +1131,21 @@
      "year": 2024,
      "paper": "Office Attendant (Kerala Bank), Q.P. 147/2024-M, test 26-10-2024, booklet A; answer from final key (Q.60)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-10/147-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സിങ്കിന്റെ അയിര് അല്ലാത്തത് ഏത്?\n\n*Which is NOT an ore of zinc?*",
+     "options": [
+      "സിങ്കൈറ്റ് (Zincite)",
+      "സ്ഫാലൈറ്റ് (Sphalerite)",
+      "കലാമിൻ (Calamine)",
+      "സിഡറൈറ്റ് (Siderite)"
+     ],
+     "answer": "D",
+     "explanation": "Siderite, FeCO₃, is an ore of iron.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -1302,7 +1393,38 @@
      "explanation": "Gravity (ഗുരുത്വാകർഷണം) is the weakest of the four fundamental forces, though it acts over the largest distances; the strong nuclear force is the strongest. Hook: strong holds the nucleus, gravity holds the planets."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "പദാർത്ഥങ്ങളിൽ അടങ്ങിയിട്ടുള്ള ഊർജ്ജ രൂപമാണ്\n\n*The form of energy stored in substances is:*",
+     "options": [
+      "രാസോർജ്ജം (Chemical energy)",
+      "പ്രകാശോർജ്ജം (Light energy)",
+      "വൈദ്യുതോർജ്ജം (Electrical energy)",
+      "ഒന്നുമല്ല (None)"
+     ],
+     "answer": "A",
+     "explanation": "Food, fuel and batteries store chemical energy in the bonds of their molecules.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "In which direction does a body always move?",
+     "options": [
+      "In the direction of its velocity",
+      "Opposite to the direction of its velocity",
+      "Perpendicular to the direction of its velocity",
+      "Can be in any direction as (A), (B) or (C)"
+     ],
+     "answer": "A",
+     "explanation": "Velocity is the direction of motion. Acceleration can point another way, as when a car brakes.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    }
+   ]
   },
   {
    "id": "gsc-crops-forests-environment",
@@ -1582,6 +1704,21 @@
      "year": 2024,
      "paper": "Woman Police Constable, Q.P. 078/2024-M, test 29-06-2024, booklet A; answer from provisional key (Q.35)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/078-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "തീരപ്രദേശങ്ങളിൽ കാണപ്പെടുന്ന സവിശേഷമായ ആവാസവ്യവസ്ഥ:\n\n*The special ecosystem found in coastal areas:*",
+     "options": [
+      "ചോല വനങ്ങൾ (Shola forests)",
+      "കണ്ടൽ വനങ്ങൾ (Mangrove forests)",
+      "നിത്യഹരിത വനങ്ങൾ (Evergreen forests)",
+      "ഇലപൊഴിയും വനങ്ങൾ (Deciduous forests)"
+     ],
+     "answer": "B",
+     "explanation": "Mangroves grow in salty tidal mud. They protect the shore and shelter young fish.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   }

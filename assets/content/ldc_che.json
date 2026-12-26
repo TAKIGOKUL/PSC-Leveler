@@ -265,6 +265,36 @@
      "year": 2026,
      "paper": "LDC / Assistant / Sergeant etc. – Q.P. 069/2026 (test 25-07-2026; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Graphite is a _________ of carbon.",
+     "options": [
+      "Isotope",
+      "Isobar",
+      "Alloy",
+      "Allotrope"
+     ],
+     "answer": "D",
+     "explanation": "Allotropes are different forms of one element. Diamond, graphite and fullerene are allotropes of carbon.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പുതുതായി കണ്ടുപിടിച്ച കാർബണിന്റെ രൂപാന്തരത്വം:\n\n*A newly discovered allotrope of carbon:*",
+     "options": [
+      "ഗ്രാഫൈറ്റ് (Graphite)",
+      "കാർബൺ നാനോബഡുകൾ (Carbon nanobuds)",
+      "ഡയമണ്ട് (Diamond)",
+      "കോക്ക് (Coke)"
+     ],
+     "answer": "B",
+     "explanation": "Carbon nanobuds, found in 2006, are fullerenes attached to carbon nanotubes.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -549,6 +579,21 @@
      "year": 2024,
      "paper": "Marketing Organizer (KCMMF) Main Exam – Q.P. 152/2024 (test 05-11-2024; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-11/152-24-M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "S ബ്ലോക്ക് P ബ്ലോക്ക് മൂലകങ്ങളെ ചേർത്തു പറയുന്ന പേര്:\n\n*The s-block and p-block elements together are called:*",
+     "options": [
+      "ലോഹങ്ങൾ (Metals)",
+      "പ്രാതിനിധ്യ മൂലകങ്ങൾ (Representative elements)",
+      "അലോഹങ്ങൾ (Non-metals)",
+      "സംക്രമണ മൂലകങ്ങൾ (Transition elements)"
+     ],
+     "answer": "B",
+     "explanation": "Groups 1, 2 and 13 to 18 are the representative elements. The d-block holds the transition elements.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -795,7 +840,38 @@
      "explanation": "In methane, carbon shares electrons with four hydrogen atoms, forming covalent bonds (സഹസംയോജക ബന്ധനം). Ionic bonds form by transfer of electrons, as in sodium chloride."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "രാസമാറ്റം ഏതിൽ സംഭവിക്കുന്നു?  \n(i) ഐസ് ഉരുകുന്നത്  \n(ii) മെഴുക് ഉരുകുന്നത്  \n(iii) ഇരുമ്പ് തുരുമ്പിക്കുന്നത്  \n(iv) മുട്ട തിളക്കുന്നത്\n\n*In which does a chemical change occur?  \n(i) Ice melting  \n(ii) Wax melting  \n(iii) Iron rusting  \n(iv) An egg being boiled*",
+     "options": [
+      "(i), (ii)",
+      "(i), (iii)",
+      "(ii), (iv)",
+      "(iii), (iv)"
+     ],
+     "answer": "D",
+     "explanation": "Rusting forms a new substance and boiling changes the egg's protein for good. Melting is a physical change.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ലോഹങ്ങൾ നേർപ്പിച്ച ആസിഡുമായി പ്രവർത്തിക്കുമ്പോൾ ഉണ്ടാകുന്ന വാതകം:\n\n*The gas formed when metals react with dilute acid:*",
+     "options": [
+      "ഓക്സിജൻ (Oxygen)",
+      "നൈട്രജൻ (Nitrogen)",
+      "ക്ലോറിൻ (Chlorine)",
+      "ഹൈഡ്രജൻ (Hydrogen)"
+     ],
+     "answer": "D",
+     "explanation": "Example: Zn + 2HCl → ZnCl₂ + H₂. Copper, silver and gold don't give hydrogen this way.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "che-metals-alloys-acids",
@@ -1296,7 +1372,38 @@
      "explanation": "Pyrex is borosilicate glass (ബോറോസിലിക്കേറ്റ് ഗ്ലാസ്); boron oxide makes it expand very little on heating, so it does not crack easily. It is used for laboratory and oven ware."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "കറിയുപ്പിന്റെ രാസനാമം തിരഞ്ഞെടുക്കുക.\n\n*Choose the chemical name of common salt.*",
+     "options": [
+      "സോഡിയം ഫ്ലൂറൈഡ് (Sodium fluoride)",
+      "സോഡിയം ക്ലോറൈഡ് (Sodium chloride)",
+      "ബേരിയം ക്ലോറൈഡ് (Barium chloride)",
+      "പൊട്ടാസ്യം ക്ലോറൈഡ് (Potassium chloride)"
+     ],
+     "answer": "B",
+     "explanation": "Common salt is NaCl. Baking soda is sodium bicarbonate and washing soda is sodium carbonate.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഹരിത രീതിയിൽ വസ്ത്രങ്ങൾ അലക്കുന്നതിന് ———— പദാർത്ഥം ഉപയോഗിക്കുന്നു.\n\n*In green chemistry, ———— is used for washing (bleaching) clothes.*",
+     "options": [
+      "ഹൈഡ്രജൻ പെറോക്സൈഡ് (Hydrogen peroxide)",
+      "ബ്ലീച്ചിങ് പൗഡർ (Bleaching powder)",
+      "കാർബൺ ഡൈ ഓക്സൈഡ് ദ്രാവകം (Liquid carbon dioxide)",
+      "പെട്രോളിയം ഉത്പന്നങ്ങൾ (Petroleum products)"
+     ],
+     "answer": "A",
+     "explanation": "Hydrogen peroxide breaks down into water and oxygen, so it leaves no harmful waste.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    }
+   ]
   }
  ]
 }

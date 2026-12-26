@@ -262,6 +262,36 @@
      "year": 2026,
      "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രസ്താവന 1: സമമർദ്ദരേഖകൾ തമ്മിലുള്ള അകലം കൂടുതലാണെങ്കിൽ മർദ്ദ ചെരിവ് കൂടുതലായിരിക്കും. പ്രസ്താവന 2: മധ്യരേഖാ പ്രദേശങ്ങളിൽ നിന്ന് ധ്രുവങ്ങളിലേക്ക് പോകുന്തോറും കൊറിയോലിസ് ബലം വർദ്ധിക്കുന്നു. ശരിയായ പ്രസ്താവന ഏത്?\n\n*Statement 1: Widely spaced isobars mean a steep pressure gradient. Statement 2: The Coriolis force increases from the equator to the poles. Which is correct?*",
+     "options": [
+      "പ്രസ്താവന 1 (Statement 1)",
+      "പ്രസ്താവന 2 (Statement 2)",
+      "രണ്ടും ശരി (Both)",
+      "രണ്ടും തെറ്റ് (Neither)"
+     ],
+     "answer": "B",
+     "explanation": "Close isobars mean a steep gradient and strong wind. The Coriolis force is zero at the equator and greatest at the poles.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "The most common instrument used to measure the relative humidity of a region:",
+     "options": [
+      "Ceilometer",
+      "Hygrometer",
+      "Barometer",
+      "Hydrometer"
+     ],
+     "answer": "B",
+     "explanation": "A hygrometer measures humidity, a barometer air pressure, a hydrometer the relative density of liquids.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
     }
    ]
   },
@@ -467,7 +497,53 @@
      "explanation": "Barchans (ബർക്കൻ) are crescent-shaped sand dunes built by wind in deserts. Loess is fine wind-blown dust, a cirque is a glacial hollow, and a meander is a bend in a river."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "The transition zone that separates the mantle-core boundary of the earth:",
+     "options": [
+      "Moho Discontinuity",
+      "Lehmann Discontinuity",
+      "Conrad Discontinuity",
+      "Gutenberg Discontinuity"
+     ],
+     "answer": "D",
+     "explanation": "Gutenberg lies between mantle and core, about 2,900 km down. Moho separates crust and mantle. Lehmann separates outer and inner core.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following processes is primarily responsible for the formation of a delta?",
+     "options": [
+      "Glacial erosion",
+      "Wind deposition",
+      "River deposition",
+      "Volcanic activity"
+     ],
+     "answer": "C",
+     "explanation": "A river drops its silt where it slows down at the sea. The Sundarbans delta is an example.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഹിമാലയ പർവ്വതവുമായി ബന്ധപ്പെട്ട തെറ്റായ പ്രസ്താവന ഏത്?\n\n*Which statement about the Himalayas is wrong?*",
+     "options": [
+      "വലനം കാരണം രൂപീകരിക്കപ്പെട്ട മടക്ക് പർവ്വതനിര (Fold mountains formed by folding)",
+      "താരതമ്യേന പ്രായം കുറഞ്ഞ പർവ്വതനിര (A relatively young range)",
+      "സംയോജകസീമയിൽ രൂപം കൊണ്ടത് (Formed at a convergent boundary)",
+      "ഇവയൊന്നുമല്ല (None of these)"
+     ],
+     "answer": "D",
+     "explanation": "All three statements are true, so none is wrong. The Himalayas are young fold mountains formed where the Indian and Eurasian plates meet.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "geo-oceans-maps-environment",
@@ -732,6 +808,51 @@
      "year": 2026,
      "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സമുദ്രനിരപ്പിൽ നിന്നും ഒരേ ഉയരമുള്ള സ്ഥലങ്ങളെ തമ്മിൽ യോജിപ്പിച്ച് ഭൂപടത്തിൽ വരയ്ക്കുന്ന സാങ്കല്പിക രേഖ:\n\n*The imaginary line on a map joining places at the same height above sea level:*",
+     "options": [
+      "കോണ്ടൂർ (Contour)",
+      "ഐസോബാർ (Isobar)",
+      "ഐസോതേം (Isotherm)",
+      "ഐസോഹാലെയ്ൻ (Isohaline)"
+     ],
+     "answer": "A",
+     "explanation": "Isobars join places of equal pressure, isotherms equal temperature and isohalines equal salinity.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഓവർലാപ്പോടു കൂടിയ ഒരു ജോഡി ആകാശീയ ചിത്രങ്ങളിൽ നിന്നും ത്രിമാന ദൃശ്യം ലഭിക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം:\n\n*The instrument used to get a three-dimensional view from an overlapping pair of aerial photographs:*",
+     "options": [
+      "ടെലസ്കോപ്പ് (Telescope)",
+      "സ്റ്റീരിയോസ്കോപ്പ് (Stereoscope)",
+      "മൈക്രോസ്കോപ്പ് (Microscope)",
+      "കാലിഡോസ്കോപ്പ് (Kaleidoscope)"
+     ],
+     "answer": "B",
+     "explanation": "Each eye sees one of the two photographs, and the brain joins them into a view with depth.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which statements are true regarding the 'Kuroshio Current'?  \n(i) A cold sub-arctic current along the east coast of Japan.  \n(ii) A warm current along the east coast of Japan.  \n(iii) It is also known as the Black Current.  \n(iv) It is a branch of the West Wind Drift in the South Atlantic.",
+     "options": [
+      "(ii) and (iii) only",
+      "(i) and (iv) only",
+      "(ii) and (iv) only",
+      "(i) and (ii) only"
+     ],
+     "answer": "A",
+     "explanation": "Kuroshio means 'black current' in Japanese and is warm. The cold current it meets off Japan is the Oyashio.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
     }
    ]
   },
@@ -1028,6 +1149,51 @@
      "year": 2026,
      "paper": "Traffic Superintendent / Junior Assistant (KSINC / KSBC Development Corporation), Q.P. 126/2026/OL (07-07-2026); final answer key",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഉപദ്വീപിയ ഇന്ത്യൻ നദികളിൽ കിഴക്കോട്ട് ഒഴുകുന്നവയെയും പടിഞ്ഞാറോട്ട് ഒഴുകുന്നവയെയും തമ്മിൽ വേർതിരിക്കുന്ന ജലവിഭാജകം ഏത്?\n\n*Which water divide separates the east-flowing and west-flowing rivers of peninsular India?*",
+     "options": [
+      "പശ്ചിമഘട്ടം (Western Ghats)",
+      "പൂർവ്വഘട്ടം (Eastern Ghats)",
+      "രാജ്മഹൽ കുന്നുകൾ (Rajmahal Hills)",
+      "വിന്ധ്യ-സാത്പുര കുന്നുകൾ (Vindhya-Satpura Hills)"
+     ],
+     "answer": "A",
+     "explanation": "Rivers such as the Godavari and Krishna begin in the Western Ghats and flow east.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വിന്ധ്യ-സത്പുര മലനിരകൾക്കിടയിലൂടെ ഒഴുകുന്ന നദിയേത്?\n\n*Which river flows between the Vindhya and Satpura ranges?*",
+     "options": [
+      "ഗംഗ (Ganga)",
+      "നർമ്മദ (Narmada)",
+      "മഹാനദി (Mahanadi)",
+      "ഗോദാവരി (Godavari)"
+     ],
+     "answer": "B",
+     "explanation": "The Narmada flows west through a rift valley into the Arabian Sea.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "നേപ്പാൾ, ഭൂട്ടാൻ, ചൈന എന്നീ അയൽരാജ്യങ്ങളുമായി അതിർത്തി പങ്കിടുന്ന ഇന്ത്യൻ സംസ്ഥാനം ഏത്?\n\n*Which Indian state borders Nepal, Bhutan and China?*",
+     "options": [
+      "അരുണാചൽ പ്രദേശ് (Arunachal Pradesh)",
+      "സിക്കിം (Sikkim)",
+      "വെസ്റ്റ്ബംഗാൾ (West Bengal)",
+      "ഉത്തരാഖണ്ഡ് (Uttarakhand)"
+     ],
+     "answer": "B",
+     "explanation": "Arunachal Pradesh borders Bhutan, China and Myanmar. West Bengal borders Nepal, Bhutan and Bangladesh.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -1285,6 +1451,36 @@
      "year": 2024,
      "paper": "Sales Assistant Gr II, Qn. 102/2024-M, 06-08-2024 (final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഏറ്റവും നീളം കൂടിയ ദേശീയപാത:\n\n*The longest national highway in India:*",
+     "options": [
+      "NH-1",
+      "NH-22",
+      "NH-44",
+      "NH-17"
+     ],
+     "answer": "C",
+     "explanation": "NH-44 runs from Srinagar to Kanyakumari, more than 3,700 km.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഹൂഗ്ലി നദിയിൽ സ്ഥിതിചെയ്യുന്ന തുറമുഖം:\n\n*The port on the Hooghly river:*",
+     "options": [
+      "വിശാഖപട്ടണം (Visakhapatnam)",
+      "ചെന്നൈ (Chennai)",
+      "കൊൽക്കത്ത (Kolkata)",
+      "മുംബൈ (Mumbai)"
+     ],
+     "answer": "C",
+     "explanation": "Kolkata is India's only major river port.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
     }
    ]
   },
@@ -1633,6 +1829,21 @@
      "year": 2024,
      "paper": "Sales Assistant Gr II, Qn. 102/2024-M, 06-08-2024 (final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-08/102-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പാതിരാമണൽ ദ്വീപ് സ്ഥിതി ചെയ്യുന്ന ജില്ല\n\n*In which district is Pathiramanal island?*",
+     "options": [
+      "എറണാകുളം (Ernakulam)",
+      "ആലപ്പുഴ (Alappuzha)",
+      "കണ്ണൂർ (Kannur)",
+      "കൊല്ലം (Kollam)"
+     ],
+     "answer": "B",
+     "explanation": "Pathiramanal is a small island in Vembanad lake near Muhamma, known for its birds.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
     }
    ]
   }

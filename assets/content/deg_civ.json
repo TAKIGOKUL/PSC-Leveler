@@ -660,6 +660,21 @@
      "year": 2024,
      "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (25-05-2024), Q27; final key",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which feature of the Right to Information framework most strengthens citizen oversight of public authorities?",
+     "options": [
+      "Mandatory proactive disclosure of key information",
+      "Exclusive judicial handling of information requests",
+      "Complete exemption of administrative records",
+      "Prior government approval before filing applications"
+     ],
+     "answer": "A",
+     "explanation": "Section 4 of the RTI Act tells public authorities to publish key information without being asked.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
     }
    ]
   },
@@ -948,6 +963,21 @@
      "year": 2024,
      "paper": "Degree Level Common Preliminary Exam 2024 Stage I, Q.P. 038/2024-M (11-05-2024), Q23; final key",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/038-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which Constitutional Amendment introduced the anti-defection provision in the Constitution of India?",
+     "options": [
+      "51st Amendment",
+      "52nd Amendment",
+      "53rd Amendment",
+      "54th Amendment"
+     ],
+     "answer": "B",
+     "explanation": "The 52nd Amendment (1985) added the Tenth Schedule.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
     }
    ]
   },
@@ -1159,7 +1189,53 @@
      "explanation": "Lok Adalats (ലോക് അദാലത്ത്) got statutory status under the Legal Services Authorities Act, 1987; the first was held in Gujarat in 1982. Their awards are final, and no appeal lies against them."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "Who administers the oath of office to the President?",
+     "options": [
+      "Prime Minister",
+      "Vice-President of India",
+      "Chief Justice of India",
+      "Governor"
+     ],
+     "answer": "C",
+     "explanation": "Article 60. If the Chief Justice is absent, the seniormost judge of the Supreme Court does it.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Why is independence of the Judiciary crucial for protection of fundamental rights?",
+     "options": [
+      "It ensures faster justice",
+      "It prevents executive interference",
+      "It enhances legislative authority",
+      "It centralises constitutional power"
+     ],
+     "answer": "B",
+     "explanation": "A court free from government pressure can rule against the government when it violates rights.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which role of the executive involves converting legislative intent into operational policy?",
+     "options": [
+      "Political leadership",
+      "Policy execution",
+      "Judicial supervision",
+      "Constitutional interpretation"
+     ],
+     "answer": "B",
+     "explanation": "The legislature makes the law. The executive carries it out through rules and programmes.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    }
+   ]
   },
   {
    "id": "civ-rights-labour-land",

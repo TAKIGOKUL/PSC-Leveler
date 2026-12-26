@@ -249,7 +249,68 @@
      "explanation": "The 26th Amendment (1971), passed under Indira Gandhi, ended the privy purses (പ്രിവി പഴ്സ്) and privileges promised to former princes at integration. The 7th Amendment (1956) carried out the reorganisation of states."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "1947-ൽ ഇന്ത്യൻ യൂണിയന്റെ ഭാഗമാകുന്നതിന് വേണ്ടിയുള്ള ലയന കരാറിൽ ഒപ്പ് വയ്ക്കുവാൻ വിസമ്മതിച്ച നാട്ടുരാജ്യങ്ങൾ ഏവ?\n\n*Which princely states refused to sign the Instrument of Accession in 1947?*",
+     "options": [
+      "ഹൈദരാബാദ്, ജുനഗഡ്, കാശ്മീർ (Hyderabad, Junagadh, Kashmir)",
+      "തിരുവിതാംകൂർ, ഗ്വാളിയാർ, മേവാ (Travancore, Gwalior, Mewar)",
+      "ബറോഡ, പാട്ടിയാല, ഹൈദരാബാദ് (Baroda, Patiala, Hyderabad)",
+      "ജോധ്പൂർ, കോട്ട, മണിപ്പൂർ (Jodhpur, Kota, Manipur)"
+     ],
+     "answer": "A",
+     "explanation": "Junagadh joined after a referendum, Hyderabad after Operation Polo (1948), and Kashmir signed in October 1947 after the invasion.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭാഷ അടിസ്ഥാനത്തിൽ സംസ്ഥാന രൂപീകരണവുമായി ബന്ധപ്പെട്ട് രൂപീകരിച്ച സംസ്ഥാന പുനഃസംഘടന കമ്മീഷനിലെ അംഗങ്ങൾ:  \n(i) ഫസൽ അലി  \n(ii) സർദാർ കെ.എം. പണിക്കർ  \n(iii) എച്ച്.എൻ. കുൻസ്രു\n\n*Members of the States Reorganisation Commission:  \n(i) Fazl Ali  \n(ii) Sardar K.M. Panikkar  \n(iii) H.N. Kunzru*",
+     "options": [
+      "(i), (ii)",
+      "(i) മാത്രം (only)",
+      "(i), (iii)",
+      "(i), (ii), (iii)"
+     ],
+     "answer": "D",
+     "explanation": "The three-member commission of 1953 was chaired by Fazl Ali. Its report led to the States Reorganisation Act, 1956.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യ വിഭജനത്തെ സംബന്ധിച്ച ശരിയായ പ്രസ്താവന(കൾ):  \n(i) ദ്വി-രാഷ്ട്ര സിദ്ധാന്തമാണ് ഇന്ത്യ വിഭജനത്തിലേക്ക് നയിച്ചത്  \n(ii) പാക്കിസ്ഥാൻ രണ്ട് പ്രദേശങ്ങളായാണ് രൂപം കൊണ്ടത്  \n(iii) പാക്കിസ്ഥാൻ മുസ്ലീം രാഷ്ട്രം ആയപ്പോൾ ഇന്ത്യ ഒരു ഹിന്ദു രാഷ്ട്രമായി മാറി\n\n*Correct statements on Partition:  \n(i) The two-nation theory led to it  \n(ii) Pakistan was formed as two regions  \n(iii) India became a Hindu state when Pakistan became a Muslim state*",
+     "options": [
+      "(i), (ii)",
+      "(i) മാത്രം (only)",
+      "(i), (iii)",
+      "(i), (ii), (iii)"
+     ],
+     "answer": "A",
+     "explanation": "India chose to be a secular state, so (iii) is wrong. East Pakistan became Bangladesh in 1971.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സ്വാതന്ത്ര്യാനന്തരം നാട്ടുരാജ്യങ്ങളെ ഇന്ത്യൻ യൂണിയനിൽ ലയിപ്പിക്കുന്നതിന് സ്വീകരിച്ച മാർഗങ്ങൾ ഏതെല്ലാം?  \ni. സൈനിക നടപടി  \nii. ലയനക്കരാർ  \niii. അനുരഞ്ജനം\n\n*Methods used to merge the princely states into India:  \ni. military action  \nii. Instrument of Accession  \niii. conciliation*",
+     "options": [
+      "i, iii",
+      "ii, iii",
+      "i, ii, iii",
+      "i, ii"
+     ],
+     "answer": "C",
+     "explanation": "Patel and V.P. Menon used talks and the Instrument of Accession. Military action was used in Hyderabad.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    }
+   ]
   },
   {
    "id": "ind-republic-constitution-symbols",
@@ -455,7 +516,53 @@
      "explanation": "Bankim Chandra Chattopadhyay wrote 'Vande Mataram' (ദേശീയ ഗീതം) as part of his novel Anandamath (1882). Gora and Gitanjali are by Tagore, author of the national anthem 'Jana Gana Mana'."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ആദ്യ തെരഞ്ഞെടുപ്പുമായി ബന്ധപ്പെട്ട തെറ്റായ പ്രസ്താവന(കൾ):  \n(i) സുകുമാർ സെൻ ആയിരുന്നു ആദ്യ തെരഞ്ഞെടുപ്പ് കമ്മീഷണർ  \n(ii) 17 കോടി വോട്ടർമാരായിരുന്നു ഉണ്ടായിരുന്നത്  \n(iii) ആനുപാതിക പ്രതിനിധ്യ സമ്പ്രദായത്തിന്റെ അടിസ്ഥാനത്തിലാണ് തെരഞ്ഞെടുപ്പ് നടത്തിയത്\n\n*Wrong statement(s) about India's first general election:  \n(i) Sukumar Sen was the first Election Commissioner  \n(ii) There were 17 crore voters  \n(iii) It was held by proportional representation*",
+     "options": [
+      "(i), (ii)",
+      "(ii) മാത്രം (only)",
+      "(iii) മാത്രം (only)",
+      "(ii), (iii)"
+     ],
+     "answer": "C",
+     "explanation": "Lok Sabha and Assembly elections use the first-past-the-post system: the candidate with the most votes wins.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ ദേശീയഗാനമായ 'ജനഗണമന' രചിച്ചതാരാണ്?\n\n*Who wrote 'Jana Gana Mana', India's national anthem?*",
+     "options": [
+      "രവീന്ദ്രനാഥ ടാഗോർ (Rabindranath Tagore)",
+      "ബങ്കിം ചന്ദ്ര ചാറ്റർജി (Bankim Chandra Chatterjee)",
+      "ശരത് ചന്ദ്ര ചട്ടോപാധ്യായ (Sarat Chandra Chattopadhyay)",
+      "ബങ്കിം ചന്ദ്ര ചട്ടോപാധ്യായ (Bankim Chandra Chattopadhyay)"
+     ],
+     "answer": "A",
+     "explanation": "Tagore's song was adopted as the anthem on 24 January 1950. Bankim Chandra wrote Vande Mataram, the national song.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ ഭരണഘടനയുടെ ആമുഖം എഴുതി തയ്യാറാക്കിയത്\n\n*Who drafted the Preamble of the Indian Constitution?*",
+     "options": [
+      "Dr. B.R. അംബേദ്കർ (Dr. B.R. Ambedkar)",
+      "ജവഹർലാൽ നെഹ്റു (Jawaharlal Nehru)",
+      "Dr. രാജേന്ദ്ര പ്രസാദ് (Dr. Rajendra Prasad)",
+      "സർദാർ വല്ലഭായ് പട്ടേൽ (Sardar Vallabhbhai Patel)"
+     ],
+     "answer": "B",
+     "explanation": "The Preamble is based on the Objectives Resolution that Nehru moved on 13 December 1946.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    }
+   ]
   },
   {
    "id": "ind-wars-security",
@@ -702,7 +809,23 @@
      "explanation": "Soviet Premier Alexei Kosygin (അലക്സി കോസിജിൻ) brought Lal Bahadur Shastri and Ayub Khan together at Tashkent, where the declaration ending the 1965 war was signed on 10 January 1966. Shastri died in Tashkent the next day."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "1999 ലെ കാർഗിൽ യുദ്ധത്തിൽ ഇന്ത്യൻ വ്യോമസേന നടത്തിയ ഓപ്പറേഷൻ ഏത് പേരിലാണ് അറിയപ്പെടുന്നത്?\n\n*What was the Indian Air Force's operation in the 1999 Kargil War called?*",
+     "options": [
+      "ഓപ്പറേഷൻ വിജയ് (Operation Vijay)",
+      "ഓപ്പറേഷൻ അനന്ത (Operation Anantha)",
+      "ഓപ്പറേഷൻ സഫേദ് സാഗർ (Operation Safed Sagar)",
+      "ഓപ്പറേഷൻ മേഘദൂത് (Operation Meghdoot)"
+     ],
+     "answer": "C",
+     "explanation": "Safed Sagar was the Air Force's part. Operation Vijay was the Army's. Meghdoot (1984) secured Siachen.",
+     "year": 2024,
+     "paper": "Last Grade Servants, Pathanamthitta, Idukki, Malappuram, Kannur, Q.P. 165/2024-M (test 23-11-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-11/165-24%20M%20%28A%29.pdf"
+    }
+   ]
   },
   {
    "id": "ind-plans-development",
@@ -1377,6 +1500,36 @@
      "year": 2023,
      "paper": "Computer Operator, Kerala State Poultry Dev. Corp. (Degree Level Main 2022), Qn. 82/2023/OL, 14-06-2023 (final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2023-06/malayalam_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Who introduced the Twenty-Point Programme?",
+     "options": [
+      "Indira Gandhi",
+      "Rajiv Gandhi",
+      "Narasimha Rao",
+      "V P Singh"
+     ],
+     "answer": "A",
+     "explanation": "Indira Gandhi announced it in July 1975, during the Emergency, to fight poverty and help weaker sections.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുടെ മിസൈൽ മാൻ എന്നറിയപ്പെടുന്നത് ആരെയാണ്?\n\n*Who is known as the Missile Man of India?*",
+     "options": [
+      "ഡോ. എ.പി.ജെ. അബ്ദുൾ കലാം (Dr. A.P.J. Abdul Kalam)",
+      "ഡോ. സി.വി. രാമൻ (Dr. C.V. Raman)",
+      "ഡോ. ഹോമി ജെ. ഭാഭ (Dr. Homi J. Bhabha)",
+      "വിക്രം സാരാഭായി (Vikram Sarabhai)"
+     ],
+     "answer": "A",
+     "explanation": "Dr. Kalam led the missile programme that produced Agni and Prithvi. He was President from 2002 to 2007.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
     }
    ]
   },
@@ -1625,7 +1778,38 @@
      "explanation": "The Indus Waters Treaty (സിന്ധു നദീജല കരാർ) between Nehru and Ayub Khan was brokered by the World Bank in 1960. It gave the eastern rivers to India and the western rivers mainly to Pakistan."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "Which among the following was not included among the principles of India's Foreign Policy?",
+     "options": [
+      "Non-alignment",
+      "Peaceful co-existence",
+      "Promotion of international peace",
+      "Policy of interference and settling in other country's internal affairs"
+     ],
+     "answer": "D",
+     "explanation": "Panchsheel (1954) says the opposite: non-interference in each other's internal affairs.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയുമായി ഏറ്റവും കുറവ് അതിർത്തി പങ്കിടുന്ന അയൽരാജ്യമേത്?\n\n*Which neighbour shares the shortest border with India?*",
+     "options": [
+      "ബംഗ്ലാദേശ് (Bangladesh)",
+      "പാക്കിസ്ഥാൻ (Pakistan)",
+      "അഫ്ഗാനിസ്ഥാൻ (Afghanistan)",
+      "ചൈന (China)"
+     ],
+     "answer": "C",
+     "explanation": "The border with Afghanistan is about 106 km, in Pakistan-occupied Kashmir. The longest is with Bangladesh, about 4,096 km.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    }
+   ]
   }
  ]
 }

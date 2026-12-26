@@ -270,6 +270,36 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Neither Mr. Gupta's sons nor his daughter ———— to the gym regularly.",
+     "options": [
+      "gone",
+      "go",
+      "going",
+      "goes"
+     ],
+     "answer": "D",
+     "explanation": "With 'neither … nor', the verb agrees with the nearer subject. 'Daughter' is singular.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct verb form: Every member of the review committee __________ required to sign the attendance sheet.",
+     "options": [
+      "are",
+      "were",
+      "is",
+      "have"
+     ],
+     "answer": "C",
+     "explanation": "'Every' takes a singular verb.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
     }
    ]
   },
@@ -527,6 +557,36 @@
      "year": 2024,
      "paper": "LDC / Junior Assistant 2024, Q. code 041/2024 (booklet A, test 18.04.2024; answer from PSC provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "If she called me, I ———— the party.",
+     "options": [
+      "attended",
+      "would attend",
+      "will attend",
+      "would have attended"
+     ],
+     "answer": "B",
+     "explanation": "Second conditional: if + past simple, then would + verb.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Identify the sentence with the correct use of a modal verb.",
+     "options": [
+      "I can went to the store yesterday.",
+      "You must to finish your homework before the deadline.",
+      "She might can help you with the math problem.",
+      "We should bring an umbrella in case of rain."
+     ],
+     "answer": "D",
+     "explanation": "A modal takes the plain verb with no 'to', and two modals can't be used together.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
     }
    ]
   },
@@ -862,6 +922,21 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "I am older than you, ————?",
+     "options": [
+      "isn't I?",
+      "am I?",
+      "are I?",
+      "aren't I?"
+     ],
+     "answer": "D",
+     "explanation": "The tag for 'I am' is 'aren't I?'.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
     }
    ]
   },
@@ -1135,6 +1210,36 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Change into indirect speech: He said, \"I will return this book tomorrow\".",
+     "options": [
+      "He promised that he would return that book the next day",
+      "He said he will return the book tomorrow",
+      "He offered to return the book tomorrow",
+      "He promised he would return the book next day"
+     ],
+     "answer": "A",
+     "explanation": "Will becomes would, this becomes that, and tomorrow becomes the next day.",
+     "year": 2025,
+     "paper": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.), Q.P. 72/2025-M (test 28-06-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Identify the correct sentence:",
+     "options": [
+      "The officer avoided to answer the query directly.",
+      "The officer avoided answer the query directly.",
+      "The officer avoided answering the query directly.",
+      "The officer avoided for answering the query directly."
+     ],
+     "answer": "C",
+     "explanation": "'Avoid' is followed by a gerund (-ing form).",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
     }
    ]
   },
@@ -1342,7 +1447,53 @@
      "explanation": "A simple sentence has only one finite verb. 'Having finished' is a participle, so 'Having finished his work, he went home' is simple. The 'and' version is compound and the 'when' version is complex."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "Complete the sentence choosing the suitable word: No sooner did I get into the bus, __________ it began to rain.",
+     "options": [
+      "though",
+      "that",
+      "then",
+      "than"
+     ],
+     "answer": "D",
+     "explanation": "'No sooner' is a comparative, so it takes 'than'. 'Hardly' and 'scarcely' take 'when'.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "If only I were young again! Change the above exclamatory sentence into an assertive sentence.  \n(i) I want to be young again.  \n(ii) I wish I were young again.  \n(iii) I wish I was young again.  \n(iv) none of these",
+     "options": [
+      "(ii)",
+      "(i)",
+      "(iii)",
+      "(iv)"
+     ],
+     "answer": "A",
+     "explanation": "'If only' shows a wish that can't come true, so use 'I wish' with 'were'.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "I would rather have tea ———— coffee.",
+     "options": [
+      "than",
+      "to",
+      "for",
+      "but"
+     ],
+     "answer": "A",
+     "explanation": "'Would rather' is followed by 'than'. 'Prefer' is followed by 'to'.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "eng-vocabulary-words",
@@ -1659,6 +1810,21 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Diana's shoes were the perfect ———— to her entire outfit.",
+     "options": [
+      "compliment",
+      "complement",
+      "implement",
+      "instrument"
+     ],
+     "answer": "B",
+     "explanation": "A complement completes something. A compliment is praise.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
     }
    ]
   },
@@ -1946,6 +2112,36 @@
      "year": 2026,
      "paper": "Sergeant / Assistant Manager / Assistant / LDC and other posts, Q. code 069/2026 (booklet A, test 25.07.2026; answer from PSC final key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Substitute the underlined phrase: Susan doesn't go to church as she calls herself *someone who doesn't believe in the existence of God*.",
+     "options": [
+      "theist",
+      "pantheist",
+      "polytheist",
+      "atheist"
+     ],
+     "answer": "D",
+     "explanation": "The prefix a- means 'without'. A polytheist believes in many gods.",
+     "year": 2024,
+     "paper": "Clerk (LDC), Ernakulam and Wayanad, Q.P. 133/2024-M (test 05-10-2024; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "What does the idiom 'To bell the cat' mean?",
+     "options": [
+      "To warn others of danger",
+      "To undertake a risky task for the common good",
+      "To act foolishly",
+      "To make a loud complaint"
+     ],
+     "answer": "B",
+     "explanation": "It comes from the fable where the mice want a bell on the cat but no one dares to tie it.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
     }
    ]
   }

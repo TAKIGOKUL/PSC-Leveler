@@ -247,7 +247,38 @@
      "explanation": "Om Prakash Mathur became Kerala's 29th Governor (ഗവർണർ) on 23 October 2026, succeeding Rajendra Vishwanath Arlekar, who had sworn in the Satheesan ministry in May 2026."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "നിക്ഷേപം ആകർഷിക്കുക എന്ന ഉദ്ദേശ്യത്തോടെ 2025 ഫെബ്രുവരിയിൽ കൊച്ചിയിൽ നടന്ന ഉച്ചകോടിയേത്?\n\n*Which summit was held in Kochi in February 2025 to attract investment?*",
+     "options": [
+      "കൊച്ചി ഇൻവെസ്റ്റ്മെന്റ് സമ്മിറ്റ് (Kochi Investment Summit)",
+      "കേരള എക്കണോമിക് ഫോറം (Kerala Economic Forum)",
+      "ഇൻവെസ്റ്റ് കേരള ഗ്ലോബൽ സമ്മിറ്റ് (Invest Kerala Global Summit)",
+      "കേരള ഡെവലപ്മെന്റ് കോൺക്ലേവ് (Kerala Development Conclave)"
+     ],
+     "answer": "C",
+     "explanation": "The Invest Kerala Global Summit was held on 21 and 22 February 2025.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "The Kerala State Budget 2026-27 introduced a monthly grant of Rs. 1,000 to which administrative body from November 2025?",
+     "options": [
+      "Grama Panchayats",
+      "Kudumbasree Area Development Societies (ADS)",
+      "Block Samitis",
+      "District Planning Committees"
+     ],
+     "answer": "B",
+     "explanation": "The ADS is the ward-level tier of Kudumbashree, between the neighbourhood group and the CDS.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    }
+   ]
   },
   {
    "id": "cur-india-2026",
@@ -493,7 +524,23 @@
      "explanation": "Vyommitra (വ്യോമമിത്ര) is the robot for Gaganyaan's G1 flight, which was targeted for December 2026 but slipped to 2027. Vikram and Pragyan were Chandrayaan's lander and rover; Anvesha was the satellite lost on PSLV-C62."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യയിലെ ഇപ്പോഴത്തെ മുഖ്യ തെരഞ്ഞെടുപ്പ് കമ്മീഷണർ ആരാണ്? (2026 ഓഗസ്റ്റ്)\n\n*Who is the Chief Election Commissioner of India? (asked in August 2026)*",
+     "options": [
+      "രാജീവ് കുമാർ (Rajiv Kumar)",
+      "ഗ്യാനേഷ് കുമാർ (Gyanesh Kumar)",
+      "ഡോ. വിവേക് ജോഷി (Dr. Vivek Joshi)",
+      "സുകുമാർ സെൻ (Sukumar Sen)"
+     ],
+     "answer": "B",
+     "explanation": "Gyanesh Kumar took over in February 2025 as the 26th CEC. Sukumar Sen was the first.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    }
+   ]
   },
   {
    "id": "cur-states-economy-environment-2026",
@@ -1218,7 +1265,38 @@
      "explanation": "Spain's Rodri won the Golden Ball as Spain took their second World Cup. Mbappé won the Golden Boot (10 goals) and Unai Simón the Golden Glove."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "2026-ലെ ഏഷ്യൻ ഗെയിംസിന് വേദിയാകുന്ന രാജ്യം:\n\n*The host country of the 2026 Asian Games:*",
+     "options": [
+      "ചൈന (China)",
+      "ഖത്തർ (Qatar)",
+      "ജപ്പാൻ (Japan)",
+      "ഇന്ത്യ (India)"
+     ],
+     "answer": "C",
+     "explanation": "The 20th Asian Games were given to Aichi-Nagoya in Japan. The 2022 Games were in Hangzhou, China.",
+     "year": 2026,
+     "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which Indian cricketer was inducted into the ICC Cricket Hall of Fame in June 2025?",
+     "options": [
+      "Virat Kohli",
+      "Mahendra Singh Dhoni",
+      "Rohit Sharma",
+      "Shikhar Dhawan"
+     ],
+     "answer": "B",
+     "explanation": "M.S. Dhoni won all three ICC men's limited-overs titles as captain.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    }
+   ]
   },
   {
    "id": "cur-awards-2026",

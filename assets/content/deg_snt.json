@@ -269,6 +269,21 @@
      "year": 2024,
      "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (booklet A, test 25-05-2024; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "The enzyme which helps in protein digestion in humans:",
+     "options": [
+      "Sucrase",
+      "Lipase",
+      "Trypsin",
+      "Maltase"
+     ],
+     "answer": "C",
+     "explanation": "Trypsin comes from the pancreas. Lipase digests fat. Sucrase and maltase digest sugars.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
     }
    ]
   },
@@ -480,7 +495,53 @@
      "explanation": "World AIDS Day (ലോക എയ്ഡ്സ് ദിനം) is 1 December. 24 March is World TB Day, 14 November World Diabetes Day and 7 April World Health Day."
     }
    ],
-   "pyqs": []
+   "pyqs": [
+    {
+     "type": "mcq",
+     "q": "Which statements are correct about primary health care?  \n(i) It promotes equitable distribution of health services.  \n(ii) It depends on specialized hospital care.  \n(iii) Community participation is a key principle.",
+     "options": [
+      "Only (i)",
+      "Only (i) and (iii)",
+      "Only (ii) and (iii)",
+      "All of the above"
+     ],
+     "answer": "B",
+     "explanation": "The Alma-Ata Declaration (1978) based primary health care on fair access and community participation, not specialist hospitals.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "The causative organism of Chicken pox is a:",
+     "options": [
+      "Virus",
+      "Bacteria",
+      "Fungus",
+      "Protozoa"
+     ],
+     "answer": "A",
+     "explanation": "Chickenpox is caused by the varicella-zoster virus. It can return later in life as shingles.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which hypothesis suggests that poor nutrition during foetal development can lead to long-term changes in metabolism and organ function, increasing the risk of adult diseases such as type 2 diabetes and hypertension?",
+     "options": [
+      "Germ Theory",
+      "Barker Hypothesis",
+      "Miasma Theory",
+      "Central Dogma"
+     ],
+     "answer": "B",
+     "explanation": "David Barker linked low birth weight with heart disease and diabetes in adult life.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    }
+   ]
   },
   {
    "id": "snt-scientists-institutions",
@@ -737,6 +798,21 @@
      "year": 2024,
      "paper": "Degree Level Common Preliminary Exam 2024 Stage III (Cat. 433/2023 etc.), Q.P. 071/2024-M (booklet A, test 15-06-2024; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-06/71-24%20M%20%28A%29.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "The Nobel prize in Medicine 2024 was awarded to",
+     "options": [
+      "Katalin Kariko and Drew Weissman",
+      "Victor Ambros and Gary Ruvkun",
+      "Svante Paabo",
+      "David Julius and Ardem Patapoutian"
+     ],
+     "answer": "B",
+     "explanation": "Ambros and Ruvkun discovered microRNA. Kariko and Weissman won in 2023 for the work behind mRNA vaccines.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
     }
    ]
   },
@@ -1033,6 +1109,21 @@
      "year": 2025,
      "paper": "Graduate Level Preliminary Exam (SI of Police, RFO, Excise Inspector etc.), Q.P. 056/2025-M (booklet A, test 24-05-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ISRO successfully launched the EOS-08 Earth Observation Satellite on:",
+     "options": [
+      "1 January 2024",
+      "16 August 2024",
+      "17 February 2024",
+      "22 July 2024"
+     ],
+     "answer": "B",
+     "explanation": "EOS-08 went up from Sriharikota on SSLV-D3, the third development flight of the small rocket.",
+     "year": 2025,
+     "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
     }
    ]
   },
@@ -1305,6 +1396,21 @@
      "year": 2024,
      "paper": "Degree Level Common Preliminary Exam 2024 Stage II, Q.P. 047/2024 (booklet A, test 25-05-2024; answer from provisional key)",
      "source": "https://www.keralapsc.gov.in/sites/default/files/2024-05/47-24%20%28A%29_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "India's National Green Hydrogen Mission aims to:",
+     "options": [
+      "Promote Blue hydrogen imports",
+      "Increase coal-based hydrogen production",
+      "Develop India as a global hub for green hydrogen",
+      "Replace renewable energy targets"
+     ],
+     "answer": "C",
+     "explanation": "Approved in January 2023, it targets at least 5 million tonnes of green hydrogen a year by 2030.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
     }
    ]
   },
@@ -1900,6 +2006,21 @@
      "year": 2025,
      "paper": "Graduate Level Preliminary Exam (SI of Police, RFO, Excise Inspector etc.), Q.P. 056/2025-M (booklet A, test 24-05-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "Which statements are correct about the National STI Observatory proposed under STIP 2020?  \n(i) It will act as a central repository of STI related data.  \n(ii) It will support evidence-based policy making.  \n(iii) It will function as a funding agency for scientific research.",
+     "options": [
+      "Only (i) and (ii)",
+      "Only (ii) and (iii)",
+      "Only (i) and (iii)",
+      "All the above"
+     ],
+     "answer": "A",
+     "explanation": "STI means science, technology and innovation. The Observatory collects data and does not fund research.",
+     "year": 2026,
+     "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
     }
    ]
   }
