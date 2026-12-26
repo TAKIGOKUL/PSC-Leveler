@@ -346,6 +346,21 @@
      "year": 2025,
      "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഏറ്റവും വലിയ ഗ്രഹമായ വ്യാഴത്തെക്കുറിച്ച് പഠിക്കാൻ നാസ വിക്ഷേപിച്ച ഉപഗ്രഹം:\n\n*The NASA spacecraft sent to study Jupiter:*",
+     "options": [
+      "മംഗൾയാൻ (Mangalyaan)",
+      "ആസ്ട്രോസാറ്റ് (Astrosat)",
+      "ജ്യൂണോ (Juno)",
+      "മാവേൻ (MAVEN)"
+     ],
+     "answer": "C",
+     "explanation": "Juno was launched in 2011 and reached Jupiter in 2016. MAVEN and Mangalyaan went to Mars.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -644,6 +659,21 @@
      "year": 2025,
      "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരാറ്റത്തിന്റെ N ഷെല്ലിൽ ഉൾക്കൊള്ളാൻ കഴിയുന്ന പരമാവധി ഇലക്ട്രോണുകളുടെ എണ്ണം എത്ര?\n\n*The most electrons the N shell can hold:*",
+     "options": [
+      "8",
+      "16",
+      "32",
+      "24"
+     ],
+     "answer": "C",
+     "explanation": "N is the fourth shell: 2n² = 2 × 16 = 32. K holds 2, L 8 and M 18.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -966,6 +996,36 @@
      "year": 2024,
      "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഘനജലത്തിന്റെ രാസസൂത്രം ഏത്?\n\n*The formula of heavy water:*",
+     "options": [
+      "H₂O",
+      "CO₂",
+      "D₂O",
+      "N₂O"
+     ],
+     "answer": "C",
+     "explanation": "D is deuterium, an isotope of hydrogen. Heavy water slows neutrons in a nuclear reactor.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ടെസ്റ്റ് ട്യൂബിൽ നിന്നും പുറത്തുവരുന്ന വാതകത്തിന് നേരെ എരിയുന്ന തീക്കൊള്ളി കാണിച്ചപ്പോൾ തീക്കൊള്ളി അണയുകയും വാതകം ശബ്ദത്തോടെ കത്തുകയും ചെയ്തു. ഇത് ഏത് വാതകം?\n\n*A burning splinter held to a gas goes out and the gas burns with a pop. Which gas is it?*",
+     "options": [
+      "ഹൈഡ്രജൻ (Hydrogen)",
+      "ഓക്സിജൻ (Oxygen)",
+      "നൈട്രജൻ (Nitrogen)",
+      "കാർബൺ ഡൈ ഓക്സൈഡ് (Carbon dioxide)"
+     ],
+     "answer": "A",
+     "explanation": "Hydrogen burns but does not help other things burn. Oxygen makes a glowing splinter flame up.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -1325,6 +1385,21 @@
      "year": 2025,
      "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അപദ്രവ്യങ്ങൾക്ക് അയിരിനേക്കാൾ സാന്ദ്രത കുറവാണെങ്കിൽ ഉപയോഗപ്പെടുത്തുന്ന സാന്ദ്രണ മാർഗ്ഗം ഏത്?\n\n*Which method is used to concentrate an ore when its impurities are lighter than the ore?*",
+     "options": [
+      "കാന്തിക വിഭജനം (Magnetic separation)",
+      "ലീച്ചിംഗ് (Leaching)",
+      "പ്ലവനപ്രക്രിയ (Froth flotation)",
+      "ജലപ്രവാഹത്തിൽ കഴുകിയെടുക്കൽ (Washing in a stream of water)"
+     ],
+     "answer": "D",
+     "explanation": "Froth flotation is for sulphide ores, where the ore is lighter. Leaching is used for bauxite.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
     }
    ]
   },
@@ -1959,6 +2034,66 @@
      "year": 2026,
      "paper": "Last Grade Servants / LDC and other posts, Q.P. 080/2026-M (test 22-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ പറയുന്നവയിൽ ഇലകൾക്ക് ചുവപ്പ് നിറം നൽകുന്ന വർണ്ണകമേത്?\n\n*Which pigment gives leaves a red colour?*",
+     "options": [
+      "കരോട്ടിൻ (Carotene)",
+      "ക്ലോറോഫിൽ (Chlorophyll)",
+      "ആന്തോസയനിൻ (Anthocyanin)",
+      "സാന്തോഫിൽ (Xanthophyll)"
+     ],
+     "answer": "C",
+     "explanation": "Chlorophyll is green, carotene orange-yellow and xanthophyll yellow.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇരപിടിയൻ സസ്യങ്ങൾ അവ വളരുന്ന മണ്ണിൽ ഏതു മൂലകത്തിന്റെ അഭാവം ഉണ്ടാകുമ്പോഴാണ് പ്രാണികളെ പിടിക്കാനുള്ള കഴിവ് ആർജിക്കുന്നത്?\n\n*Insect-eating plants catch insects because the soil lacks which element?*",
+     "options": [
+      "നൈട്രജൻ (Nitrogen)",
+      "ഫോസ്ഫറസ് (Phosphorus)",
+      "കാർബൺ (Carbon)",
+      "പൊട്ടാസ്യം (Potassium)"
+     ],
+     "answer": "A",
+     "explanation": "Pitcher plant, sundew and Venus flytrap are examples.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രകാശസംശ്ലേഷണപ്രക്രിയയുടെ ഭാഗമായി സസ്യങ്ങൾ പുറത്തേക്ക് വിടുന്ന ഓക്സിജൻ വാതകം എന്തിന്റെ വിഘടനഫലമായി ഉണ്ടാകുന്നതാണ്?\n\n*The oxygen given off in photosynthesis comes from the splitting of:*",
+     "options": [
+      "കാർബൺ ഡൈ ഓക്സൈഡ് (Carbon dioxide)",
+      "സൾഫർ ഡൈ ഓക്സൈഡ് (Sulphur dioxide)",
+      "ജലം (Water)",
+      "മഗ്നീഷ്യം ഡൈ ഓക്സൈഡ് (Magnesium dioxide)"
+     ],
+     "answer": "C",
+     "explanation": "Light splits water into hydrogen and oxygen. This is called photolysis.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പയറു വർഗ്ഗത്തിൽപ്പെട്ട സസ്യങ്ങളുടെ വേരുകളിൽ വസിച്ച് നൈട്രജനെ വലിച്ചെടുക്കുന്ന ബാക്ടീരിയ:\n\n*The bacterium that lives in the roots of pulses and takes in nitrogen:*",
+     "options": [
+      "റൈസോബിയം (Rhizobium)",
+      "അസറ്റോബാക്ടർ (Azotobacter)",
+      "ലാക്ടോബസില്ലസ് (Lactobacillus)",
+      "മൈക്കോപ്ലാസ്മ (Mycoplasma)"
+     ],
+     "answer": "A",
+     "explanation": "Azotobacter lives free in the soil. Lactobacillus turns milk into curd.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   }

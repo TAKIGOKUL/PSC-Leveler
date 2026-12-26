@@ -425,6 +425,36 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "a യും b യും ഒറ്റസംഖ്യകളായാൽ താഴെ പറയുന്നവയിൽ ഇരട്ടസംഖ്യ ആകുന്നത് ഏത്?\n\n*If a and b are odd numbers, which of these is even?*",
+     "options": [
+      "a × b",
+      "a × b + 2",
+      "a + b + 1",
+      "a + b"
+     ],
+     "answer": "D",
+     "explanation": "Odd + odd is even, and odd × odd is odd.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "14-ന്റെയും 16-ന്റെയും ഗുണിതമായി വരുന്ന ഏറ്റവും ചെറിയ സംഖ്യ ഏത്?\n\n*The smallest number that is a multiple of both 14 and 16:*",
+     "options": [
+      "28",
+      "132",
+      "112",
+      "32"
+     ],
+     "answer": "C",
+     "explanation": "14 = 2 × 7 and 16 = 2⁴. LCM = 2⁴ × 7 = 112.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -799,6 +829,81 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "8 ÷ 4 + 2 × 4 =",
+     "options": [
+      "16",
+      "1/3",
+      "10",
+      "1"
+     ],
+     "answer": "C",
+     "explanation": "Divide and multiply first: 2 + 8 = 10.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "1 + 2½ + 3⅓ =",
+     "options": [
+      "6/41",
+      "41/6",
+      "32/5",
+      "5/32"
+     ],
+     "answer": "B",
+     "explanation": "Whole numbers: 6. Fractions: 1/2 + 1/3 = 5/6. Total 6⅚ = 41/6.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "50 − 15 ÷ 3 × 10 + 27 എത്ര?\n\n*What is 50 − 15 ÷ 3 × 10 + 27?*",
+     "options": [
+      "27",
+      "177",
+      "76.5",
+      "82"
+     ],
+     "answer": "A",
+     "explanation": "15 ÷ 3 × 10 = 50, so 50 − 50 + 27 = 27.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "3ˣ = 729 ആയാൽ 3ˣ⁻¹ എത്ര?\n\n*If 3ˣ = 729, what is 3ˣ⁻¹?*",
+     "options": [
+      "243",
+      "728",
+      "81",
+      "730"
+     ],
+     "answer": "A",
+     "explanation": "Divide by 3: 729 ÷ 3 = 243.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "21 + 16 ÷ 2 × 4 − 5 =",
+     "options": [
+      "18",
+      "48",
+      "38",
+      "12.3"
+     ],
+     "answer": "B",
+     "explanation": "16 ÷ 2 × 4 = 32, so 21 + 32 − 5 = 48.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -1172,6 +1277,81 @@
      "year": 2026,
      "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സംഖ്യയുടെ 15% എന്നത് 27 ആയാൽ സംഖ്യ കാണുക:\n\n*15% of a number is 27. Find the number:*",
+     "options": [
+      "180",
+      "27",
+      "90",
+      "18"
+     ],
+     "answer": "A",
+     "explanation": "27 × 100 ÷ 15 = 180.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "400 രൂപയ്ക്ക് വാങ്ങിയ ഒരു സാധനം 440 രൂപയ്ക്ക് വിറ്റാൽ ലാഭശതമാനം എത്ര?\n\n*Bought at ₹400 and sold at ₹440. What is the profit per cent?*",
+     "options": [
+      "20",
+      "10",
+      "40",
+      "5"
+     ],
+     "answer": "B",
+     "explanation": "Profit is 40. 40 ÷ 400 × 100 = 10%.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "സോനു ഒരു സൈക്കിൾ 1,500 രൂപയ്ക്ക് വാങ്ങി. 15% ലാഭത്തിൽ സൈക്കിൾ ഹരിക്ക് വിറ്റു. എങ്കിൽ വിറ്റവില എത്ര?\n\n*Sonu bought a cycle for ₹1,500 and sold it to Hari at 15% profit. What was the selling price?*",
+     "options": [
+      "1515",
+      "1625",
+      "1550",
+      "1725"
+     ],
+     "answer": "D",
+     "explanation": "15% of 1500 is 225. 1500 + 225 = 1725.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഏത് സംഖ്യയുടെ 40% ആണ് 32?\n\n*32 is 40% of which number?*",
+     "options": [
+      "80",
+      "60",
+      "64",
+      "8"
+     ],
+     "answer": "A",
+     "explanation": "32 × 100 ÷ 40 = 80.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സുധീർ ഒരു അലമാര 13,600 രൂപയ്ക്ക് വാങ്ങി, യാത്ര ചെലവ് 400 രൂപ. അയാൾ അലമാര 16,800 രൂപയ്ക്ക് വിറ്റാൽ ലാഭ ശതമാനം എത്ര?\n\n*Sudheer bought an almirah for ₹13,600 and spent ₹400 on transport. It was sold for ₹16,800. What was the profit per cent?*",
+     "options": [
+      "40",
+      "20",
+      "30",
+      "25"
+     ],
+     "answer": "B",
+     "explanation": "Total cost is 14,000 and profit 2,800. 2,800 ÷ 14,000 = 20%.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -1483,6 +1663,21 @@
      "explanation": "1% a month is 12% a year.",
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "2400 രൂപയ്ക്ക് 2 വർഷത്തെ പലിശ 384 രൂപ ആയാൽ പലിശ നിരക്ക് എത്ര ശതമാനം?\n\n*The interest on ₹2400 for 2 years is ₹384. What is the rate?*",
+     "options": [
+      "10",
+      "24",
+      "12",
+      "8"
+     ],
+     "answer": "D",
+     "explanation": "R = 384 × 100 ÷ (2400 × 2) = 8%.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
@@ -1860,6 +2055,66 @@
      "year": 2026,
      "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "A : B = 1 : 3, B : C = 4 : 5 ആയാൽ A : C എത്ര?\n\n*If A : B = 1 : 3 and B : C = 4 : 5, what is A : C?*",
+     "options": [
+      "15 : 4",
+      "4 : 15",
+      "1 : 5",
+      "1 : 4"
+     ],
+     "answer": "B",
+     "explanation": "A/C = 1/3 × 4/5 = 4/15.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "a : b = 2 : 5, b : c = 4 : 3 ആയാൽ a : b : c എത്ര?\n\n*If a : b = 2 : 5 and b : c = 4 : 3, what is a : b : c?*",
+     "options": [
+      "7 : 9 : 7",
+      "8 : 20 : 15",
+      "10 : 8 : 15",
+      "7 : 10 : 9"
+     ],
+     "answer": "B",
+     "explanation": "Make b the same (20): 8 : 20 and 20 : 15.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "35, 28, x, 42, 32 ഇവയുടെ ശരാശരി 36 ആയാൽ x ന്റെ വില എത്ര?\n\n*The average of 35, 28, x, 42 and 32 is 36. What is x?*",
+     "options": [
+      "36",
+      "41",
+      "38",
+      "43"
+     ],
+     "answer": "D",
+     "explanation": "5 × 36 = 180, and 180 − 137 = 43.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "അമ്മയുടെയും മകളുടെയും വയസ്സുകളുടെ തുക 56 ആണ്. നാലുവർഷം കഴിഞ്ഞാൽ അമ്മയുടെ വയസ്സ് മകളുടെ വയസ്സിന്റെ മൂന്നിരട്ടിയാവും. അമ്മയുടെ ഇപ്പോഴത്തെ വയസ്സെത്ര?\n\n*A mother and daughter's ages add up to 56. In 4 years the mother will be three times the daughter's age. How old is the mother now?*",
+     "options": [
+      "48",
+      "44",
+      "38",
+      "42"
+     ],
+     "answer": "B",
+     "explanation": "In 4 years the sum is 64, split 3 : 1 as 48 and 16. 48 − 4 = 44.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -2194,6 +2449,21 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരാൾ 75 km/hr വേഗത്തിൽ കാറോടിക്കുന്നു. എങ്കിൽ 50 മിനിട്ടിൽ അയാൾ സഞ്ചരിച്ച ദൂരം എത്ര?\n\n*A person drives at 75 km/h. How far do they go in 50 minutes?*",
+     "options": [
+      "65 കി.മീ. (65 km)",
+      "62.5 കി.മീ. (62.5 km)",
+      "60.5 കി.മീ. (60.5 km)",
+      "61.5 കി.മീ. (61.5 km)"
+     ],
+     "answer": "B",
+     "explanation": "75 × 50 ÷ 60 = 62.5 km.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
     }
    ]
   },
@@ -2545,6 +2815,51 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു സമചതുരത്തിന്റെ ചുറ്റളവ് 16 സെ.മീ. ആയാൽ അതിന്റെ പരപ്പളവ് എത്ര ച.സെ.മീ. ആയിരിക്കും?\n\n*A square has a perimeter of 16 cm. What is its area in sq cm?*",
+     "options": [
+      "64",
+      "32",
+      "8",
+      "16"
+     ],
+     "answer": "D",
+     "explanation": "Side = 16 ÷ 4 = 4 cm. Area = 4 × 4 = 16.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "4, 7, 10, …. എന്ന സമാന്തര ശ്രേണിയുടെ 101-ാം പദം എത്ര?\n\n*The 101st term of 4, 7, 10, …*",
+     "options": [
+      "105",
+      "340",
+      "304",
+      "101"
+     ],
+     "answer": "C",
+     "explanation": "a + 100d = 4 + 300 = 304.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ചതുരാകൃതിയിലുള്ള ഒരു പുരയിടത്തിന് 50 മീറ്റർ നീളമുണ്ട്. പരപ്പളവ് 1500 ച.മീ. ആയാൽ പുരയിടത്തിന് ചുറ്റും കെട്ടുന്ന വേലിയുടെ നീളം എത്ര?\n\n*A rectangular plot is 50 m long and has an area of 1500 sq m. How long is the fence around it?*",
+     "options": [
+      "160 മീ. (160 m)",
+      "80 മീ. (80 m)",
+      "1500 മീ. (1500 m)",
+      "100 മീ. (100 m)"
+     ],
+     "answer": "A",
+     "explanation": "Width = 1500 ÷ 50 = 30 m. Perimeter = 2 × (50 + 30) = 160 m.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
     }
    ]
   }

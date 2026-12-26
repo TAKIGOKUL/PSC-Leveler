@@ -372,6 +372,36 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വസ്തുവിന്റെ സ്വന്തം അക്ഷത്തെ അടിസ്ഥാനമാക്കിയുള്ള ചലനമാണ്:\n\n*The movement of an object about its own axis:*",
+     "options": [
+      "പരിക്രമണം (Revolution)",
+      "ഭ്രമണം (Rotation)",
+      "വർത്തുളചലനം (Circular motion)",
+      "നേർരേഖാചലനം (Straight-line motion)"
+     ],
+     "answer": "B",
+     "explanation": "The Earth's rotation gives day and night. Its revolution around the Sun gives the seasons.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വസ്തുവിന് യൂണിറ്റ് സമയത്തിലുണ്ടാകുന്ന സ്ഥാനാന്തരം:\n\n*The displacement of an object in unit time:*",
+     "options": [
+      "വേഗം (Speed)",
+      "ത്വരണം (Acceleration)",
+      "മന്ദീകരണം (Retardation)",
+      "പ്രവേഗം (Velocity)"
+     ],
+     "answer": "D",
+     "explanation": "Speed uses distance and velocity uses displacement. Both are in m/s.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -802,6 +832,96 @@
      "year": 2025,
      "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആകാശത്തിന്റെ നീലനിറത്തിന് കാരണമായ പ്രകാശ പ്രതിഭാസം ഏത്?\n\n*Which effect of light makes the sky blue?*",
+     "options": [
+      "അപവർത്തനം (Refraction)",
+      "പ്രതിഫലനം (Reflection)",
+      "വിസരണം (Scattering)",
+      "പൂർണ്ണാന്തര പ്രതിഫലനം (Total internal reflection)"
+     ],
+     "answer": "C",
+     "explanation": "Blue light scatters more than red, as its wavelength is shorter. Lord Rayleigh explained it.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "വായു, ഇരുമ്പ്, ജലം എന്നീ മാധ്യമങ്ങളെ ശബ്ദത്തിന്റെ പ്രവേഗം കൂടി വരുന്ന ക്രമത്തിൽ എഴുതുക:\n\n*Put air, iron and water in rising order of the speed of sound:*",
+     "options": [
+      "വായു, ജലം, ഇരുമ്പ് (Air, water, iron)",
+      "വായു, ഇരുമ്പ്, ജലം (Air, iron, water)",
+      "ജലം, വായു, ഇരുമ്പ് (Water, air, iron)",
+      "ഇരുമ്പ്, വായു, ജലം (Iron, air, water)"
+     ],
+     "answer": "A",
+     "explanation": "Sound is slowest in gases and fastest in solids.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "സൗരസ്പെക്ട്രത്തിലെ തരംഗദൈർഘ്യം കൂടിയ വർണ്ണമേത്?\n\n*Which colour of the solar spectrum has the longest wavelength?*",
+     "options": [
+      "വയലറ്റ് (Violet)",
+      "പച്ച (Green)",
+      "നീല (Blue)",
+      "ചുവപ്പ് (Red)"
+     ],
+     "answer": "D",
+     "explanation": "Red scatters least, so danger signals are red. Violet has the shortest wavelength.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രകാശം ഒരു മാധ്യമത്തിൽ നിന്ന് വ്യത്യസ്തമായ മറ്റൊരു മാധ്യമത്തിലേക്ക് കടക്കുമ്പോൾ അതിന്റെ പാതയ്ക്ക് വ്യതിയാനം സംഭവിക്കുന്നു. ഈ പ്രതിഭാസത്തിന് പറയുന്ന പേരെന്ത്?\n\n*Light bends when it goes from one medium to another. What is this called?*",
+     "options": [
+      "അപവർത്തനം (Refraction)",
+      "പ്രതിപതനം (Reflection)",
+      "പ്രകീർണ്ണനം (Dispersion)",
+      "വർണ്ണം (Colour)"
+     ],
+     "answer": "A",
+     "explanation": "It is why a stick looks bent in water and stars twinkle.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സോണാർ എന്ന ഉപകരണത്തിൽ ഉപയോഗിക്കുന്ന ശബ്ദ തരംഗങ്ങൾ ഏത്?\n\n*Which sound waves does SONAR use?*",
+     "options": [
+      "അൾട്രാസോണിക് (Ultrasonic)",
+      "സൂപ്പർസോണിക് (Supersonic)",
+      "ഇൻഫ്രാ സോണിക് (Infrasonic)",
+      "അക്വാസ്റ്റിക് (Acoustic)"
+     ],
+     "answer": "A",
+     "explanation": "It finds the depth of the sea. Ultrasonic sound is above 20,000 Hz; bats use it too.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പ്രകാശം അതിന്റെ ഘടക വർണ്ണങ്ങളായി മാറുന്ന പ്രതിഭാസത്തിന്റെ പേര് ഏത്?\n\n*The splitting of light into its colours is called:*",
+     "options": [
+      "അപവർത്തനം (Refraction)",
+      "പ്രകീർണ്ണനം (Dispersion)",
+      "പ്രതിപതനം (Reflection)",
+      "പൂർണ്ണ ആന്തരിക പ്രതിപതനം (Total internal reflection)"
+     ],
+     "answer": "B",
+     "explanation": "A rainbow is made this way. Newton showed it with a prism.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -1133,6 +1253,21 @@
      "year": 2026,
      "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു കുളത്തിന്റെ അടിത്തട്ടിൽ നിന്നും ഉയർന്നു വരുന്ന ഒരു വാതക കുമിളയുടെ വലുപ്പം ക്രമേണ കൂടി വരുന്നു. ഇതുമായി ബന്ധപ്പെട്ട വാതക നിയമം:\n\n*A gas bubble grows as it rises from the bottom of a pond. Which gas law explains it?*",
+     "options": [
+      "ചാൾസ് നിയമം (Charles's law)",
+      "ജൂൾ നിയമം (Joule's law)",
+      "അവഗാഡ്രോ നിയമം (Avogadro's law)",
+      "ബോയിൽ നിയമം (Boyle's law)"
+     ],
+     "answer": "D",
+     "explanation": "Pressure falls as it rises, so its volume increases (PV is constant).",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -1490,6 +1625,51 @@
      "year": 2026,
      "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "300 K താപനിലയിൽ സ്ഥിതിചെയ്യുന്ന 1 kg ജലത്തിനും 1 kg വെളിച്ചെണ്ണക്കും 4200 J താപോർജ്ജം നൽകി. ഇവയുടെ പുതിയ താപനില എത്രയായിരിക്കും?\n\n*1 kg of water and 1 kg of coconut oil at 300 K are each given 4200 J of heat. What are their new temperatures?*",
+     "options": [
+      "ജലം 301 K, വെളിച്ചെണ്ണ 301 K (Water 301 K, oil 301 K)",
+      "ജലം 302 K, വെളിച്ചെണ്ണ 302 K (Water 302 K, oil 302 K)",
+      "ജലം 301 K, വെളിച്ചെണ്ണ 302 K (Water 301 K, oil 302 K)",
+      "ജലം 302 K, വെളിച്ചെണ്ണ 301 K (Water 302 K, oil 301 K)"
+     ],
+     "answer": "C",
+     "explanation": "1 kg of water needs 4200 J to warm by 1 K. Oil has about half that specific heat, so it warms by 2 K.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "താപത്തിന്റെ യൂണിറ്റ് എന്ത്?\n\n*The unit of heat:*",
+     "options": [
+      "കെൽവിൻ (Kelvin)",
+      "ഡിഗ്രി സെൽഷ്യസ് (Degree Celsius)",
+      "ജൂൾ (Joule)",
+      "വാട്ട് (Watt)"
+     ],
+     "answer": "C",
+     "explanation": "Heat is energy, so it is in joules. Kelvin is the unit of temperature.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "തന്മാത്രകളുടെ സ്ഥാനമാറ്റം മുഖേന താപം പ്രേഷണം ചെയ്യപ്പെടുന്ന രീതിയാണ്:\n\n*Heat transfer by the movement of molecules is called:*",
+     "options": [
+      "ചാലനം (Conduction)",
+      "സംവഹനം (Convection)",
+      "വികിരണം (Radiation)",
+      "സുചാലകം (Good conductor)"
+     ],
+     "answer": "B",
+     "explanation": "It happens in liquids and gases. Radiation needs no medium.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
     }
    ]
   },
@@ -1781,6 +1961,21 @@
      "year": 2024,
      "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു വസ്തുവിന് അതിന്റെ സ്ഥാനം മൂലം ലഭ്യമാകുന്ന ഊർജ്ജം ഏത്?\n\n*The energy an object has because of its position:*",
+     "options": [
+      "ഗതികോർജ്ജം (Kinetic)",
+      "കാന്തികോർജ്ജം (Magnetic)",
+      "സ്ഥിതികോർജ്ജം (Potential)",
+      "രാസോർജ്ജം (Chemical)"
+     ],
+     "answer": "C",
+     "explanation": "Potential energy = mgh. Water in a dam has it.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },

@@ -674,6 +674,36 @@
      "year": 2026,
      "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കൂട്ടത്തിൽ ഉൾപ്പെടാത്തത് ഏത്?\n\n*Which does not belong with the others?*",
+     "options": [
+      "സമത്വത്തിനുള്ള അവകാശം (Right to equality)",
+      "സ്വാതന്ത്ര്യത്തിനുള്ള അവകാശം (Right to freedom)",
+      "സ്വത്തവകാശം (Right to property)",
+      "മതസ്വാതന്ത്ര്യത്തിനുള്ള അവകാശം (Right to freedom of religion)"
+     ],
+     "answer": "C",
+     "explanation": "The 44th Amendment (1978) removed property from the Fundamental Rights. It is now a legal right under Article 300A.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ സമത്വത്തിനുള്ള അവകാശങ്ങളിൽ ഉൾപ്പെടാത്തത് ഏത്?\n\n*Which is NOT part of the Right to Equality?*",
+     "options": [
+      "നിയമത്തിന് മുന്നിൽ സമത്വം ഉറപ്പാക്കൽ (Equality before law)",
+      "കുറ്റകൃത്യം ചെയ്തവരെ സംബന്ധിച്ചുള്ള സംരക്ഷണം (Protection for people convicted of offences)",
+      "പൊതു നിയമനങ്ങളിൽ അവസരസമത്വം (Equal chance in public jobs)",
+      "തൊട്ടുകൂടായ്മ നിർത്തലാക്കൽ (Ending untouchability)"
+     ],
+     "answer": "B",
+     "explanation": "That is Article 20, in the Right to Freedom. Equality is Articles 14 to 18.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -1001,6 +1031,36 @@
      "year": 2025,
      "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ ഭരണഘടനയിലെ മൗലിക കടമകൾ ഏത് രാജ്യത്തെ ഭരണഘടനയിൽ നിന്നും എടുത്തതാണ്?\n\n*From which country's constitution were the Fundamental Duties taken?*",
+     "options": [
+      "അമേരിക്ക (USA)",
+      "ബ്രിട്ടൺ (Britain)",
+      "സോവിയറ്റ് യൂണിയൻ (Soviet Union)",
+      "കാനഡ (Canada)"
+     ],
+     "answer": "C",
+     "explanation": "Fundamental Rights came from the USA and Directive Principles from Ireland.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഭരണഘടനയുടെ ഏത് ഭാഗത്തിലാണ് മൗലിക കർത്തവ്യങ്ങളെ കുറിച്ച് പ്രതിപാദിക്കുന്നത്?\n\n*Which Part of the Constitution has the Fundamental Duties?*",
+     "options": [
+      "IV ഭാഗം (Part IV)",
+      "V ഭാഗം (Part V)",
+      "IV-A ഭാഗം (Part IV-A)",
+      "V-A ഭാഗം (Part V-A)"
+     ],
+     "answer": "C",
+     "explanation": "Article 51A. There are 11 duties; the 86th Amendment added the last.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -1454,6 +1514,36 @@
      "year": 2026,
      "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ലോകസഭയിൽ പട്ടിക ജാതി പട്ടിക വർഗ്ഗ ജനവിഭാഗങ്ങൾക്കായി സീറ്റുകൾ സംവരണം ചെയ്തിരിക്കുന്നതുമായി ബന്ധപ്പെട്ട അനുച്ഛേദം:\n\n*Which Article reserves Lok Sabha seats for SC and ST people?*",
+     "options": [
+      "243",
+      "330",
+      "332",
+      "46"
+     ],
+     "answer": "B",
+     "explanation": "Article 332 does the same for State Assemblies. 84 seats are for SC and 47 for ST.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യൻ സംസ്ഥാനങ്ങളിൽ ഗവർണ്ണറായി നിയമിക്കപ്പെടുന്നതിനുള്ള കുറഞ്ഞ പ്രായപരിധി എത്ര?\n\n*The lowest age to become a Governor:*",
+     "options": [
+      "20",
+      "25",
+      "30",
+      "35"
+     ],
+     "answer": "D",
+     "explanation": "President, Vice-President and Governor: 35. Rajya Sabha: 30. Lok Sabha and Assembly: 25.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },

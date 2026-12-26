@@ -359,6 +359,21 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "വിട്ടുപോയ അക്കം പൂരിപ്പിക്കുക: 4, 10, 6, 13, 8, ——\n\n*Fill in the missing number: 4, 10, 6, 13, 8, ——*",
+     "options": [
+      "16",
+      "10",
+      "11",
+      "12"
+     ],
+     "answer": "A",
+     "explanation": "Two series are mixed: 4, 6, 8 (+2) and 10, 13, 16 (+3).",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -644,6 +659,66 @@
      "year": 2024,
      "paper": "Clerk (LDC), Kottayam and Kozhikode, Q.P. 128/2024-M (test 28-09-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "8 + 2 = 610, 9 + 5 = 414 ആയാൽ 8 + 7 =\n\n*If 8 + 2 = 610 and 9 + 5 = 414, then 8 + 7 =*",
+     "options": [
+      "151",
+      "115",
+      "414",
+      "610"
+     ],
+     "answer": "B",
+     "explanation": "Write the difference, then the sum: 8 − 7 = 1 and 8 + 7 = 15, so 115.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "DOG എന്നത് WLT എന്നെഴുതാമെങ്കിൽ CAT എന്നത് എങ്ങനെ എഴുതാം?\n\n*If DOG is written WLT, how is CAT written?*",
+     "options": [
+      "LTW",
+      "YFH",
+      "XZI",
+      "XZG"
+     ],
+     "answer": "D",
+     "explanation": "Each letter is swapped with its opposite (A–Z, B–Y): C→X, A→Z, T→G.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "12 * 34 * 41 = 375, 53 * 81 * 62 = 898 എങ്കിൽ 43 * 25 * 13 എത്ര?\n\n*If 12 * 34 * 41 = 375 and 53 * 81 * 62 = 898, what is 43 * 25 * 13?*",
+     "options": [
+      "474",
+      "774",
+      "477",
+      "747"
+     ],
+     "answer": "B",
+     "explanation": "Add the digits of each number: 4+3 = 7, 2+5 = 7, 1+3 = 4.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "NAGPUR എന്നതിനെ OBHQVS എന്ന് പ്രതിനിധീകരിച്ചാൽ MVDLOPX എന്നത് ഏത് നഗരത്തെ പ്രതിനിധീകരിക്കുന്നു?\n\n*If NAGPUR is coded OBHQVS, which city is MVDLOPX?*",
+     "options": [
+      "LUCKNOW",
+      "KOLKATA",
+      "MADURAI",
+      "LUDHIANA"
+     ],
+     "answer": "A",
+     "explanation": "Each letter moves one step forward, so go one step back: M→L, V→U, D→C …",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
     }
    ]
   },
@@ -941,6 +1016,36 @@
      "explanation": "9x + 9 = 3(x + 9) gives x = 3.",
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരാൾ 25 മീറ്റർ കിഴക്കോട്ട് നടന്നശേഷം ഇടത്തോട്ട് തിരിഞ്ഞ് 10 മീറ്ററും പിന്നീട് വലത്തോട്ട് തിരിഞ്ഞ് 20 മീറ്ററും വീണ്ടും വലത്തോട്ട് തിരിഞ്ഞ് 10 മീറ്ററും നടന്നു. എങ്കിൽ അയാൾ പുറപ്പെട്ട സ്ഥലത്തുനിന്ന് എത്ര മീറ്റർ അകലെയാണ്?\n\n*A person walks 25 m east, turns left for 10 m, right for 20 m, and right again for 10 m. How far are they from the start?*",
+     "options": [
+      "25",
+      "50",
+      "45",
+      "20"
+     ],
+     "answer": "C",
+     "explanation": "The two 10 m walks cancel out. 25 + 20 = 45 m.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ക്യൂവിൽ തോമസ് മുന്നിൽ നിന്ന് ഒൻപതാമതും പിന്നിൽ നിന്ന് എട്ടാമതും ആയാൽ ക്യൂവിൽ ആകെ എത്ര പേരുണ്ട്?\n\n*Thomas is 9th from the front and 8th from the back of a queue. How many people are in it?*",
+     "options": [
+      "16",
+      "17",
+      "15",
+      "18"
+     ],
+     "answer": "A",
+     "explanation": "9 + 8 − 1 = 16, because Thomas is counted twice.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
@@ -1289,6 +1394,81 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ക്ലോക്കിൽ സമയം 4.10 ആയാൽ കണ്ണാടിയിൽ അതിന്റെ പ്രതിബിംബം ഏത് സമയം കാണിക്കും?\n\n*A clock shows 4:10. What time does its mirror image show?*",
+     "options": [
+      "8.50",
+      "7.50",
+      "4.10",
+      "7.10"
+     ],
+     "answer": "B",
+     "explanation": "Take the time away from 11:60: 11:60 − 4:10 = 7:50.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ക്ലോക്കിലെ സമയം 12.15 ആയാൽ അതിന്റെ മിനിറ്റ് സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോൺ എത്ര ഡിഗ്രി?\n\n*What is the angle between the clock hands at 12:15?*",
+     "options": [
+      "90",
+      "80",
+      "82½",
+      "22½"
+     ],
+     "answer": "C",
+     "explanation": "The minute hand is at 90° and the hour hand has moved 7½°. 90 − 7½ = 82½.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "2012 ഫെബ്രുവരി 2-ാം തീയ്യതി വ്യാഴാഴ്ച ആയാൽ മാർച്ച് 2-ാം തീയ്യതി ———— ദിവസമാണ്.\n\n*2 February 2012 is a Thursday. What day is 2 March?*",
+     "options": [
+      "തിങ്കൾ (Monday)",
+      "ബുധൻ (Wednesday)",
+      "വ്യാഴം (Thursday)",
+      "വെള്ളി (Friday)"
+     ],
+     "answer": "D",
+     "explanation": "2012 is a leap year, so February has 29 days: one day extra.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "2020 ഫെബ്രുവരി 1-ാം തീയ്യതി ശനിയാഴ്ച ആയാൽ 2020 മാർച്ച് 1-ാം തിയ്യതി ഏത് ദിവസമാണ്?\n\n*1 February 2020 is a Saturday. What day is 1 March 2020?*",
+     "options": [
+      "ശനി (Saturday)",
+      "ഞായർ (Sunday)",
+      "തിങ്കൾ (Monday)",
+      "ചൊവ്വ (Tuesday)"
+     ],
+     "answer": "B",
+     "explanation": "2020 is a leap year, so February has 29 days: one day extra.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒരു ക്ലോക്കിലെ സമയം 9 : 00 മണി ആയാൽ മിനിട്ട് സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയ്ക്കുള്ള കോൺ എത്ര?\n\n*What is the angle between the clock hands at 9:00?*",
+     "options": [
+      "30°",
+      "60°",
+      "90°",
+      "45°"
+     ],
+     "answer": "C",
+     "explanation": "There are 3 hour gaps of 30° each.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
     }
    ]
   },
@@ -1831,6 +2011,21 @@
      "explanation": "Each of 6 shakes hands with 6: 36.",
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഒറ്റയാൻ ഏത്?\n\n*Which is the odd one out?*",
+     "options": [
+      "ഗോളം (Sphere)",
+      "സിലിണ്ടർ (Cylinder)",
+      "വൃത്തം (Circle)",
+      "ക്യൂബ് (Cube)"
+     ],
+     "answer": "C",
+     "explanation": "A circle is flat. The others are solids.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]

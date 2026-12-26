@@ -1124,6 +1124,36 @@
      "year": 2025,
      "paper": "Assistant Grade II / Junior Assistant, Q.P. 119/2025-M (test 24-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ഇന്ത്യ ആദ്യമായി ബഹിരാകാശത്ത് സ്ഥാപിച്ച വാനനിരീക്ഷണ കേന്ദ്രം ഏത്?\n\n*India's first space observatory:*",
+     "options": [
+      "ആസ്ട്രോസാറ്റ് (Astrosat)",
+      "എജ്യുസാറ്റ് (Edusat)",
+      "കോസ്മോസാറ്റ് (Cosmosat)",
+      "ജിസാറ്റ് - 15 (GSAT-15)"
+     ],
+     "answer": "A",
+     "explanation": "Astrosat was launched on 28 September 2015. Edusat (2004) was for education.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "നാഷണൽ റിമോട്ട് സെൻസിങ്ങ് സെന്ററിന്റെ ആസ്ഥാനം എവിടെ?\n\n*Where is the National Remote Sensing Centre?*",
+     "options": [
+      "ഹൈദരാബാദ് (Hyderabad)",
+      "പൂനെ (Pune)",
+      "ബാംഗ്ലൂർ (Bengaluru)",
+      "തിരുവനന്തപുരം (Thiruvananthapuram)"
+     ],
+     "answer": "A",
+     "explanation": "ISRO's own headquarters is in Bengaluru, and the VSSC is in Thiruvananthapuram.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
     }
    ]
   },
@@ -1411,6 +1441,21 @@
      "year": 2026,
      "paper": "Degree Level Preliminary (SI of Police, Excise Inspector, Assistant etc.), Q.P. 048/2026 (test 16-05-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ തന്നിരിക്കുന്നവയിൽ പാരമ്പര്യ ഊർജ്ജസ്രോതസ്സ് ഏതാണ്?\n\n*Which is a conventional source of energy?*",
+     "options": [
+      "കാറ്റ് (Wind)",
+      "തിരമാല (Waves)",
+      "മണ്ണെണ്ണ (Kerosene)",
+      "സൗരോർജ്ജം (Solar)"
+     ],
+     "answer": "C",
+     "explanation": "Coal and petroleum products are conventional and run out. Wind, wave and solar energy don't.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
     }
    ]
   },
@@ -1759,6 +1804,36 @@
      "year": 2025,
      "paper": "Graduate Level Preliminary Exam (SI of Police, RFO, Excise Inspector etc.), Q.P. 056/2025-M (booklet A, test 24-05-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "വനനശീകരണം, വ്യവസായവത്ക്കരണം എന്നിവ മൂലം കാർബൺഡൈയോക്സൈഡിന്റെ അളവ് കൂടുന്നതുമൂലം ഉണ്ടാകുന്ന പരിസ്ഥിതി പ്രശ്നം ഏത്?\n\n*What problem comes from rising carbon dioxide due to deforestation and industry?*",
+     "options": [
+      "ആഗോളതാപനം (Global warming)",
+      "കാലാവസ്ഥ വ്യതിയാനം (Climate change)",
+      "ജലദൗർല്ലഭ്യം (Water shortage)",
+      "കൃഷിനാശം (Crop loss)"
+     ],
+     "answer": "A",
+     "explanation": "More greenhouse gas holds more heat. The Kyoto Protocol (1997) and Paris Agreement (2015) try to limit it.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "മീനമാത ദുരന്തത്തിനു കാരണമായ രാസവസ്തു ഏത്?\n\n*Which chemical caused the Minamata disaster?*",
+     "options": [
+      "മീഥൈൽ ഐസോസയനേറ്റ് (Methyl isocyanate)",
+      "മീഥൈൽ മെർക്കുറി (Methyl mercury)",
+      "കാർബൺ ടെട്രാക്ലോറൈഡ് (Carbon tetrachloride)",
+      "ക്ലോറോ ഫ്ലൂറോ കാർബൺ (CFC)"
+     ],
+     "answer": "B",
+     "explanation": "Minamata is in Japan. Methyl isocyanate caused the Bhopal disaster of 1984.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },

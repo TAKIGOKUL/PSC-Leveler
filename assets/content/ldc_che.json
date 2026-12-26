@@ -340,6 +340,36 @@
      "year": 2026,
      "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "താഴെ കൊടുത്തിരിക്കുന്ന മൂലകങ്ങളിൽ ഐസോടോപ്പുകൾ ഏതെല്ലാം? (പ്രതീകങ്ങൾ യഥാർത്ഥമല്ല) ¹⁶₈W, ¹²₆X, ¹⁴₇Y, ¹⁴₆Z\n\n*Which of these are isotopes? (The symbols are not real.) ¹⁶₈W, ¹²₆X, ¹⁴₇Y, ¹⁴₆Z*",
+     "options": [
+      "W, X",
+      "W, Y",
+      "Y, Z",
+      "X, Z"
+     ],
+     "answer": "D",
+     "explanation": "Isotopes have the same atomic number (6) and different mass numbers. Y and Z are isobars.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "മൂന്ന് ഗ്ലൂക്കോസ് [C₆H₁₂O₆] തന്മാത്രകളിൽ ആകെ എത്ര ആറ്റങ്ങൾ ഉണ്ടായിരിക്കും?\n\n*How many atoms are in three molecules of glucose, C₆H₁₂O₆?*",
+     "options": [
+      "72",
+      "135",
+      "27",
+      "540"
+     ],
+     "answer": "A",
+     "explanation": "One molecule has 6 + 12 + 6 = 24 atoms. 3 × 24 = 72.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -669,6 +699,36 @@
      "year": 2025,
      "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'റെയർ എർത്ത്സ്' എന്ന പേരിൽ അറിയപ്പെടുന്ന മൂലകങ്ങൾ ഏവ?\n\n*Which elements are known as 'rare earths'?*",
+     "options": [
+      "ആക്ടിനോയ്ഡുകൾ (Actinoids)",
+      "ലാൻഥനോയ്ഡുകൾ (Lanthanoids)",
+      "അന്തസ്സംക്രമണമൂലകങ്ങൾ (Inner transition elements)",
+      "പ്രാതിനിധ്യമൂലകങ്ങൾ (Representative elements)"
+     ],
+     "answer": "B",
+     "explanation": "Monazite sand on the Kerala coast has rare earths and thorium.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മൂലകങ്ങളുടെ വർഗ്ഗീകരണം - ശരിയായി ചേർത്തത്:  \n(i) ത്രികങ്ങൾ  \n(ii) അഷ്ടകങ്ങൾ  \n(iii) ആറ്റോമിക ഭാരം അടിസ്ഥാനമാക്കിയ ടേബിൾ  \n(iv) ആറ്റോമിക നമ്പർ അടിസ്ഥാനമാക്കിയ ടേബിൾ —  \n(1) മെൻഡലിയേഫ്  \n(2) മോസ്‌ലി  \n(3) ന്യൂലാന്റ്സ്  \n(4) ഡൊബെറൈനർ\n\n*Match:  \n(i) Triads  \n(ii) Octaves  \n(iii) Table by atomic weight  \n(iv) Table by atomic number —  \n(1) Mendeleev  \n(2) Moseley  \n(3) Newlands  \n(4) Döbereiner*",
+     "options": [
+      "i-3, ii-4, iii-1, iv-2",
+      "i-2, ii-4, iii-3, iv-1",
+      "i-4, ii-3, iii-1, iv-2",
+      "i-3, ii-4, iii-2, iv-1"
+     ],
+     "answer": "C",
+     "explanation": "Mendeleev is called the father of the periodic table. Moseley's work gave the modern one.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -1299,6 +1359,21 @@
      "year": 2026,
      "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ആസിഡുകളുടെ ഉപയോഗങ്ങളിൽ തെറ്റായി ജോഡി ചേർത്തിരിക്കുന്നത് കണ്ടെത്തുക:\n\n*Find the wrongly matched use of an acid:*",
+     "options": [
+      "സൾഫ്യൂരിക് ആസിഡ് - സ്റ്റോറേജ് ബാറ്ററി (Sulphuric – storage battery)",
+      "ടാനിക്ക് ആസിഡ് - മഷി, തുകൽ (Tannic – ink, leather)",
+      "അസറ്റിക് ആസിഡ് - രാസവളങ്ങളുടെ നിർമ്മാണം (Acetic – fertilisers)",
+      "സിട്രിക് ആസിഡ് - ഭക്ഷ്യവസ്തുക്കൾ കേടുകൂടാതെ സൂക്ഷിക്കാൻ (Citric – keeping food fresh)"
+     ],
+     "answer": "C",
+     "explanation": "Acetic acid is in vinegar. Sulphuric and nitric acids are used for fertilisers.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -1581,6 +1656,51 @@
      "explanation": "Silica (sand) is heated with soda and limestone.",
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "മീഥെയ്ൻ എന്ന വാതകത്തിന് യോജിക്കാത്ത പ്രസ്താവന ഏത്?\n\n*Which statement does NOT fit methane?*",
+     "options": [
+      "ബയോഗ്യാസിലെ മുഖ്യഘടകം (Main part of biogas)",
+      "പാചക വാതകത്തിലെ പ്രധാന ഘടകം (Main part of LPG)",
+      "മാർഷ് ഗ്യാസ് എന്നറിയപ്പെടുന്ന വാതകം (Known as marsh gas)",
+      "പ്രകൃതി വാതകത്തിലെ പ്രധാന ഘടകം (Main part of natural gas)"
+     ],
+     "answer": "B",
+     "explanation": "Cooking gas (LPG) is mostly butane and propane.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "വ്യവസായികമായി അമോണിയ നിർമ്മിക്കുന്ന രീതിക്ക് പറയുന്ന പേരെന്ത്?\n\n*The industrial process for making ammonia:*",
+     "options": [
+      "സമ്പർക്ക പ്രക്രിയ (Contact process)",
+      "ഹേബർ പ്രക്രിയ (Haber process)",
+      "ഹാൾ ഹെറൗൾട്ട് പ്രക്രിയ (Hall-Héroult process)",
+      "ബേയർ പ്രക്രിയ (Bayer process)"
+     ],
+     "answer": "B",
+     "explanation": "Contact process makes sulphuric acid, Bayer purifies bauxite and Hall-Héroult makes aluminium.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ആദ്യത്തെ കൃത്രിമ പ്ലാസ്റ്റിക് ഏത്?\n\n*The first synthetic plastic:*",
+     "options": [
+      "പോളിത്തീൻ (Polythene)",
+      "നൈലോൺ (Nylon)",
+      "ടെറിലിൻ (Terylene)",
+      "ബേക്കലൈറ്റ് (Bakelite)"
+     ],
+     "answer": "D",
+     "explanation": "Leo Baekeland made it in 1907. It does not melt again, so it is a thermosetting plastic.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]

@@ -389,6 +389,21 @@
      "year": 2026,
      "paper": "Last Grade Servants, Storeman, LD Clerk (10th level), Q.P. 072/2026-M (test 01-08-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "'നമ്മുടെ ജനാധിപത്യത്തിന്റെ സൂര്യതേജസ്സ്' എന്നറിയപ്പെടുന്ന നിയമമേത്?\n\n*Which law is called the 'sunshine of our democracy'?*",
+     "options": [
+      "വിവരാവകാശ നിയമം (RTI Act)",
+      "സൈബർ നിയമം (Cyber law)",
+      "മനുഷ്യാവകാശ സംരക്ഷണ നിയമം (Human rights law)",
+      "സ്ത്രീ സംരക്ഷണ നിയമം (Women's protection law)"
+     ],
+     "answer": "A",
+     "explanation": "Laws that open up government records are called 'sunshine laws'.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -991,6 +1006,36 @@
      "year": 2026,
      "paper": "Assistant Prison Officer, Q.P. 038/2026-M (test 18-04-2026; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2026-04/038-2026-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "ദേശീയ പട്ടികവർഗ്ഗ കമ്മീഷന്റെ ആദ്യത്തെ ചെയർമാൻ:\n\n*The first chairman of the National Commission for Scheduled Tribes:*",
+     "options": [
+      "രാമേശ്വർ ഓറൺ (Rameshwar Oraon)",
+      "വിജയ് കേൽക്കർ (Vijay Kelkar)",
+      "കെ.സി. നിയോഗി (K.C. Neogy)",
+      "കൻവർ സിംഗ് (Kunwar Singh)"
+     ],
+     "answer": "D",
+     "explanation": "The commission was set up in 2004 under Article 338A, by the 89th Amendment.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "തൊട്ടുകൂടായ്മ നിരോധന നിയമം നിലവിൽ വന്ന വർഷം:\n\n*The year the law against untouchability came into force:*",
+     "options": [
+      "1950",
+      "1977",
+      "1955",
+      "1956"
+     ],
+     "answer": "C",
+     "explanation": "In 1976 it was renamed the Protection of Civil Rights Act. Article 17 ends untouchability.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },

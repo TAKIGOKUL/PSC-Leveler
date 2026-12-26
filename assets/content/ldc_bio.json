@@ -523,6 +523,66 @@
      "year": 2017,
      "paper": "LD Clerk (LDC), Thiruvananthapuram and Malappuram, Q.P. 069/2017-M (test 17-06-2017; answer from final key)",
      "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യന്റെ അക്ഷാസ്ഥികൂടത്തിലെ അസ്ഥികളുടെ ആകെ എണ്ണം:\n\n*The number of bones in the human axial skeleton:*",
+     "options": [
+      "70",
+      "206",
+      "100",
+      "80"
+     ],
+     "answer": "D",
+     "explanation": "Axial 80 and appendicular 126 make 206.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ആഹാരവസ്തുക്കൾ കടിച്ചുകീറാൻ സഹായിക്കുന്ന പല്ല് ഏത്?\n\n*Which teeth help to tear food?*",
+     "options": [
+      "ചർവണകം (Molar)",
+      "ഉളിപ്പല്ല് (Incisor)",
+      "കോമ്പല്ല് (Canine)",
+      "അഗ്രചർവണകം (Premolar)"
+     ],
+     "answer": "C",
+     "explanation": "Incisors cut, canines tear, and premolars and molars grind.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "രക്തത്തിലെ ദ്രാവകഭാഗം ഏത് പേരിലറിയപ്പെടുന്നു?\n\n*The liquid part of blood is called:*",
+     "options": [
+      "ഹീമോഗ്ലോബിൻ (Haemoglobin)",
+      "കോശദ്രവ്യം (Cytoplasm)",
+      "റൈബോസോം (Ribosome)",
+      "പ്ലാസ്മ (Plasma)"
+     ],
+     "answer": "D",
+     "explanation": "Plasma is about 55% of blood and is pale yellow.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മനുഷ്യരിലെ നൈട്രോജനിക വിസർജ്ജ്യ പദാർത്ഥമായ യൂറിയ ഉത്പാദിപ്പിക്കുന്നത് ഏത് അവയവത്തിൽ വച്ചാണ്?\n\n*In which organ is urea made?*",
+     "options": [
+      "വൃക്കകൾ (Kidneys)",
+      "ഹൃദയം (Heart)",
+      "ആമാശയം (Stomach)",
+      "കരൾ (Liver)"
+     ],
+     "answer": "D",
+     "explanation": "The liver makes urea from ammonia, and the kidneys filter it out.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -1285,6 +1345,51 @@
      "year": 2024,
      "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "മലമ്പനിക്ക് കാരണമായ രോഗകാരി ഏത്?\n\n*What causes malaria?*",
+     "options": [
+      "പ്ലാസ്മോഡിയം (Plasmodium)",
+      "വൈറസ് (Virus)",
+      "ഫംഗസ് (Fungus)",
+      "ബാക്ടീരിയ (Bacteria)"
+     ],
+     "answer": "A",
+     "explanation": "Plasmodium is a protozoan. Ronald Ross found that mosquitoes carry it.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ടൈഫോയ്ഡിനു കാരണമായ രോഗകാരി ഏത്?\n\n*What kind of germ causes typhoid?*",
+     "options": [
+      "വൈറസ് (Virus)",
+      "ഫംഗസ് (Fungus)",
+      "പ്രോട്ടോസോവ (Protozoa)",
+      "ബാക്ടീരിയ (Bacteria)"
+     ],
+     "answer": "D",
+     "explanation": "Salmonella typhi. It spreads through water and food, and is found with the Widal test.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "സ്പോട്ടഡ് ഫീവർ എന്ന രോഗത്തിന് കാരണമായ രോഗാണു ഏത് വിഭാഗത്തിൽപ്പെടുന്നു?\n\n*The germ of spotted fever belongs to which group?*",
+     "options": [
+      "റിക്കറ്റ്സിയ (Rickettsia)",
+      "വൈറസ് (Virus)",
+      "ഫംഗസ് (Fungus)",
+      "പ്രോട്ടോസോവ (Protozoa)"
+     ],
+     "answer": "A",
+     "explanation": "Ticks carry it. Scrub typhus and typhus fever are in the same family.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage III, Q.P. 233/2023-M (test 25-11-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-11/233_2023_a.pdf"
     }
    ]
   },
@@ -1601,6 +1706,51 @@
      "year": 2024,
      "paper": "Last Grade Servant, Universities (Main Exam), Q.P. 019/2024-M (test 07-02-2024; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2024-02/019_2024_m_a.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "സ്വയം പ്രതിരോധ വൈകല്യത്തിനുദാഹരണമാണ്:\n\n*An example of an autoimmune disease:*",
+     "options": [
+      "വാതപ്പനി (Rheumatic fever)",
+      "ആസ്ത്മ (Asthma)",
+      "അലർജി (Allergy)",
+      "ടെറ്റനി (Tetany)"
+     ],
+     "answer": "A",
+     "explanation": "In an autoimmune disease the body's defence attacks its own cells.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഗോയിറ്റർ എന്ന രോഗം ഏതു ഗ്രന്ഥിയെയാണ് ബാധിക്കുന്നത്?\n\n*Goitre affects which gland?*",
+     "options": [
+      "പിയൂഷ ഗ്രന്ഥി (Pituitary)",
+      "തൈറോയ്ഡ് ഗ്രന്ഥി (Thyroid)",
+      "തൈമസ് ഗ്രന്ഥി (Thymus)",
+      "ആഗ്നേയ ഗ്രന്ഥി (Pancreas)"
+     ],
+     "answer": "B",
+     "explanation": "It is a swelling of the thyroid from lack of iodine.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ഓങ്കോളജി ഏതു രോഗവുമായി ബന്ധപ്പെട്ട ചികിത്സയാണ്?\n\n*Oncology is the treatment of which disease?*",
+     "options": [
+      "പിള്ളവാതം (Polio)",
+      "ക്ഷയം (TB)",
+      "ക്യാൻസർ (Cancer)",
+      "ടെറ്റനസ് (Tetanus)"
+     ],
+     "answer": "C",
+     "explanation": "Kerala's Regional Cancer Centre is in Thiruvananthapuram. World Cancer Day is 4 February.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   },
@@ -1986,6 +2136,51 @@
      "year": 2025,
      "paper": "Duffedar, LGS, Ayah etc., Q.P. 117/2025-M (test 20-09-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-09/117-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള ഗവണ്മെന്റ് മാരക രോഗങ്ങളുടെ ചികിത്സയ്ക്കായി നടപ്പാക്കി വരുന്ന പദ്ധതിയുടെ പേരെന്ത്?\n\n*The Kerala government scheme for treating serious diseases:*",
+     "options": [
+      "അക്ഷയ (Akshaya)",
+      "ആരോഗ്യ കിരൺ (Arogya Kiran)",
+      "സുഹൃദം (Suhrudam)",
+      "കാരുണ്യ (Karunya)"
+     ],
+     "answer": "D",
+     "explanation": "Karunya was started with money from the lottery of the same name.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 078/2017-M (test 15-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "കേരള വന നിയമം പ്രാബല്യത്തിൽ വന്ന വർഷം:\n\n*The year the Kerala Forest Act came into force:*",
+     "options": [
+      "1961",
+      "1973",
+      "1976",
+      "1964"
+     ],
+     "answer": "A",
+     "explanation": "The Wildlife Protection Act is from 1972 and the Forest Conservation Act from 1980.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "'ലിംഗാധിഷ്ഠിത അക്രമ/സാമൂഹിക ദുരുപയോഗത്തിന് ഇരയായവർക്കുള്ള മെഡിക്കൽ പരിചരണം' എന്ന വിഷയത്തിൽ കേരള സർക്കാർ ആരംഭിച്ച പദ്ധതി ഏത്?\n\n*Kerala's scheme for medical care of victims of gender-based violence:*",
+     "options": [
+      "ഭൂമിക (Bhoomika)",
+      "നിരാമയ (Niramaya)",
+      "സമന്വയ (Samanwaya)",
+      "മൃതസഞ്ജീവനി (Mrithasanjeevani)"
+     ],
+     "answer": "A",
+     "explanation": "Mrithasanjeevani is for organ donation and Niramaya is health insurance for people with some disabilities.",
+     "year": 2023,
+     "paper": "10th Level Common Preliminary Exam, Stage I, Q.P. 202/2023-M (test 14-10-2023; answer from final key)",
+     "source": "https://keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf"
     }
    ]
   },
@@ -2332,6 +2527,36 @@
      "year": 2025,
      "paper": "10th Level Common Preliminary Exam, Q.P. 017/2025-M (test 08-02-2025; answer from final key)",
      "source": "https://keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"
+    },
+    {
+     "type": "mcq",
+     "q": "പശ്ചിമഘട്ട മലനിരകളുടെ സംരക്ഷണവുമായി ബന്ധപ്പെട്ട കസ്തൂരിരംഗൻ റിപ്പോർട്ട് സമർപ്പിച്ചത് ഏത് വർഷമാണ്?\n\n*In which year was the Kasturirangan report on the Western Ghats submitted?*",
+     "options": [
+      "2013",
+      "2014",
+      "2012",
+      "2011"
+     ],
+     "answer": "A",
+     "explanation": "The Madhav Gadgil committee reported before it, in 2011.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
+    },
+    {
+     "type": "mcq",
+     "q": "ആൽഗകളെക്കുറിച്ചുള്ള പഠനം ഏതു പേരിലറിയപ്പെടുന്നു?\n\n*The study of algae is called:*",
+     "options": [
+      "ആന്തോളജി (Anthology)",
+      "മൈക്കോളജി (Mycology)",
+      "ഫൈക്കോളജി (Phycology)",
+      "ഡെൻഡ്രോളജി (Dendrology)"
+     ],
+     "answer": "C",
+     "explanation": "Mycology is the study of fungi and dendrology of trees.",
+     "year": 2017,
+     "paper": "LD Clerk (LDC), Q.P. 079/2017-M (test 29-07-2017; answer from final key)",
+     "source": "https://keralapsc.gov.in/previous-question-papers"
     }
    ]
   }
